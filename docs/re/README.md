@@ -13,7 +13,8 @@ every image.
 | File | Covers | State |
 |---|---|---|
 | [disc.md](disc.md) | disc files, the BM.BIN archive, the LZ, load addresses, free space | verified unless marked |
-| [script.md](script.md) | text encoding, script VM, pointers, control codes, EXE strings | VM layout and string sources verified (`tools/extract.py --check`); directive meanings are guesses |
+| [script.md](script.md) | text encoding, script VM, pointers, control codes, EXE strings | VM and relocation tested on the marker disc |
 | [debug.md](debug.md) | script loader and message op hooks used by the warp and the string viewer | verified |
-| [font.md](font.md) | glyph format and tables, text drawing path | tables and glyphs verified; advance width is a guess |
+| [font.md](font.md) | glyph format and drawing path | both paths verified in the interpreter |
+| [widths.md](widths.md) | measured fields and marker tour | shots and width gate in tools/marker_check.py |
 | [graphics.md](graphics.md) | the graphics-text survey (every tile-drawn Japanese element) | static sweep done; in-game check in phase 8 |

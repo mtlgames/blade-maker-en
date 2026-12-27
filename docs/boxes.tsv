@@ -1,0 +1,44 @@
+#group	wrap	line_max	shot	note
+dialogue	self	30	work/qa/shots/width/2000/f003100.png	x54..263, 210 px, three rows then scroll. 7 px letters. Wait pointer below row three.
+speaker	none	30	work/qa/shots/width/field-1310_stock_list/f003300.png	First line of dialogue before @. Keep the break.
+narration	self	40	work/qa/shots/width/2000/f004000.png	Black strip x20..299, 280 px, four rows of 14 px.
+choice64	none	8	work/qa/shots/width/choice64.png	Op 91 width 64 px from x64. Cursor to the left. One row per choice.
+choice80	none	10	work/qa/shots/width/choice80.png	Op 91 width 80 px from x64. Cursor to the left. One row per choice.
+choice96	none	12	work/qa/shots/width/choice96.png	Op 91 width 96 px from x64. Cursor to the left. One row per choice.
+choice112	none	14	work/qa/shots/width/choice112.png	Op 91 width 112 px from x64. Cursor to the left. One row per choice.
+choice128	none	16	work/qa/shots/width/choice128.png	Op 91 width 128 px from x64. Cursor to the left. One row per choice.
+choice144	none	18	work/qa/shots/width/choice144.png	Op 91 width 144 px from x64. Cursor to the left. One row per choice.
+choice160	none	20	work/qa/shots/width/choice160.png	Op 91 width 160 px from x64. Cursor to the left. One row per choice.
+choice176	none	22	work/qa/shots/width/choice176.png	Op 91 width 176 px from x64. Cursor to the left. One row per choice.
+choice192	none	24	work/qa/shots/width/choice192.png	Op 91 width 192 px from x64. Cursor to the left. One row per choice.
+map	stored	14	work/qa/shots/width/1300/f004150.png	Location ribbon, 112 px. Keep @ between names, one selected at a time.
+menu	stored	12	work/qa/shots/width/1310_save/f003600.png	96 px at x48. One label per 16 px row.
+leave	stored	10	work/qa/shots/width/1310_leave_menu/f003900.png	80 px at x32, two rows.
+options	none	14	work/qa/shots/width/title_option/f003600.png	x104..215. Speed and sound are separate single rows.
+system	stored	14	work/qa/shots/width/1310_save/f003870.png	x48..159, two settings above three commands.
+music	stored	28	work/qa/shots/width/0.3/f004200.png	Music test at x32, 256 px window. Keep blank and track-number rows.
+card	stored	32	work/qa/shots/width/1310_save/f004050.png	Centred auto-sized dialog. Allow at most 256 px plus borders. Preserve action rows.
+card-heading	stored	14	work/qa/shots/width/1310_save/f004600.png	Two alternative captions at x104, one shown at a time.
+card-slot	stored	32	work/qa/shots/width/1310_save/f004600.png	x32..287, one 16 px row per slot. Keep full-width date and gold figures.
+roster	stored	12	work/qa/shots/width/1310_customer/f004200.png	Name under portrait x56..151, one displayed per selection.
+equipment	none	16	work/qa/shots/width/1310_party/f004200.png	x136..263, one header.
+interest	stored	18	work/qa/shots/width/1310_customer/f004200.png	Right of portrait x136..279, preserve separate label strips.
+profile	stored	26	work/qa/shots/width/1310_customer/f004200.png	Notes at x56, 208 px, four 16 px rows.
+stats	stored	26	work/qa/shots/width/1310_party/f004200.png	Level then three stats at x56. Fixed full-width figures.
+stock	stored	22	work/qa/shots/width/2530/f003830.png	x72..247, 14 letters for name then 2 full-width digits and 4 letters.
+wares	none	14	work/qa/shots/width/field-2530/final.png	Single list row. Use 112 px of the name column, leave room for quantities.
+price	stored	20	work/qa/shots/width/2530/f004380.png	Total starts at x120. Quantity subfield at x200 is 10 letters, two 2-digit numbers and separator.
+sell	none	8	work/qa/shots/width/9000_via2090/f004050.png	x230..293, command book, one row.
+haggle	none	28	work/qa/shots/width/9000_via2090/f005130.png	Two commands on one baseline x64..287. Preserve second cursor position.
+sales-help	stored	32	work/qa/shots/width/2000_sale_menu/f010710.png	Variable-sized tutorial. 16 letters on this 128 px callout, see docs/re/widths.md for per-entry widths.
+forge-help	stored	26	work/qa/shots/width/9010/f003150.png	Variable-sized tutorial. 18 letters on this 144 px callout, see docs/re/widths.md.
+item	none	16	work/qa/shots/width/1310_stock_list/f003960.png	x92..219 before count x232. Narrow order row x46..173 before x178. 16-byte name slot.
+enemy	none	16	work/qa/shots/width/field-1310_stock_list/final.png	Forced enemy slot in the fixed name column. No independent battle label found. See docs/re/widths.md.
+material	none	16	work/qa/shots/width/1330_forge_detail_via2090/f005850.png	x74..201 before x232. 16-byte name slot.
+detail	self	26	work/qa/shots/width/1310_stock_list/f004590.png	x52..259. Automatic wrapping at 13 pairs. Five 16 px rows tested.
+categories	stored	14	work/qa/shots/width/1310_stock_list/f003780.png	Five sprite strips. First 8 letters feed the left column, then 2/2/2/6/4 on the right.
+recipe	stored	24	work/qa/shots/width/1330_forge_detail_via2090/f005850.png	Four rows of twelve tiles split into subfields. Preserve UV grid.
+attributes	stored	24	work/qa/shots/width/1310_stock_list/f004590.png	Detail stat labels cut from the same 6-letter strips as recipe.
+warning	stored	32	work/qa/shots/width/1330_forge_detail_via2090/f008550.png	x32..287, four rows including blank second line, 256 px.
+completed	stored	18	work/qa/shots/width/2090_done/f003780.png	144 px at x88, two lines, item plus two letters then 14 letters.
+empty	none	12	work/qa/shots/width/1310_week/f004900.png	Weekly top three. Six tiles per empty placeholder from x78.

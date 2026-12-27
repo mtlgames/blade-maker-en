@@ -27,18 +27,23 @@ Id: `<file>:<offset of the string's instruction>` (entry-indexed strings: of the
 - Every offset is absolute in the file: entry table, jump/call targets, jump tables, the end of an inline string.
   `vm.assemble` rewrites them all. Offsets are u16: a script must stay under 64 KB.
 - `95 <u16 end> <text>`: inline text from pc+2 to `end`, then `pc = end`. `D6 v v <u16 end> <text>` (unused).
-- `97 <u32 n>` shows the last n strings as one message, `92` waits.
-- Not yet seen in the game: a build with grown strings (phase 5 marker build).
+- `97 <u32 mode>` handles the queued message, `92` waits. Every 95 adds to the queue before 97.
+  Mode 3 occurs with two to eighteen strings. 12090 shows the whole run, including the speaker.
+- Relocated strings exercised on the marker disc. See [widths.md](widths.md).
 
 ## Inline directives (seen in the data; handler 0x80014870, switch table 0x800101D8 over 0x21-0x5E)
 | Code | Uses | Meaning |
 |---|---|---|
-| `@` | 5,500 | new line (guess) |
-| `#NN` | `#10` 11,645, `#60` 2,479, `#40` 1,892, `#30` 1,857, `#70` 1,057, `#E0` 128, `#f0` 46, `#50` | text colour or style (guess) |
-| `!0P-`, `!2P1`-`!2P4`, `!0`, `!2` | ~11,000 | portrait or speaker window (guess) |
-| `%-2`, `%00`, `%Z4`, `H2000`, `I0`/`D0` | few | number and variable insertion (guess) |
+| `@` | 5,500 | new line |
+| `#NN` | `#10` 11,645, `#60` 2,479, `#40` 1,892, `#30` 1,857, `#70` 1,057, `#E0` 128, `#f0` 46, `#50` | text colour |
+| `!0P-`, `!2P1`-`!2P4`, `!0`, `!2` | ~11,000 | speed and speaker controls |
+| `%-2`, `%00`, `%Z4`, `H2000`, `I0`/`D0` | few | number formatting and variable insertion |
 
-Verify each in phase 5 with a marker build before the lint relies on it.
+Verified in the marker build and disassembly: @ sets the break bit on the preceding glyph (0x80014C34).
+`#` selects colour, ! speed (0x800149A0, used as zero speed for speaker lines), P passes an index or -1
+to 0x80020410. Preserve the P commands and their position. A semicolon sets the continuation flag
+at gp+119. % sets number format, H displays a variable, I inserts a name and D the corresponding days.
+Keep numeric arguments intact. Treat the complete raw directives as units, see `tools/insert.py`.
 
 ## EXE strings (verified: table strides; `tools/extract.py` asserts the zero padding)
 | Table | First | Records | Record | Name (with NUL) |

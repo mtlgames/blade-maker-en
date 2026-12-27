@@ -17,7 +17,7 @@ local CUR = 0x800937A6       -- u16: number of the loaded script
 local OP_MESSAGE = 0x800185E8  -- op 0x97; it returns once the box is closed
 local OP_WAIT = 0x80018464     -- op 0x92, after a message
 local NEW_GAME = 2000        -- the script a new game starts with
-local SETTLE, PAGE_WAIT = 100, 160
+local SETTLE, PAGE_WAIT = VIEW_SETTLE or 100, 160
 
 -- Input a scene needs after its warp to show what it is there for.
 local function presses(n, step) return string.rep(";" .. step, n) end
@@ -117,13 +117,26 @@ end
 
 -- Host scenes (the viewer and "_via"): close the host's first box, then take over at the wait op after it,
 -- when its window, background and fade are up.
+if BAZAAR then
+  L.on_exec(0x8001a00c, function()
+    if not warped then return end
+    local base = vm_base()
+    local start = half(base)
+    poke(base + start, "\250\153\100" .. le(start + 1))
+  end)
+end
 local takeover = view ~= nil or goto_want ~= nil
+if ORDER then takeover = true end
 local taken, closeAt = false, nil
 local seen, showAt, pressAt = 0, nil, nil
 if takeover then
   L.on_exec(OP_WAIT, function()
     if not warped or taken then return end
-    if view then
+    if ORDER then
+      -- Completion screen. Queue one Akagi with zero days remaining.
+      poke(0x8009b8d8, le(0) .. le(0))
+      poke(vm_base() + 2, "\235\153\100\003\000")
+    elseif view then
       poke(vm_base(), view)
     else
       poke(vm_base() + 2, "\101" .. le(goto_want) .. le(0) .. le(goto_entry) .. le(0))
@@ -133,7 +146,7 @@ if takeover then
     L.log("TAKEOVER frame " .. L.frame)
     if goto_want then play_keys() end
   end)
-  L.on_exec(OP_MESSAGE, function()  -- the pc is just past the opcode
+  local function showing()  -- the pc is just past the opcode
     if not warped then return end
     if not taken then
       closeAt = closeAt or L.frame + SETTLE
@@ -141,11 +154,36 @@ if takeover then
       seen = seen + 1
       showAt = L.frame
     end
-  end)
+  end
+  L.on_exec(OP_MESSAGE, showing)
+  if VIEW then L.on_exec(0x80018530, showing) end  -- 96, choice
 end
 
+if LESSON then
+  local started = false
+  L.on_exec(0x800ca918, function()
+    if half(CUR) == 9010 and not started then
+      PCSX.getRegisters().GPR.n.v0 = 1
+      started = true
+    end
+  end)
+end
+if WEEKLY then
+  L.on_exec(0x800c71d8, function()
+    if half(CUR) == 1310 and L.frame >= 4200 then PCSX.getRegisters().GPR.n.s1 = 1 end
+  end)
+  L.on_exec(0x800c5d48, function()
+    if half(CUR) == 1310 then
+      PCSX.getRegisters().GPR.n.v0 = 1  -- daily -> weekly even on day one
+      poke(0x8009382c, string.rep(le(65535), 3))
+    end
+  end)
+end
 local last
 L.on_frame(function(n)
+  if LISTS and warped and half(CUR) == 1310 then
+    poke(0x80093774, le(1)) -- 19995:800c5b84, show party and customer lists
+  end
   -- close the host's first box (a second press when the first only completed the text)
   if closeAt and not taken and n >= closeAt and (n - closeAt) % PAGE_WAIT == 0 then L.press("circle", 6) end
   if showAt and n == showAt + SETTLE then

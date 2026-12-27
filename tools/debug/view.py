@@ -36,9 +36,11 @@ def messages(data):
     A string that no 0x97 shows (menu items, names) gets a box of its own.
     """
     out = []
-    for msg, group in vm.messages(vm.disassemble(data)[1]):
+    items = vm.disassemble(data)[1]
+    ops = {x.at: x for x in items}
+    for msg, group in vm.messages(items):
         if msg is not None:
-            operand = struct.pack('<I', len(group))
+            operand = ops[msg].args[0][1]
             out.append(([at for at, _ in group], [text for _, text in group], operand))
         else:
             out += [([at], [COLOUR, text], struct.pack('<I', 2)) for at, text in group
@@ -73,12 +75,18 @@ def chunks(msgs):
         yield block
 
 
-def select(ids, files):
+def select(ids, files, original=None):
     msgs, labels = [], []
     for spec in ids:
         script, _, offset = spec.partition(':')
         data = bmlz.unpack(files[int(script)])
         found = messages(data)
+        if original is not None:
+            # The ID in script/ is always the original address, even on a relocated disc.
+            old = vm.strings(vm.disassemble(bmlz.unpack(original[int(script)]))[1])
+            new = vm.strings(vm.disassemble(data)[1])
+            source = {b: a for (a, _), (b, _) in zip(old, new, strict=True)}
+            found = [([source[o] for o in offsets], texts, op) for offsets, texts, op in found]
         if offset:
             found = [m for m in found if int(offset, 16) in m[0]]
         if not found:
@@ -98,7 +106,8 @@ def main():
     out = Path(args.out).resolve()
     out.mkdir(parents=True, exist_ok=True)
 
-    msgs, labels = select(args.ids, bmarc.load(args.bm))
+    base = bmarc.load() if Path(args.bm).resolve() != bmarc.BM else None
+    msgs, labels = select(args.ids, bmarc.load(args.bm), base)
     index, shot = [], 0
     for n, block in enumerate(chunks(msgs)):
         script, shows = assemble(block)

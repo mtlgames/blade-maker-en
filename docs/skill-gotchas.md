@@ -8,3 +8,6 @@ One line each: the skill file it belongs in, then the fact.
 - `references/emulator-qa.md`: `scene_states.py` uses the scene name as a folder name, so it must be a legal Windows file name (no `>`).
 - `references/pipeline.md`: a script VM can hold strings reached by entry number (header offset table, length = next offset) besides its inline text opcode; a scan of the text opcode alone missed 335. Decode whole files and prove no kana is left outside the strings.
 - `references/setup.md`: `--selfcheck` prints `SMOKE FAIL` when frame 900 lands on a black intro frame, then retries by itself up to frame 3924. Judge it by the last line and the exit code.
+- `references/platform-ps1.md`: preload bundles can contain compressed script copies too. A pristine menu on a marker build identified nine copies that bypassed the standalone files.
+- `references/platform-ps1.md`: fixed-count stack copies can pass a literal end pointer to the renderer. Even shortening an overlay string froze the game on the first padding NUL. Preserve exact lengths and sprite cuts.
+- `references/pipeline.md`: an apparent line-count operand can be a display mode. Trace when a text opcode actually queues its bytes before grouping messages.

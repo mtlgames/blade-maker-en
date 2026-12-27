@@ -5,6 +5,7 @@ jump and call targets, jump tables, the end of an inline string) is absolute fro
 string's length means rewriting all of them: `assemble` does that. Layouts come from the handlers in the EXE (table at
 0x8004DE08, operand reader 0x8001404C; docs/re/script.md).
 """
+import re
 import struct
 from dataclasses import dataclass, field
 
@@ -164,6 +165,8 @@ def is_text(block):
     """
     if not block or 0 in block:
         return False
+    if re.fullmatch(rb'(?:[\xa0-\xcf][\x40-\xff]|[ -~])+', block) and max(block) >= 0xa0:
+        return True
     try:
         text = block.decode('cp932')
     except UnicodeDecodeError:
@@ -222,7 +225,7 @@ def disassemble(data):
 
 def messages(items):
     """[(message id or None, [(item offset, bytes)])]: the strings in file order, grouped by the message op (0x97)
-    that shows them. Its operand is the number of strings before it."""
+    that shows them. Op 95 queues text immediately. Op 97's argument is not a count."""
     groups = []
     run = []
     for ins in items:
@@ -230,12 +233,8 @@ def messages(items):
             run.append((ins.at, ins.args[0][1]))
             continue
         if ins.op == 0x97 and run:
-            count = int.from_bytes(ins.args[0][1][:2], 'little')
-            if 0 < count <= len(run):
-                if count < len(run):
-                    groups.append((None, run[:-count]))
-                groups.append((ins.at, run[-count:]))
-                run = []
+            groups.append((ins.at, run))
+            run = []
         if run:
             groups.append((None, run))
             run = []

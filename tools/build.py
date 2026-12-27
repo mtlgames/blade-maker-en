@@ -15,6 +15,7 @@ from pathlib import Path
 
 import bmarc
 import check_rom
+import insert
 
 ROOT = Path(__file__).resolve().parents[1]
 CUE = ROOT / 'rom/Blade Maker (Japan).cue'
@@ -83,8 +84,8 @@ def identity(folder=BUILD / 'identity'):
     return out
 
 
-def build():
-    """The patched disc. No patches yet (phase 3): insertion goes between the copy and the image."""
+def build(markers=False):
+    """The patched disc, optionally substituting ID probes for the English."""
     check_rom.check()
     if not (DISC / 'layout.xml').is_file():
         unpack(DISC)
@@ -93,7 +94,10 @@ def build():
     shutil.copytree(DISC / 'tree', stage / 'tree')
     shutil.copyfile(DISC / 'layout.xml', stage / 'layout.xml')
     bm = stage / 'tree/BM.BIN'
-    bm.write_bytes(archive(bm.read_bytes(), {}))
+    files = bmarc.load(bm)
+    changes = insert.patch(stage / 'tree', files, markers)
+    changes.update(bmarc.bundles(files, changes))
+    bm.write_bytes(archive(bm.read_bytes(), changes))
     image(stage, BUILD / f'{NAME}.bin', BUILD / f'{NAME}.cue')
     return BUILD / f'{NAME}.bin'
 
@@ -101,12 +105,13 @@ def build():
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--identity', action='store_true', help='rebuild the original and compare byte for byte')
+    parser.add_argument('--markers', action='store_true', help='exercise every slot with an ID')
     args = parser.parse_args()
     if args.identity:
         out = identity()
         print(f'identity ok: {out.relative_to(ROOT)} is byte-identical to the dump (SHA-1 {sha1(out)})')
     else:
-        out = build()
+        out = build(args.markers)
         print(f'built {out.relative_to(ROOT)} (SHA-1 {sha1(out)})')
 
 

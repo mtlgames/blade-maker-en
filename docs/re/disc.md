@@ -41,12 +41,17 @@ the unpacker: keep the original's. A file whose magic doesn't match is copied as
 unpacked also works (from the code; not tried in game).
 
 ## Load addresses (verified: hook log)
-Script files load at 0x800E2000; another load lands at 0x800F0000, so a script may have to stay under 57,344 bytes
-(guess). Today's largest unpacked script is 43,184 bytes (19997), the largest story one 22,901 (12600). Images load at
+Script files load at 0x800E2000. The stock detail path also reads file 19990 at 0x800ED000 (trace
+0x80014E38 with a0=800ED0D0, entry 1 offset D0). Reserve 0xB000 bytes for the script and 0x3000 for
+descriptions before the preload at 0x800F0000. The largest original story file is 22,901 bytes (12600). Images load at
 0x801C0000 or 0x80140000.
 
 ## Free space
-- Disc: BM.BIN can grow; rebuild the image and rewrite the archive table (phase 3).
+- Disc: BM.BIN can grow. Rebuild the image and rewrite both the archive table and preload bundles.
+  In 60000..62999 the header is eight bytes with count at +2 including itself. Then (u32 id, u32 byte
+  offset) pairs to count*8. Entries are four-byte aligned, ending with 59999 DUMMY. Nine copies of
+  scripts in 60000, 62010 and 62030 load in preference to standalone files. Verified by the originally
+  Japanese 1310 warp on the first marker disc and English after updating the bundle offsets and payloads.
 - EXE: the kanji glyph tables (0x80052764-0x8007ACD4, ~165 KB) are unused once no kanji is drawn (guess until a marker
   build). Zero runs: 1.9 KB at 0x8000F87B, 1 KB at 0x8007B0E0, 4 KB at 0x8007B96D (candidates only: trap-byte test
   before use). The 200 KB of zeros from 0x800925AF is runtime data (guess), not free.

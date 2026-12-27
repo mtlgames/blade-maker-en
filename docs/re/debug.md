@@ -12,8 +12,8 @@ Everything here is used by `tools/debug/` and verified by a warp or viewer run u
 | 0x800185E8 | op 0x97, message: the box waits for the button inside this op |
 | 0x80018464 | op 0x92 (follows 0x97 in a plain message) |
 
-A dialogue message is `95 <end> <string>` ×N, then `97 <u32 N>`, then `92`; the usual three strings are the speaker or
-window directive, the colour (`#30`) and the text.
+A dialogue message is `95 <end> <string>` ×N, then `97 <u32 mode>`, often followed by `92`.
+Each 95 immediately calls the parser. The 97 argument is independent of N.
 
 A new game loads script 1 without 0x80019F9C, then script 2000 through it: `warp.lua` swaps that call's arguments.
 A warped scene runs with a new game's flags, party and day.

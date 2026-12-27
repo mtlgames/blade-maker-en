@@ -28,6 +28,29 @@ def load(path=BM):
     return {fid: data[off:off + size] for fid, off, size in entries(data)}
 
 
+def bundles(files, edits):
+    """Update preload archives too. Byte offsets from the start, count includes header, last entry DUMMY."""
+    for key, data in files.items():
+        if not 60000 <= key < 63000:
+            continue
+        start = struct.unpack_from('<H', data, 2)[0] * 8
+        entries = list(struct.iter_unpack('<II', data[8:start]))
+        if not any(fid in edits for fid, _ in entries):
+            continue
+        assert entries[0][1] == start and entries[-1][0] == 59999
+        out = bytearray(data[:start])
+        for i, (fid, at) in enumerate(entries):
+            end = entries[i + 1][1] if i + 1 < len(entries) else len(data)
+            struct.pack_into('<I', out, 12 + i * 8, len(out))
+            if fid in edits:
+                assert data[at:end].startswith(files[fid])
+                out += edits[fid]
+                out += bytes(-len(out) % 4)
+            else:
+                out += data[at:end]
+        yield key, bytes(out)
+
+
 def pack(header, files):
     """BM.BIN from its first 12 bytes and {id: bytes} in table order: sector-aligned, back to back, zero padded."""
     count = len(files) + 1  # the table ends with a zero entry
