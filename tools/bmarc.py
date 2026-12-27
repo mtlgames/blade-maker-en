@@ -26,3 +26,19 @@ def load(path=BM):
     """{id: bytes}."""
     data = Path(path).read_bytes()
     return {fid: data[off:off + size] for fid, off, size in entries(data)}
+
+
+def pack(header, files):
+    """BM.BIN from its first 12 bytes and {id: bytes} in table order: sector-aligned, back to back, zero padded."""
+    count = len(files) + 1  # the table ends with a zero entry
+    out = bytearray(header[:2]) + struct.pack('<H', count) + header[4:12]
+    sector = -(-(12 + count * 12) // SECTOR)
+    for fid, data in files.items():
+        out += struct.pack('<3I', fid, sector, len(data))
+        sector += -(-len(data) // SECTOR)
+    out += bytes(12)
+    for data in files.values():
+        out += bytes(-len(out) % SECTOR)
+        out += data
+    out += bytes(-len(out) % SECTOR)
+    return bytes(out)

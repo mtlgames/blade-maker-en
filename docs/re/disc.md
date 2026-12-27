@@ -26,12 +26,18 @@ files back to back. The loader at 0x8001E864 takes `a0` = group base, `a1` = num
 | 40000s, 50000s | sound data and sequences (guess: magic bytes) |
 | 60000-62999 | preload bundles: `u16 0, u16 n`, `(id, offset)` pairs, holding packed copies of images above. **A redrawn image must be replaced in these copies too.** |
 
+## Rebuild (verified: `tools/build.py --identity`, byte-identical)
+`dumpsxiso` -> `bmarc.pack` (header 12 bytes kept, table ends with a zero entry, files sector-aligned and zero
+padded) -> `mkpsxiso` 2.30. The staged tree is what gets packed (checked with a marker file).
+
 ## LZ (verified: `tools/bmlz.py`, `tests/test_lz.py`)
 Magic `9d 89 69 6b 65 00`; format in the module docstring. Unpacker in the EXE: 0x8001F648 (called at 0x8001EEF8 after
 the magic check). The Python decoder matches the game's RAM byte for byte (file 12000) and consumes all 818 packed
-files exactly. One header size is off by one against its output (id printed by the test). No compressor yet (phase 3/7
-needs one; a file may also be stored unpacked only if the loader allows it - check: the loader unpacks only when the
-magic matches, 0x8001EEC8-0x8001EF00).
+files exactly. One header size is off by one against its output (id printed by the test).
+`bmlz.compress` packs tighter than the original; it emits no self-overlapping match, like the original packer (the
+game's copy loop at 0x80020010 is byte by byte, so one would also work). The u16 at header offset 8 is never read by
+the unpacker: keep the original's. A file whose magic doesn't match is copied as is (0x8001EF08), so storing a file
+unpacked also works (from the code; not tried in game).
 
 ## Load addresses (verified: hook log)
 Script files load at 0x800E2000; another load lands at 0x800F0000, so a script may have to stay under 57,344 bytes

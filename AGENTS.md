@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Once per clone: `git config core.hooksPath tools/hooks`
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check, boots the original disc)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint, steps in parallel; the pre-commit hook runs this)
-- Build:    `python -X utf8 tools/build.py`  -> build/blade_maker_en.cue + .bin (written in phase 3; must check the dump against `rom.sha1` first)
+- Build:    `python -X utf8 tools/build.py`  -> build/blade_maker_en.cue + .bin (`--identity`: rebuild the original, byte for byte)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/blade_maker_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/skill.py emu.py "rom/Blade Maker (Japan).cue" --out work/qa/warp --debugger --frames 4200 --script tools/debug/warp.lua --var "SCENE='1330'"` (names: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - Strings:  `python -X utf8 tools/debug/view.py 2600` or `2600:00ab` (in the game's box; `--disc`/`--bm` for a build)
