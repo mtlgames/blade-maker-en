@@ -171,6 +171,11 @@ def _length_cost(n):
     return len(_LENGTH_BITS[n]) if n < 17 else len(_LENGTH_BITS[17]) + 8
 
 
+def unpack(data):
+    """A BM.BIN file's content: decompressed if it is packed."""
+    return decompress(data)[0] if data[:4] == MAGIC[:4] else data
+
+
 def compress(data, tag=0):
     """Pack data into an ik stream (tag: the header's u16 at offset 8, keep the original file's)."""
     data = bytes(data)

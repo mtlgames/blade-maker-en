@@ -67,16 +67,12 @@ def images(d):
             at += 1
 
 
-def unpack(x):
-    return bmlz.decompress(x)[0] if x[:4] == bmlz.MAGIC[:4] else x
-
-
 def sheets(out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     cells = []
     for fid, raw in sorted(bmarc.load().items()):
-        for at, img in images(unpack(raw)):
+        for at, img in images(bmlz.unpack(raw)):
             cells.append((f'{fid}@{at:x} {img.width}x{img.height}', img))
     print(len(cells), 'images')
     W, H = 1280, 1600

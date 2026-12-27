@@ -6,4 +6,5 @@ One line each: the skill file it belongs in, then the fact.
 - `references/emulator-qa.md`: on PCSX-Redux `L.dump_ram` with a path relative to the repo writes nothing and raises no error; prefix it with `OUT`.
 - `references/emulator-qa.md`: `emu.py --var` refuses driver global names (`KEYS`); a warp's own input needs another name, and reaches the pad from Lua with `L.press`.
 - `references/emulator-qa.md`: `scene_states.py` uses the scene name as a folder name, so it must be a legal Windows file name (no `>`).
+- `references/pipeline.md`: a script VM can hold strings reached by entry number (header offset table, length = next offset) besides its inline text opcode; a scan of the text opcode alone missed 335. Decode whole files and prove no kana is left outside the strings.
 - `references/setup.md`: `--selfcheck` prints `SMOKE FAIL` when frame 900 lands on a black intro frame, then retries by itself up to frame 3924. Judge it by the last line and the exit code.

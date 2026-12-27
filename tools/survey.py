@@ -10,10 +10,6 @@ JP = re.compile('[ぁ-ヶ一-鿿]')
 SJIS_RUN = re.compile(rb'(?:[\x81-\x84\x87-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc]|[\x20-\x7e\n]){4,}')
 
 
-def unpack(x):
-    return bmlz.decompress(x)[0] if x[:4] == bmlz.MAGIC[:4] else x
-
-
 def blocks(d):
     """(start, end) of every 0x95 inline string: 95 <u16 end> <bytes>, end = offset of the next instruction."""
     for i in range(len(d) - 4):
@@ -40,7 +36,7 @@ def main():
     for fid, raw in sorted(files.items()):
         if not 10000 <= fid < 20000:
             continue
-        d = unpack(raw)
+        d = bmlz.unpack(raw)
         inside = sum(chars(d[a:b]) for a, b in blocks(d))
         spans = list(blocks(d))
         total['files'] += 1

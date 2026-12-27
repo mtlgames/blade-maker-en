@@ -21,7 +21,8 @@ files back to back. The loader at 0x8001E864 takes `a0` = group base, `a1` = num
 | Ids | Content |
 |---|---|
 | 1-9999 | TIM images (sprites, backgrounds, CGs, UI), almost all packed |
-| 10000-19999 | script bytecode (170 files), all the dialogue and menus |
+| 10000-19994 | script bytecode (165 files), all the dialogue and menus |
+| 19995-19999 | code overlays loaded at 0x800C4428 (19995 and 19998 hold menu strings, 19999 the movie path) |
 | 30000s | VAB sound banks |
 | 40000s, 50000s | sound data and sequences (guess: magic bytes) |
 | 60000-62999 | preload bundles: `u16 0, u16 n`, `(id, offset)` pairs, holding packed copies of images above. **A redrawn image must be replaced in these copies too.** |

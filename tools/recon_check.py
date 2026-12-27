@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 import bmarc
+import bmlz
 import survey
 import tim
 
@@ -24,14 +25,14 @@ def main():
     strings = chars = 0
     for fid, raw in files.items():
         if 10000 <= fid < 20000:
-            data = survey.unpack(raw)
+            data = bmlz.unpack(raw)
             found = [survey.chars(data[a:b]) for a, b in survey.blocks(data)]
             strings += sum(1 for n in found if n)
             chars += sum(found)
     assert (strings, chars) == (18562, 143346), (strings, chars)
 
     for fid in GRAPHICS:
-        assert tim.images(tim.unpack(files[fid])), fid
+        assert tim.images(bmlz.unpack(files[fid])), fid
 
     tests = __import__('subprocess').run([sys.executable, '-X', 'utf8', '-m', 'pytest', '-q', 'tests/test_lz.py'],
                                          cwd=ROOT)

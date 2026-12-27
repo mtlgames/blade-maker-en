@@ -2,7 +2,7 @@
 
     python -X utf8 tools/debug/view.py ID [ID ..] [--out work/qa/view] [--disc CUE]
 
-ID is <script> (every string of that file) or <script>:<offset> (hex offset of the string's 0x95 instruction).
+ID is <file> (every string of that script, e.g. 12000) or <file>:<offset>, the ids of script/<file>.json.
 It builds a synthetic script (strings, 0x97 message op, 0x92 wait) that warp.lua writes over the loaded script's
 buffer, then pages through it. Shots land in OUT/<block>/vNNNN.png; OUT/index.tsv maps each shot to its ids.
 """
@@ -18,8 +18,8 @@ sys.path.insert(0, str(ROOT / 'tools'))
 
 import bmarc  # noqa: E402
 import bmlz  # noqa: E402
+import vm  # noqa: E402
 from skill import SKILL  # noqa: E402
-from survey import blocks  # noqa: E402
 
 DISC = ROOT / 'rom/Blade Maker (Japan).cue'
 LIMIT = 0x7000  # a synthetic script stays well under the 57,344 bytes a script may use
@@ -30,31 +30,18 @@ HOST = '2090'  #the scene whose window and background the strings are shown in
 DIRECTIVES = re.compile(rb'(?:#[0-9A-Fa-f]{2}|![0-9](?:P[0-9-])?|@| )*')
 
 
-def unpack(x):
-    return bmlz.decompress(x)[0] if x[:4] == bmlz.MAGIC[:4] else x
-
-
 def messages(data):
-    """[(offsets of the 0x95 instructions, [string bytes], 0x97 operand)]: the strings one message op shows.
+    """[(offsets of the strings, [string bytes], 0x97 operand)]: the strings one message op shows.
 
-    A string that no 0x97 follows (menu items, names) gets a box of its own.
+    A string that no 0x97 shows (menu items, names) gets a box of its own.
     """
-    spans = {a - 3: b for a, b in blocks(data)}
     out = []
-    at = 0
-    for start in sorted(spans):
-        if start < at:
-            continue
-        run = [start]
-        while spans[run[-1]] in spans:
-            run.append(spans[run[-1]])
-        end = spans[run[-1]]
-        at = end
-        strings = [data[s + 3:spans[s]] for s in run]
-        if end + 5 <= len(data) and data[end] == 0x97 and struct.unpack_from('<H', data, end + 1)[0] == len(run):
-            out.append((run, strings, data[end + 1:end + 5]))
+    for msg, group in vm.messages(vm.disassemble(data)[1]):
+        if msg is not None:
+            operand = struct.pack('<I', len(group))
+            out.append(([at for at, _ in group], [text for _, text in group], operand))
         else:
-            out += [([s], [COLOUR, text], struct.pack('<I', 2)) for s, text in zip(run, strings)
+            out += [([at], [COLOUR, text], struct.pack('<I', 2)) for at, text in group
                     if not DIRECTIVES.fullmatch(text)]
     return out
 
@@ -90,7 +77,7 @@ def select(ids, files):
     msgs, labels = [], []
     for spec in ids:
         script, _, offset = spec.partition(':')
-        data = unpack(files[10000 + int(script)])
+        data = bmlz.unpack(files[int(script)])
         found = messages(data)
         if offset:
             found = [m for m in found if int(offset, 16) in m[0]]

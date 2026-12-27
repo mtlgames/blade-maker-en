@@ -51,7 +51,7 @@ def main():
         '--warp', 'tools/debug/warp.lua', '--out', 'work/states', '--jobs', 6, '--frames', 4200, '--debugger',
         '--resume', '--sav-cases', 'work/saves/edit_*.mcd', '--sav-route', LOAD_ROUTE,
         '--sav-flag', f'0x{GOLD_ADDR:08X}=0x{GOLD & 0xFF:02X}')
-    run('tools/debug/view.py', '1310')
+    run('tools/debug/view.py', '11310')
     print('debug tool: ok')
 
 
