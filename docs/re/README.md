@@ -14,5 +14,6 @@ every image.
 |---|---|---|
 | [disc.md](disc.md) | disc files, the BM.BIN archive, the LZ, load addresses, free space | verified unless marked |
 | [script.md](script.md) | text encoding, script VM, pointers, control codes, EXE strings | layout verified in part; full disassembler is phase 4 |
+| [debug.md](debug.md) | script loader and message op hooks used by the warp and the string viewer | verified |
 | [font.md](font.md) | glyph format and tables, text drawing path | tables and glyphs verified; advance width is a guess |
 | [graphics.md](graphics.md) | the graphics-text survey (every tile-drawn Japanese element) | static sweep done; in-game check in phase 8 |
