@@ -1,0 +1,10 @@
+# Cold boot, skip the opening movie, open the title menu (START / CONTINUE / OPTION) and move the cursor to CONTINUE.
+1500 -
+6 start
+400 -
+6 start
+400 -
+6 start
+200 -
+6 down
+100 -
