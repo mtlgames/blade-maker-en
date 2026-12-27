@@ -9,7 +9,7 @@
  {
   "id": "12380:0050",
   "jp": "嫌な感じだ。",
-  "en": "",
+  "en": "It was a bad feeling. I was deep asleep, and yet one part of my mind was strangely, clearly awake.",
   "ctx": "#30",
   "msg": "00bb"
  },
@@ -30,35 +30,35 @@
  {
   "id": "12380:00c7",
   "jp": "あの夢を見るときはきまってこうなる。",
-  "en": "",
+  "en": "It was always like this when I had that dream.",
   "ctx": "#30",
   "msg": "00ee"
  },
  {
   "id": "12380:00fa",
   "jp": "あの夢…",
-  "en": "",
+  "en": "That dream...",
   "ctx": "#30",
   "msg": "0105"
  },
  {
   "id": "12380:0111",
   "jp": "アロア…",
-  "en": "",
+  "en": "Aroa...",
   "ctx": "#30",
   "msg": "011c"
  },
  {
   "id": "12380:0128",
   "jp": "馬車…",
-  "en": "",
+  "en": "The carriage...",
   "ctx": "#30",
   "msg": "0131"
  },
  {
   "id": "12380:013d",
   "jp": "悲鳴………",
-  "en": "",
+  "en": "The screams...",
   "ctx": "#30",
   "msg": "014a"
  },
@@ -72,14 +72,14 @@
  {
   "id": "12380:0177",
   "jp": "やたらと鮮明なあの時の夢。",
-  "en": "",
+  "en": "That dream of that day, all too vivid.",
   "ctx": "#30",
   "msg": "0194"
  },
  {
   "id": "12380:01a0",
   "jp": "俺を追いかけてさえ来なければ。",
-  "en": "",
+  "en": "If only she hadn't come running after me. If only I'd been paying attention.",
   "ctx": "#30",
   "msg": "01e2"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12380:01ee",
   "jp": "アロアは六つの時に馬車にひかれた。",
-  "en": "",
+  "en": "When Aroa was six, she was run over by a carriage. It crushed the bones in both legs. There was no hope of her even standing, let alone walking.",
   "ctx": "#30",
   "msg": "026b"
  },
@@ -114,28 +114,28 @@
  {
   "id": "12380:0277",
   "jp": "ことあるたびに蘇るアロアの泣き顔。",
-  "en": "",
+  "en": "Aroa's crying face, coming back to me again and again.",
   "ctx": "#30",
   "msg": "029c"
  },
  {
   "id": "12380:02a8",
   "jp": "アロアが立てなくなったのは俺のせいだ。",
-  "en": "",
+  "en": "It's my fault that Aroa can't stand.",
   "ctx": "#30",
   "msg": "02d1"
  },
  {
   "id": "12380:02dd",
   "jp": "だから、俺は…",
-  "en": "",
+  "en": "That's why I...",
   "ctx": "#30",
   "msg": "02ee"
  },
  {
   "id": "12380:02fa",
   "jp": "ゆっくりと記憶が霞んでいく。",
-  "en": "",
+  "en": "Slowly, the memory blurred. It seemed I could go back into the dark again.",
   "ctx": "#30",
   "msg": "0346"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12380:0352",
   "jp": "だが、また思い出すことになる。",
-  "en": "",
+  "en": "But I would remember it again. For as long as I hadn't healed Aroa...",
   "ctx": "#30",
   "msg": "039a"
  },

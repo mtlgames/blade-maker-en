@@ -9,7 +9,7 @@
  {
   "id": "12560:0342",
   "jp": "あんまりこの辺りを",
-  "en": "",
+  "en": "You'd better not loiter around here. We may be at peace, but security's tight in these parts.",
   "ctx": "#10",
   "msg": "03c0"
  },
@@ -44,7 +44,7 @@
  {
   "id": "12560:03f3",
   "jp": "うろうろするなと言っているだろ",
-  "en": "",
+  "en": "I told you not to loiter! Get out of here, now.",
   "ctx": "#10",
   "msg": "0435"
  },
@@ -65,7 +65,7 @@
  {
   "id": "12560:046a",
   "jp": "１０年ほど前はここも２０人",
-  "en": "",
+  "en": "Ten years back we had about 20 men on guard here. With no wars lately, we're down to just the two of us.",
   "ctx": "#10",
   "msg": "04fe"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12560:050a",
   "jp": "そのせいかどうか、",
-  "en": "",
+  "en": "Maybe that's why there's a whole crowd in the castle with no work to do.",
   "ctx": "#10",
   "msg": "055d"
  },
@@ -121,14 +121,14 @@
  {
   "id": "12560:0590",
   "jp": "あんまり話しかけないでくれ。",
-  "en": "",
+  "en": "Don't talk to me so much.",
   "ctx": "#10",
   "msg": "05af"
  },
  {
   "id": "12560:05bb",
   "jp": "民間人とむやみに話してると、",
-  "en": "",
+  "en": "If I chat with civilians, my superior chews me out later.",
   "ctx": "#10",
   "msg": "05fb"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12560:072f",
   "jp": "おととしあたりまでは、この辺を",
-  "en": "",
+  "en": "Up to the year before last, we'd question anyone just for hanging around here. We don't bother with that lately.",
   "ctx": "#10",
   "msg": "07c5"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12560:07d1",
   "jp": "だからお前みたいのがうろうろ",
-  "en": "",
+  "en": "So even the likes of you can hang around here safely.",
   "ctx": "#10",
   "msg": "0817"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12560:084a",
   "jp": "国境の砦に詰めてる連中は、",
-  "en": "",
+  "en": "The men posted at the border forts always carry weapons with magic in them.",
   "ctx": "#10",
   "msg": "08a7"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12560:08b3",
   "jp": "なにせ、国境は辺境だから",
-  "en": "",
+  "en": "The border's out in the wilds, so they fight a lot of monsters. Magic works well for driving those off.",
   "ctx": "#10",
   "msg": "092d"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12560:0962",
   "jp": "国境の警備をやってる連中は、",
-  "en": "",
+  "en": "Guarding the border's hard work, from what I hear, but it's pretty easy going here.",
   "ctx": "#10",
   "msg": "09cb"
  },
@@ -275,7 +275,7 @@
  {
   "id": "12560:09d7",
   "jp": "引退するまではこんな調子で",
-  "en": "",
+  "en": "I hope every day stays just like this until I retire.",
   "ctx": "#10",
   "msg": "0a19"
  },
@@ -296,7 +296,7 @@
  {
   "id": "12560:0a4c",
   "jp": "ふぅ、軽い鎧っていうのはない",
-  "en": "",
+  "en": "Phew... Isn't there any such thing as light armor?",
   "ctx": "#10",
   "msg": "0a7e"
  },
@@ -310,7 +310,7 @@
  {
   "id": "12560:0a8a",
   "jp": "こうも重たい物を毎日身につけて",
-  "en": "",
+  "en": "Wearing something this heavy every day, I'm worn out.",
   "ctx": "#10",
   "msg": "0ad0"
  },
@@ -331,7 +331,7 @@
  {
   "id": "12560:0c04",
   "jp": "モンスター退治や盗賊退治は、",
-  "en": "",
+  "en": "Hunting monsters and thieves was once knights' work. Now it all belongs to adventurers.",
   "ctx": "#10",
   "msg": "0c69"
  },
@@ -352,7 +352,7 @@
  {
   "id": "12560:0c75",
   "jp": "そのうち、城の警備も連中の仕事",
-  "en": "",
+  "en": "Next thing you know, they'll be guarding the castle too.",
   "ctx": "#10",
   "msg": "0cb1"
  },
@@ -373,7 +373,7 @@
  {
   "id": "12560:0ce4",
   "jp": "世の中には傷や病をいやして",
-  "en": "",
+  "en": "I hear there's magic that can heal wounds and sickness.",
   "ctx": "#10",
   "msg": "0d24"
  },
@@ -387,7 +387,7 @@
  {
   "id": "12560:0d30",
   "jp": "そんな魔法を自由に使うことが",
-  "en": "",
+  "en": "If I could use magic like that at will, there'd be no battle I'd need to fear.",
   "ctx": "#10",
   "msg": "0d93"
  },
@@ -415,7 +415,7 @@
  {
   "id": "12560:0dc1",
   "jp": "騎士の数が減らされてるのは宰相",
-  "en": "",
+  "en": "Chancellor Duran-sama's the one cutting the knights.",
   "ctx": "#10",
   "msg": "0e05"
  },
@@ -429,7 +429,7 @@
  {
   "id": "12560:0e11",
   "jp": "今は平和だからいいかもしれんが",
-  "en": "",
+  "en": "That may be fine while we're at peace, but what'll he do if there's another war? Doesn't our fine chancellor know you've got to be prepared?",
   "ctx": "#10",
   "msg": "0ec2"
  },
@@ -471,7 +471,7 @@
  {
   "id": "12560:0ff6",
   "jp": "最近は剣より銃を武器として使う",
-  "en": "",
+  "en": "Some folks carry guns instead of swords these days.",
   "ctx": "#10",
   "msg": "1034"
  },
@@ -485,7 +485,7 @@
  {
   "id": "12560:1040",
   "jp": "相手の間合いに入らずに攻撃出来",
-  "en": "",
+  "en": "You strike from outside the enemy's reach. Not many weapons are handier than that.",
   "ctx": "#10",
   "msg": "10ab"
  },
@@ -513,7 +513,7 @@
  {
   "id": "12560:10de",
   "jp": "こないだ酒場の親父から聞いた",
-  "en": "",
+  "en": "The tavern keeper told me the other day there's a liquor out there that boosts a man's abilities the drunker he gets on it.",
   "ctx": "#10",
   "msg": "1181"
  },
@@ -548,7 +548,7 @@
  {
   "id": "12560:118d",
   "jp": "本当にそんなもんがあるのなら、",
-  "en": "",
+  "en": "If there really is such a thing, I'd like to try it.",
   "ctx": "#10",
   "msg": "11cd"
  },
@@ -569,7 +569,7 @@
  {
   "id": "12560:1202",
   "jp": "陛下の弟のバスク様が治めている",
-  "en": "",
+  "en": "Ex-knights gather in Fin, they say, the town of Bask-sama, His Majesty's brother.",
   "ctx": "#10",
   "msg": "1269"
  },
@@ -590,7 +590,7 @@
  {
   "id": "12560:1275",
   "jp": "なんとか取り立てて貰おうと必至",
-  "en": "",
+  "en": "They must be desperate to get taken on. That's a rough life.",
   "ctx": "#10",
   "msg": "12bd"
  },
@@ -611,7 +611,7 @@
  {
   "id": "12560:12f0",
   "jp": "騎士が持っている武器は、",
-  "en": "",
+  "en": "The weapons knights carry are mostly treated for use against the undead.",
   "ctx": "#10",
   "msg": "134f"
  },
@@ -632,7 +632,7 @@
  {
   "id": "12560:135b",
   "jp": "戦場には浮かばれないモンスター",
-  "en": "",
+  "en": "So many restless monsters rose on battlefields, that's why. In times this peaceful, it's no use at all.",
   "ctx": "#10",
   "msg": "13e3"
  },
@@ -667,7 +667,7 @@
  {
   "id": "12560:1517",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Phew... They're shipping me off to a border fort starting next month.",
   "ctx": "#10",
   "msg": "1566"
  },
@@ -688,7 +688,7 @@
  {
   "id": "12560:1572",
   "jp": "今、あっちの方はいろいろと",
-  "en": "",
+  "en": "Things are pretty stirred up out there right now. I'd like to come back in one piece, but who knows...",
   "ctx": "#10",
   "msg": "15ec"
  },
@@ -723,7 +723,7 @@
  {
   "id": "12560:161f",
   "jp": "いつのことだったか、交易商で",
-  "en": "",
+  "en": "Some time ago, I saw something unusual at the trader's.",
   "ctx": "#10",
   "msg": "1663"
  },
@@ -737,7 +737,7 @@
  {
   "id": "12560:166f",
   "jp": "「チクオンキ」とかいう外国",
-  "en": "",
+  "en": "It came from abroad, a \"Moo-zick Player\" or some such. By some magic trick it can play all sorts of music.",
   "ctx": "#10",
   "msg": "16f3"
  },
@@ -765,7 +765,7 @@
  {
   "id": "12560:16ff",
   "jp": "世の中には不思議なものがある",
-  "en": "",
+  "en": "There are some strange things in this world, aren't there.",
   "ctx": "#10",
   "msg": "1735"
  },
@@ -786,7 +786,7 @@
  {
   "id": "12560:1763",
   "jp": "騎士をやっているより、冒険者",
-  "en": "",
+  "en": "I hear being an adventurer pays better than being a knight.",
   "ctx": "#10",
   "msg": "17b4"
  },
@@ -807,7 +807,7 @@
  {
   "id": "12560:17c0",
   "jp": "いつまでもうだつのあがんねー",
-  "en": "",
+  "en": "Maybe I oughta quit wasting my time in this dead-end job and switch trades, quick.",
   "ctx": "#10",
   "msg": "182d"
  },
@@ -835,7 +835,7 @@
  {
   "id": "12560:195a",
   "jp": "ダーラントとデスピナの間を行き",
-  "en": "",
+  "en": "Envoys traveling between Daland and Despina have been getting attacked, they say.",
   "ctx": "#10",
   "msg": "19bf"
  },
@@ -856,7 +856,7 @@
  {
   "id": "12560:19cb",
   "jp": "今のところ大きな問題にはなって",
-  "en": "",
+  "en": "It hasn't become a big problem so far, but if this turns into the spark for a war...",
   "ctx": "#10",
   "msg": "1a2a"
  },
@@ -884,7 +884,7 @@
  {
   "id": "12560:1a58",
   "jp": "近いうちにデスピナとダーラント",
-  "en": "",
+  "en": "They say Despina and Daland will sign a full alliance soon. You think it's true?",
   "ctx": "#10",
   "msg": "1ac1"
  },
@@ -905,7 +905,7 @@
  {
   "id": "12560:1acd",
   "jp": "そういう話しは今までに何度か聞",
-  "en": "",
+  "en": "I've heard such talk a few times, but it always turned out to be just a rumor.",
   "ctx": "#10",
   "msg": "1b28"
  },

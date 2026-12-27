@@ -9,7 +9,7 @@
  {
   "id": "12430:0171",
   "jp": "いらっしゃいま…",
-  "en": "",
+  "en": "Welco...",
   "ctx": "#10",
   "msg": "0184"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12430:0230",
   "jp": "嫌そうな顔をするな。",
-  "en": "",
+  "en": "Don't pull that face. You'll never make it in the customer trade like that.",
   "ctx": "#10",
   "msg": "027d"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12430:02a1",
   "jp": "金は返したのに何の用です？",
-  "en": "",
+  "en": "I paid you back, so what do you want? Having a moneylender around is bad for the shop's good name.",
   "ctx": "#10",
   "msg": "0300"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12430:0324",
   "jp": "せっかく儲け話を持ってきて",
-  "en": "",
+  "en": "And here I went to the trouble of bringing you a way to make money. What a cruel thing to say.",
   "ctx": "#10",
   "msg": "0379"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12430:039d",
   "jp": "胡散臭い話は聞こえないように",
-  "en": "",
+  "en": "My ears are made not to pick up shady talk.",
   "ctx": "#10",
   "msg": "03d1"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12430:03f5",
   "jp": "まぁそう言うな。",
-  "en": "",
+  "en": "Now, don't be like that. There's no way you can lose on this.",
   "ctx": "#10",
   "msg": "042d"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12430:0451",
   "jp": "独り言ならどこでしようと",
-  "en": "",
+  "en": "Well, you're free to talk to yourself anywhere you like.",
   "ctx": "#10",
   "msg": "0483"
  },
@@ -170,7 +170,7 @@
  {
   "id": "12430:04a7",
   "jp": "まったく…",
-  "en": "",
+  "en": "Good grief... Very well, just listen a moment.",
   "ctx": "#10",
   "msg": "04d9"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12430:04e5",
   "jp": "『塔』と呼ばれる遺跡がある。",
-  "en": "",
+  "en": "There is a ruin known as the Tower. The one in all the fairy tales, crammed full of treasure.",
   "ctx": "#10",
   "msg": "0546"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12430:0552",
   "jp": "余程酔狂な連中以外は、",
-  "en": "",
+  "en": "Only the truly eccentric ever believed in it. But I have recently come by evidence that this Tower does in fact exist.",
   "ctx": "#10",
   "msg": "05da"
  },
@@ -240,7 +240,7 @@
  {
   "id": "12430:05fe",
   "jp": "………詐欺師の台詞だな。",
-  "en": "",
+  "en": "...Spoken like a true swindler.",
   "ctx": "#10",
   "msg": "0619"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12430:063d",
   "jp": "ある遺跡から発掘された",
-  "en": "",
+  "en": "It is a stone tablet, dug up at a certain ruin. On it was written the location of what appears to be the Tower.",
   "ctx": "#10",
   "msg": "06a7"
  },
@@ -282,7 +282,7 @@
  {
   "id": "12430:06b3",
   "jp": "この場所が、まだ開拓の手が一切",
-  "en": "",
+  "en": "The place is one that no settler has ever set a hand to. It would seem to be worth a survey.",
   "ctx": "#10",
   "msg": "0727"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12430:074b",
   "jp": "俺に興味のある話じゃないな。",
-  "en": "",
+  "en": "That's nothing I'd be interested in. My late dad would've been all ears, though.",
   "ctx": "#10",
   "msg": "07a0"
  },
@@ -345,7 +345,7 @@
  {
   "id": "12430:07c4",
   "jp": "お前さんに頼みたいのは、",
-  "en": "",
+  "en": "What I want from you is to find me adventurers who will survey the Tower.",
   "ctx": "#10",
   "msg": "0813"
  },
@@ -366,7 +366,7 @@
  {
   "id": "12430:081f",
   "jp": "商売柄、冒険者連中とはつきあい",
-  "en": "",
+  "en": "In your trade you must know plenty of adventurers. I thought we might have the most promising of them go and explore the Tower for us.",
   "ctx": "#10",
   "msg": "08aa"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12430:08b6",
   "jp": "もちろん紹介料はきちんと",
-  "en": "",
+  "en": "Naturally, you'll be paid a proper finder's fee. If the Tower is found and there's treasure in it, I'll add a bonus.",
   "ctx": "#10",
   "msg": "0930"
  },
@@ -429,7 +429,7 @@
  {
   "id": "12430:093c",
   "jp": "どうだ、一口のってみんか？",
-  "en": "",
+  "en": "Well? Care to come in on it?",
   "ctx": "#10",
   "msg": "0959"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12430:0992",
   "jp": "紹介するだけなら構わないよ。",
-  "en": "",
+  "en": "If it's only introductions, I don't mind. I just send the promising ones over to you, right?",
   "ctx": "#10",
   "msg": "09f1"
  },
@@ -478,7 +478,7 @@
  {
   "id": "12430:0a15",
   "jp": "そうだ。人選はお前さんに",
-  "en": "",
+  "en": "Exactly. I leave the choice of people to you.",
   "ctx": "#10",
   "msg": "0a45"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12430:0a69",
   "jp": "わかった、何人か見繕っておく。",
-  "en": "",
+  "en": "All right, I'll pick out a few.",
   "ctx": "#10",
   "msg": "0a8a"
  },
@@ -513,7 +513,7 @@
  {
   "id": "12430:0aae",
   "jp": "そうか。いやいや助かった。",
-  "en": "",
+  "en": "Splendid. My, what a relief. I know little of such matters, so you were my only hope.",
   "ctx": "#10",
   "msg": "0b15"
  },
@@ -534,7 +534,7 @@
  {
   "id": "12430:0b21",
   "jp": "ではよろしく頼むぞ。",
-  "en": "",
+  "en": "I'll leave it to you, then.",
   "ctx": "#10",
   "msg": "0b38"
  },
@@ -548,7 +548,7 @@
  {
   "id": "12430:0bb3",
   "jp": "ねぇアレフ、いいの？",
-  "en": "",
+  "en": "Hey, Alef, are you sure? Deciding it just like that?",
   "ctx": "#10",
   "msg": "0bef"
  },
@@ -569,7 +569,7 @@
  {
   "id": "12430:0c13",
   "jp": "別に構わないだろ。",
-  "en": "",
+  "en": "I don't see why not. It's not like there's any risk on our side.",
   "ctx": "#10",
   "msg": "0c5c"
  },
@@ -597,7 +597,7 @@
  {
   "id": "12430:0c80",
   "jp": "まぁ確かにそう聞こえたけど、",
-  "en": "",
+  "en": "Sure, that's how it sounded, but this is Barth! Who knows what he's really plotting...",
   "ctx": "#10",
   "msg": "0ce7"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12430:0d0b",
   "jp": "そんなに心配することないだろ。",
-  "en": "",
+  "en": "You don't need to worry so much.",
   "ctx": "#10",
   "msg": "0d2c"
  },
@@ -639,7 +639,7 @@
  {
   "id": "12430:0d50",
   "jp": "心配するにこしたことないでしょ",
-  "en": "",
+  "en": "It never hurts to worry!",
   "ctx": "#10",
   "msg": "0d71"
  },
@@ -653,7 +653,7 @@
  {
   "id": "12430:0d95",
   "jp": "うーん…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "0da0"
  },
@@ -667,7 +667,7 @@
  {
   "id": "12430:0dfd",
   "jp": "構わないのではありませんか。",
-  "en": "",
+  "en": "I see no harm in it myself.",
   "ctx": "#10",
   "msg": "0e1c"
  },
@@ -681,7 +681,7 @@
  {
   "id": "12430:0e40",
   "jp": "なんだ、聞いてたのか。",
-  "en": "",
+  "en": "Oh, you were listening?",
   "ctx": "#10",
   "msg": "0e59"
  },
@@ -695,7 +695,7 @@
  {
   "id": "12430:0e7f",
   "jp": "確かにバースはあこぎな",
-  "en": "",
+  "en": "Barth is a grasping moneylender, to be sure, but for that very reason he does not make uncertain investments. He must be very confident of success this time as well.",
   "ctx": "#10",
   "msg": "0f20"
  },
@@ -730,7 +730,7 @@
  {
   "id": "12430:0f2c",
   "jp": "こちらの懐は痛まないわけ",
-  "en": "",
+  "en": "As it costs us nothing, we have nothing to lose by going along with it.",
   "ctx": "#10",
   "msg": "0f7f"
  },
@@ -758,7 +758,7 @@
  {
   "id": "12430:0fa3",
   "jp": "そんなもんかなぁ。",
-  "en": "",
+  "en": "I guess that's one way to see it.",
   "ctx": "#10",
   "msg": "0fb8"
  },
@@ -772,7 +772,7 @@
  {
   "id": "12430:0fdc",
   "jp": "じゃ、常連連中にとりあえず",
-  "en": "",
+  "en": "Then I'll at least mention it to the regulars.",
   "ctx": "#10",
   "msg": "1018"
  },
@@ -793,7 +793,7 @@
  {
   "id": "12430:103e",
   "jp": "そうですな、私も何人か",
-  "en": "",
+  "en": "Indeed. I shall speak to a few people myself.",
   "ctx": "#10",
   "msg": "1074"
  },
@@ -814,7 +814,7 @@
  {
   "id": "12430:1098",
   "jp": "ああ、頼むよ。",
-  "en": "",
+  "en": "Yeah, please do.",
   "ctx": "#10",
   "msg": "10a9"
  },
@@ -828,7 +828,7 @@
  {
   "id": "12430:1187",
   "jp": "いらっしゃいませ。",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "119c"
  },
@@ -842,7 +842,7 @@
  {
   "id": "12430:125b",
   "jp": "よぉ、ちょうどいいところに",
-  "en": "",
+  "en": "Hey, you came at just the right time.",
   "ctx": "#10",
   "msg": "1289"
  },
@@ -863,7 +863,7 @@
  {
   "id": "12430:12af",
   "jp": "ん、何かあったのか？",
-  "en": "",
+  "en": "Hm? Something up?",
   "ctx": "#10",
   "msg": "12c6"
  },
@@ -877,7 +877,7 @@
  {
   "id": "12430:12ea",
   "jp": "いい仕事を紹介してやるよ。",
-  "en": "",
+  "en": "I've got a good job for you.",
   "ctx": "#10",
   "msg": "1307"
  },
@@ -891,7 +891,7 @@
  {
   "id": "12430:132d",
   "jp": "いい仕事？",
-  "en": "",
+  "en": "A good job? What're ya talking about?",
   "ctx": "#10",
   "msg": "1357"
  },
@@ -912,7 +912,7 @@
  {
   "id": "12430:137b",
   "jp": "実はな…",
-  "en": "",
+  "en": "Well, you see...",
   "ctx": "#10",
   "msg": "1386"
  },
@@ -926,7 +926,7 @@
  {
   "id": "12430:149f",
   "jp": "アニタにイリスさんにエイミー、",
-  "en": "",
+  "en": "Anita, Ylis-san, Eimie, and then Crave, Ford-san and Lasting-san. Is that enough people?",
   "ctx": "#10",
   "msg": "1519"
  },
@@ -961,7 +961,7 @@
  {
   "id": "12430:153f",
   "jp": "数が多ければ良いというものでも",
-  "en": "",
+  "en": "More is not always better. Is it not quality that matters?",
   "ctx": "#10",
   "msg": "159c"
  },
@@ -989,7 +989,7 @@
  {
   "id": "12430:15c0",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah. Even Barth can't complain about a lineup like this.",
   "ctx": "#10",
   "msg": "1605"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "12430:1629",
   "jp": "でも本当にあるのかな、",
-  "en": "",
+  "en": "But does it really exist? The Tower, I mean.",
   "ctx": "#10",
   "msg": "1655"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "12430:1679",
   "jp": "それを確かめるために",
-  "en": "",
+  "en": "That's what the survey is for, to find out.",
   "ctx": "#10",
   "msg": "16af"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "12430:16d5",
   "jp": "ま、あまり期待はしない方が",
-  "en": "",
+  "en": "Well, it would be best not to expect too much.",
   "ctx": "#10",
   "msg": "170b"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "12430:172f",
   "jp": "そうだろうな。",
-  "en": "",
+  "en": "I guess so.",
   "ctx": "#10",
   "msg": "1740"
  }

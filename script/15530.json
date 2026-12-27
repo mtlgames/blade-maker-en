@@ -9,7 +9,7 @@
  {
   "id": "15530:00db",
   "jp": "これからここの地下に",
-  "en": "",
+  "en": "I'm about to go do a job down under this place, and you're going to help me, got it?",
   "ctx": "#10",
   "msg": "013a"
  },
@@ -30,7 +30,7 @@
  {
   "id": "15530:0146",
   "jp": "働かないとゴハンおあずけ",
-  "en": "",
+  "en": "No work, no dinner. So put your back into it.",
   "ctx": "#10",
   "msg": "0191"
  },
@@ -58,7 +58,7 @@
  {
   "id": "15530:01e4",
   "jp": "う～ん、分かってるのかなぁ。",
-  "en": "",
+  "en": "Hmmm, does he even get it? ...",
   "ctx": "#10",
   "msg": "0212"
  },
@@ -72,7 +72,7 @@
  {
   "id": "15530:021e",
   "jp": "ま、いいや、",
-  "en": "",
+  "en": "Oh well. Make sure you keep up, okay?",
   "ctx": "#10",
   "msg": "0250"
  },
@@ -93,7 +93,7 @@
  {
   "id": "15530:041b",
   "jp": "うーん、ここも人が入って",
-  "en": "",
+  "en": "Hmmm, so people have been in here, too. Maybe I've got to go a little deeper.",
   "ctx": "#10",
   "msg": "0485"
  },
@@ -128,7 +128,7 @@
  {
   "id": "15530:05bf",
   "jp": "キミねぇ、",
-  "en": "",
+  "en": "Hey, you. We didn't come here to play.",
   "ctx": "#10",
   "msg": "05f1"
  },
@@ -149,7 +149,7 @@
  {
   "id": "15530:066e",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Haah... No use getting mad. You don't understand me anyway.",
   "ctx": "#10",
   "msg": "06ad"
  },
@@ -170,7 +170,7 @@
  {
   "id": "15530:06b9",
   "jp": "もしキミと喋ることができれば",
-  "en": "",
+  "en": "If I could talk with you, there's all kinds of stuff I'd like to ask.",
   "ctx": "#10",
   "msg": "0714"
  },
@@ -191,7 +191,7 @@
  {
   "id": "15530:0720",
   "jp": "そういうアイテムでも",
-  "en": "",
+  "en": "It'd be nice if an item for that were buried here.",
   "ctx": "#10",
   "msg": "075a"
  },
@@ -212,7 +212,7 @@
  {
   "id": "15530:07ad",
   "jp": "まったく…",
-  "en": "",
+  "en": "Honestly... If you won't help me work, I'll sell you off. Merchants go crazy for rare things like you.",
   "ctx": "#10",
   "msg": "083e"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15530:0887",
   "jp": "お気楽に鳴くなよぉ。",
-  "en": "",
+  "en": "Quit squawking so happily!",
   "ctx": "#10",
   "msg": "089e"
  },
@@ -268,7 +268,7 @@
  {
   "id": "15530:08c2",
   "jp": "また会ったな、盗掘屋。",
-  "en": "",
+  "en": "We meet again, tomb robber.",
   "ctx": "#10",
   "msg": "08db"
  },
@@ -282,7 +282,7 @@
  {
   "id": "15530:096e",
   "jp": "あ、あんたはエリシスの…",
-  "en": "",
+  "en": "Y-You're that Elysis guy...",
   "ctx": "#10",
   "msg": "0989"
  },
@@ -296,7 +296,7 @@
  {
   "id": "15530:09af",
   "jp": "またしても我が教団の土地に",
-  "en": "",
+  "en": "So you trespass on our Order's land yet again. I shall finish you off for good, so that this never happens again.",
   "ctx": "#10",
   "msg": "0a2f"
  },
@@ -331,7 +331,7 @@
  {
   "id": "15530:0a55",
   "jp": "ちぇっ、",
-  "en": "",
+  "en": "Tch. Of all the pains to get caught by...",
   "ctx": "#10",
   "msg": "0a83"
  },
@@ -352,7 +352,7 @@
  {
   "id": "15530:0afb",
   "jp": "こ、これは、ドラゴン…",
-  "en": "",
+  "en": "Th-This is a dragon...",
   "ctx": "#10",
   "msg": "0b14"
  },
@@ -366,7 +366,7 @@
  {
   "id": "15530:0b3a",
   "jp": "なんでこんなところに…",
-  "en": "",
+  "en": "What is it doing here...",
   "ctx": "#10",
   "msg": "0b53"
  },
@@ -380,7 +380,7 @@
  {
   "id": "15530:0b79",
   "jp": "そ、そいつをこっちによこせ。",
-  "en": "",
+  "en": "H-Hand that creature over.",
   "ctx": "#10",
   "msg": "0b98"
  },
@@ -394,7 +394,7 @@
  {
   "id": "15530:0bbe",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh? You mean this little guy?",
   "ctx": "#10",
   "msg": "0be6"
  },
@@ -415,7 +415,7 @@
  {
   "id": "15530:0c0c",
   "jp": "神獣であるドラゴンは、",
-  "en": "",
+  "en": "The dragon is a divine beast, the messenger of our god, and also the sacrifice to him. It is not for the likes of you to possess.",
   "ctx": "#10",
   "msg": "0ca5"
  },
@@ -457,7 +457,7 @@
  {
   "id": "15530:0ccb",
   "jp": "なんだよ、この子まで教団のモノ",
-  "en": "",
+  "en": "What, you're saying he belongs to your cult, too? You've got to be kidding. I found him, so he's mine.",
   "ctx": "#10",
   "msg": "0d51"
  },
@@ -492,7 +492,7 @@
  {
   "id": "15530:0d77",
   "jp": "ふん、ではこちらのやり方で",
-  "en": "",
+  "en": "Hmph. Then we shall make you obey in our own way.",
   "ctx": "#10",
   "msg": "0dad"
  },
@@ -513,7 +513,7 @@
  {
   "id": "15530:0e3b",
   "jp": "目覚めよ、我が下僕…",
-  "en": "",
+  "en": "Awaken, my servant...",
   "ctx": "#10",
   "msg": "0e52"
  },
@@ -527,7 +527,7 @@
  {
   "id": "15530:0fb8",
   "jp": "向こうに行ってて！",
-  "en": "",
+  "en": "Go wait over there!",
   "ctx": "#10",
   "msg": "0fcd"
  },
@@ -541,7 +541,7 @@
  {
   "id": "15530:1188",
   "jp": "お、おのれ、",
-  "en": "",
+  "en": "C-Curse you! I will have that dragon back, without fail! You'll regret this!",
   "ctx": "#10",
   "msg": "11d7"
  },
@@ -569,7 +569,7 @@
  {
   "id": "15530:1234",
   "jp": "なんだよ、返すって…",
-  "en": "",
+  "en": "What do you mean, \"back\"...",
   "ctx": "#10",
   "msg": "124b"
  },
@@ -583,7 +583,7 @@
  {
   "id": "15530:138f",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's wrong?",
   "ctx": "#10",
   "msg": "139e"
  },
@@ -611,7 +611,7 @@
  {
   "id": "15530:145c",
   "jp": "こっちに来いって言うの？",
-  "en": "",
+  "en": "You want me to come this way?",
   "ctx": "#10",
   "msg": "1477"
  },
@@ -625,7 +625,7 @@
  {
   "id": "15530:14e5",
   "jp": "あっ、ちょっと待って。",
-  "en": "",
+  "en": "Hey, wait up.",
   "ctx": "#10",
   "msg": "14fe"
  },
@@ -639,7 +639,7 @@
  {
   "id": "15530:1680",
   "jp": "へ～、こんなとこがあったんだ。",
-  "en": "",
+  "en": "Ohhh, so there was a place like this. It looks untouched, so I might find all kinds of good stuff.",
   "ctx": "#10",
   "msg": "16fa"
  },
@@ -674,7 +674,7 @@
  {
   "id": "15530:177d",
   "jp": "よくやったね。偉いよ。",
-  "en": "",
+  "en": "Nice work. You did great.",
   "ctx": "#10",
   "msg": "1796"
  },
@@ -688,7 +688,7 @@
  {
   "id": "15530:17df",
   "jp": "いいのが見つかったら、",
-  "en": "",
+  "en": "If I find something good, I'll feed you till you're stuffed.",
   "ctx": "#10",
   "msg": "182c"
  },
@@ -716,7 +716,7 @@
  {
   "id": "15530:19d4",
   "jp": "はは、なんか言葉が",
-  "en": "",
+  "en": "Haha, it's almost like you understand me.",
   "ctx": "#10",
   "msg": "1a06"
  },
@@ -737,7 +737,7 @@
  {
   "id": "15530:1a59",
   "jp": "………まさかね。",
-  "en": "",
+  "en": "... Nah. Okay, let's start looking.",
   "ctx": "#10",
   "msg": "1a8b"
  },

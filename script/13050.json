@@ -9,7 +9,7 @@
  {
   "id": "13050:0160",
   "jp": "大変なことが起こりました。",
-  "en": "",
+  "en": "Something terrible has occurred.",
   "ctx": "#10",
   "msg": "017d"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13050:01a1",
   "jp": "なんだよロイター、そんなに",
-  "en": "",
+  "en": "What is it, Reuter? It's not like you to be so flustered.",
   "ctx": "#10",
   "msg": "01cf"
  },
@@ -44,7 +44,7 @@
  {
   "id": "13050:01f5",
   "jp": "騎士団が国境に向かって",
-  "en": "",
+  "en": "The knights are marching toward the border.",
   "ctx": "#10",
   "msg": "0223"
  },
@@ -65,7 +65,7 @@
  {
   "id": "13050:0247",
   "jp": "国境に、まさか…",
-  "en": "",
+  "en": "The border? You don't mean...",
   "ctx": "#10",
   "msg": "025a"
  },
@@ -79,7 +79,7 @@
  {
   "id": "13050:0280",
   "jp": "国境にあるデスピナの砦も",
-  "en": "",
+  "en": "I am told Despina has also sent more knights to its border fort.",
   "ctx": "#10",
   "msg": "02c0"
  },
@@ -93,7 +93,7 @@
  {
   "id": "13050:02cc",
   "jp": "まだ戦いが始まったわけでは",
-  "en": "",
+  "en": "The fighting has not yet begun, but if matters go on like this...",
   "ctx": "#10",
   "msg": "030e"
  },
@@ -114,7 +114,7 @@
  {
   "id": "13050:0332",
   "jp": "なんでまたいきなり…",
-  "en": "",
+  "en": "Why so suddenly...",
   "ctx": "#10",
   "msg": "0349"
  },
@@ -128,7 +128,7 @@
  {
   "id": "13050:036f",
   "jp": "なんでもデスピナの姫君が",
-  "en": "",
+  "en": "It is said that a princess of Despina was abducted and taken to Daland... Though that, too, is no more than conjecture.",
   "ctx": "#10",
   "msg": "03e1"
  },
@@ -163,7 +163,7 @@
  {
   "id": "13050:0405",
   "jp": "えっ、あれってかけおちじゃ",
-  "en": "",
+  "en": "Huh? Wait, didn't those two elope?",
   "ctx": "#10",
   "msg": "0437"
  },
@@ -184,7 +184,7 @@
  {
   "id": "13050:045d",
   "jp": "詳しい理由はまだ不明です。",
-  "en": "",
+  "en": "The exact reason is not yet known. It is a fact, however, that there is trouble in the air.",
   "ctx": "#10",
   "msg": "04b2"
  },
@@ -205,7 +205,7 @@
  {
   "id": "13050:04be",
   "jp": "万が一に備えておく必要は",
-  "en": "",
+  "en": "It would seem wise to prepare for the worst.",
   "ctx": "#10",
   "msg": "04f2"
  },
@@ -226,7 +226,7 @@
  {
   "id": "13050:0516",
   "jp": "そうだな…",
-  "en": "",
+  "en": "Yeah, you're right...",
   "ctx": "#10",
   "msg": "0523"
  },
@@ -240,7 +240,7 @@
  {
   "id": "13050:05ec",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0601"
  },
@@ -254,7 +254,7 @@
  {
   "id": "13050:0625",
   "jp": "おはよー。",
-  "en": "",
+  "en": "Morning!",
   "ctx": "#10",
   "msg": "0632"
  },
@@ -268,7 +268,7 @@
  {
   "id": "13050:06fd",
   "jp": "なんだ、アニタか…",
-  "en": "",
+  "en": "Oh, it's just you, Anita...",
   "ctx": "#10",
   "msg": "0712"
  },
@@ -282,7 +282,7 @@
  {
   "id": "13050:0736",
   "jp": "あれっ、どうしたの。",
-  "en": "",
+  "en": "Huh? What's wrong? You seem kinda down.",
   "ctx": "#10",
   "msg": "076a"
  },
@@ -303,7 +303,7 @@
  {
   "id": "13050:078e",
   "jp": "ちょっとな…",
-  "en": "",
+  "en": "It's just... You may know this already, Anita, but it sounds like there's trouble brewing over at the border.",
   "ctx": "#10",
   "msg": "0819"
  },
@@ -345,7 +345,7 @@
  {
   "id": "13050:083d",
   "jp": "えっ、それってまさか戦争が…",
-  "en": "",
+  "en": "What? You don't mean war...",
   "ctx": "#10",
   "msg": "085c"
  },
@@ -359,7 +359,7 @@
  {
   "id": "13050:0880",
   "jp": "そこまではいってないらしいん",
-  "en": "",
+  "en": "It hasn't gone that far yet, but I hear knights from both Daland and Despina are massing at the border.",
   "ctx": "#10",
   "msg": "0900"
  },
@@ -394,7 +394,7 @@
  {
   "id": "13050:0924",
   "jp": "そんな…",
-  "en": "",
+  "en": "No... It couldn't be...",
   "ctx": "#10",
   "msg": "0944"
  },
@@ -415,7 +415,7 @@
  {
   "id": "13050:0968",
   "jp": "ん、どうしたんだ？",
-  "en": "",
+  "en": "Hm? What's the matter?",
   "ctx": "#10",
   "msg": "097d"
  },
@@ -429,7 +429,7 @@
  {
   "id": "13050:09a1",
   "jp": "い、いや別に。",
-  "en": "",
+  "en": "N-No, it's nothing. But how come it's blown up all of a sudden?",
   "ctx": "#10",
   "msg": "09e6"
  },
@@ -457,7 +457,7 @@
  {
   "id": "13050:0a0a",
   "jp": "本当の理由はわからないけど、",
-  "en": "",
+  "en": "Nobody knows the real reason, but rumor has it a princess of Despina got abducted and taken to Daland, or something...",
   "ctx": "#10",
   "msg": "0a82"
  },
@@ -506,7 +506,7 @@
  {
   "id": "13050:0ad3",
   "jp": "どうしたんだ、顔色悪いぞ。",
-  "en": "",
+  "en": "What's wrong? You look pale.",
   "ctx": "#10",
   "msg": "0af0"
  },
@@ -520,14 +520,14 @@
  {
   "id": "13050:0b14",
   "jp": "えっ、そ、そうかな。",
-  "en": "",
+  "en": "Huh? D-Do I?",
   "ctx": "#10",
   "msg": "0b2b"
  },
  {
   "id": "13050:0b37",
   "jp": "あっ、そうだ、",
-  "en": "",
+  "en": "Oh, that's right! I came 'cause there's something I wanna buy.",
   "ctx": "#10",
   "msg": "0b7e"
  },
@@ -555,7 +555,7 @@
  {
   "id": "13050:0ba2",
   "jp": "えっ、あぁ、そうか。",
-  "en": "",
+  "en": "Huh? Oh, right, sure.",
   "ctx": "#10",
   "msg": "0bb9"
  },
@@ -569,7 +569,7 @@
  {
   "id": "13050:0c41",
   "jp": "ありがと…",
-  "en": "",
+  "en": "Thanks...",
   "ctx": "#10",
   "msg": "0c4e"
  },
@@ -597,7 +597,7 @@
  {
   "id": "13050:0cc0",
   "jp": "高いなぁ…",
-  "en": "",
+  "en": "That's pricey...",
   "ctx": "#10",
   "msg": "0ccd"
  },
@@ -625,14 +625,14 @@
  {
   "id": "13050:0d51",
   "jp": "また来るよ…",
-  "en": "",
+  "en": "I'll come back later...",
   "ctx": "#10",
   "msg": "0d60"
  },
  {
   "id": "13050:0d78",
   "jp": "そ、それじゃまたね！",
-  "en": "",
+  "en": "W-Well, see you around!",
   "ctx": "#10",
   "msg": "0d8f"
  },
@@ -646,7 +646,7 @@
  {
   "id": "13050:0e32",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0e4d"
  },
@@ -660,7 +660,7 @@
  {
   "id": "13050:0e9e",
   "jp": "なんか変だったな、アニタの奴。",
-  "en": "",
+  "en": "Anita was acting kind of odd.",
   "ctx": "#10",
   "msg": "0ebf"
  },
@@ -674,7 +674,7 @@
  {
   "id": "13050:0ee3",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah. I wonder what's wrong with her.",
   "ctx": "#10",
   "msg": "0f07"
  },

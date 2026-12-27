@@ -9,7 +9,7 @@
  {
   "id": "12510:033f",
   "jp": "ちょっと前までスレートってとこ",
-  "en": "",
+  "en": "Till a while ago I was working in the mine at a place called Slate, but the ore just dried up, so I ended up back here.",
   "ctx": "#10",
   "msg": "03cb"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12510:03d7",
   "jp": "でも、この街でもなかなか仕事が",
-  "en": "",
+  "en": "But it's hard to find work in this town too. Maybe I'll have to go all the way west to Fin...",
   "ctx": "#10",
   "msg": "044b"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12510:047b",
   "jp": "スレートの鉱山で、また鉱石が",
-  "en": "",
+  "en": "I hear they're getting ore out of the mine at Slate again. What a relief. Now I can get work again.",
   "ctx": "#10",
   "msg": "04f7"
  },
@@ -100,7 +100,7 @@
  {
   "id": "12510:0503",
   "jp": "教会にお祈りに行った甲斐が",
-  "en": "",
+  "en": "Guess it was worth going to the church to pray.",
   "ctx": "#10",
   "msg": "053d"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12510:0574",
   "jp": "最近なんだか冒険者連中の数が",
-  "en": "",
+  "en": "Seems like there are more and more adventurers about lately.",
   "ctx": "#10",
   "msg": "05b0"
  },
@@ -135,7 +135,7 @@
  {
   "id": "12510:05bc",
   "jp": "辺境の開拓が進んでるせいで、",
-  "en": "",
+  "en": "I suppose they're in demand with the frontier being opened up, but having shady types like that wandering around is a problem...",
   "ctx": "#10",
   "msg": "0642"
  },
@@ -170,7 +170,7 @@
  {
   "id": "12510:0677",
   "jp": "平和が続いてるせいで騎士の中",
-  "en": "",
+  "en": "With peace going on so long, some knights have started giving up their titles. I hear some of those become adventurers, and some act no better than thieves.",
   "ctx": "#10",
   "msg": "0722"
  },
@@ -212,7 +212,7 @@
  {
   "id": "12510:0759",
   "jp": "スレートって村に娘が住んでるん",
-  "en": "",
+  "en": "My daughter lives in a village called Slate. The mine's been shut down, bandits have moved into the old tunnels, and it sounds like they're in an awful mess.",
   "ctx": "#10",
   "msg": "07fc"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12510:0808",
   "jp": "早いとこ冒険者でも雇って",
-  "en": "",
+  "en": "They'd better hurry up and hire an adventurer to get rid of them.",
   "ctx": "#10",
   "msg": "0844"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12510:0874",
   "jp": "スレートの山賊は冒険者に退治",
-  "en": "",
+  "en": "I hear an adventurer got rid of those bandits at Slate.",
   "ctx": "#10",
   "msg": "08ac"
  },
@@ -282,7 +282,7 @@
  {
   "id": "12510:08b8",
   "jp": "よかったよ、一時はどうなる",
-  "en": "",
+  "en": "Thank goodness. I didn't know what would become of them for a while there. Even adventurers come in useful now and then.",
   "ctx": "#10",
   "msg": "0936"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12510:0a77",
   "jp": "あっ、お兄ちゃんって武器屋の",
-  "en": "",
+  "en": "Oh! You're the Onii-chan from the weapon shop, aren't you?",
   "ctx": "#10",
   "msg": "0ab1"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12510:0ad5",
   "jp": "えっ、ああ、そうだよ。",
-  "en": "",
+  "en": "Huh? Oh, yeah, that's me.",
   "ctx": "#10",
   "msg": "0aee"
  },
@@ -352,7 +352,7 @@
  {
   "id": "12510:0b12",
   "jp": "いいなぁ、かっこいいなぁ。",
-  "en": "",
+  "en": "You're so lucky. That's so cool! 'Cause you get to be friends with all the adventurers.",
   "ctx": "#10",
   "msg": "0b6d"
  },
@@ -373,7 +373,7 @@
  {
   "id": "12510:0b79",
   "jp": "わたしも大きくなったら武器屋",
-  "en": "",
+  "en": "When I grow up, I wanna have a weapon shop too, and talk with Crave Onii-chan...",
   "ctx": "#10",
   "msg": "0be3"
  },
@@ -408,7 +408,7 @@
  {
   "id": "12510:0c07",
   "jp": "クレイブの守備範囲って…",
-  "en": "",
+  "en": "Just how wide is Crave's appeal...?",
   "ctx": "#10",
   "msg": "0c22"
  },
@@ -422,7 +422,7 @@
  {
   "id": "12510:0c57",
   "jp": "ねえねえ聞いて、わたしね",
-  "en": "",
+  "en": "Hey, hey, listen! When I grow up, I'm gonna be Crave Onii-chan's bride!",
   "ctx": "#10",
   "msg": "0cb8"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12510:0cf1",
   "jp": "ねえねえ、聞いたかい。",
-  "en": "",
+  "en": "Say, have you heard? All over Daland lately, there's been nothing but bad business. People vanishing into thin air, monsters, and what have you.",
   "ctx": "#10",
   "msg": "0d96"
  },
@@ -485,7 +485,7 @@
  {
   "id": "12510:0da2",
   "jp": "それなのに騎士連中は頼りに",
-  "en": "",
+  "en": "And yet the knights are no use at all, and the adventurers are all such dubious characters...",
   "ctx": "#10",
   "msg": "0dfb"
  },
@@ -506,7 +506,7 @@
  {
   "id": "12510:0e07",
   "jp": "いったいどうなっちまうんだろう",
-  "en": "",
+  "en": "Whatever is going to become of this country, I wonder.",
   "ctx": "#10",
   "msg": "0e41"
  },
@@ -527,7 +527,7 @@
  {
   "id": "12510:0e78",
   "jp": "ねえねえ、聞いたかい。",
-  "en": "",
+  "en": "Say, have you heard? They say the owner of that weapon shop there is up to his ears in debt. And still so young, too. Poor thing.",
   "ctx": "#10",
   "msg": "0f00"
  },
@@ -562,7 +562,7 @@
  {
   "id": "12510:0f37",
   "jp": "賞金首のラディルがトゥーレの",
-  "en": "",
+  "en": "I hear Radil, the wanted man, is somewhere around Thule. A few people I know have gone off after the bounty.",
   "ctx": "#10",
   "msg": "0fb5"
  },
@@ -590,7 +590,7 @@
  {
   "id": "12510:0fc1",
   "jp": "俺は捕り物は専門外だから行かな",
-  "en": "",
+  "en": "Manhunts aren't my line, so I didn't go. But if it works out, it's a real chance to make a name for yourself.",
   "ctx": "#10",
   "msg": "102a"
  },
@@ -618,7 +618,7 @@
  {
   "id": "12510:105f",
   "jp": "冒険者というと、怪物退治や山賊",
-  "en": "",
+  "en": "People think an adventurer just fights monsters and bandits all day, but most of it's plain work. Guarding a trader's goods, taking mail and parcels to remote places, finding people.",
   "ctx": "#10",
   "msg": "112d"
  },
@@ -660,7 +660,7 @@
  {
   "id": "12510:1139",
   "jp": "ま、なんでもやる便利屋みたいな",
-  "en": "",
+  "en": "We're basically handymen who'll do anything.",
   "ctx": "#10",
   "msg": "116d"
  },
@@ -681,7 +681,7 @@
  {
   "id": "12510:12ae",
   "jp": "冒険者ってかっこいいよね。",
-  "en": "",
+  "en": "Adventurers are so cool! My daddy told me that the thieves who were running wild all over Daland got beaten by an adventurer, too!",
   "ctx": "#10",
   "msg": "1353"
  },
@@ -716,7 +716,7 @@
  {
   "id": "12510:135f",
   "jp": "すごいよね、わたしも大きく",
-  "en": "",
+  "en": "Isn't that amazing? I wanna be an adventurer too when I grow up.",
   "ctx": "#10",
   "msg": "13a3"
  },
@@ -737,7 +737,7 @@
  {
   "id": "12510:13d8",
   "jp": "あ、アレフお兄ちゃん",
-  "en": "",
+  "en": "Oh, Alef Onii-chan! When I grow up, I'm gonna be a lady warrior and earn tons and tons of bounties!",
   "ctx": "#10",
   "msg": "143b"
  },
@@ -765,7 +765,7 @@
  {
   "id": "12510:1474",
   "jp": "ねえねえ、聞いたかい。",
-  "en": "",
+  "en": "Say, have you heard? A trader's caravan got attacked by adventurers again, they say.",
   "ctx": "#10",
   "msg": "14d5"
  },
@@ -786,7 +786,7 @@
  {
   "id": "12510:14e1",
   "jp": "最近はモンスターより人間の方が",
-  "en": "",
+  "en": "These days, people are nastier than monsters.",
   "ctx": "#10",
   "msg": "1519"
  },
@@ -807,7 +807,7 @@
  {
   "id": "12510:1550",
   "jp": "たまにだけど、デスピナの人間が",
-  "en": "",
+  "en": "They say people from Despina do come to this town now and then.",
   "ctx": "#10",
   "msg": "1598"
  },
@@ -821,7 +821,7 @@
  {
   "id": "12510:15a4",
   "jp": "使ってる言葉は同じだけど、",
-  "en": "",
+  "en": "They speak the same language as us, but you can tell by a tiny bit of an accent, or so I'm told.",
   "ctx": "#10",
   "msg": "1603"
  },
@@ -849,7 +849,7 @@
  {
   "id": "12510:1633",
   "jp": "こないだプロセナ山脈の方まで",
-  "en": "",
+  "en": "I went out to the Prosena Mountains the other day and fought a strange monster there. What was strange about it? The damn thing talked like a human.",
   "ctx": "#10",
   "msg": "16d6"
  },
@@ -884,7 +884,7 @@
  {
   "id": "12510:16e2",
   "jp": "おとぎ話では聞いたことあった",
-  "en": "",
+  "en": "I'd heard of that in fairy tales, but it's the first time I ever met one.",
   "ctx": "#10",
   "msg": "1739"
  },
@@ -905,7 +905,7 @@
  {
   "id": "12510:1745",
   "jp": "いったいどうしてあんなのが",
-  "en": "",
+  "en": "How on earth did a thing like that come to be?",
   "ctx": "#10",
   "msg": "177f"
  },
@@ -926,7 +926,7 @@
  {
   "id": "12510:18b9",
   "jp": "あ、アレフだ",
-  "en": "",
+  "en": "Oh, it's Alef! Yoo-hoo, Alef!",
   "ctx": "#10",
   "msg": "18e1"
  },
@@ -940,7 +940,7 @@
  {
   "id": "12510:18ed",
   "jp": "ねえねえ、遊ぼうよ？",
-  "en": "",
+  "en": "Hey, hey, let's play!",
   "ctx": "#10",
   "msg": "1904"
  },
@@ -954,7 +954,7 @@
  {
   "id": "12510:1932",
   "jp": "最近、輸送中の荷がモンスターに",
-  "en": "",
+  "en": "I hear monsters attacked some goods in transit recently. They say several were involved, working as an organized group...",
   "ctx": "#10",
   "msg": "19c8"
  },
@@ -982,7 +982,7 @@
  {
   "id": "12510:19d4",
   "jp": "私も商品を輸送する時は冒険者に",
-  "en": "",
+  "en": "I, too, will have to think about having adventurers guard my goods when I ship them.",
   "ctx": "#10",
   "msg": "1a37"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "12510:1a63",
   "jp": "私の弟は冒険者をやっているの",
-  "en": "",
+  "en": "My little brother is an adventurer, and every time he goes out on a job, I'm worried sick until he comes home.",
   "ctx": "#10",
   "msg": "1adb"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "12510:1ae7",
   "jp": "危ない仕事なんかやめて、",
-  "en": "",
+  "en": "I wish he'd give up such dangerous work and find himself a decent job.",
   "ctx": "#10",
   "msg": "1b3a"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "12510:1c74",
   "jp": "ねえ、アレフ。今日もお仕事？",
-  "en": "",
+  "en": "Hey, Alef. Are you working today too? Then you won't play with me, huh...",
   "ctx": "#10",
   "msg": "1cb8"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "12510:1cc4",
   "jp": "つまんなーい！",
-  "en": "",
+  "en": "No faaair! I'm bored!",
   "ctx": "#10",
   "msg": "1cd5"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "12510:1d07",
   "jp": "国境の方がなにやら騒がしく",
-  "en": "",
+  "en": "I heard tell there's some sort of commotion over by the border. I wonder if it's true.",
   "ctx": "#10",
   "msg": "1d64"
  },
@@ -1115,7 +1115,7 @@
  {
   "id": "12510:1d70",
   "jp": "せっかく１０年も平和が続いたの",
-  "en": "",
+  "en": "We've finally had ten whole years of peace. I'd like them to leave me be till I'm dead, at least.",
   "ctx": "#10",
   "msg": "1ddb"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "12510:1e0b",
   "jp": "以前に比べて、最近は生臭い依頼",
-  "en": "",
+  "en": "Compared to before, I get a lot of unsavory jobs lately. Is that because the world's getting restless, too?",
   "ctx": "#10",
   "msg": "1e81"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "12510:1e8d",
   "jp": "そろそろ足の洗い時かもしれんな。",
-  "en": "",
+  "en": "Might be about time I quit.",
   "ctx": "#10",
   "msg": "1eb0"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "12510:1fea",
   "jp": "あ、アレフお兄ちゃん",
-  "en": "",
+  "en": "Oh, Alef Onii-chan! When I grow up, I'm gonna be a wizard and go on adventures all over the world!",
   "ctx": "#10",
   "msg": "204d"
  },
@@ -1213,7 +1213,7 @@
  {
   "id": "12510:207d",
   "jp": "騎士の質はだんだんと悪くなって",
-  "en": "",
+  "en": "They say the quality of our knights is getting worse and worse.",
   "ctx": "#10",
   "msg": "20b3"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "12510:20bf",
   "jp": "かつては生きた規範であった",
-  "en": "",
+  "en": "They used to be living models of virtue. I suppose the long peace has corrupted even them.",
   "ctx": "#10",
   "msg": "211e"
  },
@@ -1248,7 +1248,7 @@
  {
   "id": "12510:212a",
   "jp": "こんな時に戦争でも起こったら",
-  "en": "",
+  "en": "If a war broke out at a time like this, we wouldn't stand a chance.",
   "ctx": "#10",
   "msg": "216c"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "12510:219a",
   "jp": "国境にも砂漠と同じように、",
-  "en": "",
+  "en": "There are ruins of the ancient civilization on the border, just as in the desert.",
   "ctx": "#10",
   "msg": "21da"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "12510:21e6",
   "jp": "やっとのおもいでそこの発掘権を",
-  "en": "",
+  "en": "After all the trouble I took to get the digging rights there, relations between Daland and Despina have become delicate of late, so I can't very well start.",
   "ctx": "#10",
   "msg": "2299"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "12510:22a5",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Haah... I only hope tomb robbers don't ransack the place.",
   "ctx": "#10",
   "msg": "22e6"
  },

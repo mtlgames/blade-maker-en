@@ -9,7 +9,7 @@
  {
   "id": "12030:013f",
   "jp": "やっぱにぎやかだなぁ、",
-  "en": "",
+  "en": "Still as lively as ever. Nothing like Arkham. Now, where should I start looking around...",
   "ctx": "#10",
   "msg": "01a0"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12030:01c4",
   "jp": "ふざけたこと",
-  "en": "",
+  "en": "Don't you give me that crap!!",
   "ctx": "#10",
   "msg": "01f2"
  },
@@ -58,7 +58,7 @@
  {
   "id": "12030:0216",
   "jp": "なんだ？？",
-  "en": "",
+  "en": "What the...?",
   "ctx": "#10",
   "msg": "0223"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12030:026e",
   "jp": "女だからって馬鹿にするなよ！",
-  "en": "",
+  "en": "Don't you look down on me 'cause I'm a woman!",
   "ctx": "#10",
   "msg": "028d"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12030:02ad",
   "jp": "馬鹿にされたくなかったら、",
-  "en": "",
+  "en": "If you do not wish to be looked down on, it is high time you quit being an adventurer. It is no job for a woman to stick at.",
   "ctx": "#10",
   "msg": "0323"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12030:0343",
   "jp": "まだ言いやがるかこの野郎っ",
-  "en": "",
+  "en": "You're still at it, you jerk!?",
   "ctx": "#10",
   "msg": "0360"
  },
@@ -135,7 +135,7 @@
  {
   "id": "12030:03af",
   "jp": "なんなんだ、いったい？",
-  "en": "",
+  "en": "What's going on here? The redhead looks like an adventurer, but...",
   "ctx": "#10",
   "msg": "03ef"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12030:03fa",
   "jp": "あの鎧、",
-  "en": "",
+  "en": "That armor... I feel like I've seen it somewhere.",
   "ctx": "#10",
   "msg": "0426"
  },
@@ -163,13 +163,13 @@
  {
   "id": "12030:0469",
   "jp": "!0もう少し見てる",
-  "en": "",
+  "en": "Watch a bit longer",
   "ctx": "#E0"
  },
  {
   "id": "12030:0482",
   "jp": "とりあえず止める",
-  "en": "",
+  "en": "Stop them for now",
   "ctx": "#E0"
  },
  {
@@ -182,7 +182,7 @@
  {
   "id": "12030:0500",
   "jp": "!2ふぅ…",
-  "en": "",
+  "en": "Haah... Why must you be so slow to understand...",
   "ctx": "#10",
   "msg": "0530"
  },
@@ -203,7 +203,7 @@
  {
   "id": "12030:0550",
   "jp": "うるさい！",
-  "en": "",
+  "en": "Shut up! If you're gonna go that far, then how about I show you what I can do?",
   "ctx": "#10",
   "msg": "05a9"
  },
@@ -231,7 +231,7 @@
  {
   "id": "12030:05c9",
   "jp": "………",
-  "en": "",
+  "en": "... Very well. If words will not get through to you, so be it.",
   "ctx": "#10",
   "msg": "060e"
  },
@@ -266,7 +266,7 @@
  {
   "id": "12030:0672",
   "jp": "!2そうか、どっかで見たと",
-  "en": "",
+  "en": "Oh, that's it. No wonder it looked familiar. It's our armor.",
   "ctx": "#10",
   "msg": "06aa"
  },
@@ -280,7 +280,7 @@
  {
   "id": "12030:06b6",
   "jp": "まずいな、喧嘩なんかにうちの",
-  "en": "",
+  "en": "This is bad. If our goods get used in some street fight, it'll mean trouble for us later...",
   "ctx": "#10",
   "msg": "070b"
  },
@@ -301,7 +301,7 @@
  {
   "id": "12030:0717",
   "jp": "仕方ない、止めるか。",
-  "en": "",
+  "en": "No choice. I'd better stop them.",
   "ctx": "#10",
   "msg": "072e"
  },
@@ -315,7 +315,7 @@
  {
   "id": "12030:07ac",
   "jp": "おい、ちょっと。",
-  "en": "",
+  "en": "Hey, hold on.",
   "ctx": "#10",
   "msg": "07bf"
  },
@@ -329,7 +329,7 @@
  {
   "id": "12030:07df",
   "jp": "あんたの馬鹿にしてる女ってのが",
-  "en": "",
+  "en": "I'll show you just how far one of these women you look down on can go!",
   "ctx": "#10",
   "msg": "0827"
  },
@@ -350,7 +350,7 @@
  {
   "id": "12030:084b",
   "jp": "おーい。",
-  "en": "",
+  "en": "Hellooo.",
   "ctx": "#10",
   "msg": "0856"
  },
@@ -364,7 +364,7 @@
  {
   "id": "12030:0876",
   "jp": "覚悟しな！！",
-  "en": "",
+  "en": "Get ready!!",
   "ctx": "#10",
   "msg": "0885"
  },
@@ -378,7 +378,7 @@
  {
   "id": "12030:08a9",
   "jp": "あのなぁ…",
-  "en": "",
+  "en": "Look, you...",
   "ctx": "#10",
   "msg": "08b6"
  },
@@ -392,7 +392,7 @@
  {
   "id": "12030:0909",
   "jp": "なんだよ、",
-  "en": "",
+  "en": "What!? You've been yapping at me this whole time!",
   "ctx": "#10",
   "msg": "0937"
  },
@@ -413,7 +413,7 @@
  {
   "id": "12030:09c4",
   "jp": "聞こえてるんだったらさっさと返事しろ。",
-  "en": "",
+  "en": "If you can hear me, then answer already.",
   "ctx": "#30",
   "msg": "09ed"
  },
@@ -427,7 +427,7 @@
  {
   "id": "12030:0a0d",
   "jp": "なんの用だよ。",
-  "en": "",
+  "en": "What do you want?",
   "ctx": "#30",
   "msg": "0a1e"
  },
@@ -441,7 +441,7 @@
  {
   "id": "12030:0a42",
   "jp": "喧嘩やるなら目立たないとこでやってくれ。",
-  "en": "",
+  "en": "If you're going to fight, do it somewhere out of sight. You're a nuisance.",
   "ctx": "#30",
   "msg": "0a7e"
  },
@@ -462,7 +462,7 @@
  {
   "id": "12030:0a9e",
   "jp": "迷惑ぅ、",
-  "en": "",
+  "en": "A nuisance!? And what's it got to do with you, huh?",
   "ctx": "#30",
   "msg": "0ad8"
  },
@@ -483,7 +483,7 @@
  {
   "id": "12030:0afc",
   "jp": "あんたとは関係ないが、",
-  "en": "",
+  "en": "You, nothing. But that armor and that sword have plenty to do with me. If you go and cause some incident with our goods, it's a nuisance for us.",
   "ctx": "#30",
   "msg": "0b7c"
  },
@@ -518,7 +518,7 @@
  {
   "id": "12030:0b9c",
   "jp": "うちの商品？",
-  "en": "",
+  "en": "Your goods? So that means you're from the Peacemaker...",
   "ctx": "#30",
   "msg": "0bd0"
  },
@@ -532,7 +532,7 @@
  {
   "id": "12030:0bdb",
   "jp": "でも、見たこと無い顔だなぁ。",
-  "en": "",
+  "en": "Funny, I've never seen your face before.",
   "ctx": "#30",
   "msg": "0bfa"
  },
@@ -546,7 +546,7 @@
  {
   "id": "12030:0c1e",
   "jp": "この６年くらい無関係だったからな。",
-  "en": "",
+  "en": "I've had nothing to do with it for six years or so. But as of yesterday, I do again.",
   "ctx": "#30",
   "msg": "0c6c"
  },
@@ -567,7 +567,7 @@
  {
   "id": "12030:0c8c",
   "jp": "へぇ、昨日からねぇ。",
-  "en": "",
+  "en": "Ohh, since yesterday, huh? So are you maybe the smith...",
   "ctx": "#30",
   "msg": "0cc4"
  },
@@ -581,7 +581,7 @@
  {
   "id": "12030:0ccf",
   "jp": "にしては細すぎるか。",
-  "en": "",
+  "en": "Nah, too skinny for that.",
   "ctx": "#30",
   "msg": "0ce6"
  },
@@ -595,7 +595,7 @@
  {
   "id": "12030:0d0a",
   "jp": "店主だよ。",
-  "en": "",
+  "en": "I'm the owner. The name's Alef.",
   "ctx": "#30",
   "msg": "0d34"
  },
@@ -616,7 +616,7 @@
  {
   "id": "12030:0d54",
   "jp": "へっ、店主？",
-  "en": "",
+  "en": "Huh, the owner? Then are you maybe Cliff's son?",
   "ctx": "#30",
   "msg": "0d8e"
  },
@@ -637,7 +637,7 @@
  {
   "id": "12030:0db2",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#30",
   "msg": "0dbb"
  },
@@ -651,7 +651,7 @@
  {
   "id": "12030:0ddb",
   "jp": "へ～、そうなんだ。",
-  "en": "",
+  "en": "Ohhh, is that right! Oh, I'm Anita.",
   "ctx": "#30",
   "msg": "0e0f"
  },
@@ -665,7 +665,7 @@
  {
   "id": "12030:0e1b",
   "jp": "去年からあんたんとこの店にいろいろ",
-  "en": "",
+  "en": "Your shop's been doing me all kinds of good turns since last year. With Cliff dead and all, I was wondering what'd happen, but the shop's gonna keep going after all. That's a relief!",
   "ctx": "#30",
   "msg": "0ed2"
  },
@@ -700,7 +700,7 @@
  {
   "id": "12030:0ede",
   "jp": "これからいろいろと世話になると思うけど、",
-  "en": "",
+  "en": "I'll be needing your help with lots of stuff from now on, so be good to me, Alef!",
   "ctx": "#30",
   "msg": "0f24"
  },
@@ -721,7 +721,7 @@
  {
   "id": "12030:0f48",
   "jp": "じゃ、近いうちにお店によらせてもらうよ。",
-  "en": "",
+  "en": "Well, I'll drop by the shop sometime soon. See ya!",
   "ctx": "#30",
   "msg": "0f84"
  },
@@ -749,7 +749,7 @@
  {
   "id": "12030:11ff",
   "jp": "なんなんだよ、いったい…",
-  "en": "",
+  "en": "What in the world was all that about...",
   "ctx": "#10",
   "msg": "121a"
  }

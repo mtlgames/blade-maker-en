@@ -9,14 +9,14 @@
  {
   "id": "13520:010b",
   "jp": "へへっ、ちょろいもんね。",
-  "en": "",
+  "en": "Heh heh, piece of cake!",
   "ctx": "#10",
   "msg": "0126"
  },
  {
   "id": "13520:0132",
   "jp": "さて、街に戻って報酬もらって、",
-  "en": "",
+  "en": "Now, back to town to pick up my reward, and tonight I'm gonna have a faaancy dinner!",
   "ctx": "#10",
   "msg": "018b"
  },
@@ -44,7 +44,7 @@
  {
   "id": "13520:01fd",
   "jp": "やっと見つけたぜ。",
-  "en": "",
+  "en": "Found her at last.",
   "ctx": "#10",
   "msg": "0212"
  },
@@ -58,7 +58,7 @@
  {
   "id": "13520:0371",
   "jp": "やっぱり街はいいなぁ。",
-  "en": "",
+  "en": "Ahh, there's nothing like being in town. It's so soothing.",
   "ctx": "#10",
   "msg": "03a1"
  },
@@ -72,7 +72,7 @@
  {
   "id": "13520:03ad",
   "jp": "さて、それじゃあ報酬をもらって",
-  "en": "",
+  "en": "Well then, let's get my reward and hit the tavern or something.",
   "ctx": "#10",
   "msg": "03ed"
  },
@@ -93,7 +93,7 @@
  {
   "id": "13520:045f",
   "jp": "確かにそうだ、",
-  "en": "",
+  "en": "Yes, no doubt about it, that's the woman. Well done.",
   "ctx": "#10",
   "msg": "04a4"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13520:04c6",
   "jp": "へい。",
-  "en": "",
+  "en": "Yes'm.",
   "ctx": "#10",
   "msg": "04cf"
  },
@@ -135,7 +135,7 @@
  {
   "id": "13520:04f1",
   "jp": "案外早く見つかったもんだ。",
-  "en": "",
+  "en": "We found her sooner than I thought. Taking over as chief may turn out to be surprisingly easy.",
   "ctx": "#10",
   "msg": "054e"
  },
@@ -163,7 +163,7 @@
  {
   "id": "13520:0570",
   "jp": "あっしらのこともお忘れ無く。",
-  "en": "",
+  "en": "Don't you go forgettin' us, now.",
   "ctx": "#10",
   "msg": "058f"
  },
@@ -177,7 +177,7 @@
  {
   "id": "13520:05b1",
   "jp": "分かってるよ、跡目さえ継げれば",
-  "en": "",
+  "en": "I know. Once I'm chief, I'll give you all the rewards you want.",
   "ctx": "#10",
   "msg": "05f9"
  },
@@ -191,7 +191,7 @@
  {
   "id": "13520:0605",
   "jp": "でも、それはあの女の首を",
-  "en": "",
+  "en": "But that comes after I've taken that woman's head.",
   "ctx": "#10",
   "msg": "0637"
  },
@@ -212,7 +212,7 @@
  {
   "id": "13520:075c",
   "jp": "こんちわぁ！",
-  "en": "",
+  "en": "Hellooo!",
   "ctx": "#10",
   "msg": "076b"
  },
@@ -226,7 +226,7 @@
  {
   "id": "13520:07f1",
   "jp": "あれ、誰もいない。",
-  "en": "",
+  "en": "Huh, nobody's here. But the place was open...",
   "ctx": "#10",
   "msg": "082b"
  },
@@ -240,7 +240,7 @@
  {
   "id": "13520:0837",
   "jp": "まぁいいや、",
-  "en": "",
+  "en": "Oh well, somebody's bound to come along if I wait.",
   "ctx": "#10",
   "msg": "087c"
  },
@@ -261,7 +261,7 @@
  {
   "id": "13520:0888",
   "jp": "う～ん、なに食べようかなぁ。",
-  "en": "",
+  "en": "Hmmm, what should I eat? I just made a ton of money, so I should have loads of fancy food and build up my strength.",
   "ctx": "#10",
   "msg": "090e"
  },
@@ -289,7 +289,7 @@
  {
   "id": "13520:091a",
   "jp": "う～ん、肉も良いけど",
-  "en": "",
+  "en": "Hmmm, meat sounds good, but it's hard to pass up fish...",
   "ctx": "#10",
   "msg": "094e"
  },
@@ -324,7 +324,7 @@
  {
   "id": "13520:0a72",
   "jp": "久しぶりね。",
-  "en": "",
+  "en": "It's been a while. I'm so glad to see you looking well.",
   "ctx": "#10",
   "msg": "0aa2"
  },
@@ -352,7 +352,7 @@
  {
   "id": "13520:0ada",
   "jp": "えーと、確か…",
-  "en": "",
+  "en": "Umm, you're, uh...",
   "ctx": "#10",
   "msg": "0aeb"
  },
@@ -380,35 +380,35 @@
  {
   "id": "13520:0b3a",
   "jp": "ラ…",
-  "en": "",
+  "en": "La...",
   "ctx": "#10",
   "msg": "0b41"
  },
  {
   "id": "13520:0b4d",
   "jp": "ル…",
-  "en": "",
+  "en": "Lu...",
   "ctx": "#10",
   "msg": "0b54"
  },
  {
   "id": "13520:0b60",
   "jp": "ロ…",
-  "en": "",
+  "en": "Lo...",
   "ctx": "#10",
   "msg": "0b67"
  },
  {
   "id": "13520:0b73",
   "jp": "レ…",
-  "en": "",
+  "en": "Le...",
   "ctx": "#10",
   "msg": "0b7a"
  },
  {
   "id": "13520:0b86",
   "jp": "レ…",
-  "en": "",
+  "en": "Le...",
   "ctx": "#10",
   "msg": "0b8d"
  },
@@ -422,7 +422,7 @@
  {
   "id": "13520:0bad",
   "jp": "レダだ！！",
-  "en": "",
+  "en": "Leda!!",
   "ctx": "#10",
   "msg": "0bba"
  },
@@ -443,7 +443,7 @@
  {
   "id": "13520:0bf0",
   "jp": "お、覚えていたようね。",
-  "en": "",
+  "en": "S-So you do remember.",
   "ctx": "#10",
   "msg": "0c09"
  },
@@ -457,7 +457,7 @@
  {
   "id": "13520:0c2d",
   "jp": "で、何の用なのよ。",
-  "en": "",
+  "en": "So, what do you want?",
   "ctx": "#10",
   "msg": "0c42"
  },
@@ -471,7 +471,7 @@
  {
   "id": "13520:0c64",
   "jp": "前に言ったでしょ。",
-  "en": "",
+  "en": "I told you before, didn't I? That I would have your head.",
   "ctx": "#10",
   "msg": "0c9a"
  },
@@ -485,7 +485,7 @@
  {
   "id": "13520:0ca6",
   "jp": "今日はそれを実行しに来たの。",
-  "en": "",
+  "en": "Today I've come to do just that.",
   "ctx": "#10",
   "msg": "0cc5"
  },
@@ -506,7 +506,7 @@
  {
   "id": "13520:0cfd",
   "jp": "できればまた今度にして。",
-  "en": "",
+  "en": "Make it some other time, if you can. I'm tired from work today, and honestly, I don't feel like dealing with you people.",
   "ctx": "#10",
   "msg": "0d79"
  },
@@ -541,7 +541,7 @@
  {
   "id": "13520:0d9b",
   "jp": "疲れてるならすぐに",
-  "en": "",
+  "en": "If you're tired, I'll put you to rest right away. I'll see to it that you can never say you're tired again.",
   "ctx": "#10",
   "msg": "0e0d"
  },
@@ -576,7 +576,7 @@
  {
   "id": "13520:0e31",
   "jp": "仕方ない。",
-  "en": "",
+  "en": "Fine. When trouble comes at me, I've gotta swat it away.",
   "ctx": "#10",
   "msg": "0e76"
  },
@@ -604,7 +604,7 @@
  {
   "id": "13520:0fba",
   "jp": "き、今日のところはこれくらいで",
-  "en": "",
+  "en": "I-I'll let you off with this much for today. You should be grateful.",
   "ctx": "#10",
   "msg": "100d"
  },
@@ -646,7 +646,7 @@
  {
   "id": "13520:1095",
   "jp": "はぁ、無駄なことに",
-  "en": "",
+  "en": "Haah, what a waste of energy that was.",
   "ctx": "#10",
   "msg": "10c9"
  },
@@ -660,7 +660,7 @@
  {
   "id": "13520:10d5",
   "jp": "お腹すいた…",
-  "en": "",
+  "en": "I'm starving...",
   "ctx": "#10",
   "msg": "10e4"
  }

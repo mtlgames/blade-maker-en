@@ -9,14 +9,14 @@
  {
   "id": "12050:0149",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome.",
   "ctx": "#10",
   "msg": "015a"
  },
  {
   "id": "12050:0165",
   "jp": "あれっ………",
-  "en": "",
+  "en": "Huh...?",
   "ctx": "#10",
   "msg": "0174"
  },
@@ -30,7 +30,7 @@
  {
   "id": "12050:0198",
   "jp": "どうかしましたか？",
-  "en": "",
+  "en": "Is something wrong?",
   "ctx": "#10",
   "msg": "01ad"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12050:0243",
   "jp": "いや、ちょっと、な。",
-  "en": "",
+  "en": "Nah, it's just... well.",
   "ctx": "#10",
   "msg": "025a"
  },
@@ -65,7 +65,7 @@
  {
   "id": "12050:027e",
   "jp": "なんなんです、いったい？",
-  "en": "",
+  "en": "What is it already?",
   "ctx": "#10",
   "msg": "0299"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12050:02bb",
   "jp": "あんた、",
-  "en": "",
+  "en": "You wouldn't happen to be Cliff's son, eh?",
   "ctx": "#10",
   "msg": "02eb"
  },
@@ -100,7 +100,7 @@
  {
   "id": "12050:030f",
   "jp": "クリフは俺の親父だけど。",
-  "en": "",
+  "en": "Cliff's my dad, yeah.",
   "ctx": "#10",
   "msg": "032a"
  },
@@ -114,7 +114,7 @@
  {
   "id": "12050:034c",
   "jp": "へぇ、やっぱりそうか。",
-  "en": "",
+  "en": "Hah, I knew it! You look like him when he was young, so I figured you might be. Then you're the one, eh? That Alef who's come back after six years.",
   "ctx": "#10",
   "msg": "0402"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12050:0426",
   "jp": "なんで知ってるんだ？",
-  "en": "",
+  "en": "How do you know that?",
   "ctx": "#10",
   "msg": "043d"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12050:045f",
   "jp": "さっきロイターさんが来てな、",
-  "en": "",
+  "en": "Reuter-san was in here a while ago and told me about you. Said you'd likely be a lot of bother, so he asked me to see you right.",
   "ctx": "#10",
   "msg": "04ed"
  },
@@ -212,7 +212,7 @@
  {
   "id": "12050:0511",
   "jp": "手回しのいいこった…",
-  "en": "",
+  "en": "Always one step ahead...",
   "ctx": "#10",
   "msg": "0528"
  },
@@ -226,7 +226,7 @@
  {
   "id": "12050:054a",
   "jp": "俺はグラード。",
-  "en": "",
+  "en": "I'm Grad. I run this place.",
   "ctx": "#10",
   "msg": "0578"
  },
@@ -240,7 +240,7 @@
  {
   "id": "12050:0584",
   "jp": "あんたんとことは長い",
-  "en": "",
+  "en": "We go back a long way, your shop and me. I supply you with materials, buy up your goods, that sort of thing.",
   "ctx": "#10",
   "msg": "05f4"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12050:0600",
   "jp": "うちは海外とも貿易を",
-  "en": "",
+  "en": "We do trade overseas too, so we get some pretty rare stuff in. Come have a look when you've got the time, eh?",
   "ctx": "#10",
   "msg": "067e"
  },
@@ -303,7 +303,7 @@
  {
   "id": "12050:06a2",
   "jp": "あぁ、ありがとう。",
-  "en": "",
+  "en": "Sure, thanks.",
   "ctx": "#10",
   "msg": "06b7"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12050:0714",
   "jp": "よぉ、エイミーじゃねえか。",
-  "en": "",
+  "en": "Hey, if it isn't Eimie! Been a while, eh?",
   "ctx": "#10",
   "msg": "0748"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12050:0804",
   "jp": "これ、いくらになる？",
-  "en": "",
+  "en": "How much for this?",
   "ctx": "#10",
   "msg": "081b"
  },
@@ -352,14 +352,14 @@
  {
   "id": "12050:0841",
   "jp": "んー、どれどれ………",
-  "en": "",
+  "en": "Hmm, let's have a look...",
   "ctx": "#10",
   "msg": "0858"
  },
  {
   "id": "12050:0863",
   "jp": "…旧文明の装飾品か。",
-  "en": "",
+  "en": "...An ornament from the old civilization, eh? Solid gold. The setting for a jewel or something, maybe.",
   "ctx": "#10",
   "msg": "08b8"
  },
@@ -387,7 +387,7 @@
  {
   "id": "12050:08de",
   "jp": "能書きはいい。いくらなんだ。",
-  "en": "",
+  "en": "Skip the lecture. How much?",
   "ctx": "#10",
   "msg": "08fd"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12050:0923",
   "jp": "またどっかの遺跡から",
-  "en": "",
+  "en": "Swiped it from some ruin again, did ya?",
   "ctx": "#10",
   "msg": "0953"
  },
@@ -422,7 +422,7 @@
  {
   "id": "12050:0979",
   "jp": "どうだっていいだろ、",
-  "en": "",
+  "en": "What does it matter?",
   "ctx": "#10",
   "msg": "09a5"
  },
@@ -443,7 +443,7 @@
  {
   "id": "12050:09cb",
   "jp": "まったく、いつも不愛想だな、",
-  "en": "",
+  "en": "Sheesh, you're always such a sourpuss. Crack a smile now and then, and the price might just go up, eh?",
   "ctx": "#10",
   "msg": "0a3b"
  },
@@ -478,7 +478,7 @@
  {
   "id": "12050:0a61",
   "jp": "他所にもっていく。",
-  "en": "",
+  "en": "I'll take it somewhere else.",
   "ctx": "#10",
   "msg": "0a76"
  },
@@ -492,7 +492,7 @@
  {
   "id": "12050:0a9c",
   "jp": "あっ、まぁ待て、待てよ。",
-  "en": "",
+  "en": "Whoa, hold on, hold on! Let's see... How's about 2,500?",
   "ctx": "#10",
   "msg": "0aeb"
  },
@@ -520,7 +520,7 @@
  {
   "id": "12050:0b11",
   "jp": "５０００",
-  "en": "",
+  "en": "5,000",
   "ctx": "#10",
   "msg": "0b1c"
  },
@@ -534,7 +534,7 @@
  {
   "id": "12050:0b42",
   "jp": "３０００",
-  "en": "",
+  "en": "3,000",
   "ctx": "#10",
   "msg": "0b4d"
  },
@@ -548,7 +548,7 @@
  {
   "id": "12050:0b73",
   "jp": "５０００",
-  "en": "",
+  "en": "5,000",
   "ctx": "#10",
   "msg": "0b7e"
  },
@@ -562,7 +562,7 @@
  {
   "id": "12050:0ba4",
   "jp": "３５００",
-  "en": "",
+  "en": "3,500",
   "ctx": "#10",
   "msg": "0baf"
  },
@@ -576,7 +576,7 @@
  {
   "id": "12050:0bd5",
   "jp": "５０００",
-  "en": "",
+  "en": "5,000",
   "ctx": "#10",
   "msg": "0be0"
  },
@@ -590,7 +590,7 @@
  {
   "id": "12050:0c06",
   "jp": "３８００",
-  "en": "",
+  "en": "3,800",
   "ctx": "#10",
   "msg": "0c11"
  },
@@ -604,7 +604,7 @@
  {
   "id": "12050:0c37",
   "jp": "５０００",
-  "en": "",
+  "en": "5,000",
   "ctx": "#10",
   "msg": "0c42"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12050:0c7d",
   "jp": "相変わらずだな、お前は。",
-  "en": "",
+  "en": "You never change, do ya? 4,000. I can't go any higher.",
   "ctx": "#10",
   "msg": "0cbf"
  },
@@ -646,7 +646,7 @@
  {
   "id": "12050:0ce5",
   "jp": "５０００。",
-  "en": "",
+  "en": "5,000.",
   "ctx": "#10",
   "msg": "0cf2"
  },
@@ -667,7 +667,7 @@
  {
   "id": "12050:0d32",
   "jp": "わかったよ、４５００でどうだ？",
-  "en": "",
+  "en": "All right, how's 4,500?",
   "ctx": "#10",
   "msg": "0d53"
  },
@@ -681,7 +681,7 @@
  {
   "id": "12050:0d79",
   "jp": "５０００",
-  "en": "",
+  "en": "5,000",
   "ctx": "#10",
   "msg": "0d84"
  },
@@ -702,7 +702,7 @@
  {
   "id": "12050:0dca",
   "jp": "わかったよ。",
-  "en": "",
+  "en": "All right, all right. 5,000 and it's a deal. Sheesh...",
   "ctx": "#10",
   "msg": "0e0b"
  },
@@ -730,7 +730,7 @@
  {
   "id": "12050:0e31",
   "jp": "これでも安いくらいだろ。",
-  "en": "",
+  "en": "That's still on the cheap side. You'll only stick a price tag on it for three times that.",
   "ctx": "#10",
   "msg": "0e84"
  },
@@ -758,7 +758,7 @@
  {
   "id": "12050:0eaa",
   "jp": "せいぜい２倍だ。",
-  "en": "",
+  "en": "Two times, tops. Here ya go, 5,000.",
   "ctx": "#10",
   "msg": "0ed6"
  },
@@ -779,7 +779,7 @@
  {
   "id": "12050:0efc",
   "jp": "毎度あり～。",
-  "en": "",
+  "en": "Thaaanks, come again.",
   "ctx": "#10",
   "msg": "0f0b"
  },
@@ -793,7 +793,7 @@
  {
   "id": "12050:0f31",
   "jp": "おぉ、そうだ。",
-  "en": "",
+  "en": "Oh, that's right. Good chance to introduce you two. This kid's Eimie. She's one of your shop's regulars.",
   "ctx": "#10",
   "msg": "0fa5"
  },
@@ -828,7 +828,7 @@
  {
   "id": "12050:1056",
   "jp": "誰、この人？",
-  "en": "",
+  "en": "Who's this guy?",
   "ctx": "#30",
   "msg": "1065"
  },
@@ -842,7 +842,7 @@
  {
   "id": "12050:108b",
   "jp": "ピースメーカーの跡継ぎさ。",
-  "en": "",
+  "en": "The heir to the Peacemaker. That's your favorite shop, eh?",
   "ctx": "#30",
   "msg": "10d1"
  },
@@ -863,7 +863,7 @@
  {
   "id": "12050:10f7",
   "jp": "あぁ、あの店の。",
-  "en": "",
+  "en": "Oh, that shop. Huh. So it wasn't going under after all.",
   "ctx": "#30",
   "msg": "1133"
  },
@@ -884,7 +884,7 @@
  {
   "id": "12050:1157",
   "jp": "アレフだ。よろしく。",
-  "en": "",
+  "en": "I'm Alef. Good to meet you.",
   "ctx": "#30",
   "msg": "116e"
  },
@@ -898,7 +898,7 @@
  {
   "id": "12050:1194",
   "jp": "ボクはエイミー。",
-  "en": "",
+  "en": "I'm Eimie. I excavate ruins.",
   "ctx": "#30",
   "msg": "11c6"
  },
@@ -919,7 +919,7 @@
  {
   "id": "12050:11ec",
   "jp": "発掘ぅ？",
-  "en": "",
+  "en": "Excavate? Tomb robbing, you mean!",
   "ctx": "#30",
   "msg": "1212"
  },
@@ -940,7 +940,7 @@
  {
   "id": "12050:1238",
   "jp": "口は災いの元って知ってる？",
-  "en": "",
+  "en": "Ever heard that loose lips cause trouble?",
   "ctx": "#30",
   "msg": "1255"
  },
@@ -954,20 +954,20 @@
  {
   "id": "12050:127b",
   "jp": "冗談くらい軽く受け流せよ。",
-  "en": "",
+  "en": "Can't ya take a little joke?",
   "ctx": "#30",
   "msg": "1298"
  },
  {
   "id": "12050:12d2",
   "jp": "!0遺跡のことについて聞く",
-  "en": "",
+  "en": "Ask about the ruins",
   "ctx": "#E0"
  },
  {
   "id": "12050:12f3",
   "jp": "盗掘のことについて聞く",
-  "en": "",
+  "en": "Ask about tomb robbing",
   "ctx": "#E0"
  },
  {
@@ -980,7 +980,7 @@
  {
   "id": "12050:135a",
   "jp": "!2なぁ、遺跡って旧文明のやつか？",
-  "en": "",
+  "en": "Say, are these old civilization ruins?",
   "ctx": "#30",
   "msg": "137d"
  },
@@ -994,7 +994,7 @@
  {
   "id": "12050:13a3",
   "jp": "あれ以外にどういう遺跡がある？",
-  "en": "",
+  "en": "What other kind of ruins are there?",
   "ctx": "#30",
   "msg": "13c4"
  },
@@ -1015,7 +1015,7 @@
  {
   "id": "12050:13fc",
   "jp": "で、さっきのやつは探索で見つけた",
-  "en": "",
+  "en": "So that thing just now was some loot you found on an expedition.",
   "ctx": "#30",
   "msg": "143a"
  },
@@ -1036,7 +1036,7 @@
  {
   "id": "12050:1460",
   "jp": "まぁね。",
-  "en": "",
+  "en": "Pretty much.",
   "ctx": "#30",
   "msg": "146b"
  },
@@ -1050,7 +1050,7 @@
  {
   "id": "12050:14aa",
   "jp": "!2盗掘？",
-  "en": "",
+  "en": "Tomb robbing?",
   "ctx": "#30",
   "msg": "14b5"
  },
@@ -1064,7 +1064,7 @@
  {
   "id": "12050:14db",
   "jp": "人聞きの悪いこと言わないでくれる。",
-  "en": "",
+  "en": "Do you mind not making me sound like a crook? Sure, I don't have permission. But how am I supposed to get it from people who died over a thousand years ago?",
   "ctx": "#30",
   "msg": "1577"
  },
@@ -1099,7 +1099,7 @@
  {
   "id": "12050:159d",
   "jp": "お国の許可はどうするんだ？",
-  "en": "",
+  "en": "What about the kingdom's permission, eh?",
   "ctx": "#30",
   "msg": "15ba"
  },
@@ -1113,7 +1113,7 @@
  {
   "id": "12050:15e0",
   "jp": "ふん。いちいち許可とって遺跡に",
-  "en": "",
+  "en": "Hmph. Nobody bothers getting permission every time they go into a ruin. And you make money off that, don't you? Anyway, why should I need permission from a country that has nothing to do with the old civilization?",
   "ctx": "#30",
   "msg": "16a9"
  },
@@ -1155,7 +1155,7 @@
  {
   "id": "12050:16cd",
   "jp": "その首からかけてるのも遺跡から？",
-  "en": "",
+  "en": "That thing around your neck from a ruin, too?",
   "ctx": "#30",
   "msg": "16f0"
  },
@@ -1169,7 +1169,7 @@
  {
   "id": "12050:1716",
   "jp": "あぁ、これ。そうだよ。",
-  "en": "",
+  "en": "Oh, this. Yeah. It's an item I found in a ruin and tinkered with a bit.",
   "ctx": "#30",
   "msg": "176f"
  },
@@ -1190,7 +1190,7 @@
  {
   "id": "12050:177b",
   "jp": "どういう原理かわかんないけど、",
-  "en": "",
+  "en": "I don't know how it works, but if you look through this, you can see things even in the dark.",
   "ctx": "#30",
   "msg": "17e0"
  },
@@ -1218,7 +1218,7 @@
  {
   "id": "12050:1804",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh...",
   "ctx": "#30",
   "msg": "180d"
  },
@@ -1232,7 +1232,7 @@
  {
   "id": "12050:1833",
   "jp": "今なら２００００で買い取ってもいいぜ。",
-  "en": "",
+  "en": "I'd buy it off ya for 20,000 right now.",
   "ctx": "#30",
   "msg": "185c"
  },
@@ -1246,7 +1246,7 @@
  {
   "id": "12050:1882",
   "jp": "冗談じゃないよ。",
-  "en": "",
+  "en": "Don't make me laugh. Like I'd sell it for small change like that.",
   "ctx": "#30",
   "msg": "18c2"
  },
@@ -1267,7 +1267,7 @@
  {
   "id": "12050:18e6",
   "jp": "はした金…",
-  "en": "",
+  "en": "Small change...",
   "ctx": "#30",
   "msg": "18f3"
  },
@@ -1281,7 +1281,7 @@
  {
   "id": "12050:1919",
   "jp": "あっ、そうだ。",
-  "en": "",
+  "en": "Oh, right. When are you opening that shop of yours?",
   "ctx": "#30",
   "msg": "1953"
  },
@@ -1302,7 +1302,7 @@
  {
   "id": "12050:1977",
   "jp": "明日には開けるはずだけど。",
-  "en": "",
+  "en": "We should be open tomorrow.",
   "ctx": "#30",
   "msg": "1994"
  },
@@ -1316,7 +1316,7 @@
  {
   "id": "12050:19ba",
   "jp": "へぇ、そうなんだ。",
-  "en": "",
+  "en": "Huh, is that so. Then I'll stop by sometime soon. Say hi to Velda for me. Later.",
   "ctx": "#30",
   "msg": "1a32"
  },
@@ -1351,7 +1351,7 @@
  {
   "id": "12050:1cd5",
   "jp": "性格にはちょっと問題あるが、",
-  "en": "",
+  "en": "Her manners could use some work, but she's a good kid. Look out for her, eh?",
   "ctx": "#10",
   "msg": "1d2c"
  },
@@ -1379,7 +1379,7 @@
  {
   "id": "12050:1d50",
   "jp": "ああ。",
-  "en": "",
+  "en": "Sure.",
   "ctx": "#10",
   "msg": "1d59"
  }

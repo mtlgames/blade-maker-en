@@ -9,7 +9,7 @@
  {
   "id": "13030:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13030:017a",
   "jp": "おはよー、仕事頑張ってるかー。",
-  "en": "",
+  "en": "Morning! Working hard?",
   "ctx": "#10",
   "msg": "019b"
  },
@@ -37,7 +37,7 @@
  {
   "id": "13030:0266",
   "jp": "なんだ、朝っぱらから元気だな。",
-  "en": "",
+  "en": "You're lively, this early on.",
   "ctx": "#10",
   "msg": "0287"
  },
@@ -51,7 +51,7 @@
  {
   "id": "13030:02ab",
   "jp": "まーね。",
-  "en": "",
+  "en": "Sure am. I'm off to work, so I've gotta get myself fired up.",
   "ctx": "#10",
   "msg": "02f0"
  },
@@ -79,7 +79,7 @@
  {
   "id": "13030:0314",
   "jp": "今回はどんな仕事なんだ？",
-  "en": "",
+  "en": "What's the job this time?",
   "ctx": "#10",
   "msg": "032f"
  },
@@ -93,7 +93,7 @@
  {
   "id": "13030:0353",
   "jp": "届け物。",
-  "en": "",
+  "en": "A delivery. It's going to some folks surveying ruins out in the eastern wastes.",
   "ctx": "#10",
   "msg": "03ac"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13030:03d0",
   "jp": "へぇ、東の荒野っていうと国境の",
-  "en": "",
+  "en": "Huh. The eastern wastes, that's right by the border. They're digging even out there?",
   "ctx": "#10",
   "msg": "042b"
  },
@@ -149,7 +149,7 @@
  {
   "id": "13030:044f",
   "jp": "うん、そうなんだよね。",
-  "en": "",
+  "en": "Yep, they sure are. But I guess it's because it's a risky place that the work comes around to me.",
   "ctx": "#10",
   "msg": "04c5"
  },
@@ -184,20 +184,20 @@
  {
   "id": "13030:04e9",
   "jp": "ふーん…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "04f4"
  },
  {
   "id": "13030:0537",
   "jp": "!0気をつけて行けよ",
-  "en": "",
+  "en": "Be careful out there",
   "ctx": "#E0"
  },
  {
   "id": "13030:0552",
   "jp": "装備を調えとけよ",
-  "en": "",
+  "en": "Get your gear in order",
   "ctx": "#E0"
  },
  {
@@ -210,7 +210,7 @@
  {
   "id": "13030:05bb",
   "jp": "!2気をつけて行けよ。",
-  "en": "",
+  "en": "Be careful out there. In a place like that, there's no telling what'll happen.",
   "ctx": "#10",
   "msg": "061a"
  },
@@ -238,7 +238,7 @@
  {
   "id": "13030:063e",
   "jp": "ありがと。",
-  "en": "",
+  "en": "Thanks. But I'll be fine.",
   "ctx": "#10",
   "msg": "0664"
  },
@@ -259,7 +259,7 @@
  {
   "id": "13030:0688",
   "jp": "用心して損するってことは",
-  "en": "",
+  "en": "It never hurts to be careful, you know.",
   "ctx": "#10",
   "msg": "06b6"
  },
@@ -280,7 +280,7 @@
  {
   "id": "13030:06da",
   "jp": "そうだね。",
-  "en": "",
+  "en": "True. Well, if things get hairy I'll just run for it, so don't worry.",
   "ctx": "#10",
   "msg": "0725"
  },
@@ -308,7 +308,7 @@
  {
   "id": "13030:076c",
   "jp": "!2そんなところに行くんだったら、",
-  "en": "",
+  "en": "If you're going out there, you'd better have some decent gear.",
   "ctx": "#10",
   "msg": "07b8"
  },
@@ -329,7 +329,7 @@
  {
   "id": "13030:07dc",
   "jp": "………",
-  "en": "",
+  "en": "... You're quite the salesman, huh.",
   "ctx": "#10",
   "msg": "07fe"
  },
@@ -350,7 +350,7 @@
  {
   "id": "13030:0822",
   "jp": "心配して言ってるんだけどな。",
-  "en": "",
+  "en": "I'm saying it out of concern.",
   "ctx": "#10",
   "msg": "0841"
  },
@@ -364,7 +364,7 @@
  {
   "id": "13030:0865",
   "jp": "ふーん…",
-  "en": "",
+  "en": "Hmm... Well, a merchant's gotta be a good liar to stay in business.",
   "ctx": "#10",
   "msg": "08b8"
  },
@@ -392,7 +392,7 @@
  {
   "id": "13030:08dc",
   "jp": "心からの言葉なのになぁ。",
-  "en": "",
+  "en": "And I meant it sincerely, too.",
   "ctx": "#10",
   "msg": "08f7"
  },
@@ -406,7 +406,7 @@
  {
   "id": "13030:091b",
   "jp": "はいはい。",
-  "en": "",
+  "en": "Sure, sure. Well, to repay those kind words, I'll buy a bunch of stuff.",
   "ctx": "#10",
   "msg": "0972"
  },
@@ -427,7 +427,7 @@
  {
   "id": "13030:0985",
   "jp": "そういやこないだ売ってくれた",
-  "en": "",
+  "en": "Oh yeah, what you sold me last time came in pretty handy. Sell me something good again, okay?",
   "ctx": "#10",
   "msg": "09ea"
  },
@@ -455,7 +455,7 @@
  {
   "id": "13030:0a13",
   "jp": "じゃ、何を買っていく？",
-  "en": "",
+  "en": "So, what'll you have?",
   "ctx": "#10",
   "msg": "0a2c"
  },
@@ -469,7 +469,7 @@
  {
   "id": "13030:0ab4",
   "jp": "ありがと、まけてくれて。",
-  "en": "",
+  "en": "Thanks for the discount! Go cheap on me again, yeah?",
   "ctx": "#10",
   "msg": "0ae8"
  },
@@ -490,7 +490,7 @@
  {
   "id": "13030:0b26",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "",
+  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
   "ctx": "#10",
   "msg": "0b6a"
  },
@@ -511,7 +511,7 @@
  {
   "id": "13030:0b9f",
   "jp": "う～、もうお金がないよぉ。",
-  "en": "",
+  "en": "Ugh, now I'm flat broke! I'm gonna have to squeeze a fat reward out of this job...",
   "ctx": "#10",
   "msg": "0bf2"
  },
@@ -546,7 +546,7 @@
  {
   "id": "13030:0c45",
   "jp": "そういうことするとお客が",
-  "en": "",
+  "en": "Pull stuff like that and you'll stop getting customers, y'know.",
   "ctx": "#10",
   "msg": "0c77"
  },
@@ -567,7 +567,7 @@
  {
   "id": "13030:0cb9",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "",
+  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0cf9"
  },
@@ -588,7 +588,7 @@
  {
   "id": "13030:0d29",
   "jp": "じゃ、気をつけて行けよ。",
-  "en": "",
+  "en": "Okay, take care out there.",
   "ctx": "#10",
   "msg": "0d44"
  },
@@ -602,7 +602,7 @@
  {
   "id": "13030:0d68",
   "jp": "うん、じゃあね。",
-  "en": "",
+  "en": "Will do. See ya!",
   "ctx": "#10",
   "msg": "0d7b"
  },
@@ -616,7 +616,7 @@
  {
   "id": "13030:0e1e",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0e39"
  }

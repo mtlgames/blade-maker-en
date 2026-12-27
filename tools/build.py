@@ -15,6 +15,7 @@ from pathlib import Path
 
 import bmarc
 import check_rom
+import gfx
 import insert
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -96,6 +97,7 @@ def build(markers=False):
     bm = stage / 'tree/BM.BIN'
     files = bmarc.load(bm)
     changes = insert.patch(stage / 'tree', files, markers)
+    changes.update(gfx.patch(files))
     changes.update(bmarc.bundles(files, changes))
     bm.write_bytes(archive(bm.read_bytes(), changes))
     image(stage, BUILD / f'{NAME}.bin', BUILD / f'{NAME}.cue')

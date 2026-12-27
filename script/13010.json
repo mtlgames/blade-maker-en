@@ -9,7 +9,7 @@
  {
   "id": "13010:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13010:017a",
   "jp": "うーっす。",
-  "en": "",
+  "en": "Heyyy.",
   "ctx": "#10",
   "msg": "0187"
  },
@@ -37,7 +37,7 @@
  {
   "id": "13010:0252",
   "jp": "よぉ、これから仕事か？",
-  "en": "",
+  "en": "Hey. Off to work now?",
   "ctx": "#10",
   "msg": "026b"
  },
@@ -51,7 +51,7 @@
  {
   "id": "13010:028f",
   "jp": "まぁね。",
-  "en": "",
+  "en": "Yep. Word is Radil, the wanted man, was spotted near the town of Fin, so I'm going to check if it's true.",
   "ctx": "#10",
   "msg": "031e"
  },
@@ -93,7 +93,7 @@
  {
   "id": "13010:0342",
   "jp": "ラディルって、山賊団の首領の？",
-  "en": "",
+  "en": "Radil? The bandit chief?",
   "ctx": "#10",
   "msg": "0363"
  },
@@ -107,7 +107,7 @@
  {
   "id": "13010:0387",
   "jp": "そうだよ。",
-  "en": "",
+  "en": "That's him.",
   "ctx": "#10",
   "msg": "0394"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13010:03b8",
   "jp": "かつては国も手が出せなかった",
-  "en": "",
+  "en": "The kingdom couldn't touch that bandit chief, and now he's a skulking wanted man.",
   "ctx": "#10",
   "msg": "0419"
  },
@@ -149,7 +149,7 @@
  {
   "id": "13010:043d",
   "jp": "悪は必ず滅びるもんよ。",
-  "en": "",
+  "en": "Evil always falls in the end.",
   "ctx": "#10",
   "msg": "0456"
  },
@@ -163,26 +163,26 @@
  {
   "id": "13010:047a",
   "jp": "悪ねぇ…",
-  "en": "",
+  "en": "Evil, huh...",
   "ctx": "#10",
   "msg": "0485"
  },
  {
   "id": "13010:04c8",
   "jp": "!0そんなに悪い奴なのか？",
-  "en": "",
+  "en": "Is he really that bad?",
   "ctx": "#E0"
  },
  {
   "id": "13010:04e9",
   "jp": "まぁそうだよな。",
-  "en": "",
+  "en": "Yeah, I guess so",
   "ctx": "#E0"
  },
  {
   "id": "13010:0502",
   "jp": "正義の味方でも気取る気？",
-  "en": "",
+  "en": "Playing hero of justice?",
   "ctx": "#E0"
  },
  {
@@ -195,7 +195,7 @@
  {
   "id": "13010:0575",
   "jp": "!2そんなに悪い奴なのか、",
-  "en": "",
+  "en": "Is he really that bad, this Radil?",
   "ctx": "#10",
   "msg": "05a7"
  },
@@ -216,7 +216,7 @@
  {
   "id": "13010:05cb",
   "jp": "そりゃあもう。",
-  "en": "",
+  "en": "You bet. It wasn't just stealing, he did arson and even assassination. He's the lowest of the low.",
   "ctx": "#10",
   "msg": "0643"
  },
@@ -251,7 +251,7 @@
  {
   "id": "13010:0667",
   "jp": "義賊とかとは違うわけだ。",
-  "en": "",
+  "en": "So he's no noble outlaw.",
   "ctx": "#10",
   "msg": "0682"
  },
@@ -265,7 +265,7 @@
  {
   "id": "13010:06a6",
   "jp": "ぜんぜん。",
-  "en": "",
+  "en": "Not even close. Rich or poor, he attacked everybody just the same.",
   "ctx": "#10",
   "msg": "06fb"
  },
@@ -293,7 +293,7 @@
  {
   "id": "13010:071f",
   "jp": "違う意味で公平だな。",
-  "en": "",
+  "en": "Fair, in his own way.",
   "ctx": "#10",
   "msg": "0736"
  },
@@ -307,7 +307,7 @@
  {
   "id": "13010:075a",
   "jp": "まぁね。",
-  "en": "",
+  "en": "I guess.",
   "ctx": "#10",
   "msg": "0765"
  },
@@ -321,7 +321,7 @@
  {
   "id": "13010:07ac",
   "jp": "!2まぁそうだよな。",
-  "en": "",
+  "en": "Yeah, I guess so. He's been stealing and killing just as he pleased. He'd better fall, or we're all in trouble.",
   "ctx": "#10",
   "msg": "081e"
  },
@@ -356,7 +356,7 @@
  {
   "id": "13010:0842",
   "jp": "でしょ。",
-  "en": "",
+  "en": "Right? Leave a guy like that alive and nothing good'll come of it.",
   "ctx": "#10",
   "msg": "088d"
  },
@@ -384,7 +384,7 @@
  {
   "id": "13010:08b1",
   "jp": "でも城の騎士連中でも",
-  "en": "",
+  "en": "But even the castle's knights couldn't catch him, right? Are you sure you can take on a guy like that?",
   "ctx": "#10",
   "msg": "091d"
  },
@@ -419,7 +419,7 @@
  {
   "id": "13010:0941",
   "jp": "最近の騎士は質が落ちてるからね",
-  "en": "",
+  "en": "Knights have gone downhill lately. We're way better than that lot.",
   "ctx": "#10",
   "msg": "09a6"
  },
@@ -440,7 +440,7 @@
  {
   "id": "13010:09b2",
   "jp": "ま、無理なようだったらさっさと",
-  "en": "",
+  "en": "If it looks like too much, I'll just run for it, so I'll be fine. Thanks for worrying.",
   "ctx": "#10",
   "msg": "0a19"
  },
@@ -468,7 +468,7 @@
  {
   "id": "13010:0a60",
   "jp": "!2正義の味方でも気取る気か？",
-  "en": "",
+  "en": "Playing hero of justice?",
   "ctx": "#10",
   "msg": "0a7f"
  },
@@ -482,7 +482,7 @@
  {
   "id": "13010:0aa3",
   "jp": "ゼルフィスじゃあるまいし。",
-  "en": "",
+  "en": "I'm no Zelphis. I'm in it purely for the money.",
   "ctx": "#10",
   "msg": "0afc"
  },
@@ -503,7 +503,7 @@
  {
   "id": "13010:0b08",
   "jp": "そりゃまぁ、悪い奴を退治する",
-  "en": "",
+  "en": "I mean, sure, getting rid of bad guys is important, but that's a job for the castle's knights.",
   "ctx": "#10",
   "msg": "0b7a"
  },
@@ -538,7 +538,7 @@
  {
   "id": "13010:0b9e",
   "jp": "ま、そうだよな。",
-  "en": "",
+  "en": "Yeah, true.",
   "ctx": "#10",
   "msg": "0bb1"
  },
@@ -552,14 +552,14 @@
  {
   "id": "13010:0bd5",
   "jp": "そういうこと。",
-  "en": "",
+  "en": "That's how it is.",
   "ctx": "#10",
   "msg": "0be6"
  },
  {
   "id": "13010:0bf9",
   "jp": "だからいいもの売ってよね。",
-  "en": "",
+  "en": "So sell me something good, okay? The last one was pretty nice, but I've got to fight somebody tougher this time.",
   "ctx": "#10",
   "msg": "0c7b"
  },
@@ -594,7 +594,7 @@
  {
   "id": "13010:0ca4",
   "jp": "それで今日は何を",
-  "en": "",
+  "en": "So what are you going to buy from us today?",
   "ctx": "#10",
   "msg": "0cd4"
  },
@@ -615,7 +615,7 @@
  {
   "id": "13010:0cf8",
   "jp": "えーっと、今日はね…",
-  "en": "",
+  "en": "Let's see, today I want...",
   "ctx": "#10",
   "msg": "0d0f"
  },
@@ -629,7 +629,7 @@
  {
   "id": "13010:0d97",
   "jp": "ありがと、まけてくれて。",
-  "en": "",
+  "en": "Thanks for the discount! Go cheap on me again, yeah?",
   "ctx": "#10",
   "msg": "0dcb"
  },
@@ -650,7 +650,7 @@
  {
   "id": "13010:0e09",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "",
+  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
   "ctx": "#10",
   "msg": "0e4d"
  },
@@ -671,7 +671,7 @@
  {
   "id": "13010:0e82",
   "jp": "う～、もうお金がないよぉ。",
-  "en": "",
+  "en": "Ugh, now I'm flat broke! I'm gonna have to squeeze a fat reward out of this job...",
   "ctx": "#10",
   "msg": "0ed5"
  },
@@ -706,7 +706,7 @@
  {
   "id": "13010:0f28",
   "jp": "そういうことするとお客が",
-  "en": "",
+  "en": "Pull stuff like that and you'll stop getting customers, y'know.",
   "ctx": "#10",
   "msg": "0f5a"
  },
@@ -727,7 +727,7 @@
  {
   "id": "13010:0f9c",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "",
+  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0fdc"
  },
@@ -748,7 +748,7 @@
  {
   "id": "13010:100c",
   "jp": "それじゃ気をつけてね。",
-  "en": "",
+  "en": "Well, take care out there!",
   "ctx": "#10",
   "msg": "1025"
  },
@@ -762,7 +762,7 @@
  {
   "id": "13010:106c",
   "jp": "うん、ありがと。",
-  "en": "",
+  "en": "Yeah, thanks.",
   "ctx": "#10",
   "msg": "107f"
  },
@@ -776,7 +776,7 @@
  {
   "id": "13010:1122",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "113d"
  }

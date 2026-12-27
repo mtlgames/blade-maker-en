@@ -9,7 +9,7 @@
  {
   "id": "13530:0120",
   "jp": "じゃ、これが注文の届け物。",
-  "en": "",
+  "en": "Okay, here's the delivery.",
   "ctx": "#10",
   "msg": "013d"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13530:018e",
   "jp": "ごくろうさま。",
-  "en": "",
+  "en": "Good work. Now we can get on with digging out the ruins.",
   "ctx": "#10",
   "msg": "01c2"
  },
@@ -44,7 +44,7 @@
  {
   "id": "13530:01e6",
   "jp": "発掘？",
-  "en": "",
+  "en": "Digging? If you use bombs, won't you wreck the ruins?",
   "ctx": "#10",
   "msg": "0231"
  },
@@ -72,7 +72,7 @@
  {
   "id": "13530:0253",
   "jp": "遺跡への入り口が厚い岩盤で",
-  "en": "",
+  "en": "The entrance to the ruins is blocked by thick bedrock, you see. It doesn't look like anything short of bombs will break it.",
   "ctx": "#10",
   "msg": "02c1"
  },
@@ -107,7 +107,7 @@
  {
   "id": "13530:02e5",
   "jp": "ふ～ん。",
-  "en": "",
+  "en": "Hmmm. But is that little bit enough? Wouldn't it be better to bring a whole wagonload while you're at it?",
   "ctx": "#10",
   "msg": "0359"
  },
@@ -135,7 +135,7 @@
  {
   "id": "13530:0365",
   "jp": "商人だったらそうやって",
-  "en": "",
+  "en": "You're a merchant, so I'd think bringing it in like that would be more efficient.",
   "ctx": "#10",
   "msg": "03b2"
  },
@@ -163,7 +163,7 @@
  {
   "id": "13530:03d4",
   "jp": "ここはデスピナとの国境が",
-  "en": "",
+  "en": "We're close to the border with Despina here, you see. Bringing in bombs and the like in bulk is forbidden.",
   "ctx": "#10",
   "msg": "0444"
  },
@@ -191,7 +191,7 @@
  {
   "id": "13530:0450",
   "jp": "だからこういうものは、",
-  "en": "",
+  "en": "So the only way is to have adventurers like you bring them in a little at a time.",
   "ctx": "#10",
   "msg": "04b5"
  },
@@ -219,7 +219,7 @@
  {
   "id": "13530:04d9",
   "jp": "そっか。",
-  "en": "",
+  "en": "Oh, right. Despina's just a stone's throw from here. Isn't it kinda dangerous?",
   "ctx": "#10",
   "msg": "0541"
  },
@@ -254,7 +254,7 @@
  {
   "id": "13530:0563",
   "jp": "昔は危なかったんだが、",
-  "en": "",
+  "en": "It used to be risky, but not so much these days.",
   "ctx": "#10",
   "msg": "059b"
  },
@@ -268,7 +268,7 @@
  {
   "id": "13530:05a7",
   "jp": "それにデスピナとダーラントは",
-  "en": "",
+  "en": "Besides, I hear Despina and Daland are going to sign a peace treaty soon. Once they do, things should get even more peaceful around here.",
   "ctx": "#10",
   "msg": "063c"
  },
@@ -310,7 +310,7 @@
  {
   "id": "13530:0660",
   "jp": "へ～、そうなんだ。",
-  "en": "",
+  "en": "Ohhh, is that right? I had no idea.",
   "ctx": "#10",
   "msg": "0690"
  },
@@ -331,7 +331,7 @@
  {
   "id": "13530:06b2",
   "jp": "ここは手つかずの遺跡が多いから",
-  "en": "",
+  "en": "There are lots of untouched ruins here, so if peace comes, a good many merchants will too, I'd say.",
   "ctx": "#10",
   "msg": "0711"
  },
@@ -359,7 +359,7 @@
  {
   "id": "13530:0735",
   "jp": "そうなればあたし達の仕事も",
-  "en": "",
+  "en": "And if that happens, there'll be more work for us, too.",
   "ctx": "#10",
   "msg": "0765"
  },
@@ -380,7 +380,7 @@
  {
   "id": "13530:0787",
   "jp": "そうだな。",
-  "en": "",
+  "en": "That's right. After all, the monsters and traps are just as untouched.",
   "ctx": "#10",
   "msg": "07d2"
  },
@@ -408,7 +408,7 @@
  {
   "id": "13530:07f6",
   "jp": "早くそうなるといいね。",
-  "en": "",
+  "en": "I hope it happens soon.",
   "ctx": "#10",
   "msg": "080f"
  },
@@ -422,7 +422,7 @@
  {
   "id": "13530:0831",
   "jp": "そうだな。",
-  "en": "",
+  "en": "So do I.",
   "ctx": "#10",
   "msg": "083e"
  },
@@ -436,7 +436,7 @@
  {
   "id": "13530:0862",
   "jp": "また何かあったらよろしくね。",
-  "en": "",
+  "en": "If anything else comes up, I'm your girl.",
   "ctx": "#10",
   "msg": "0881"
  },
@@ -450,7 +450,7 @@
  {
   "id": "13530:08a3",
   "jp": "ああ、また頼むよ。",
-  "en": "",
+  "en": "Sure, I'll be counting on you.",
   "ctx": "#10",
   "msg": "08b8"
  },
@@ -464,14 +464,14 @@
  {
   "id": "13530:0a73",
   "jp": "わ～、綺麗な夕日…",
-  "en": "",
+  "en": "Wowww, what a pretty sunset...",
   "ctx": "#10",
   "msg": "0a88"
  },
  {
   "id": "13530:0a94",
   "jp": "仕事も無事に終わったし、",
-  "en": "",
+  "en": "I got the job done safe and sound, and I got to see such a pretty sunset. Today's a pretty good day.",
   "ctx": "#10",
   "msg": "0afb"
  },
@@ -492,7 +492,7 @@
  {
   "id": "13530:0b07",
   "jp": "あとはおいしい仕事の話でも",
-  "en": "",
+  "en": "Now if only some sweet job offer would fall into my lap, it'd be perfect, but maybe that's asking too much...",
   "ctx": "#10",
   "msg": "0b7f"
  },
@@ -520,7 +520,7 @@
  {
   "id": "13530:0bba",
   "jp": "さて、真っ暗になっちゃう前に",
-  "en": "",
+  "en": "Well, I'd better get to the village before it's pitch-dark.",
   "ctx": "#10",
   "msg": "0bf4"
  },
@@ -548,7 +548,7 @@
  {
   "id": "13530:0c90",
   "jp": "なんだろ、",
-  "en": "",
+  "en": "What was that? I thought I heard a voice just now...",
   "ctx": "#10",
   "msg": "0cbe"
  },
@@ -569,7 +569,7 @@
  {
   "id": "13530:0ce2",
   "jp": "近寄らないでくださいっ！！",
-  "en": "",
+  "en": "Please stay away from me!!",
   "ctx": "#10",
   "msg": "0cff"
  },
@@ -583,7 +583,7 @@
  {
   "id": "13530:0df0",
   "jp": "これ以上追ってこないで、",
-  "en": "",
+  "en": "Do not follow me any farther, or I shall jump!",
   "ctx": "#10",
   "msg": "0e2e"
  },
@@ -604,7 +604,7 @@
  {
   "id": "13530:0e89",
   "jp": "我が儘をおっしゃらないで下さい",
-  "en": "",
+  "en": "Please do not be so willful. I must ask you to consider your position carefully.",
   "ctx": "#10",
   "msg": "0eea"
  },
@@ -632,7 +632,7 @@
  {
   "id": "13530:0f0a",
   "jp": "よく考えた末にこうしたのです。",
-  "en": "",
+  "en": "I did consider it carefully, and this is what I decided. I didn't want to cause any trouble, so I left Father a proper letter, and I sneaked out quietly so that nobody would find me.",
   "ctx": "#10",
   "msg": "0fce"
  },
@@ -681,7 +681,7 @@
  {
   "id": "13530:0ff2",
   "jp": "………",
-  "en": "",
+  "en": "... It would seem that whoever was charged with minding you was a worthless tutor.",
   "ctx": "#10",
   "msg": "1052"
  },
@@ -716,7 +716,7 @@
  {
   "id": "13530:1072",
   "jp": "あーっ、",
-  "en": "",
+  "en": "Ohhh! If you say bad things about Nanny, I won't forgive you!",
   "ctx": "#10",
   "msg": "10b5"
  },
@@ -744,7 +744,7 @@
  {
   "id": "13530:10d9",
   "jp": "まったく、",
-  "en": "",
+  "en": "Good grief. I had heard she was a wild one, but I never imagined it was this bad...",
   "ctx": "#10",
   "msg": "1130"
  },
@@ -765,7 +765,7 @@
  {
   "id": "13530:113c",
   "jp": "まぁいい、",
-  "en": "",
+  "en": "No matter. You are already as good as caught. Now, you will come home with us.",
   "ctx": "#10",
   "msg": "11a4"
  },
@@ -800,7 +800,7 @@
  {
   "id": "13530:11c4",
   "jp": "いやだっていってるでしょ！",
-  "en": "",
+  "en": "I said I don't want to! Nobody likes a man who won't give up, you know!",
   "ctx": "#10",
   "msg": "1204"
  },
@@ -821,7 +821,7 @@
  {
   "id": "13530:1228",
   "jp": "仕方ない、",
-  "en": "",
+  "en": "Then I have no choice. I am not fond of resorting to force, but...",
   "ctx": "#10",
   "msg": "126d"
  },
@@ -849,7 +849,7 @@
  {
   "id": "13530:128d",
   "jp": "な、なんです。",
-  "en": "",
+  "en": "Wh-What are you doing?",
   "ctx": "#10",
   "msg": "129e"
  },
@@ -877,7 +877,7 @@
  {
   "id": "13530:138b",
   "jp": "た、助けて下さい戦士様。",
-  "en": "",
+  "en": "P-Please help me, Warrior! Some bad men are after me!",
   "ctx": "#10",
   "msg": "13cd"
  },
@@ -898,7 +898,7 @@
  {
   "id": "13530:13f1",
   "jp": "な、なんだよいきなり。",
-  "en": "",
+  "en": "Wh-Whoa, what's all this?",
   "ctx": "#10",
   "msg": "140a"
  },
@@ -912,7 +912,7 @@
  {
   "id": "13530:142a",
   "jp": "お願いです、",
-  "en": "",
+  "en": "I beg of you! If this goes on, I shall be killed!",
   "ctx": "#10",
   "msg": "146f"
  },
@@ -940,7 +940,7 @@
  {
   "id": "13530:1493",
   "jp": "殺されるって…",
-  "en": "",
+  "en": "Killed? Seriously...?",
   "ctx": "#10",
   "msg": "14a4"
  },
@@ -954,7 +954,7 @@
  {
   "id": "13530:14c4",
   "jp": "そういやあの鎧、",
-  "en": "",
+  "en": "Come to think of it, that armor... I've seen it somewhere...",
   "ctx": "#10",
   "msg": "14f4"
  },
@@ -975,7 +975,7 @@
  {
   "id": "13530:158e",
   "jp": "怪我をしたくなければ",
-  "en": "",
+  "en": "Do not interfere, if you wish to avoid injury.",
   "ctx": "#10",
   "msg": "15c8"
  },
@@ -996,7 +996,7 @@
  {
   "id": "13530:15e8",
   "jp": "見捨てないで下さい…",
-  "en": "",
+  "en": "Please don't abandon me...",
   "ctx": "#10",
   "msg": "15ff"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "13530:1637",
   "jp": "なぁ、いくらだす？",
-  "en": "",
+  "en": "So, how much are you paying?",
   "ctx": "#10",
   "msg": "164c"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "13530:166c",
   "jp": "えっ？",
-  "en": "",
+  "en": "Pardon?",
   "ctx": "#10",
   "msg": "1675"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "13530:1699",
   "jp": "あんたを助けたら",
-  "en": "",
+  "en": "I'm asking how much you'll give me as thanks if I save you.",
   "ctx": "#10",
   "msg": "16e0"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "13530:1700",
   "jp": "お金は持っていませんが、あの",
-  "en": "",
+  "en": "I'm not carrying any money, but, um... ... Perhaps this?",
   "ctx": "#10",
   "msg": "173f"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "13530:1792",
   "jp": "へぇ、けっこう上物だな。",
-  "en": "",
+  "en": "Ooh, this is pretty good stuff. All right, I'll save you.",
   "ctx": "#10",
   "msg": "17ca"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "13530:17ea",
   "jp": "ほ、本当ですか、",
-  "en": "",
+  "en": "R-Really? Thank you ever so much!",
   "ctx": "#10",
   "msg": "181c"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "13530:185f",
   "jp": "あなた達、",
-  "en": "",
+  "en": "Listen, all of you! If you mean to turn back, now is the time! For as of this very moment, this warrior is going to protect me!",
   "ctx": "#10",
   "msg": "18f2"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "13530:1916",
   "jp": "ち、ちょっと…",
-  "en": "",
+  "en": "H-Hey, wait...",
   "ctx": "#10",
   "msg": "1927"
  },
@@ -1199,7 +1199,7 @@
  {
   "id": "13530:1947",
   "jp": "さぁ、",
-  "en": "",
+  "en": "Now, if you don't wish to get hurt, go home at once.",
   "ctx": "#10",
   "msg": "198e"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "13530:19b2",
   "jp": "ち、挑発してどうすんのよ…",
-  "en": "",
+  "en": "Wh-Why are you provoking them...",
   "ctx": "#10",
   "msg": "19cf"
  },
@@ -1241,7 +1241,7 @@
  {
   "id": "13530:19ef",
   "jp": "さぁ、それでは後は",
-  "en": "",
+  "en": "There, now. I leave the rest in your hands.",
   "ctx": "#10",
   "msg": "1a25"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "13530:1ac2",
   "jp": "よろしくって、ちょっとぉ…",
-  "en": "",
+  "en": "In my hands? Hey, hold on...",
   "ctx": "#10",
   "msg": "1adf"
  },
@@ -1276,7 +1276,7 @@
  {
   "id": "13530:1b26",
   "jp": "な、なんか、やばい雰囲気…",
-  "en": "",
+  "en": "Th-This is looking kinda bad...",
   "ctx": "#10",
   "msg": "1b43"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "13530:1caf",
   "jp": "く、くそっ",
-  "en": "",
+  "en": "D-Damn it! Do not think you will get away with this.",
   "ctx": "#10",
   "msg": "1cf4"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "13530:1d4f",
   "jp": "ふぅ、危なかったぁ。",
-  "en": "",
+  "en": "Phew, that was close. Going by their swordplay, those guys were trained somewhere.",
   "ctx": "#10",
   "msg": "1daa"
  },
@@ -1339,7 +1339,7 @@
  {
   "id": "13530:1db6",
   "jp": "でもあの鎧、",
-  "en": "",
+  "en": "But that armor... I know I've seen it somewhere.",
   "ctx": "#10",
   "msg": "1dec"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "13530:1e79",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "ctx": "#10",
   "msg": "1e94"
  },
@@ -1374,7 +1374,7 @@
  {
   "id": "13530:1eb8",
   "jp": "あたしはアニタ。あんたは？",
-  "en": "",
+  "en": "I'm Anita. And you are?",
   "ctx": "#10",
   "msg": "1ed5"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "13530:1ef5",
   "jp": "カチュアと申します。",
-  "en": "",
+  "en": "My name is Katua. Thank you ever so much for saving me.",
   "ctx": "#10",
   "msg": "1f4c"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "13530:1f70",
   "jp": "しかしあいつら何者だ？",
-  "en": "",
+  "en": "But who were those guys? Going by that getup, they weren't your average robbers.",
   "ctx": "#10",
   "msg": "1fc1"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "13530:2014",
   "jp": "………",
-  "en": "",
+  "en": "... Well, if you don't wanna talk, that's that. I won't ask any more.",
   "ctx": "#10",
   "msg": "2067"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "13530:208d",
   "jp": "あの…",
-  "en": "",
+  "en": "Um...",
   "ctx": "#10",
   "msg": "2096"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "13530:20ba",
   "jp": "ん、なに？",
-  "en": "",
+  "en": "Hm? What?",
   "ctx": "#10",
   "msg": "20c7"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "13530:20ed",
   "jp": "私をダーラントまで連れて",
-  "en": "",
+  "en": "Could you possibly take me with you to Daland? If I can get there, someone will be coming to meet me.",
   "ctx": "#10",
   "msg": "2177"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "13530:219b",
   "jp": "ダーラント？",
-  "en": "",
+  "en": "Daland? Sure, I don't mind. I was just heading home there myself.",
   "ctx": "#10",
   "msg": "21ea"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "13530:2210",
   "jp": "本当ですか！",
-  "en": "",
+  "en": "Really? Thank you so much!",
   "ctx": "#10",
   "msg": "223e"
  },
@@ -1598,7 +1598,7 @@
  {
   "id": "13530:2262",
   "jp": "それじゃ行こうか。",
-  "en": "",
+  "en": "Okay, let's get going. We've gotta find a place to sleep before the sun goes down.",
   "ctx": "#10",
   "msg": "22af"
  },
@@ -1626,7 +1626,7 @@
  {
   "id": "13530:22d5",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes!",
   "ctx": "#10",
   "msg": "22de"
  },
@@ -1640,7 +1640,7 @@
  {
   "id": "13530:24e6",
   "jp": "ま、待って下さい～。",
-  "en": "",
+  "en": "P-Please waaait! Let's rest a liiittle.",
   "ctx": "#10",
   "msg": "251c"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "13530:2563",
   "jp": "またかよ、",
-  "en": "",
+  "en": "Again? There's such a thing as being too out of shape.",
   "ctx": "#10",
   "msg": "2591"
  },
@@ -1682,7 +1682,7 @@
  {
   "id": "13530:25ee",
   "jp": "だって靴が脚に",
-  "en": "",
+  "en": "But my shoes don't fit my feet!",
   "ctx": "#10",
   "msg": "261c"
  },
@@ -1710,7 +1710,7 @@
  {
   "id": "13530:2654",
   "jp": "いったいどんな育ちしてんだか。",
-  "en": "",
+  "en": "How on earth were you raised?",
   "ctx": "#10",
   "msg": "2675"
  },
@@ -1724,7 +1724,7 @@
  {
   "id": "13530:269b",
   "jp": "それに昨日は外で寝たから",
-  "en": "",
+  "en": "And we slept outside last night, so I ache all over, and the bugs bit me, and my skin is a mess...",
   "ctx": "#10",
   "msg": "26f2"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "13530:2716",
   "jp": "それはカチュアがとろとろ",
-  "en": "",
+  "en": "That's because you walk so slow, Katua. We should've slept at the village inn last night, and we'd be off to Daland by now...",
   "ctx": "#10",
   "msg": "27b5"
  },
@@ -1794,7 +1794,7 @@
  {
   "id": "13530:27db",
   "jp": "ごめんなさい…",
-  "en": "",
+  "en": "I'm sorry...",
   "ctx": "#10",
   "msg": "27ec"
  },
@@ -1808,7 +1808,7 @@
  {
   "id": "13530:2810",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Phew... Well, no use crying over what's done.",
   "ctx": "#10",
   "msg": "284f"
  },
@@ -1829,7 +1829,7 @@
  {
   "id": "13530:285b",
   "jp": "じゃ、少しだけ休んだら",
-  "en": "",
+  "en": "Okay, we'll take a little rest, then get walking again.",
   "ctx": "#10",
   "msg": "2889"
  },
@@ -1850,7 +1850,7 @@
  {
   "id": "13530:28af",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "ctx": "#10",
   "msg": "28b8"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "13530:2913",
   "jp": "ふふふ、見つけたわよ。",
-  "en": "",
+  "en": "Hee hee hee, I've found you.",
   "ctx": "#10",
   "msg": "292c"
  },
@@ -1878,7 +1878,7 @@
  {
   "id": "13530:2973",
   "jp": "！！！",
-  "en": "",
+  "en": "!!! Who's there!?",
   "ctx": "#10",
   "msg": "298b"
  },
@@ -1899,7 +1899,7 @@
  {
   "id": "13530:2a18",
   "jp": "あなたまでいるとは",
-  "en": "",
+  "en": "I didn't expect you to be here as well.",
   "ctx": "#10",
   "msg": "2a46"
  },
@@ -1920,7 +1920,7 @@
  {
   "id": "13530:2a6a",
   "jp": "あんたは…",
-  "en": "",
+  "en": "You're, uh...",
   "ctx": "#10",
   "msg": "2a77"
  },
@@ -1948,7 +1948,7 @@
  {
   "id": "13530:2ac9",
   "jp": "レダよ。",
-  "en": "",
+  "en": "It's Leda.",
   "ctx": "#10",
   "msg": "2ad4"
  },
@@ -1962,14 +1962,14 @@
  {
   "id": "13530:2af8",
   "jp": "あ、そうそう、レダ。",
-  "en": "",
+  "en": "Oh, right, right, Leda.",
   "ctx": "#10",
   "msg": "2b0f"
  },
  {
   "id": "13530:2b1b",
   "jp": "なによ、また懲りずに",
-  "en": "",
+  "en": "What, you still haven't learned? You wanna go again?",
   "ctx": "#10",
   "msg": "2b4d"
  },
@@ -1990,7 +1990,7 @@
  {
   "id": "13530:2b6f",
   "jp": "そうね、",
-  "en": "",
+  "en": "Well, yes, we do have a score to settle. But today, my business is with that girl first.",
   "ctx": "#10",
   "msg": "2bdb"
  },
@@ -2025,7 +2025,7 @@
  {
   "id": "13530:2bff",
   "jp": "カチュアに…",
-  "en": "",
+  "en": "With Katua...?",
   "ctx": "#10",
   "msg": "2c0e"
  },
@@ -2039,7 +2039,7 @@
  {
   "id": "13530:2c30",
   "jp": "その娘をつれていけば",
-  "en": "",
+  "en": "There's someone who'll pay a high price if I bring that girl along. Won't you hand her over quietly?",
   "ctx": "#10",
   "msg": "2c8f"
  },
@@ -2067,7 +2067,7 @@
  {
   "id": "13530:2cb3",
   "jp": "なにふざけたこと言ってるのよ。",
-  "en": "",
+  "en": "Quit talking nonsense.",
   "ctx": "#10",
   "msg": "2cd4"
  },
@@ -2081,7 +2081,7 @@
  {
   "id": "13530:2cf6",
   "jp": "そう言うと思ったわ。",
-  "en": "",
+  "en": "I thought you'd say that. Then I'll be taking her by force.",
   "ctx": "#10",
   "msg": "2d34"
  },
@@ -2102,7 +2102,7 @@
  {
   "id": "13530:2d58",
   "jp": "カチュア、下がってて！",
-  "en": "",
+  "en": "Katua, get back!",
   "ctx": "#10",
   "msg": "2d71"
  },
@@ -2116,7 +2116,7 @@
  {
   "id": "13530:2d97",
   "jp": "はい。",
-  "en": "",
+  "en": "All right.",
   "ctx": "#10",
   "msg": "2da0"
  },
@@ -2130,7 +2130,7 @@
  {
   "id": "13530:2f3b",
   "jp": "どうやらここまでのようね。",
-  "en": "",
+  "en": "It seems this is as far as you go. Give it up.",
   "ctx": "#10",
   "msg": "2f6f"
  },
@@ -2151,7 +2151,7 @@
  {
   "id": "13530:2f93",
   "jp": "ち、ちきしょう…",
-  "en": "",
+  "en": "D-Damn it...",
   "ctx": "#10",
   "msg": "2fa6"
  },
@@ -2165,7 +2165,7 @@
  {
   "id": "13530:2ff1",
   "jp": "これを使え！",
-  "en": "",
+  "en": "Here, use this!",
   "ctx": "#10",
   "msg": "3000"
  },
@@ -2179,7 +2179,7 @@
  {
   "id": "13530:30b2",
   "jp": "へへー、助かった！",
-  "en": "",
+  "en": "Heh heh, what a lifesaver!",
   "ctx": "#10",
   "msg": "30c7"
  },
@@ -2193,7 +2193,7 @@
  {
   "id": "13530:323c",
   "jp": "お、おぼえてなさいっ！",
-  "en": "",
+  "en": "Y-You'll pay for this! I'll never, ever give up, you hear me!?",
   "ctx": "#10",
   "msg": "3287"
  },
@@ -2221,7 +2221,7 @@
  {
   "id": "13530:32ab",
   "jp": "もう遠慮したいんだけどなぁ…",
-  "en": "",
+  "en": "I'd really rather you did...",
   "ctx": "#10",
   "msg": "32ca"
  },
@@ -2235,7 +2235,7 @@
  {
   "id": "13530:3325",
   "jp": "そういえば、あの薬くれたのは",
-  "en": "",
+  "en": "Come to think of it, who was it that gave me that medicine...?",
   "ctx": "#10",
   "msg": "3353"
  },
@@ -2256,7 +2256,7 @@
  {
   "id": "13530:3377",
   "jp": "カチュア！！",
-  "en": "",
+  "en": "Katua!!",
   "ctx": "#10",
   "msg": "3386"
  },
@@ -2275,7 +2275,7 @@
  {
   "id": "13530:33cf",
   "jp": "その声は！",
-  "en": "",
+  "en": "That voice!",
   "ctx": "#10"
  },
  {
@@ -2288,7 +2288,7 @@
  {
   "id": "13530:343c",
   "jp": "あれっ、この声…",
-  "en": "",
+  "en": "Huh? That voice...",
   "ctx": "#10",
   "msg": "344f"
  },
@@ -2302,7 +2302,7 @@
  {
   "id": "13530:34b4",
   "jp": "こ、これで勝ったと",
-  "en": "",
+  "en": "D-Don't go thinking this means you've won.",
   "ctx": "#10",
   "msg": "34e2"
  },
@@ -2323,7 +2323,7 @@
  {
   "id": "13530:3506",
   "jp": "どうみたって負けてるよ、",
-  "en": "",
+  "en": "Any way you look at it, you've lost.",
   "ctx": "#10",
   "msg": "3532"
  },
@@ -2344,7 +2344,7 @@
  {
   "id": "13530:3554",
   "jp": "………",
-  "en": "",
+  "en": "...Y-You'll pay for this!!",
   "ctx": "#10",
   "msg": "3580"
  },
@@ -2365,7 +2365,7 @@
  {
   "id": "13530:3602",
   "jp": "おとといきやがりなさいっ！！",
-  "en": "",
+  "en": "Kindly go to hell!!",
   "ctx": "#10",
   "msg": "3621"
  },
@@ -2379,7 +2379,7 @@
  {
   "id": "13530:3645",
   "jp": "………",
-  "en": "",
+  "en": "...What is going on in that head of yours?",
   "ctx": "#10",
   "msg": "366f"
  },
@@ -2400,7 +2400,7 @@
  {
   "id": "13530:36b8",
   "jp": "アニタさんはほんとに",
-  "en": "",
+  "en": "You really are strong, Anita-san! I was so very moved!",
   "ctx": "#10",
   "msg": "3707"
  },
@@ -2428,7 +2428,7 @@
  {
   "id": "13530:372b",
   "jp": "へ、あぁ、まーね、ははは…",
-  "en": "",
+  "en": "Huh? Oh, yeah, well... Ha ha...",
   "ctx": "#10",
   "msg": "3748"
  },
@@ -2442,7 +2442,7 @@
  {
   "id": "13530:376c",
   "jp": "カチュア！！",
-  "en": "",
+  "en": "Katua!!",
   "ctx": "#10",
   "msg": "377b"
  },
@@ -2461,7 +2461,7 @@
  {
   "id": "13530:37c4",
   "jp": "その声は！",
-  "en": "",
+  "en": "That voice!",
   "ctx": "#10"
  },
  {
@@ -2474,7 +2474,7 @@
  {
   "id": "13530:3856",
   "jp": "シード！！",
-  "en": "",
+  "en": "Sheed!!",
   "ctx": "#10",
   "msg": "3863"
  },
@@ -2488,7 +2488,7 @@
  {
   "id": "13530:3899",
   "jp": "良かった、生きてたんだ。",
-  "en": "",
+  "en": "Thank goodness, you're alive.",
   "ctx": "#10",
   "msg": "38b4"
  },
@@ -2502,7 +2502,7 @@
  {
   "id": "13530:38da",
   "jp": "ちゃんと迎えに来てくれたのね！",
-  "en": "",
+  "en": "You really did come for me!",
   "ctx": "#10",
   "msg": "38fb"
  },
@@ -2516,7 +2516,7 @@
  {
   "id": "13530:391f",
   "jp": "当たり前だろ、",
-  "en": "",
+  "en": "Of course I did. I could never forget my promise to you.",
   "ctx": "#10",
   "msg": "3957"
  },
@@ -2537,7 +2537,7 @@
  {
   "id": "13530:397d",
   "jp": "嬉しい…",
-  "en": "",
+  "en": "I'm so happy...",
   "ctx": "#10",
   "msg": "3988"
  },
@@ -2551,7 +2551,7 @@
  {
   "id": "13530:39ac",
   "jp": "あのー…",
-  "en": "",
+  "en": "Ummm...",
   "ctx": "#10",
   "msg": "39b7"
  },
@@ -2565,7 +2565,7 @@
  {
   "id": "13530:39db",
   "jp": "もう離さないよ。",
-  "en": "",
+  "en": "I'll never let you go again.",
   "ctx": "#10",
   "msg": "39ee"
  },
@@ -2579,7 +2579,7 @@
  {
   "id": "13530:3a14",
   "jp": "嬉しい、シード…",
-  "en": "",
+  "en": "I'm so happy, Sheed...",
   "ctx": "#10",
   "msg": "3a27"
  },
@@ -2593,7 +2593,7 @@
  {
   "id": "13530:3a4b",
   "jp": "もしもーし…",
-  "en": "",
+  "en": "Hellooo...?",
   "ctx": "#10",
   "msg": "3a5a"
  },
@@ -2607,7 +2607,7 @@
  {
   "id": "13530:3a80",
   "jp": "やっとこれで幸せになれるのね。",
-  "en": "",
+  "en": "Now we can be happy at last.",
   "ctx": "#10",
   "msg": "3aa1"
  },
@@ -2621,7 +2621,7 @@
  {
   "id": "13530:3ac5",
   "jp": "もちろんさ、",
-  "en": "",
+  "en": "Of course. I'll make you happy, I promise.",
   "ctx": "#10",
   "msg": "3af7"
  },
@@ -2642,7 +2642,7 @@
  {
   "id": "13530:3b1b",
   "jp": "おーい、",
-  "en": "",
+  "en": "Heyyy, could you two notice me already?",
   "ctx": "#10",
   "msg": "3b4b"
  },
@@ -2663,7 +2663,7 @@
  {
   "id": "13530:3b6f",
   "jp": "………",
-  "en": "",
+  "en": "...And who might this be?",
   "ctx": "#10",
   "msg": "3b8f"
  },
@@ -2684,7 +2684,7 @@
  {
   "id": "13530:3bd8",
   "jp": "あっ、ごめんなさい。",
-  "en": "",
+  "en": "Oh, I'm sorry! This is Anita-san. She was kind enough to be my bodyguard.",
   "ctx": "#10",
   "msg": "3c33"
  },
@@ -2712,7 +2712,7 @@
  {
   "id": "13530:3c57",
   "jp": "そうですか。",
-  "en": "",
+  "en": "I see. Thank you very much for saving my wife.",
   "ctx": "#10",
   "msg": "3ca2"
  },
@@ -2740,7 +2740,7 @@
  {
   "id": "13530:3ceb",
   "jp": "えーっ、やだっ、シードったら、",
-  "en": "",
+  "en": "Whaaat? Oh, Sheed, stop it! Your wife? But that's... We're not even...",
   "ctx": "#10",
   "msg": "3d40"
  },
@@ -2768,7 +2768,7 @@
  {
   "id": "13530:3d64",
   "jp": "遅かれ早かれそうなるんだ、",
-  "en": "",
+  "en": "We will be sooner or later. Where's the harm?",
   "ctx": "#10",
   "msg": "3d98"
  },
@@ -2789,7 +2789,7 @@
  {
   "id": "13530:3dbe",
   "jp": "シードったらぁ…",
-  "en": "",
+  "en": "Ohhh, Sheed...",
   "ctx": "#10",
   "msg": "3dd1"
  },
@@ -2803,7 +2803,7 @@
  {
   "id": "13530:3dff",
   "jp": "さっきあたしに薬をよこしたのは",
-  "en": "",
+  "en": "Was it you who tossed me that medicine back there?",
   "ctx": "#10",
   "msg": "3e33"
  },
@@ -2824,7 +2824,7 @@
  {
   "id": "13530:3e57",
   "jp": "ええ、そうです。",
-  "en": "",
+  "en": "Yes, that was me.",
   "ctx": "#10",
   "msg": "3e6a"
  },
@@ -2838,7 +2838,7 @@
  {
   "id": "13530:3e8e",
   "jp": "やっぱりそうか。",
-  "en": "",
+  "en": "Thought so. Thanks, you really saved my neck there.",
   "ctx": "#10",
   "msg": "3ed3"
  },
@@ -2866,7 +2866,7 @@
  {
   "id": "13530:3ef7",
   "jp": "礼には及びませんよ。",
-  "en": "",
+  "en": "There's no need to thank me. I only did what anyone should.",
   "ctx": "#10",
   "msg": "3f31"
  },
@@ -2887,7 +2887,7 @@
  {
   "id": "13530:3f58",
   "jp": "勘弁してくれよ、おい…",
-  "en": "",
+  "en": "Oh, give me a break...",
   "ctx": "#10",
   "msg": "3f71"
  },
@@ -2901,7 +2901,7 @@
  {
   "id": "13530:3f95",
   "jp": "そうだ、アニタさん、これを。",
-  "en": "",
+  "en": "Oh, yes. Anita-san, take this.",
   "ctx": "#10",
   "msg": "3fb4"
  },
@@ -2915,7 +2915,7 @@
  {
   "id": "13530:4007",
   "jp": "へぇ、上物じゃない。",
-  "en": "",
+  "en": "Ooh, now this is quality.",
   "ctx": "#10",
   "msg": "401e"
  },
@@ -2929,7 +2929,7 @@
  {
   "id": "13530:4042",
   "jp": "カチュアを守ってくれたお礼です",
-  "en": "",
+  "en": "It's for protecting Katua.",
   "ctx": "#10",
   "msg": "4063"
  },
@@ -2943,7 +2943,7 @@
  {
   "id": "13530:4087",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. Well, I'll gladly take it, but...",
   "ctx": "#10",
   "msg": "40c6"
  },
@@ -2964,7 +2964,7 @@
  {
   "id": "13530:40d2",
   "jp": "でもいったいなんなの、",
-  "en": "",
+  "en": "What's the deal with you two? Just from your clothes, you both look like you come from good families.",
   "ctx": "#10",
   "msg": "4140"
  },
@@ -2999,7 +2999,7 @@
  {
   "id": "13530:4164",
   "jp": "訳あって身分はあかせません。",
-  "en": "",
+  "en": "We have our reasons for not saying who we are. But it's because of those families that we've ended up like this...",
   "ctx": "#10",
   "msg": "41c7"
  },
@@ -3027,14 +3027,14 @@
  {
   "id": "13530:41eb",
   "jp": "お家の都合でってことか。",
-  "en": "",
+  "en": "Family matters, huh.",
   "ctx": "#10",
   "msg": "4206"
  },
  {
   "id": "13530:4212",
   "jp": "………",
-  "en": "",
+  "en": "...I feel like I've heard this story somewhere before.",
   "ctx": "#10",
   "msg": "4251"
  },
@@ -3055,7 +3055,7 @@
  {
   "id": "13530:425d",
   "jp": "ってことは二人は",
-  "en": "",
+  "en": "So that means you two are eloping?",
   "ctx": "#10",
   "msg": "428d"
  },
@@ -3076,7 +3076,7 @@
  {
   "id": "13530:42b1",
   "jp": "ええ、そうです。",
-  "en": "",
+  "en": "Yes, that's right. We hope to settle somewhere we can live, just the two of us.",
   "ctx": "#10",
   "msg": "42fe"
  },
@@ -3104,7 +3104,7 @@
  {
   "id": "13530:4322",
   "jp": "へ～。そっか。",
-  "en": "",
+  "en": "Ohhh. I see. It's gonna be tough, but good luck.",
   "ctx": "#10",
   "msg": "4356"
  },
@@ -3125,7 +3125,7 @@
  {
   "id": "13530:437a",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you. Well then, we'll be on our way.",
   "ctx": "#10",
   "msg": "43ae"
  },
@@ -3146,7 +3146,7 @@
  {
   "id": "13530:43d2",
   "jp": "うん。しっかりね。",
-  "en": "",
+  "en": "Yeah. Hang in there.",
   "ctx": "#10",
   "msg": "43e7"
  },
@@ -3160,7 +3160,7 @@
  {
   "id": "13530:440d",
   "jp": "アニタさん、",
-  "en": "",
+  "en": "Anita-san, thank you so very much.",
   "ctx": "#10",
   "msg": "4443"
  },
@@ -3181,7 +3181,7 @@
  {
   "id": "13530:4467",
   "jp": "うん、がんばんなよ。",
-  "en": "",
+  "en": "Yeah, give it all you've got.",
   "ctx": "#10",
   "msg": "447e"
  }

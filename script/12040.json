@@ -9,7 +9,7 @@
  {
   "id": "12040:00f2",
   "jp": "イリスさん、",
-  "en": "",
+  "en": "Ylis-san, have you still not been freed from your doubts?",
   "ctx": "#10",
   "msg": "0128"
  },
@@ -44,7 +44,7 @@
  {
   "id": "12040:0177",
   "jp": "つらい現実ですが、",
-  "en": "",
+  "en": "It is a painful truth, but turning your eyes away from it will do you no good.",
   "ctx": "#10",
   "msg": "01d0"
  },
@@ -65,7 +65,7 @@
  {
   "id": "12040:01dc",
   "jp": "神の許に召された者の魂は、",
-  "en": "",
+  "en": "The souls of those called to God's side never come back to this world again.",
   "ctx": "#10",
   "msg": "0235"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12040:0259",
   "jp": "分かっています。でも…",
-  "en": "",
+  "en": "I know that. But...",
   "ctx": "#10",
   "msg": "0272"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12040:0294",
   "jp": "少しでも早くベゼルさんの身体を",
-  "en": "",
+  "en": "Please return Bezel-san's body to the earth, as soon as you can. It is a courtesy owed to the one who was called, and it is for your sake as well.",
   "ctx": "#10",
   "msg": "0322"
  },
@@ -156,7 +156,7 @@
  {
   "id": "12040:0454",
   "jp": "おや、",
-  "en": "",
+  "en": "My, my. It's rare to see you walk into the church like a normal person.",
   "ctx": "#10",
   "msg": "04a1"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12040:04c5",
   "jp": "…覚えてましたか、俺のこと。",
-  "en": "",
+  "en": "...So you remember me.",
   "ctx": "#10",
   "msg": "04e4"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12040:0506",
   "jp": "ここの常連でしたからね、",
-  "en": "",
+  "en": "Well, you were a regular here, after all.",
   "ctx": "#10",
   "msg": "0534"
  },
@@ -212,7 +212,7 @@
  {
   "id": "12040:0540",
   "jp": "小さい頃、父親と喧嘩するたびに",
-  "en": "",
+  "en": "Each time you fought with your father as a little boy, you came to the church and cried to the sisters. I remember it well, Alef-kun.",
   "ctx": "#10",
   "msg": "05c4"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12040:062c",
   "jp": "いい加減に忘れて下さいよ、",
-  "en": "",
+  "en": "I wish you'd hurry up and forget old stories like that.",
   "ctx": "#10",
   "msg": "0664"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12040:0686",
   "jp": "歳をとると古い記憶の方が",
-  "en": "",
+  "en": "At my age, the old memories are the clearest ones.",
   "ctx": "#10",
   "msg": "06be"
  },
@@ -282,7 +282,7 @@
  {
   "id": "12040:06ca",
   "jp": "６年ぶりですか、",
-  "en": "",
+  "en": "Six years, is it? I'm so glad to see you looking well.",
   "ctx": "#10",
   "msg": "06fe"
  },
@@ -303,7 +303,7 @@
  {
   "id": "12040:0743",
   "jp": "神父様もお元気そうで。",
-  "en": "",
+  "en": "You're looking well too, Father.",
   "ctx": "#10",
   "msg": "075c"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12040:077e",
   "jp": "お父さんのことは大変でしたね。",
-  "en": "",
+  "en": "I'm sorry about your father. Will you be taking over the shop, Alef-kun?",
   "ctx": "#10",
   "msg": "07c6"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12040:07ea",
   "jp": "ええ、まぁ…",
-  "en": "",
+  "en": "Yes, well, more or less...",
   "ctx": "#10",
   "msg": "07f9"
  },
@@ -352,7 +352,7 @@
  {
   "id": "12040:081b",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see... I'm sure there will be all kinds of hardships, but don't lose heart, and do your best.",
   "ctx": "#10",
   "msg": "0883"
  },
@@ -387,7 +387,7 @@
  {
   "id": "12040:08a7",
   "jp": "はい。",
-  "en": "",
+  "en": "I will.",
   "ctx": "#10",
   "msg": "08b0"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12040:08d2",
   "jp": "そうだ、ちょうどいい。",
-  "en": "",
+  "en": "Ah, this is good timing. Why not say hello to one of your regular customers?",
   "ctx": "#10",
   "msg": "0923"
  },
@@ -429,7 +429,7 @@
  {
   "id": "12040:0947",
   "jp": "お得意さま？",
-  "en": "",
+  "en": "A regular customer?",
   "ctx": "#10",
   "msg": "0956"
  },
@@ -443,7 +443,7 @@
  {
   "id": "12040:0978",
   "jp": "イリスさん、",
-  "en": "",
+  "en": "Ylis-san, this is Alef-kun, the heir to the Peacemaker.",
   "ctx": "#10",
   "msg": "09cf"
  },
@@ -471,7 +471,7 @@
  {
   "id": "12040:0a81",
   "jp": "イリスと申します。",
-  "en": "",
+  "en": "My name is Ylis. Your father, Cliff-san, was very kind to me in many ways.",
   "ctx": "#30",
   "msg": "0adc"
  },
@@ -492,13 +492,13 @@
  {
   "id": "12040:0b16",
   "jp": "!0ぼーっと見とれてる",
-  "en": "",
+  "en": "Stare at her in a daze",
   "ctx": "#E0"
  },
  {
   "id": "12040:0b33",
   "jp": "挨拶する",
-  "en": "",
+  "en": "Greet her",
   "ctx": "#E0"
  },
  {
@@ -525,7 +525,7 @@
  {
   "id": "12040:0bbb",
   "jp": "あの…",
-  "en": "",
+  "en": "Um...",
   "ctx": "#30",
   "msg": "0bc4"
  },
@@ -553,7 +553,7 @@
  {
   "id": "12040:0c15",
   "jp": "どうかされましたか？",
-  "en": "",
+  "en": "Is something the matter?",
   "ctx": "#30",
   "msg": "0c2c"
  },
@@ -567,7 +567,7 @@
  {
   "id": "12040:0c50",
   "jp": "えっ、あっ、いや、その…",
-  "en": "",
+  "en": "Huh? Oh, no, I was just...",
   "ctx": "#30",
   "msg": "0c6b"
  },
@@ -581,7 +581,7 @@
  {
   "id": "12040:0c8d",
   "jp": "きれいな人を見るとぼーっとなるクセは",
-  "en": "",
+  "en": "You still go blank at the sight of a pretty woman, I see. Some habits never change.",
   "ctx": "#30",
   "msg": "0cd5"
  },
@@ -602,7 +602,7 @@
  {
   "id": "12040:0cf9",
   "jp": "余計なことを言わないで下さい。",
-  "en": "",
+  "en": "Please keep that sort of thing to yourself.",
   "ctx": "#30",
   "msg": "0d1a"
  },
@@ -616,7 +616,7 @@
  {
   "id": "12040:0d59",
   "jp": "!2アレフといいます。",
-  "en": "",
+  "en": "I'm Alef. If you came to the shop a lot, does that make you an adventurer, by any chance?",
   "ctx": "#30",
   "msg": "0dae"
  },
@@ -644,7 +644,7 @@
  {
   "id": "12040:0dd2",
   "jp": "ええ、そうです。",
-  "en": "",
+  "en": "Yes, that is right.",
   "ctx": "#30",
   "msg": "0de5"
  },
@@ -672,7 +672,7 @@
  {
   "id": "12040:0e36",
   "jp": "意外ですか？",
-  "en": "",
+  "en": "Does that surprise you?",
   "ctx": "#30",
   "msg": "0e45"
  },
@@ -686,7 +686,7 @@
  {
   "id": "12040:0e69",
   "jp": "ええ、まぁ。",
-  "en": "",
+  "en": "Well, yes, a little.",
   "ctx": "#30",
   "msg": "0e78"
  },
@@ -700,7 +700,7 @@
  {
   "id": "12040:0e9c",
   "jp": "クリフさんにも言われました。",
-  "en": "",
+  "en": "Cliff-san said the same to me. 'You, an adventurer? Think you're cut out for it?'",
   "ctx": "#30",
   "msg": "0ef5"
  },
@@ -721,7 +721,7 @@
  {
   "id": "12040:0f01",
   "jp": "でも仕方ありませんね。",
-  "en": "",
+  "en": "But I suppose I cannot blame him. Until not long ago, I never imagined I would be doing this kind of work myself.",
   "ctx": "#30",
   "msg": "0f81"
  },
@@ -756,7 +756,7 @@
  {
   "id": "12040:0fa3",
   "jp": "まだ続けるつもりなんですか？",
-  "en": "",
+  "en": "Do you still intend to go on with it?",
   "ctx": "#30",
   "msg": "0fc2"
  },
@@ -770,7 +770,7 @@
  {
   "id": "12040:0fe6",
   "jp": "ええ、何か方法がみつかるまで…",
-  "en": "",
+  "en": "Yes, until I find some way... No, until I can settle my own feelings, I intend to go on.",
   "ctx": "#30",
   "msg": "104f"
  },
@@ -812,7 +812,7 @@
  {
   "id": "12040:10a2",
   "jp": "では神父様、",
-  "en": "",
+  "en": "Well then, Father, I should be on my way. Alef-san, I will stop by your shop sometime soon.",
   "ctx": "#30",
   "msg": "1118"
  },
@@ -847,7 +847,7 @@
  {
   "id": "12040:139b",
   "jp": "なに後ろ姿に見とれてるんです？",
-  "en": "",
+  "en": "Admiring her as she goes, are we?",
   "ctx": "#10",
   "msg": "13bc"
  },
@@ -861,7 +861,7 @@
  {
   "id": "12040:1417",
   "jp": "見とれてなんかいませんよ。",
-  "en": "",
+  "en": "I'm not admiring anything.",
   "ctx": "#10",
   "msg": "1434"
  },
@@ -875,7 +875,7 @@
  {
   "id": "12040:1456",
   "jp": "彼女のこと、",
-  "en": "",
+  "en": "Please take good care of her, won't you?",
   "ctx": "#10",
   "msg": "1486"
  },
@@ -896,7 +896,7 @@
  {
   "id": "12040:14aa",
   "jp": "なんのことです？",
-  "en": "",
+  "en": "What do you mean?",
   "ctx": "#10",
   "msg": "14bd"
  },
@@ -910,7 +910,7 @@
  {
   "id": "12040:14df",
   "jp": "彼女が誤った方に行かないように",
-  "en": "",
+  "en": "Please guide her, so that she doesn't go the wrong way.",
   "ctx": "#10",
   "msg": "151f"
  },
@@ -931,7 +931,7 @@
  {
   "id": "12040:1543",
   "jp": "………？",
-  "en": "",
+  "en": "...? Isn't that your job, Father?",
   "ctx": "#10",
   "msg": "1584"
  },
@@ -959,7 +959,7 @@
  {
   "id": "12040:15a6",
   "jp": "私に出来る事は限りがあります。",
-  "en": "",
+  "en": "There's a limit to what I can do. There is a great deal more that you can do, you know.",
   "ctx": "#10",
   "msg": "1607"
  },
@@ -987,7 +987,7 @@
  {
   "id": "12040:162b",
   "jp": "はぁ…",
-  "en": "",
+  "en": "Uh... right...",
   "ctx": "#10",
   "msg": "1634"
  },
@@ -1001,7 +1001,7 @@
  {
   "id": "12040:1656",
   "jp": "ま、じきに分かってきますよ。",
-  "en": "",
+  "en": "Well, you'll come to see before long.",
   "ctx": "#10",
   "msg": "1675"
  }

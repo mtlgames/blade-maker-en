@@ -9,7 +9,7 @@
  {
   "id": "18530:00ec",
   "jp": "よくきてくれたな、フォード君。",
-  "en": "",
+  "en": "Thank you for coming, Ford-kun.",
   "ctx": "#10",
   "msg": "010d"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18530:016a",
   "jp": "火急のご用だそうですが、",
-  "en": "",
+  "en": "I was told it was urgent. Has something happened?",
   "ctx": "#10",
   "msg": "01a2"
  },
@@ -44,7 +44,7 @@
  {
   "id": "18530:01c8",
   "jp": "口外無用だぞ。",
-  "en": "",
+  "en": "Not a word of this to anyone.",
   "ctx": "#10",
   "msg": "01d9"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18530:01ff",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, sir.",
   "ctx": "#10",
   "msg": "0208"
  },
@@ -72,7 +72,7 @@
  {
   "id": "18530:022e",
   "jp": "実は、陛下がお倒れになられた。",
-  "en": "",
+  "en": "The fact is, His Majesty has collapsed.",
   "ctx": "#10",
   "msg": "024f"
  },
@@ -86,7 +86,7 @@
  {
   "id": "18530:0275",
   "jp": "………",
-  "en": "",
+  "en": "...Is he ill?",
   "ctx": "#10",
   "msg": "0295"
  },
@@ -107,7 +107,7 @@
  {
   "id": "18530:02bb",
   "jp": "いや、毒を盛られたようなのだ。",
-  "en": "",
+  "en": "No. It seems he was poisoned.",
   "ctx": "#10",
   "msg": "02dc"
  },
@@ -121,7 +121,7 @@
  {
   "id": "18530:0302",
   "jp": "毒…",
-  "en": "",
+  "en": "Poisoned... Who would do that?",
   "ctx": "#10",
   "msg": "0320"
  },
@@ -142,7 +142,7 @@
  {
   "id": "18530:0346",
   "jp": "盛ったのは暗殺ギルドの連中だ。",
-  "en": "",
+  "en": "It was the assassins' guild who did it. But we do not know who hired them. The man took his own life before we could get it out of him.",
   "ctx": "#10",
   "msg": "03be"
  },
@@ -177,7 +177,7 @@
  {
   "id": "18530:03e4",
   "jp": "陛下は、助かるのですか？",
-  "en": "",
+  "en": "Will His Majesty live?",
   "ctx": "#10",
   "msg": "03ff"
  },
@@ -191,7 +191,7 @@
  {
   "id": "18530:0425",
   "jp": "幸いなことに毒は致死量に",
-  "en": "",
+  "en": "Fortunately, the dose was not a lethal one. It seems his life will be spared, but as things stand, His Majesty may have to spend the rest of his days in a sickbed.",
   "ctx": "#10",
   "msg": "04c6"
  },
@@ -233,7 +233,7 @@
  {
   "id": "18530:04ec",
   "jp": "お助けする方法はあるのですか？",
-  "en": "",
+  "en": "Is there a way to save him?",
   "ctx": "#10",
   "msg": "050d"
  },
@@ -247,7 +247,7 @@
  {
   "id": "18530:0533",
   "jp": "使われたのが特殊な毒らしくてな。",
-  "en": "",
+  "en": "It seems a special poison was used. The court physician says he cannot be cured unless the one who mixed it makes us an antidote.",
   "ctx": "#10",
   "msg": "05b9"
  },
@@ -282,7 +282,7 @@
  {
   "id": "18530:05df",
   "jp": "ということは、",
-  "en": "",
+  "en": "Which means that if we find the one who made the poison...",
   "ctx": "#10",
   "msg": "0613"
  },
@@ -303,14 +303,14 @@
  {
   "id": "18530:0639",
   "jp": "ああ。多分助かるだろう。",
-  "en": "",
+  "en": "Yes. He can probably be saved.",
   "ctx": "#10",
   "msg": "0654"
  },
  {
   "id": "18530:0660",
   "jp": "幸いなことに、毒を作った人間の",
-  "en": "",
+  "en": "Fortunately, we have a good idea who made it. And where to find them, too. There is, however, a difficulty.",
   "ctx": "#10",
   "msg": "06da"
  },
@@ -345,7 +345,7 @@
  {
   "id": "18530:0700",
   "jp": "困ったこと？",
-  "en": "",
+  "en": "A difficulty?",
   "ctx": "#10",
   "msg": "070f"
  },
@@ -359,7 +359,7 @@
  {
   "id": "18530:0735",
   "jp": "相手は魔導師だ。",
-  "en": "",
+  "en": "We are dealing with a mage. One of the greatest on the continent, at that. Have you ever heard of a witch by the name of Fia?",
   "ctx": "#10",
   "msg": "07a5"
  },
@@ -394,7 +394,7 @@
  {
   "id": "18530:07cb",
   "jp": "………いいえ",
-  "en": "",
+  "en": ".........No.",
   "ctx": "#10",
   "msg": "07da"
  },
@@ -408,7 +408,7 @@
  {
   "id": "18530:0800",
   "jp": "もう百年は生きている魔導師だ。",
-  "en": "",
+  "en": "She is a mage who has lived a good hundred years. She has long made not only poisons, but all manner of medicines and items.",
   "ctx": "#10",
   "msg": "086b"
  },
@@ -429,7 +429,7 @@
  {
   "id": "18530:0877",
   "jp": "だが、なかなかに気難しくてな。",
-  "en": "",
+  "en": "But she is quite hard to please. She takes no work unless the client is very much to her liking. I have sent several messengers myself, and every last one was turned away.",
   "ctx": "#10",
   "msg": "093f"
  },
@@ -478,7 +478,7 @@
  {
   "id": "18530:0965",
   "jp": "それで、私を？",
-  "en": "",
+  "en": "And so you sent for me?",
   "ctx": "#10",
   "msg": "0976"
  },
@@ -492,7 +492,7 @@
  {
   "id": "18530:099c",
   "jp": "そうだ。",
-  "en": "",
+  "en": "Yes. If the rumors about her are true, then I expect she will make the medicine if you are the one who goes.",
   "ctx": "#10",
   "msg": "0a0e"
  },
@@ -527,7 +527,7 @@
  {
   "id": "18530:0a34",
   "jp": "分かりました。",
-  "en": "",
+  "en": "Understood. I'll bring you the medicine as soon as I possibly can.",
   "ctx": "#10",
   "msg": "0a6c"
  },
@@ -548,7 +548,7 @@
  {
   "id": "18530:0a92",
   "jp": "頼むぞ。",
-  "en": "",
+  "en": "I'm counting on you. There is no one else left I can turn to.",
   "ctx": "#10",
   "msg": "0ac2"
  },
@@ -569,7 +569,7 @@
  {
   "id": "18530:0c71",
   "jp": "へぇ、言うこときかないなら",
-  "en": "",
+  "en": "Ohh? So if I won't do as you say, you'll use force, is that it?",
   "ctx": "#10",
   "msg": "0ca7"
  },
@@ -590,7 +590,7 @@
  {
   "id": "18530:0cc7",
   "jp": "おとなしくフィアのところまで",
-  "en": "",
+  "en": "Take us quietly to Fia and we will spare your life. Now, be good enough to do as you are told.",
   "ctx": "#10",
   "msg": "0d34"
  },
@@ -618,7 +618,7 @@
  {
   "id": "18530:0d54",
   "jp": "いやだね。",
-  "en": "",
+  "en": "Not a chance.",
   "ctx": "#10",
   "msg": "0d61"
  },
@@ -632,7 +632,7 @@
  {
   "id": "18530:0d81",
   "jp": "なんだと。",
-  "en": "",
+  "en": "What did you say?",
   "ctx": "#10",
   "msg": "0d8e"
  },
@@ -646,7 +646,7 @@
  {
   "id": "18530:0dae",
   "jp": "あんた達みたいな礼儀知らずの",
-  "en": "",
+  "en": "I can't stand men with no manners, like you lot.",
   "ctx": "#10",
   "msg": "0de4"
  },
@@ -667,7 +667,7 @@
  {
   "id": "18530:0e04",
   "jp": "では、無理にでも従わせるまでだ。",
-  "en": "",
+  "en": "Then I will simply make you obey.",
   "ctx": "#10",
   "msg": "0e27"
  },
@@ -681,7 +681,7 @@
  {
   "id": "18530:0e47",
   "jp": "へぇ、人の家に踏み込んできて",
-  "en": "",
+  "en": "Well! You barge into someone's home, and then you make crazy demands. I do hope you know just whose place this is.",
   "ctx": "#10",
   "msg": "0ec9"
  },
@@ -716,7 +716,7 @@
  {
   "id": "18530:0ee9",
   "jp": "ふん、",
-  "en": "",
+  "en": "Hmph. One of the continent's greatest mages or not, she is only an old woman. Nothing to fear.",
   "ctx": "#10",
   "msg": "0f40"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18530:0f60",
   "jp": "年寄り…",
-  "en": "",
+  "en": "Old...",
   "ctx": "#10",
   "msg": "0f6b"
  },
@@ -758,7 +758,7 @@
  {
   "id": "18530:0f8b",
   "jp": "お前にしてもどうしたところで",
-  "en": "",
+  "en": "And as for you, nothing you do will beat us. Be quiet and do as you are told.",
   "ctx": "#10",
   "msg": "0fec"
  },
@@ -786,7 +786,7 @@
  {
   "id": "18530:100c",
   "jp": "まったく…",
-  "en": "",
+  "en": "Honestly... Customers these days have really gone downhill. I kindly make a medicine for old times' sake, it gets used for something like that, and now it's time to shut me up, is it?",
   "ctx": "#10",
   "msg": "10c2"
  },
@@ -835,7 +835,7 @@
  {
   "id": "18530:10e2",
   "jp": "悪く思うな、これも大義のためだ",
-  "en": "",
+  "en": "Do not think ill of me. This, too, is for a great cause.",
   "ctx": "#10",
   "msg": "1103"
  },
@@ -849,7 +849,7 @@
  {
   "id": "18530:1123",
   "jp": "けっ、なーにを偉そうに。",
-  "en": "",
+  "en": "Hah! Listen to you, so high and mighty.",
   "ctx": "#10",
   "msg": "113e"
  },
@@ -863,7 +863,7 @@
  {
   "id": "18530:115e",
   "jp": "これ以上無駄口をきいてる",
-  "en": "",
+  "en": "I have no time for any more idle chatter. Here I come!",
   "ctx": "#10",
   "msg": "119d"
  },
@@ -891,7 +891,7 @@
  {
   "id": "18530:11c1",
   "jp": "待てっ！！",
-  "en": "",
+  "en": "Wait!!",
   "ctx": "#10",
   "msg": "11ce"
  },
@@ -905,7 +905,7 @@
  {
   "id": "18530:12a8",
   "jp": "女性一人に随分卑怯なやり方",
-  "en": "",
+  "en": "That's a rather cowardly way to treat a lone woman, isn't it?",
   "ctx": "#10",
   "msg": "12d6"
  },
@@ -933,7 +933,7 @@
  {
   "id": "18530:1307",
   "jp": "お前は…",
-  "en": "",
+  "en": "You're...",
   "ctx": "#10",
   "msg": "1312"
  },
@@ -954,7 +954,7 @@
  {
   "id": "18530:134b",
   "jp": "あなたはあの時の！",
-  "en": "",
+  "en": "You're the man from before!",
   "ctx": "#10",
   "msg": "1360"
  },
@@ -968,7 +968,7 @@
  {
   "id": "18530:1380",
   "jp": "またこんな形で会うとはな。",
-  "en": "",
+  "en": "So we meet again, and like this. You will not get in my way twice.",
   "ctx": "#10",
   "msg": "13bc"
  },
@@ -989,7 +989,7 @@
  {
   "id": "18530:13e2",
   "jp": "あの時預けていた勝負、",
-  "en": "",
+  "en": "That duel we postponed. This time, I'll have you accept it.",
   "ctx": "#10",
   "msg": "141e"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "18530:143e",
   "jp": "まずは名を聞いておこうか。",
-  "en": "",
+  "en": "First, let me hear your name. I'll at least make you a grave marker.",
   "ctx": "#10",
   "msg": "147e"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "18530:14a4",
   "jp": "フォードと申します。",
-  "en": "",
+  "en": "My name is Ford.",
   "ctx": "#10",
   "msg": "14bb"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "18530:14db",
   "jp": "俺の名はアッシュ。",
-  "en": "",
+  "en": "My name is Ash. Have at you, boy!!",
   "ctx": "#10",
   "msg": "1509"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "18530:165f",
   "jp": "見事なものだな。",
-  "en": "",
+  "en": "Magnificent. Your skill is wasted on the life of an adventurer. It seems nobody at the court of Daland has eyes to see.",
   "ctx": "#10",
   "msg": "16ec"
  },
@@ -1108,7 +1108,7 @@
  {
   "id": "18530:1712",
   "jp": "デスピナの騎士殿に褒めて",
-  "en": "",
+  "en": "I'm honored to receive such praise from a knight of Despina.",
   "ctx": "#10",
   "msg": "174e"
  },
@@ -1129,7 +1129,7 @@
  {
   "id": "18530:1774",
   "jp": "今日の所は俺の負けだ。",
-  "en": "",
+  "en": "Today, the defeat is mine. But I expect you and I shall meet again. When we do, we will settle this.",
   "ctx": "#10",
   "msg": "17e8"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "18530:1916",
   "jp": "あれっ、さっきの女性は…",
-  "en": "",
+  "en": "Hm? Where did that woman go...? Did she run away?",
   "ctx": "#10",
   "msg": "194e"
  },
@@ -1199,7 +1199,7 @@
  {
   "id": "18530:19ae",
   "jp": "探してるのはひょっとして",
-  "en": "",
+  "en": "Would the one you're looking for happen to be me?",
   "ctx": "#10",
   "msg": "19dc"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "18530:1b39",
   "jp": "へぇ、なかなかいい感じね、",
-  "en": "",
+  "en": "Well, well. You're rather nice, aren't you, Ford-kun?",
   "ctx": "#30",
   "msg": "1b6d"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "18530:1b93",
   "jp": "え、ど、どうして私の名前を？",
-  "en": "",
+  "en": "Huh? H-How do you know my name?",
   "ctx": "#30",
   "msg": "1bb2"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "18530:1bd2",
   "jp": "せっかく遠いところから訪ねてきてくれる",
-  "en": "",
+  "en": "When a guest comes all this way to call on me, I ought to at least know his name, don't you think?",
   "ctx": "#30",
   "msg": "1c2c"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "18530:1c52",
   "jp": "えっ…",
-  "en": "",
+  "en": "What...? Then that means you are Fia-san?",
   "ctx": "#30",
   "msg": "1c84"
  },
@@ -1311,7 +1311,7 @@
  {
   "id": "18530:1ca4",
   "jp": "せいかーい。",
-  "en": "",
+  "en": "Bingooo! Hee hee, did I surprise you after all?",
   "ctx": "#30",
   "msg": "1cde"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "18530:1d04",
   "jp": "え、ええ、まぁ…",
-  "en": "",
+  "en": "Y-Yes, well... I'd heard you were a mage who has lived nearly a hundred years.",
   "ctx": "#30",
   "msg": "1d48"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "18530:1d6c",
   "jp": "ふふっ、しわしわのお婆さんだって",
-  "en": "",
+  "en": "Hee hee. You thought I'd be some wrinkly old granny, didn't you?",
   "ctx": "#30",
   "msg": "1daa"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "18530:1dfd",
   "jp": "まぁ仕方ないわよね。",
-  "en": "",
+  "en": "Well, I can't blame you. But I'm the real thing, the very mage you're looking for.",
   "ctx": "#30",
   "msg": "1e54"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "18530:1e7a",
   "jp": "ではあなたが陛下に盛られた毒を…",
-  "en": "",
+  "en": "Then the poison given to His Majesty was yours...",
   "ctx": "#30",
   "msg": "1e9d"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "18530:1ec1",
   "jp": "毒…",
-  "en": "",
+  "en": "Poison... Well, it certainly wouldn't do you any good if you drank it, that stuff. But I never dreamed it would be used like that.",
   "ctx": "#30",
   "msg": "1f41"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "18530:1f67",
   "jp": "毒として作った訳ではないと？",
-  "en": "",
+  "en": "So you didn't make it as a poison?",
   "ctx": "#30",
   "msg": "1f86"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "18530:1faa",
   "jp": "頼まれたときは、ミスリル鉱石を製錬",
-  "en": "",
+  "en": "When I got the order, I was told it was for refining mithril ore. I've known him for ages, so I even made it cheap for him, and then he goes and...",
   "ctx": "#30",
   "msg": "2040"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "18530:2066",
   "jp": "あいつって？",
-  "en": "",
+  "en": "Who is \"he\"?",
   "ctx": "#30",
   "msg": "2075"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "18530:2099",
   "jp": "………",
-  "en": "",
+  "en": "...Hmm. I really shouldn't say, but he did betray me, so it serves him right.",
   "ctx": "#30",
   "msg": "20fe"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "18530:210a",
   "jp": "ベルグって奴よ。",
-  "en": "",
+  "en": "A fellow named Berg. He runs the assassins' guild.",
   "ctx": "#30",
   "msg": "213e"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "18530:2164",
   "jp": "ベルグ…",
-  "en": "",
+  "en": "Berg...",
   "ctx": "#30",
   "msg": "216f"
  },
@@ -1584,7 +1584,7 @@
  {
   "id": "18530:2193",
   "jp": "でも、まだ裏があるでしょうね。",
-  "en": "",
+  "en": "But I'd say there's more behind it.",
   "ctx": "#30",
   "msg": "21b4"
  },
@@ -1598,7 +1598,7 @@
  {
   "id": "18530:21da",
   "jp": "裏？",
-  "en": "",
+  "en": "More behind it?",
   "ctx": "#30",
   "msg": "21e1"
  },
@@ -1612,7 +1612,7 @@
  {
   "id": "18530:2205",
   "jp": "ベルグ一人でこんな大それたことは",
-  "en": "",
+  "en": "Berg couldn't pull off something this outrageous all by himself. He's just not that kind of man.",
   "ctx": "#30",
   "msg": "2266"
  },
@@ -1633,7 +1633,7 @@
  {
   "id": "18530:2272",
   "jp": "それにさっきキミと戦ってたあの男、",
-  "en": "",
+  "en": "Besides, that man you were fighting just now was one of that Despina lot, wasn't he?",
   "ctx": "#30",
   "msg": "22bc"
  },
@@ -1647,7 +1647,7 @@
  {
   "id": "18530:22c8",
   "jp": "毒を頼んだのは暗殺ギルド、",
-  "en": "",
+  "en": "The assassins' guild ordered the poison, but the ones who tried to get rid of me were knights of Despina...",
   "ctx": "#30",
   "msg": "2323"
  },
@@ -1668,7 +1668,7 @@
  {
   "id": "18530:232f",
   "jp": "なんだかキナ臭いことになってきてるわね。",
-  "en": "",
+  "en": "This is starting to smell of trouble.",
   "ctx": "#30",
   "msg": "235a"
  },
@@ -1682,7 +1682,7 @@
  {
   "id": "18530:2380",
   "jp": "………",
-  "en": "",
+  "en": "...Then it was never your intention for His Majesty to be poisoned.",
   "ctx": "#30",
   "msg": "23d5"
  },
@@ -1710,7 +1710,7 @@
  {
   "id": "18530:23f9",
   "jp": "当たり前よ。大迷惑だわ。",
-  "en": "",
+  "en": "Of course not. It's a huge nuisance.",
   "ctx": "#30",
   "msg": "2414"
  },
@@ -1724,7 +1724,7 @@
  {
   "id": "18530:243a",
   "jp": "一つお願いがあります。",
-  "en": "",
+  "en": "I have one request to make of you.",
   "ctx": "#30",
   "msg": "2453"
  },
@@ -1738,7 +1738,7 @@
  {
   "id": "18530:2477",
   "jp": "なに？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#30",
   "msg": "2480"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "18530:24a6",
   "jp": "解毒剤を作って欲しいのです。",
-  "en": "",
+  "en": "I would like you to make an antidote. Fortunately, His Majesty is still alive. But as things stand...",
   "ctx": "#30",
   "msg": "2515"
  },
@@ -1780,7 +1780,7 @@
  {
   "id": "18530:2539",
   "jp": "解毒剤か…",
-  "en": "",
+  "en": "An antidote... That's a problem.",
   "ctx": "#30",
   "msg": "255b"
  },
@@ -1794,7 +1794,7 @@
  {
   "id": "18530:2567",
   "jp": "実はね、材料がないのよ。",
-  "en": "",
+  "en": "You see, I don't have the ingredients.",
   "ctx": "#30",
   "msg": "2582"
  },
@@ -1808,7 +1808,7 @@
  {
   "id": "18530:25a8",
   "jp": "えっ！",
-  "en": "",
+  "en": "What!?",
   "ctx": "#30",
   "msg": "25b1"
  },
@@ -1822,7 +1822,7 @@
  {
   "id": "18530:25d5",
   "jp": "ああ、安心して。",
-  "en": "",
+  "en": "Oh, don't worry. I just don't have any on hand, that's all. We only have to gather them again. But a lot of them are rather special...",
   "ctx": "#30",
   "msg": "2651"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "18530:2677",
   "jp": "では私が集めてきます。",
-  "en": "",
+  "en": "Then I will gather them. All you need to do is make the medicine.",
   "ctx": "#30",
   "msg": "26bb"
  },
@@ -1878,7 +1878,7 @@
  {
   "id": "18530:26df",
   "jp": "まぁそこまで言うならいいけど。",
-  "en": "",
+  "en": "Well, if you're that set on it, fine by me. But it'd be a bother to come back here every single time. We may as well make it somewhere we can take it straight to the king, don't you think?",
   "ctx": "#30",
   "msg": "2792"
  },
@@ -1920,7 +1920,7 @@
  {
   "id": "18530:27b8",
   "jp": "ええ…",
-  "en": "",
+  "en": "Yes...",
   "ctx": "#30",
   "msg": "27c1"
  },
@@ -1934,7 +1934,7 @@
  {
   "id": "18530:27e5",
   "jp": "ダーラントに魔導アイテムを作れる施設が",
-  "en": "",
+  "en": "If there's a place in Daland where I can make magic items, I think it'd be best for me to wait for you there.",
   "ctx": "#30",
   "msg": "2858"
  },
@@ -1969,7 +1969,7 @@
  {
   "id": "18530:2893",
   "jp": "一つ心あたりがあります。",
-  "en": "",
+  "en": "I know of just such a place. Would you come with me to Daland?",
   "ctx": "#30",
   "msg": "28df"
  },
@@ -1990,7 +1990,7 @@
  {
   "id": "18530:2903",
   "jp": "私は全然構わないわよ。",
-  "en": "",
+  "en": "I don't mind one bit. I was getting a little bored of this place anyway. And spending the trip to Daland with a handsome man like you doesn't sound bad at all.",
   "ctx": "#30",
   "msg": "299d"
  },

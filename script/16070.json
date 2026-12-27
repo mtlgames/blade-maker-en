@@ -9,7 +9,7 @@
  {
   "id": "16070:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16070:0221",
   "jp": "なんか冴えない顔してんな。",
-  "en": "",
+  "en": "That's one glum face.",
   "ctx": "#10",
   "msg": "023e"
  },
@@ -37,7 +37,7 @@
  {
   "id": "16070:0264",
   "jp": "まぁな…",
-  "en": "",
+  "en": "Yeah, well...",
   "ctx": "#10",
   "msg": "026f"
  },
@@ -51,7 +51,7 @@
  {
   "id": "16070:0293",
   "jp": "仕事が上手くいかないのか？",
-  "en": "",
+  "en": "Work not going well?",
   "ctx": "#10",
   "msg": "02b0"
  },
@@ -65,7 +65,7 @@
  {
   "id": "16070:02d6",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "02df"
  },
@@ -79,7 +79,7 @@
  {
   "id": "16070:030a",
   "jp": "こないだ売ったやつがいまいち",
-  "en": "",
+  "en": "Guess what I sold you last time wasn't quite good enough...",
   "ctx": "#10",
   "msg": "033c"
  },
@@ -100,7 +100,7 @@
  {
   "id": "16070:0362",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Yeah, kinda. Sell me something decent this time, will ya?",
   "ctx": "#10",
   "msg": "03a3"
  },
@@ -128,7 +128,7 @@
  {
   "id": "16070:0432",
   "jp": "これくらいはまけてもらわない",
-  "en": "",
+  "en": "Well, you owe me at least this much of a discount.",
   "ctx": "#10",
   "msg": "0460"
  },
@@ -149,7 +149,7 @@
  {
   "id": "16070:04a0",
   "jp": "これなら今度こそ…",
-  "en": "",
+  "en": "With this, I'll do it for sure...",
   "ctx": "#10",
   "msg": "04b5"
  },
@@ -163,7 +163,7 @@
  {
   "id": "16070:04ec",
   "jp": "ちょっとがめつすぎるんじゃ",
-  "en": "",
+  "en": "Ain't ya getting a little too greedy here?",
   "ctx": "#10",
   "msg": "051a"
  },
@@ -198,7 +198,7 @@
  {
   "id": "16070:05a7",
   "jp": "…品切れか。",
-  "en": "",
+  "en": "...Sold out, huh? That's too bad.",
   "ctx": "#10",
   "msg": "05c9"
  },
@@ -219,7 +219,7 @@
  {
   "id": "16070:05f9",
   "jp": "しっかりしろよ。",
-  "en": "",
+  "en": "Pull yourself together.",
   "ctx": "#10",
   "msg": "060c"
  },
@@ -233,14 +233,14 @@
  {
   "id": "16070:0632",
   "jp": "ああ、分かってる。",
-  "en": "",
+  "en": "Yeah, I know.",
   "ctx": "#10",
   "msg": "0647"
  },
  {
   "id": "16070:0653",
   "jp": "しっかりしないとな。",
-  "en": "",
+  "en": "Gotta pull myself together. If I blow the next one, I'm finished.",
   "ctx": "#10",
   "msg": "06a4"
  },
@@ -268,7 +268,7 @@
  {
   "id": "16070:074a",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0765"
  }

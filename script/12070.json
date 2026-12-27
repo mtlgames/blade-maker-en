@@ -9,7 +9,7 @@
  {
   "id": "12070:0153",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome.",
   "ctx": "#10",
   "msg": "0164"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12070:01bf",
   "jp": "久しぶりだね。",
-  "en": "",
+  "en": "It's been a while.",
   "ctx": "#10",
   "msg": "01d0"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12070:0221",
   "jp": "やだなぁ、忘れたの。",
-  "en": "",
+  "en": "Oh, come on, did you forget? The face of your favorite customer?",
   "ctx": "#10",
   "msg": "0253"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12070:0275",
   "jp": "………………………",
-  "en": "",
+  "en": "... Why, could that be you, Alef?",
   "ctx": "#10",
   "msg": "02ad"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12070:02d1",
   "jp": "そうだよ、思い出してくれた。",
-  "en": "",
+  "en": "It's me. So you remember.",
   "ctx": "#10",
   "msg": "02f0"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12070:0312",
   "jp": "いや久しぶりだねぇ、",
-  "en": "",
+  "en": "Well, it's been a long time! When did you get back?",
   "ctx": "#10",
   "msg": "0348"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12070:036c",
   "jp": "昨日だよ。",
-  "en": "",
+  "en": "Yesterday.",
   "ctx": "#10",
   "msg": "0379"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12070:039b",
   "jp": "昨日…",
-  "en": "",
+  "en": "Yesterday... So your father's funeral...",
   "ctx": "#10",
   "msg": "03c3"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12070:03e7",
   "jp": "ああ、間に合わなかったよ。",
-  "en": "",
+  "en": "Yeah, I didn't make it.",
   "ctx": "#10",
   "msg": "0404"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12070:0426",
   "jp": "そうか………",
-  "en": "",
+  "en": "I see... Will you be taking over the shop, Alef?",
   "ctx": "#10",
   "msg": "045a"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12070:047e",
   "jp": "そういうことになったよ。",
-  "en": "",
+  "en": "That's how it turned out. Only for a limited time, though.",
   "ctx": "#10",
   "msg": "04c0"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12070:04e2",
   "jp": "そりゃよかった。",
-  "en": "",
+  "en": "That's good to hear. So one of my best customers is back, then.",
   "ctx": "#10",
   "msg": "052b"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12070:054f",
   "jp": "ちょくちょく寄らせて貰うよ。",
-  "en": "",
+  "en": "I'll be dropping by a lot.",
   "ctx": "#10",
   "msg": "056e"
  },
@@ -261,7 +261,7 @@
  {
   "id": "12070:0590",
   "jp": "昔より本の数は増えてるぞ、",
-  "en": "",
+  "en": "I've more books than in the old days. Books on management, books for smiths and such, so do come and have a browse now and then.",
   "ctx": "#10",
   "msg": "0604"
  },
@@ -296,7 +296,7 @@
  {
   "id": "12070:0628",
   "jp": "そういえば棚も増えてるな。",
-  "en": "",
+  "en": "Now that you mention it, there are more shelves. Business good?",
   "ctx": "#10",
   "msg": "0664"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12070:0686",
   "jp": "儲かっちゃいないよ。",
-  "en": "",
+  "en": "Oh, there's no money in it. But lately I've a regular who brings in some quite rare books to sell.",
   "ctx": "#10",
   "msg": "06e9"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12070:06f5",
   "jp": "なんでも元貴族の坊っちゃん",
-  "en": "",
+  "en": "They say he's a young gentleman who used to be a noble... Oh, speak of the devil, here he is.",
   "ctx": "#10",
   "msg": "0752"
  },
@@ -366,7 +366,7 @@
  {
   "id": "12070:07c6",
   "jp": "やあ、いらっしゃい。",
-  "en": "",
+  "en": "Hello there, welcome. Have you brought me something to sell again today?",
   "ctx": "#10",
   "msg": "0813"
  },
@@ -394,7 +394,7 @@
  {
   "id": "12070:0833",
   "jp": "ええ、今日はこれを…",
-  "en": "",
+  "en": "Yes, today I have this...",
   "ctx": "#10",
   "msg": "084a"
  },
@@ -408,14 +408,14 @@
  {
   "id": "12070:08e5",
   "jp": "どれどれ………",
-  "en": "",
+  "en": "Let's have a look, now...",
   "ctx": "#10",
   "msg": "08f6"
  },
  {
   "id": "12070:0902",
   "jp": "おや、外国の本だね。",
-  "en": "",
+  "en": "Oh my, a foreign book. Looks like a religious text...",
   "ctx": "#10",
   "msg": "093a"
  },
@@ -436,7 +436,7 @@
  {
   "id": "12070:095a",
   "jp": "そうだな、１０００ぐらいでいいかい？",
-  "en": "",
+  "en": "Let's see, would 1000 do you?",
   "ctx": "#10",
   "msg": "0981"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12070:09a1",
   "jp": "はい、それでお願いします。",
-  "en": "",
+  "en": "Yes, that will be fine.",
   "ctx": "#10",
   "msg": "09be"
  },
@@ -471,7 +471,7 @@
  {
   "id": "12070:09f4",
   "jp": "はい、それじゃこれが代金。",
-  "en": "",
+  "en": "Right, here's your money, then.",
   "ctx": "#10",
   "msg": "0a11"
  },
@@ -485,7 +485,7 @@
  {
   "id": "12070:0a31",
   "jp": "どうも…",
-  "en": "",
+  "en": "Thank you...",
   "ctx": "#10",
   "msg": "0a3c"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12070:0a5e",
   "jp": "そういやフォードさん、",
-  "en": "",
+  "en": "By the way, Ford-san, do you know this fellow here?",
   "ctx": "#10",
   "msg": "0a96"
  },
@@ -520,7 +520,7 @@
  {
   "id": "12070:0adf",
   "jp": "………いえ。",
-  "en": "",
+  "en": "...No, I'm afraid not.",
   "ctx": "#10",
   "msg": "0aee"
  },
@@ -534,7 +534,7 @@
  {
   "id": "12070:0b10",
   "jp": "ピースメーカーの跡継ぎだよ。",
-  "en": "",
+  "en": "He's the heir to the Peacemaker. You're an adventurer, so you'll know that shop, won't you?",
   "ctx": "#10",
   "msg": "0b73"
  },
@@ -562,7 +562,7 @@
  {
   "id": "12070:0b99",
   "jp": "はい。",
-  "en": "",
+  "en": "I do. Then this gentleman must be Cliff-san's...",
   "ctx": "#10",
   "msg": "0bc7"
  },
@@ -583,7 +583,7 @@
  {
   "id": "12070:0c7b",
   "jp": "フォードと申します。えーと…",
-  "en": "",
+  "en": "My name is Ford. And you are, er...",
   "ctx": "#30",
   "msg": "0c9a"
  },
@@ -597,7 +597,7 @@
  {
   "id": "12070:0cbe",
   "jp": "アレフだ、よろしく。",
-  "en": "",
+  "en": "Alef. Good to meet you.",
   "ctx": "#30",
   "msg": "0cd5"
  },
@@ -611,7 +611,7 @@
  {
   "id": "12070:0cfb",
   "jp": "よろしく、アレフさん。",
-  "en": "",
+  "en": "A pleasure, Alef-san.",
   "ctx": "#30",
   "msg": "0d14"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12070:0d38",
   "jp": "アレフでいいよ。",
-  "en": "",
+  "en": "Just Alef is fine.",
   "ctx": "#30",
   "msg": "0d4b"
  },
@@ -639,7 +639,7 @@
  {
   "id": "12070:0d71",
   "jp": "よかったですよ、お店がなくならなくて。",
-  "en": "",
+  "en": "I'm so glad the shop isn't closing. Yours was the most honest one in all of Daland, you know.",
   "ctx": "#30",
   "msg": "0de4"
  },
@@ -667,7 +667,7 @@
  {
   "id": "12070:0e08",
   "jp": "まぁ、確かに値段は安かったよな。",
-  "en": "",
+  "en": "Well, the prices sure were low. Compared to the other places.",
   "ctx": "#30",
   "msg": "0e42"
  },
@@ -688,7 +688,7 @@
  {
   "id": "12070:0e68",
   "jp": "あなたが経営するようになっても",
-  "en": "",
+  "en": "And that won't change now that you're the one running it, will it?",
   "ctx": "#30",
   "msg": "0eaa"
  },
@@ -702,19 +702,19 @@
  {
   "id": "12070:0ee4",
   "jp": "!0そのつもりだよ",
-  "en": "",
+  "en": "That's the plan",
   "ctx": "#E0"
  },
  {
   "id": "12070:0efd",
   "jp": "分からない",
-  "en": "",
+  "en": "I don't know",
   "ctx": "#E0"
  },
  {
   "id": "12070:0f10",
   "jp": "少し値上げするかも…",
-  "en": "",
+  "en": "Might go up a little...",
   "ctx": "#E0"
  },
  {
@@ -727,7 +727,7 @@
  {
   "id": "12070:0f77",
   "jp": "!2そのつもりだよ。",
-  "en": "",
+  "en": "That's the plan. I can't go letting a valued customer get away, after all.",
   "ctx": "#30",
   "msg": "0fd0"
  },
@@ -755,7 +755,7 @@
  {
   "id": "12070:0ff6",
   "jp": "助かりますよ。",
-  "en": "",
+  "en": "That is a great help. Prices have been rising lately, and merely preparing for a job costs quite a lot of money.",
   "ctx": "#30",
   "msg": "106a"
  },
@@ -790,7 +790,7 @@
  {
   "id": "12070:108e",
   "jp": "なんか所帯じみた話だなぁ。",
-  "en": "",
+  "en": "You sound like you're minding a household.",
   "ctx": "#30",
   "msg": "10ab"
  },
@@ -804,7 +804,7 @@
  {
   "id": "12070:10d1",
   "jp": "そりゃあもう生活かかってますからね。",
-  "en": "",
+  "en": "Well, naturally. My livelihood is at stake.",
   "ctx": "#30",
   "msg": "10f8"
  },
@@ -818,7 +818,7 @@
  {
   "id": "12070:1137",
   "jp": "!2う～ん、分からないなぁ。",
-  "en": "",
+  "en": "Hmm, I don't know. I can't really say anything yet.",
   "ctx": "#30",
   "msg": "1175"
  },
@@ -839,7 +839,7 @@
  {
   "id": "12070:119b",
   "jp": "そうなんですか。",
-  "en": "",
+  "en": "Is that so. If at all possible, please do keep the prices as they are.",
   "ctx": "#30",
   "msg": "11df"
  },
@@ -860,7 +860,7 @@
  {
   "id": "12070:1203",
   "jp": "まぁ努力はしてみるよ。",
-  "en": "",
+  "en": "Well, I'll do what I can.",
   "ctx": "#30",
   "msg": "121c"
  },
@@ -874,7 +874,7 @@
  {
   "id": "12070:1242",
   "jp": "お願いしますよ、ホントに…",
-  "en": "",
+  "en": "Please do. I truly mean it...",
   "ctx": "#30",
   "msg": "125f"
  },
@@ -888,7 +888,7 @@
  {
   "id": "12070:129e",
   "jp": "!2ひょっとしたら値上げするかもしれないな。",
-  "en": "",
+  "en": "There's a chance I'll raise the prices.",
   "ctx": "#30",
   "msg": "12cb"
  },
@@ -902,7 +902,7 @@
  {
   "id": "12070:12f1",
   "jp": "ええーっ、そんなぁ………",
-  "en": "",
+  "en": "Whaaat!? Oh, but you can't...",
   "ctx": "#30",
   "msg": "130c"
  },
@@ -916,7 +916,7 @@
  {
   "id": "12070:1330",
   "jp": "そんなにショック受けなくても…",
-  "en": "",
+  "en": "No need to take it that hard... It's not like I've decided to raise them yet.",
   "ctx": "#30",
   "msg": "1382"
  },
@@ -937,7 +937,7 @@
  {
   "id": "12070:13a8",
   "jp": "そ、そうですよね、",
-  "en": "",
+  "en": "Y-yes, of course. Nothing has been decided yet, has it?",
   "ctx": "#30",
   "msg": "13e8"
  },
@@ -958,7 +958,7 @@
  {
   "id": "12070:140c",
   "jp": "………？",
-  "en": "",
+  "en": "...? And what might you be so flustered about, sir?",
   "ctx": "#30",
   "msg": "1436"
  },
@@ -979,7 +979,7 @@
  {
   "id": "12070:145c",
   "jp": "い、いえ、別にそんな、",
-  "en": "",
+  "en": "N-no, not at all, it's really nothing.",
   "ctx": "#30",
   "msg": "1492"
  },
@@ -1000,7 +1000,7 @@
  {
   "id": "12070:14b6",
   "jp": "ひょっとして本を売りにきたのも、",
-  "en": "",
+  "en": "Don't tell me you're selling books to get ready for an adventure, too?",
   "ctx": "#30",
   "msg": "14ee"
  },
@@ -1021,7 +1021,7 @@
  {
   "id": "12070:1514",
   "jp": "ええ、まぁ…",
-  "en": "",
+  "en": "Well, yes... They're from the library my late father left me, so I'd rather not sell them, but needs must when the devil drives. There's nothing else for it.",
   "ctx": "#30",
   "msg": "15a9"
  },
@@ -1063,7 +1063,7 @@
  {
   "id": "12070:15cd",
   "jp": "大変なんだな、冒険者やるのも…",
-  "en": "",
+  "en": "It's a hard life, being an adventurer...",
   "ctx": "#30",
   "msg": "15ee"
  },
@@ -1077,7 +1077,7 @@
  {
   "id": "12070:1614",
   "jp": "装備をきちんと整えないと",
-  "en": "",
+  "en": "If one's equipment isn't in proper order, one's life is at risk, you see.",
   "ctx": "#30",
   "msg": "164e"
  },
@@ -1091,7 +1091,7 @@
  {
   "id": "12070:165a",
   "jp": "ちゃんとお金をかけないとだめなんですよ。",
-  "en": "",
+  "en": "It simply won't do to skimp on it. But as of today I've managed to get the money together, so I'll call at your shop before long. Now, if you'll excuse me, I should be going.",
   "ctx": "#30",
   "msg": "170c"
  },
@@ -1126,7 +1126,7 @@
  {
   "id": "12070:19eb",
   "jp": "毎度あり～。",
-  "en": "",
+  "en": "Thanks, come again!",
   "ctx": "#10",
   "msg": "19fa"
  }

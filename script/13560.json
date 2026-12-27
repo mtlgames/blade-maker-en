@@ -9,7 +9,7 @@
  {
   "id": "13560:00ac",
   "jp": "ふぅ、結構探してるんだけどなぁ",
-  "en": "",
+  "en": "Whew, I've been looking for ages now. Why won't it come out? If I never find it...",
   "ctx": "#10",
   "msg": "0119"
  },
@@ -30,7 +30,7 @@
  {
   "id": "13560:0125",
   "jp": "ああぁ、だめだ、",
-  "en": "",
+  "en": "Aaah, no, I can't think like that. I'm gonna find it. I am absolutely gonna find it.",
   "ctx": "#10",
   "msg": "017a"
  },
@@ -51,7 +51,7 @@
  {
   "id": "13560:0186",
   "jp": "最強のモンスターだもんね、",
-  "en": "",
+  "en": "They're the strongest monsters there are. No way they've died out. There's gotta be 10... no, 5... Or even just one.",
   "ctx": "#10",
   "msg": "01fc"
  },
@@ -79,7 +79,7 @@
  {
   "id": "13560:0208",
   "jp": "さ、もう少し頑張ってみよう。",
-  "en": "",
+  "en": "Okay, let's keep at it a little longer. The peace of the whole continent depends on me!",
   "ctx": "#10",
   "msg": "026b"
  },
@@ -107,7 +107,7 @@
  {
   "id": "13560:0412",
   "jp": "いまの声…",
-  "en": "",
+  "en": "That sound just now... Could that be a dragon?",
   "ctx": "#10",
   "msg": "0440"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13560:044c",
   "jp": "森の気配がいつもと違う。",
-  "en": "",
+  "en": "The forest feels different from usual. Maybe up ahead...",
   "ctx": "#10",
   "msg": "0486"
  },
@@ -156,7 +156,7 @@
  {
   "id": "13560:04e3",
   "jp": "よし、行こう。",
-  "en": "",
+  "en": "All right, let's go.",
   "ctx": "#10",
   "msg": "04f4"
  },
@@ -170,7 +170,7 @@
  {
   "id": "13560:058d",
   "jp": "………",
-  "en": "",
+  "en": "...Who the hell are you?",
   "ctx": "#10",
   "msg": "05ad"
  },
@@ -191,7 +191,7 @@
  {
   "id": "13560:05d1",
   "jp": "あんたこそなによ。",
-  "en": "",
+  "en": "I could ask you the same thing.",
   "ctx": "#10",
   "msg": "05e6"
  },
@@ -205,7 +205,7 @@
  {
   "id": "13560:060c",
   "jp": "ここは女が来るところじゃない。",
-  "en": "",
+  "en": "This is no place for a woman. Get on home before you get hurt.",
   "ctx": "#10",
   "msg": "0654"
  },
@@ -226,7 +226,7 @@
  {
   "id": "13560:069b",
   "jp": "あんたにそんなこと関係ない。",
-  "en": "",
+  "en": "That's none of your business.",
   "ctx": "#10",
   "msg": "06ba"
  },
@@ -240,7 +240,7 @@
  {
   "id": "13560:06e0",
   "jp": "さっさと消えろ。",
-  "en": "",
+  "en": "Get lost already. Ya don't wanna get eaten by a dragon, do ya?",
   "ctx": "#10",
   "msg": "071a"
  },
@@ -261,7 +261,7 @@
  {
   "id": "13560:073e",
   "jp": "ドラゴンって、あんたまさか…",
-  "en": "",
+  "en": "A dragon? Don't tell me you're...",
   "ctx": "#10",
   "msg": "075d"
  },
@@ -275,7 +275,7 @@
  {
   "id": "13560:07a6",
   "jp": "やっぱりここにいたか。",
-  "en": "",
+  "en": "So it was here after all.",
   "ctx": "#10",
   "msg": "07bf"
  },
@@ -289,7 +289,7 @@
  {
   "id": "13560:07e3",
   "jp": "ちょ、ちょっと！！",
-  "en": "",
+  "en": "H-Hey, wait!! That dragon is mine, got it? Don't just show up and snatch it away from me.",
   "ctx": "#10",
   "msg": "0846"
  },
@@ -317,7 +317,7 @@
  {
   "id": "13560:088f",
   "jp": "なんだと。",
-  "en": "",
+  "en": "What was that?",
   "ctx": "#10",
   "msg": "089c"
  },
@@ -331,7 +331,7 @@
  {
   "id": "13560:08c0",
   "jp": "あんたなんかに横取りされて",
-  "en": "",
+  "en": "Like I'd let the likes of you snatch it away!",
   "ctx": "#10",
   "msg": "08f4"
  },
@@ -352,7 +352,7 @@
  {
   "id": "13560:091a",
   "jp": "ふん、お前もドラゴンスレイヤー",
-  "en": "",
+  "en": "Hah, so you're after the title of Dragonslayer too.",
   "ctx": "#10",
   "msg": "095c"
  },
@@ -366,7 +366,7 @@
  {
   "id": "13560:0968",
   "jp": "いいだろう。",
-  "en": "",
+  "en": "Fine by me. Let's settle which one of us is fit to fight the dragon.",
   "ctx": "#10",
   "msg": "09bb"
  },
@@ -394,14 +394,14 @@
  {
   "id": "13560:09df",
   "jp": "なによ、やろうっていうの。",
-  "en": "",
+  "en": "What, you wanna fight?",
   "ctx": "#10",
   "msg": "09fc"
  },
  {
   "id": "13560:0a08",
   "jp": "いいよ、受けて立とうじゃない！",
-  "en": "",
+  "en": "Fine, I'm ready for ya!",
   "ctx": "#10",
   "msg": "0a29"
  },
@@ -415,7 +415,7 @@
  {
   "id": "13560:0b49",
   "jp": "ふん、ぜんぜん大したことない",
-  "en": "",
+  "en": "Hmph, you're not so tough after all.",
   "ctx": "#10",
   "msg": "0b7b"
  },
@@ -436,7 +436,7 @@
  {
   "id": "13560:0bcc",
   "jp": "さて、いよいよドラゴンと",
-  "en": "",
+  "en": "Now then, time to come face to face with the dragon at last.",
   "ctx": "#10",
   "msg": "0c02"
  },
@@ -457,7 +457,7 @@
  {
   "id": "13560:0cb0",
   "jp": "あれが、ドラゴン…",
-  "en": "",
+  "en": "So that's a dragon...",
   "ctx": "#30",
   "msg": "0cc5"
  },
@@ -471,7 +471,7 @@
  {
   "id": "13560:0cf4",
   "jp": "人間か。",
-  "en": "",
+  "en": "A human? It is rare for one to come all the way to a place like this.",
   "ctx": "#30",
   "msg": "0d37"
  },
@@ -499,7 +499,7 @@
  {
   "id": "13560:0d5b",
   "jp": "えっ、し、喋れるの？",
-  "en": "",
+  "en": "Huh!? Y-You can talk?",
   "ctx": "#30",
   "msg": "0d72"
  },
@@ -513,7 +513,7 @@
  {
   "id": "13560:0d98",
   "jp": "たやすいことだ。",
-  "en": "",
+  "en": "It is a simple matter. When one lives long enough, one learns to do most things.",
   "ctx": "#30",
   "msg": "0deb"
  },
@@ -541,7 +541,7 @@
  {
   "id": "13560:0e0f",
   "jp": "へ～っ…",
-  "en": "",
+  "en": "Wowww... Wait, this is no time to be impressed.",
   "ctx": "#30",
   "msg": "0e41"
  },
@@ -562,7 +562,7 @@
  {
   "id": "13560:0e67",
   "jp": "ここは人間の長くとどまれる場所ではない。",
-  "en": "",
+  "en": "This is not a place where humans can linger. Leave at once, and return to where your kind dwell.",
   "ctx": "#30",
   "msg": "0ed0"
  },
@@ -590,7 +590,7 @@
  {
   "id": "13560:0ef4",
   "jp": "ご忠告は嬉しいけど、",
-  "en": "",
+  "en": "Thanks for the warning, but I've got a reason why I can't do that.",
   "ctx": "#30",
   "msg": "0f32"
  },
@@ -611,7 +611,7 @@
  {
   "id": "13560:0f58",
   "jp": "理由？",
-  "en": "",
+  "en": "A reason?",
   "ctx": "#30",
   "msg": "0f61"
  },
@@ -625,7 +625,7 @@
  {
   "id": "13560:0f85",
   "jp": "あんたと一緒に行かなきゃいけない場所が",
-  "en": "",
+  "en": "There's a place I need you to come to with me.",
   "ctx": "#30",
   "msg": "0fc1"
  },
@@ -646,7 +646,7 @@
  {
   "id": "13560:0fe7",
   "jp": "わしを？",
-  "en": "",
+  "en": "Me? Ho, and what does a mere human intend to do with me?",
   "ctx": "#30",
   "msg": "1030"
  },
@@ -674,7 +674,7 @@
  {
   "id": "13560:1054",
   "jp": "戦争を、あんたの力で戦争を止めたいんだ。",
-  "en": "",
+  "en": "The war... I want to stop the war, with your power. If it goes on like this, a whole lot of people are gonna suffer. But with your power, we can stop it.",
   "ctx": "#30",
   "msg": "10ee"
  },
@@ -709,7 +709,7 @@
  {
   "id": "13560:1114",
   "jp": "人間同士の愚かな争いなどに興味はない。",
-  "en": "",
+  "en": "I have no interest in the foolish quarrels of humans. Give up and go home.",
   "ctx": "#30",
   "msg": "115c"
  },
@@ -723,7 +723,7 @@
  {
   "id": "13560:1168",
   "jp": "そのうちに戦争は終わる。",
-  "en": "",
+  "en": "The war will end in time. Cease your useless struggling, and watch in silence.",
   "ctx": "#30",
   "msg": "11c3"
  },
@@ -751,7 +751,7 @@
  {
   "id": "13560:11e7",
   "jp": "冗談じゃないよ！",
-  "en": "",
+  "en": "You've gotta be kidding! Just watching and not doing a thing? There's no way I could ever do that.",
   "ctx": "#30",
   "msg": "124a"
  },
@@ -779,7 +779,7 @@
  {
   "id": "13560:1270",
   "jp": "ではどうする。",
-  "en": "",
+  "en": "Then what will you do? Take me with you by force?",
   "ctx": "#30",
   "msg": "12ac"
  },
@@ -800,7 +800,7 @@
  {
   "id": "13560:12d0",
   "jp": "ああ、もとよりそのつもりだよ。",
-  "en": "",
+  "en": "Yeah, that was the plan all along.",
   "ctx": "#30",
   "msg": "12f1"
  },
@@ -814,7 +814,7 @@
  {
   "id": "13560:1317",
   "jp": "おもしろい。",
-  "en": "",
+  "en": "Amusing. It has been a long time since I had any exercise. Come, human.",
   "ctx": "#30",
   "msg": "136e"
  },
@@ -842,7 +842,7 @@
  {
   "id": "13560:13ff",
   "jp": "どう、人間もなかなか",
-  "en": "",
+  "en": "How's that? Humans are pretty good too, huh?",
   "ctx": "#30",
   "msg": "142f"
  },
@@ -863,7 +863,7 @@
  {
   "id": "13560:1455",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Indeed. I did hold back, but I did not expect you to do this well.",
   "ctx": "#30",
   "msg": "14a4"
  },
@@ -891,7 +891,7 @@
  {
   "id": "13560:14c8",
   "jp": "なによ、本気出そうっていうの。",
-  "en": "",
+  "en": "What, so now you're gonna get serious? Fine, I am not gonna lose!!",
   "ctx": "#30",
   "msg": "151b"
  },
@@ -919,7 +919,7 @@
  {
   "id": "13560:1541",
   "jp": "そうではない。",
-  "en": "",
+  "en": "That is not what I mean.",
   "ctx": "#30",
   "msg": "1552"
  },
@@ -933,7 +933,7 @@
  {
   "id": "13560:1576",
   "jp": "じゃあ、なに？",
-  "en": "",
+  "en": "Then what do you mean?",
   "ctx": "#30",
   "msg": "1587"
  },
@@ -947,7 +947,7 @@
  {
   "id": "13560:15ad",
   "jp": "たまには空を飛ぶのも悪くないと",
-  "en": "",
+  "en": "I was thinking that it might not be bad to take to the skies once in a while.",
   "ctx": "#30",
   "msg": "15e1"
  },
@@ -968,7 +968,7 @@
  {
   "id": "13560:1605",
   "jp": "えっ、てことは…",
-  "en": "",
+  "en": "Huh? Does that mean...",
   "ctx": "#30",
   "msg": "1618"
  },
@@ -982,7 +982,7 @@
  {
   "id": "13560:163e",
   "jp": "愚かなる人間の争いを",
-  "en": "",
+  "en": "It may be agreeable to go and watch the squabbles of foolish humans.",
   "ctx": "#30",
   "msg": "1678"
  },
@@ -1003,7 +1003,7 @@
  {
   "id": "13560:169c",
   "jp": "………",
-  "en": "",
+  "en": "...Thank you!!",
   "ctx": "#30",
   "msg": "16bc"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "13560:16e2",
   "jp": "わしの背中にのるがいい。",
-  "en": "",
+  "en": "Climb onto my back.",
   "ctx": "#30",
   "msg": "16fd"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "13560:1721",
   "jp": "えっ、ホント、乗っていいの？",
-  "en": "",
+  "en": "Huh, really, I can ride you? Yaaay!",
   "ctx": "#30",
   "msg": "1755"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "13560:17d8",
   "jp": "うわーっ、すっごーい、飛んでる～！",
-  "en": "",
+  "en": "Whoaaa, this is amaaazing, we're flyyying! You're incredible, you know that? You can actually fly!!",
   "ctx": "#30",
   "msg": "183d"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "13560:1878",
   "jp": "で、どこに行けばいいんだ。",
-  "en": "",
+  "en": "So, where am I to go?",
   "ctx": "#30",
   "msg": "1895"
  },
@@ -1108,7 +1108,7 @@
  {
   "id": "13560:18b9",
   "jp": "えーっとね、",
-  "en": "",
+  "en": "Ummm, let's see. The border between Daland and Despina, so... Northwest from here.",
   "ctx": "#30",
   "msg": "1914"
  },
@@ -1136,14 +1136,14 @@
  {
   "id": "13560:193a",
   "jp": "北西だな、分かった。",
-  "en": "",
+  "en": "Northwest. Very well.",
   "ctx": "#30",
   "msg": "1951"
  },
  {
   "id": "13560:195d",
   "jp": "しかし、本気で戦争を止める気なのか？",
-  "en": "",
+  "en": "But do you truly mean to stop the war?",
   "ctx": "#30",
   "msg": "1984"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "13560:19a8",
   "jp": "うん、本気だよ。",
-  "en": "",
+  "en": "Yeah, I mean it.",
   "ctx": "#30",
   "msg": "19bb"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "13560:19e1",
   "jp": "………",
-  "en": "",
+  "en": "...My going there does not mean that it can be stopped for certain.",
   "ctx": "#30",
   "msg": "1a34"
  },
@@ -1199,7 +1199,7 @@
  {
   "id": "13560:1a58",
   "jp": "んー…",
-  "en": "",
+  "en": "Mmm... Well, yeah, we won't know until we try.",
   "ctx": "#30",
   "msg": "1a92"
  },
@@ -1213,7 +1213,7 @@
  {
   "id": "13560:1a9e",
   "jp": "でも、天下のドラゴン様がついてるんだもん",
-  "en": "",
+  "en": "But I've got the almighty Dragon-sama on my side! I believe we can stop it, no question.",
   "ctx": "#30",
   "msg": "1afa"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "13560:1b20",
   "jp": "ふむ…",
-  "en": "",
+  "en": "Hmm... Well, I shall endeavor to meet your expectations.",
   "ctx": "#30",
   "msg": "1b56"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "13560:1b7a",
   "jp": "頼むよ！",
-  "en": "",
+  "en": "I'm counting on you!",
   "ctx": "#30",
   "msg": "1b85"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "13560:1cb2",
   "jp": "ドラゴン？",
-  "en": "",
+  "en": "A dragon?",
   "ctx": "#10",
   "msg": "1cbf"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "13560:1ce5",
   "jp": "そうです、戦場の真ん中に",
-  "en": "",
+  "en": "Yes. I am told a dragon appeared in the middle of the battlefield.",
   "ctx": "#10",
   "msg": "1d23"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "13560:1d47",
   "jp": "へ～、まだ生きてたんだ、",
-  "en": "",
+  "en": "Wow, so there are still dragons around.",
   "ctx": "#10",
   "msg": "1d79"
  },
@@ -1325,7 +1325,7 @@
  {
   "id": "13560:1d9f",
   "jp": "しかも喋ったらしいですよ、",
-  "en": "",
+  "en": "What is more, it seems that this dragon spoke.",
   "ctx": "#10",
   "msg": "1dd3"
  },
@@ -1346,7 +1346,7 @@
  {
   "id": "13560:1df7",
   "jp": "喋る？",
-  "en": "",
+  "en": "It talks?",
   "ctx": "#10",
   "msg": "1e00"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "13560:1e26",
   "jp": "戦争をやめるよう、",
-  "en": "",
+  "en": "I hear it called on both armies to end the war.",
   "ctx": "#10",
   "msg": "1e5e"
  },
@@ -1374,7 +1374,7 @@
  {
   "id": "13560:1e6a",
   "jp": "やめないと、どちらの国も",
-  "en": "",
+  "en": "If they did not, it said, both countries would perish at the dragon's hands. Or so I am told.",
   "ctx": "#10",
   "msg": "1ebb"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "13560:1edf",
   "jp": "へ～、ホントかぁ",
-  "en": "",
+  "en": "Huh. You sure about that?",
   "ctx": "#10",
   "msg": "1ef2"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "13560:1f16",
   "jp": "なんか怪しいよねぇ。",
-  "en": "",
+  "en": "Sounds kinda fishy, doesn't it?",
   "ctx": "#10",
   "msg": "1f2d"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "13560:1f53",
   "jp": "でも現実に戦争にはならずに",
-  "en": "",
+  "en": "And yet, war has in fact been averted. It seems the soldiers posted at the border are now being withdrawn.",
   "ctx": "#10",
   "msg": "1fcb"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "13560:1fef",
   "jp": "ふーん、",
-  "en": "",
+  "en": "Hmm. Well, strange things do happen.",
   "ctx": "#10",
   "msg": "201f"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "13560:2043",
   "jp": "ドラゴンかぁ…",
-  "en": "",
+  "en": "A dragon, huh...",
   "ctx": "#10",
   "msg": "2054"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "13560:20dd",
   "jp": "いやー、ご苦労さまでした！",
-  "en": "",
+  "en": "Whew, great work out there!",
   "ctx": "#30",
   "msg": "20fa"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "13560:2129",
   "jp": "なんのマネだ、これは？",
-  "en": "",
+  "en": "What is the meaning of this?",
   "ctx": "#30",
   "msg": "2142"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "13560:2166",
   "jp": "へへ～、かっこいいでしょ。",
-  "en": "",
+  "en": "Heh heh, pretty cool, huh? It's a thank-you for all your hard work.",
   "ctx": "#30",
   "msg": "21a4"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "13560:21ca",
   "jp": "………",
-  "en": "",
+  "en": "...Is this not what they call a collar?",
   "ctx": "#30",
   "msg": "21fc"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "13560:2220",
   "jp": "そうだよ。",
-  "en": "",
+  "en": "Sure is.",
   "ctx": "#30",
   "msg": "222d"
  },
@@ -1598,7 +1598,7 @@
  {
   "id": "13560:2280",
   "jp": "なによ、不服なの？",
-  "en": "",
+  "en": "What, you don't like it? And after I had it custom-made for you, too.",
   "ctx": "#30",
   "msg": "22c0"
  },
@@ -1612,7 +1612,7 @@
  {
   "id": "13560:22cc",
   "jp": "これからも長いつきあいになると思って",
-  "en": "",
+  "en": "I splurged on it, you know, since I figure we'll be together a long time.",
   "ctx": "#30",
   "msg": "2310"
  },
@@ -1633,7 +1633,7 @@
  {
   "id": "13560:2336",
   "jp": "長いつきあい？",
-  "en": "",
+  "en": "A long time? Was I not merely to stop the war?",
   "ctx": "#30",
   "msg": "2383"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "13560:23a7",
   "jp": "どうせ暇なんでしょ。",
-  "en": "",
+  "en": "You've got nothing better to do, right? You were lucky enough to be born a dragon, so you've gotta put that power to good use. I'll even help you out.",
   "ctx": "#30",
   "msg": "243d"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "13560:2478",
   "jp": "なにか違ってないか。",
-  "en": "",
+  "en": "Is there not something wrong with this?",
   "ctx": "#30",
   "msg": "248f"
  },
@@ -1717,7 +1717,7 @@
  {
   "id": "13560:24b3",
   "jp": "も～、駄目だよ、",
-  "en": "",
+  "en": "Awww, come on, you're a dragon. You can't go sweating the small stuff.",
   "ctx": "#30",
   "msg": "2506"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "13560:2541",
   "jp": "ふむ、仕方ない、もう少しだけつきあって",
-  "en": "",
+  "en": "Hmm. Very well, I shall keep you company a little longer.",
   "ctx": "#30",
   "msg": "257b"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "13560:259f",
   "jp": "へへ～、やったね。",
-  "en": "",
+  "en": "Heh heh, all right! Then let's keep up the good wooork!!",
   "ctx": "#30",
   "msg": "25e5"
  },

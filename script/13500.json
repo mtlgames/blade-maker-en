@@ -9,7 +9,7 @@
  {
   "id": "13500:014c",
   "jp": "ねぇ、",
-  "en": "",
+  "en": "Hey, where can I find the village chief?",
   "ctx": "#10",
   "msg": "0178"
  },
@@ -30,7 +30,7 @@
  {
   "id": "13500:01c1",
   "jp": "村長ならさっき向こうの方に",
-  "en": "",
+  "en": "The chief? He was over yonder just a while ago.",
   "ctx": "#10",
   "msg": "01f3"
  },
@@ -51,7 +51,7 @@
  {
   "id": "13500:0214",
   "jp": "あんたひょっとして村長が",
-  "en": "",
+  "en": "You wouldn't be that adventurer the chief sent for, would you?",
   "ctx": "#10",
   "msg": "0252"
  },
@@ -72,7 +72,7 @@
  {
   "id": "13500:0276",
   "jp": "そうだけど。",
-  "en": "",
+  "en": "Yep, that's me.",
   "ctx": "#10",
   "msg": "0285"
  },
@@ -86,7 +86,7 @@
  {
   "id": "13500:02ab",
   "jp": "悪いこと言わないから",
-  "en": "",
+  "en": "Take my advice and get yourself home, quick. This village is dying anyhow. Best thing is to just leave it be.",
   "ctx": "#10",
   "msg": "032f"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13500:0353",
   "jp": "はぁ………？",
-  "en": "",
+  "en": "Huh...?",
   "ctx": "#10",
   "msg": "0362"
  },
@@ -135,7 +135,7 @@
  {
   "id": "13500:03ff",
   "jp": "なんなんだろ、いったい？",
-  "en": "",
+  "en": "What was that all about? Oh well, first I've gotta hear what the chief has to say.",
   "ctx": "#10",
   "msg": "0467"
  },
@@ -170,7 +170,7 @@
  {
   "id": "13500:04f0",
   "jp": "こんにちは。",
-  "en": "",
+  "en": "Hello there. Do you know where I can find the village chief?",
   "ctx": "#10",
   "msg": "0535"
  },
@@ -198,7 +198,7 @@
  {
   "id": "13500:057e",
   "jp": "村長はワシだが。",
-  "en": "",
+  "en": "The chief? That'd be me. ... Say, might you be the adventurer who's come from Daland?",
   "ctx": "#10",
   "msg": "05e2"
  },
@@ -233,7 +233,7 @@
  {
   "id": "13500:0606",
   "jp": "そうです。アニタといいます。",
-  "en": "",
+  "en": "That's right. I'm Anita.",
   "ctx": "#10",
   "msg": "0625"
  },
@@ -247,7 +247,7 @@
  {
   "id": "13500:0647",
   "jp": "おぉ、やっと来てくれたか。",
-  "en": "",
+  "en": "Ohh, so you've come at last! ...",
   "ctx": "#10",
   "msg": "0673"
  },
@@ -261,7 +261,7 @@
  {
   "id": "13500:067f",
   "jp": "って、お前さん一人かね？",
-  "en": "",
+  "en": "Wait, you're all on your own?",
   "ctx": "#10",
   "msg": "069a"
  },
@@ -275,7 +275,7 @@
  {
   "id": "13500:06be",
   "jp": "そうだけど。",
-  "en": "",
+  "en": "Yeah, I am. Why, did you ask some others too?",
   "ctx": "#10",
   "msg": "06f4"
  },
@@ -296,14 +296,14 @@
  {
   "id": "13500:0716",
   "jp": "まぁな…",
-  "en": "",
+  "en": "Aye, well...",
   "ctx": "#10",
   "msg": "0721"
  },
  {
   "id": "13500:072d",
   "jp": "やっぱりこんな貧乏村には",
-  "en": "",
+  "en": "So nobody'll come to a dirt-poor village like ours after all, eh...",
   "ctx": "#10",
   "msg": "076b"
  },
@@ -324,7 +324,7 @@
  {
   "id": "13500:078f",
   "jp": "失礼ね、あたしが来たじゃない。",
-  "en": "",
+  "en": "How rude. I came, didn't I?",
   "ctx": "#10",
   "msg": "07b0"
  },
@@ -338,7 +338,7 @@
  {
   "id": "13500:07d2",
   "jp": "でも一人ではなぁ…",
-  "en": "",
+  "en": "Aye, but just the one of you...",
   "ctx": "#10",
   "msg": "07e7"
  },
@@ -352,7 +352,7 @@
  {
   "id": "13500:080b",
   "jp": "仕事の内容にもよるけど、",
-  "en": "",
+  "en": "It depends on the job, but sometimes one person's enough to handle it.",
   "ctx": "#10",
   "msg": "085c"
  },
@@ -373,7 +373,7 @@
  {
   "id": "13500:0868",
   "jp": "とりあえず詳しく話を聞かせて",
-  "en": "",
+  "en": "Anyway, could you fill me in on the details? All I've heard is that some bandits showed up.",
   "ctx": "#10",
   "msg": "08d4"
  },
@@ -408,7 +408,7 @@
  {
   "id": "13500:08f6",
   "jp": "ふむ…",
-  "en": "",
+  "en": "Hmm... Well, y'see, about two months back, a shady-looking bunch settled in up around the old closed mine.",
   "ctx": "#10",
   "msg": "0966"
  },
@@ -436,7 +436,7 @@
  {
   "id": "13500:0972",
   "jp": "様子を見に行ったもんの話では、",
-  "en": "",
+  "en": "Accordin' to a fella who went for a look, it's a bandit gang from Rutania. Seems they fled here with a posse after 'em.",
   "ctx": "#10",
   "msg": "09f4"
  },
@@ -471,7 +471,7 @@
  {
   "id": "13500:0a18",
   "jp": "その話なら知ってるよ。",
-  "en": "",
+  "en": "Oh, I know about them. But for the stragglers to drift all the way out here... Talk about rotten luck.",
   "ctx": "#10",
   "msg": "0a88"
  },
@@ -506,7 +506,7 @@
  {
   "id": "13500:0aaa",
   "jp": "今のところ何も被害は",
-  "en": "",
+  "en": "They've done us no harm so far, mind. But at this rate, the folk here'll get so scared of the bandits they'll up and leave.",
   "ctx": "#10",
   "msg": "0b24"
  },
@@ -534,7 +534,7 @@
  {
   "id": "13500:0b30",
   "jp": "ただでさえさびれとる村じゃ、",
-  "en": "",
+  "en": "The village is dwindlin' as it is. I was hopin' we could get those bandits to leave peaceably, so I decided to hire adventurers, but...",
   "ctx": "#10",
   "msg": "0bcf"
  },
@@ -576,7 +576,7 @@
  {
   "id": "13500:0bf3",
   "jp": "冒険者を呼ぶ以上、",
-  "en": "",
+  "en": "If you're calling in adventurers, I don't see it ending peaceably...",
   "ctx": "#10",
   "msg": "0c2d"
  },
@@ -590,7 +590,7 @@
  {
   "id": "13500:0c39",
   "jp": "ま、とにかく",
-  "en": "",
+  "en": "Well, anyway, you just need them gone, right? Then I can manage it, even on my own.",
   "ctx": "#10",
   "msg": "0ca5"
  },
@@ -625,7 +625,7 @@
  {
   "id": "13500:0cc7",
   "jp": "本当か？",
-  "en": "",
+  "en": "Can you, now?",
   "ctx": "#10",
   "msg": "0cd2"
  },
@@ -639,7 +639,7 @@
  {
   "id": "13500:0cf6",
   "jp": "まぁね。",
-  "en": "",
+  "en": "Sure. If they had a solid leader keeping them in line, that'd be one thing, but a bunch of stragglers won't be all that hard.",
   "ctx": "#10",
   "msg": "0d7f"
  },
@@ -674,7 +674,7 @@
  {
   "id": "13500:0d8b",
   "jp": "そんなに人数がいるわけでも",
-  "en": "",
+  "en": "And there aren't that many of them, are there?",
   "ctx": "#10",
   "msg": "0dbf"
  },
@@ -695,7 +695,7 @@
  {
   "id": "13500:0de1",
   "jp": "ええ。",
-  "en": "",
+  "en": "No, ma'am. When I saw them, there were only about five.",
   "ctx": "#10",
   "msg": "0e2c"
  },
@@ -723,7 +723,7 @@
  {
   "id": "13500:0e50",
   "jp": "５人…か",
-  "en": "",
+  "en": "Five, huh... If I catch them off guard, I've got a shot. So, where are they exactly?",
   "ctx": "#10",
   "msg": "0ea7"
  },
@@ -751,7 +751,7 @@
  {
   "id": "13500:0ec9",
   "jp": "ああ。",
-  "en": "",
+  "en": "Aye, I'll tell you. But don't you go overdoin' it, now.",
   "ctx": "#10",
   "msg": "0ef5"
  },
@@ -772,7 +772,7 @@
  {
   "id": "13500:1072",
   "jp": "確かこの森を抜ければ廃坑が",
-  "en": "",
+  "en": "I'm pretty sure they said the mine's just past this forest... How much farther is it? I'm getting really tired here.",
   "ctx": "#10",
   "msg": "10fc"
  },
@@ -807,7 +807,7 @@
  {
   "id": "13500:1154",
   "jp": "な、なに今の？",
-  "en": "",
+  "en": "Wh-What was that just now? Don't tell me I've walked right into some monster's territory...",
   "ctx": "#10",
   "msg": "11b8"
  },
@@ -842,7 +842,7 @@
  {
   "id": "13500:1222",
   "jp": "うわっちゃ～…",
-  "en": "",
+  "en": "Oh, maaan... Just my luck. Guess I've gotta fight.",
   "ctx": "#10",
   "msg": "1265"
  },
@@ -870,7 +870,7 @@
  {
   "id": "13500:1385",
   "jp": "ふぅ、",
-  "en": "",
+  "en": "Phew, good thing they were only orcs. I just hope the bandits didn't notice all that racket... Now then, better hurry on.",
   "ctx": "#10",
   "msg": "140e"
  },
@@ -912,7 +912,7 @@
  {
   "id": "13500:15a7",
   "jp": "お頭が生きてるってのは",
-  "en": "",
+  "en": "You're sure about this? The boss is alive?",
   "ctx": "#10",
   "msg": "15d9"
  },
@@ -933,7 +933,7 @@
  {
   "id": "13500:15fd",
   "jp": "へい。",
-  "en": "",
+  "en": "Yessir. One of our lookouts saw a smoke signal go up over Crinia way. The boss is alive, ain't no doubt about it.",
   "ctx": "#10",
   "msg": "1688"
  },
@@ -975,7 +975,7 @@
  {
   "id": "13500:16ac",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see. Now that's good news.",
   "ctx": "#10",
   "msg": "16d6"
  },
@@ -996,7 +996,7 @@
  {
   "id": "13500:16fa",
   "jp": "どうしやす、兄貴。",
-  "en": "",
+  "en": "What'll we do, bro? Do we head for Crinia?",
   "ctx": "#10",
   "msg": "1730"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "13500:1754",
   "jp": "あわてるな。",
-  "en": "",
+  "en": "Don't rush. The boss made it through in one piece. We can't go see him without bringing a gift, now can we?",
   "ctx": "#10",
   "msg": "17ba"
  },
@@ -1052,7 +1052,7 @@
  {
   "id": "13500:17de",
   "jp": "手土産ってなんです？",
-  "en": "",
+  "en": "A gift? Like what?",
   "ctx": "#10",
   "msg": "17f5"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "13500:1819",
   "jp": "ここだよ。",
-  "en": "",
+  "en": "This place.",
   "ctx": "#10",
   "msg": "1826"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "13500:184a",
   "jp": "ここって…",
-  "en": "",
+  "en": "This place... Ya mean this old mine?",
   "ctx": "#10",
   "msg": "1872"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "13500:1896",
   "jp": "ここをアジトにするとしても",
-  "en": "",
+  "en": "Ain't it way too cramped to use as a hideout?",
   "ctx": "#10",
   "msg": "18d2"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "13500:18f6",
   "jp": "これを見ろ。",
-  "en": "",
+  "en": "Take a look at this.",
   "ctx": "#10",
   "msg": "1905"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "13500:1958",
   "jp": "なんです、その石は？",
-  "en": "",
+  "en": "What's that rock? Don't tell me it's a jewel?",
   "ctx": "#10",
   "msg": "1992"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "13500:19b6",
   "jp": "武鉄鉱っていう鉱石だ。",
-  "en": "",
+  "en": "It's an ore called Black Ore. There's a vein of it here.",
   "ctx": "#10",
   "msg": "19f2"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "13500:1a16",
   "jp": "ぶてっこう？",
-  "en": "",
+  "en": "Black Ore?",
   "ctx": "#10",
   "msg": "1a25"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "13500:1a49",
   "jp": "武器を作るのに欠かせない鉱石さ。",
-  "en": "",
+  "en": "You can't make weapons without it. And it fetches good money.",
   "ctx": "#10",
   "msg": "1a89"
  },
@@ -1213,7 +1213,7 @@
  {
   "id": "13500:1aad",
   "jp": "なるほど、",
-  "en": "",
+  "en": "I get it. So that's gonna be our gift to the boss, huh?",
   "ctx": "#10",
   "msg": "1af0"
  },
@@ -1241,7 +1241,7 @@
  {
   "id": "13500:1b14",
   "jp": "これだけじゃない。",
-  "en": "",
+  "en": "That's not all. You know the village at the foot of the mountain? We'll put that lot to work digging tunnels. We get the mine running again, then present it to the boss.",
   "ctx": "#10",
   "msg": "1bbe"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "13500:1be2",
   "jp": "そいつはいい。",
-  "en": "",
+  "en": "Now that's a good one! The boss is gonna be real proud of us, I bet.",
   "ctx": "#10",
   "msg": "1c25"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "13500:1c49",
   "jp": "大変だぁ！！！",
-  "en": "",
+  "en": "We got troubllle!!!",
   "ctx": "#10",
   "msg": "1c5a"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "13500:1ce9",
   "jp": "追っ手が、追っ手が…",
-  "en": "",
+  "en": "They're after us, they're...",
   "ctx": "#10",
   "msg": "1d00"
  },
@@ -1346,7 +1346,7 @@
  {
   "id": "13500:1d4f",
   "jp": "なにぃ、追っ手だと！！",
-  "en": "",
+  "en": "What!? They've tracked us down!?",
   "ctx": "#10",
   "msg": "1d68"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "13500:1dbe",
   "jp": "ぐあああっ！！",
-  "en": "",
+  "en": "Gwaaagh!!",
   "ctx": "#10",
   "msg": "1dcf"
  },
@@ -1374,7 +1374,7 @@
  {
   "id": "13500:1e43",
   "jp": "あんた達の悪行もここ迄よ。",
-  "en": "",
+  "en": "Your evil deeds end here! I'll finish off the whole lot of you, so get ready!!",
   "ctx": "#10",
   "msg": "1e9c"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "13500:1eeb",
   "jp": "ちっ、",
-  "en": "",
+  "en": "Tch! Like hell I'm dying in a place like this!",
   "ctx": "#10",
   "msg": "1f1b"
  },
@@ -1423,7 +1423,7 @@
  {
   "id": "13500:203b",
   "jp": "ふぅ、ざっとこんなもんよね。",
-  "en": "",
+  "en": "Phew, nothing to it! ...",
   "ctx": "#10",
   "msg": "206a"
  },
@@ -1437,7 +1437,7 @@
  {
   "id": "13500:2076",
   "jp": "あれっ、これなんだろ？",
-  "en": "",
+  "en": "Huh? What's this?",
   "ctx": "#10",
   "msg": "208f"
  },
@@ -1451,7 +1451,7 @@
  {
   "id": "13500:20ea",
   "jp": "山賊が持ってたのかなぁ？",
-  "en": "",
+  "en": "Did the bandits have this on them? It's kinda shiny. Maybe it's a jewel or something... Oh well, finders keepers.",
   "ctx": "#10",
   "msg": "215e"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "13500:21b1",
   "jp": "さて、",
-  "en": "",
+  "en": "Now then, I'd better head back to the village and tell everybody.",
   "ctx": "#10",
   "msg": "21f0"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "13500:239a",
   "jp": "お出迎えごくろうさま～。",
-  "en": "",
+  "en": "Aww, a welcome party! Thanks!",
   "ctx": "#10",
   "msg": "23b5"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "13500:23d7",
   "jp": "おぉ、無事だったかね。",
-  "en": "",
+  "en": "Ohh, you're safe, are you?",
   "ctx": "#10",
   "msg": "23f0"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "13500:2414",
   "jp": "ぴんぴんしてるよ。",
-  "en": "",
+  "en": "Fit as a fiddle. And I got the job all taken care of, too.",
   "ctx": "#10",
   "msg": "245d"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "13500:247f",
   "jp": "なんと、",
-  "en": "",
+  "en": "Well, I never! You mean you drove off those bandits, too?",
   "ctx": "#10",
   "msg": "24be"
  },
@@ -1605,7 +1605,7 @@
  {
   "id": "13500:24f8",
   "jp": "それが仕事でしょ。",
-  "en": "",
+  "en": "That was the job, wasn't it?",
   "ctx": "#10",
   "msg": "250d"
  },
@@ -1619,7 +1619,7 @@
  {
   "id": "13500:252f",
   "jp": "いや、",
-  "en": "",
+  "en": "Aye, but I never thought you'd go that far all on your own.",
   "ctx": "#10",
   "msg": "257a"
  },
@@ -1647,7 +1647,7 @@
  {
   "id": "13500:259e",
   "jp": "大したもんでしょ。",
-  "en": "",
+  "en": "Pretty impressive, huh? Oh, that's right! Do you know what this is?",
   "ctx": "#10",
   "msg": "25eb"
  },
@@ -1681,7 +1681,7 @@
  {
   "id": "13500:266a",
   "jp": "これをどこで？",
-  "en": "",
+  "en": "Where did you get this?",
   "ctx": "#10",
   "msg": "267b"
  },
@@ -1695,7 +1695,7 @@
  {
   "id": "13500:269f",
   "jp": "廃鉱の中で拾ったんだけど。",
-  "en": "",
+  "en": "I picked it up in the old mine.",
   "ctx": "#10",
   "msg": "26bc"
  },
@@ -1723,7 +1723,7 @@
  {
   "id": "13500:272c",
   "jp": "おい、これを見ろ。",
-  "en": "",
+  "en": "Hey, take a look at this.",
   "ctx": "#10",
   "msg": "2741"
  },
@@ -1736,7 +1736,7 @@
  {
   "id": "13500:27ad",
   "jp": "これは！！",
-  "en": "",
+  "en": "This is...!!",
   "ctx": "#10",
   "msg": "27ba"
  },
@@ -1750,7 +1750,7 @@
  {
   "id": "13500:2815",
   "jp": "？？？",
-  "en": "",
+  "en": "??? What's the matter?",
   "ctx": "#10",
   "msg": "2833"
  },
@@ -1771,7 +1771,7 @@
  {
   "id": "13500:2878",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you so very much. With this, our village may truly be saved.",
   "ctx": "#10",
   "msg": "28cb"
  },
@@ -1799,7 +1799,7 @@
  {
   "id": "13500:28ef",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#10",
   "msg": "28f6"
  },
@@ -1813,7 +1813,7 @@
  {
   "id": "13500:2918",
   "jp": "今日は私の家でゆっくりと",
-  "en": "",
+  "en": "Please, stay at my house today and have a good, long rest. We can't offer you much, but allow us to thank you in every way we can.",
   "ctx": "#10",
   "msg": "29b1"
  },
@@ -1855,14 +1855,14 @@
  {
   "id": "13500:29d5",
   "jp": "え、あ、ありがとう。",
-  "en": "",
+  "en": "Huh? Oh, th-thanks.",
   "ctx": "#10",
   "msg": "29ec"
  },
  {
   "id": "13500:29f8",
   "jp": "（う～ん、なんなんだろ？",
-  "en": "",
+  "en": "(Hmm, what's this all about? But hey, they look happy, so I guess it's fine.)",
   "ctx": "#10",
   "msg": "2a4d"
  },

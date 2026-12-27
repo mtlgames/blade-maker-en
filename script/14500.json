@@ -9,7 +9,7 @@
  {
   "id": "14500:00fb",
   "jp": "ダーラントの冒険者はまだ",
-  "en": "",
+  "en": "Isn't that adventurer from Daland here yet?",
   "ctx": "#10",
   "msg": "012b"
  },
@@ -30,7 +30,7 @@
  {
   "id": "14500:014b",
   "jp": "今日到着するはずですが。",
-  "en": "",
+  "en": "Should be arriving today.",
   "ctx": "#10",
   "msg": "0166"
  },
@@ -44,7 +44,7 @@
  {
   "id": "14500:0186",
   "jp": "やっと砂嵐が過ぎて天候が",
-  "en": "",
+  "en": "The sandstorm's finally passed and the weather's cleared up. If we miss this chance, all the money we paid the crown for the dig goes to waste!",
   "ctx": "#10",
   "msg": "0213"
  },
@@ -86,7 +86,7 @@
  {
   "id": "14500:0233",
   "jp": "分かっています。",
-  "en": "",
+  "en": "I'm aware of that. But there is nothing we can do about it ourselves. Let's wait until the adventurer gets here.",
   "ctx": "#10",
   "msg": "02a7"
  },
@@ -121,7 +121,7 @@
  {
   "id": "14500:02c7",
   "jp": "ふぅ………",
-  "en": "",
+  "en": "Haah... But why do we have to have such rotten luck?",
   "ctx": "#10",
   "msg": "030e"
  },
@@ -149,7 +149,7 @@
  {
   "id": "14500:0382",
   "jp": "あの、ヤザン様はこちらに",
-  "en": "",
+  "en": "Excuse me, might I find Yazan-sama here?",
   "ctx": "#10",
   "msg": "03c2"
  },
@@ -170,7 +170,7 @@
  {
   "id": "14500:0405",
   "jp": "ん、ああ、",
-  "en": "",
+  "en": "Hm? Oh, yes, I'm Yazan. And who might you be?",
   "ctx": "#10",
   "msg": "0431"
  },
@@ -191,7 +191,7 @@
  {
   "id": "14500:0455",
   "jp": "イリスと申します。",
-  "en": "",
+  "en": "My name is Ylis. I have come from Daland.",
   "ctx": "#10",
   "msg": "048b"
  },
@@ -212,7 +212,7 @@
  {
   "id": "14500:04ab",
   "jp": "………ひょっとしてあんたが",
-  "en": "",
+  "en": "... Don't tell me you're the adventurer?",
   "ctx": "#10",
   "msg": "04d9"
  },
@@ -233,7 +233,7 @@
  {
   "id": "14500:04fd",
   "jp": "はい、そうです。",
-  "en": "",
+  "en": "Yes, that's right.",
   "ctx": "#10",
   "msg": "0510"
  },
@@ -247,7 +247,7 @@
  {
   "id": "14500:0530",
   "jp": "…他には誰かいないのかね？",
-  "en": "",
+  "en": "...Is there no one else?",
   "ctx": "#10",
   "msg": "054d"
  },
@@ -261,7 +261,7 @@
  {
   "id": "14500:0571",
   "jp": "いえ、私一人です。",
-  "en": "",
+  "en": "No, I am alone.",
   "ctx": "#10",
   "msg": "0586"
  },
@@ -275,7 +275,7 @@
  {
   "id": "14500:05a6",
   "jp": "なんてこった！",
-  "en": "",
+  "en": "Oh, good grief! You're joking!",
   "ctx": "#10",
   "msg": "05ca"
  },
@@ -310,7 +310,7 @@
  {
   "id": "14500:0617",
   "jp": "本当にキミ一人なのかね。",
-  "en": "",
+  "en": "It's really only you?",
   "ctx": "#10",
   "msg": "0632"
  },
@@ -324,7 +324,7 @@
  {
   "id": "14500:0656",
   "jp": "ええ、間違いありません。",
-  "en": "",
+  "en": "Yes, quite certain.",
   "ctx": "#10",
   "msg": "0671"
  },
@@ -338,7 +338,7 @@
  {
   "id": "14500:0691",
   "jp": "終わりだ、",
-  "en": "",
+  "en": "It's over. It's all over, everything...",
   "ctx": "#10",
   "msg": "06b9"
  },
@@ -359,7 +359,7 @@
  {
   "id": "14500:06dd",
   "jp": "？？？",
-  "en": "",
+  "en": "??? Whatever is the matter?",
   "ctx": "#10",
   "msg": "070b"
  },
@@ -380,7 +380,7 @@
  {
   "id": "14500:072b",
   "jp": "せっかく財産全てをなげうって、",
-  "en": "",
+  "en": "And after I threw in my whole fortune and staked it on this dig!",
   "ctx": "#10",
   "msg": "0773"
  },
@@ -394,7 +394,7 @@
  {
   "id": "14500:077f",
   "jp": "砂嵐で足止め喰らうわ、",
-  "en": "",
+  "en": "First a sandstorm pins us down, then the ruin we finally find is crawling with monsters, and the adventurer we call in to clear them out is...",
   "ctx": "#10",
   "msg": "0810"
  },
@@ -436,7 +436,7 @@
  {
   "id": "14500:0834",
   "jp": "心配なさらなくても大丈夫です。",
-  "en": "",
+  "en": "There's no need to worry. I will not let you down.",
   "ctx": "#10",
   "msg": "087c"
  },
@@ -457,7 +457,7 @@
  {
   "id": "14500:08d3",
   "jp": "………",
-  "en": "",
+  "en": "... Your workplace is the temple in the cave, further in that way.",
   "ctx": "#10",
   "msg": "0918"
  },
@@ -485,7 +485,7 @@
  {
   "id": "14500:095b",
   "jp": "なにを言い出すんだ！",
-  "en": "",
+  "en": "What are you saying!?",
   "ctx": "#10",
   "msg": "0972"
  },
@@ -499,7 +499,7 @@
  {
   "id": "14500:0992",
   "jp": "他にあてになる人がいない以上",
-  "en": "",
+  "en": "We've no one else to turn to, so what choice is there? Or will you be going in yourself?",
   "ctx": "#10",
   "msg": "09f3"
  },
@@ -541,7 +541,7 @@
  {
   "id": "14500:0a3c",
   "jp": "遺跡の中に巣くってるモンスター",
-  "en": "",
+  "en": "Get rid of the monsters nesting in the ruin, and you'll be paid as we agreed.",
   "ctx": "#10",
   "msg": "0a99"
  },
@@ -562,7 +562,7 @@
  {
   "id": "14500:0aa5",
   "jp": "だが、絶対に遺跡の中にある",
-  "en": "",
+  "en": "But you're not to lay a finger on any item inside. We hold the dig permit, so those belong to us.",
   "ctx": "#10",
   "msg": "0b1f"
  },
@@ -597,7 +597,7 @@
  {
   "id": "14500:0b43",
   "jp": "分かっています。",
-  "en": "",
+  "en": "I understand. I will keep my promise.",
   "ctx": "#10",
   "msg": "0b6f"
  },
@@ -618,7 +618,7 @@
  {
   "id": "14500:0b8f",
   "jp": "じゃ、頼みましたよ。",
-  "en": "",
+  "en": "Then it's in your hands.",
   "ctx": "#10",
   "msg": "0ba6"
  },
@@ -632,7 +632,7 @@
  {
   "id": "14500:0c3f",
   "jp": "死んでしまうかもしれんぞ、",
-  "en": "",
+  "en": "That woman could end up dead, you know.",
   "ctx": "#10",
   "msg": "0c6d"
  },
@@ -653,7 +653,7 @@
  {
   "id": "14500:0c8d",
   "jp": "死ぬことくらい",
-  "en": "",
+  "en": "I'm sure she's prepared to die. It's a business for her, too.",
   "ctx": "#10",
   "msg": "0ce2"
  },
@@ -681,7 +681,7 @@
  {
   "id": "14500:0e55",
   "jp": "思ったほど空気が濁ってない…",
-  "en": "",
+  "en": "The air is less stale than I expected... Is this ruin really untouched?",
   "ctx": "#10",
   "msg": "0e9b"
  },
@@ -702,14 +702,14 @@
  {
   "id": "14500:0f19",
   "jp": "この石像………",
-  "en": "",
+  "en": "This statue...",
   "ctx": "#10",
   "msg": "0f2a"
  },
  {
   "id": "14500:0f36",
   "jp": "ふぅ、これじゃあ大したものは",
-  "en": "",
+  "en": "Haah. I don't suppose this ruin has anything much to offer.",
   "ctx": "#10",
   "msg": "0f74"
  },
@@ -744,7 +744,7 @@
  {
   "id": "14500:1045",
   "jp": "それじゃ、",
-  "en": "",
+  "en": "Well then, shall we start the cleaning?",
   "ctx": "#10",
   "msg": "1073"
  },
@@ -765,7 +765,7 @@
  {
   "id": "14500:11df",
   "jp": "皇帝の治世を讃える…か。",
-  "en": "",
+  "en": "In praise of the emperor's reign... So it's a kind of tomb. I doubt there is anything here that would help him...",
   "ctx": "#10",
   "msg": "1255"
  },
@@ -800,7 +800,7 @@
  {
   "id": "14500:1275",
   "jp": "おお！！！",
-  "en": "",
+  "en": "Ohhh!!! You drove them all off?",
   "ctx": "#10",
   "msg": "12a7"
  },
@@ -821,7 +821,7 @@
  {
   "id": "14500:1336",
   "jp": "たいしたもんだ、",
-  "en": "",
+  "en": "Impressive. That many of them, all on your own.",
   "ctx": "#10",
   "msg": "136e"
  },
@@ -842,7 +842,7 @@
  {
   "id": "14500:1392",
   "jp": "報酬のほう、",
-  "en": "",
+  "en": "Now, about my payment, if you please.",
   "ctx": "#10",
   "msg": "13c2"
  },
@@ -863,7 +863,7 @@
  {
   "id": "14500:13e2",
   "jp": "もちろんだとも、",
-  "en": "",
+  "en": "But of course! After such quick, clean work, I'll pay you more than we promised!!",
   "ctx": "#10",
   "msg": "1450"
  },
@@ -898,7 +898,7 @@
  {
   "id": "14500:1474",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "ctx": "#10",
   "msg": "148d"
  },
@@ -912,7 +912,7 @@
  {
   "id": "14500:15f3",
   "jp": "ただいま。",
-  "en": "",
+  "en": "I'm home.",
   "ctx": "#10",
   "msg": "1600"
  },
@@ -926,7 +926,7 @@
  {
   "id": "14500:1663",
   "jp": "今回はね、",
-  "en": "",
+  "en": "You know, this time I went all the way out by the Great Sand Sea. You and I went there together once when we were little, remember, Bezel? Father and Mother were still alive back then...",
   "ctx": "#30",
   "msg": "1723"
  },
@@ -975,7 +975,7 @@
  {
   "id": "14500:1747",
   "jp": "ベゼルの好きな場所だったよね。",
-  "en": "",
+  "en": "You loved that place, didn't you, Bezel? I'd like to show it to you again...",
   "ctx": "#30",
   "msg": "1787"
  },
@@ -996,7 +996,7 @@
  {
   "id": "14500:17ab",
   "jp": "でもそのためにはお姉ちゃんが",
-  "en": "",
+  "en": "But for that, your big sister has to work hard, doesn't she? I didn't find any clues on this job, but I promise I'll find a way to put you back the way you were, Bezel.",
   "ctx": "#30",
   "msg": "1867"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "14500:188b",
   "jp": "もう少しの辛抱だからね。",
-  "en": "",
+  "en": "Just hold on a little longer, all right?",
   "ctx": "#30",
   "msg": "18a6"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "14500:18ca",
   "jp": "それじゃ、おやすみ。",
-  "en": "",
+  "en": "Well then, good night.",
   "ctx": "#30",
   "msg": "18e1"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "14500:1905",
   "jp": "愛してるわ、ベゼル。",
-  "en": "",
+  "en": "I love you, Bezel.",
   "ctx": "#30",
   "msg": "191c"
  }

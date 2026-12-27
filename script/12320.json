@@ -9,7 +9,7 @@
  {
   "id": "12320:015c",
   "jp": "すいません、もう閉店…",
-  "en": "",
+  "en": "I'm sorry, we're already closed... Oh, Ford-san!",
   "ctx": "#10",
   "msg": "0192"
  },
@@ -30,7 +30,7 @@
  {
   "id": "12320:026e",
   "jp": "すいません、お店が終わっている",
-  "en": "",
+  "en": "I'm sorry to intrude when the shop has already closed.",
   "ctx": "#10",
   "msg": "02b0"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12320:02d4",
   "jp": "いや、別にかまわないけど。",
-  "en": "",
+  "en": "No, I don't mind. And who's this with you?",
   "ctx": "#10",
   "msg": "0308"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12320:0363",
   "jp": "私はフィア。",
-  "en": "",
+  "en": "I'm Fia. So you're the owner here?",
   "ctx": "#10",
   "msg": "038f"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12320:03b3",
   "jp": "ええ、アレフといいます。",
-  "en": "",
+  "en": "Yes, my name's Alef.",
   "ctx": "#10",
   "msg": "03ce"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12320:03f2",
   "jp": "ふ～ん…",
-  "en": "",
+  "en": "Hmm... Not bad.",
   "ctx": "#10",
   "msg": "0412"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12320:0436",
   "jp": "まぁまぁ？",
-  "en": "",
+  "en": "Not bad?",
   "ctx": "#10",
   "msg": "0443"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12320:0469",
   "jp": "実はアレフさん、彼女のことで",
-  "en": "",
+  "en": "The fact is, Alef-san, I have a favor to ask of you concerning her.",
   "ctx": "#10",
   "msg": "04a7"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12320:04cb",
   "jp": "お願い？",
-  "en": "",
+  "en": "A favor?",
   "ctx": "#10",
   "msg": "04d6"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12320:04fc",
   "jp": "彼女をアイテム職人として雇って",
-  "en": "",
+  "en": "I would like you to hire her as an item crafter.",
   "ctx": "#10",
   "msg": "0534"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12320:0558",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh? Where's this coming from?",
   "ctx": "#10",
   "msg": "057c"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12320:05a2",
   "jp": "彼女にはこの街にいて貰わないと",
-  "en": "",
+  "en": "I need her to stay in this city, you see. Could I possibly prevail upon you?",
   "ctx": "#10",
   "msg": "05fd"
  },
@@ -247,20 +247,20 @@
  {
   "id": "12320:0621",
   "jp": "う～ん…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "062c"
  },
  {
   "id": "12320:066f",
   "jp": "!0雇う",
-  "en": "",
+  "en": "Hire her",
   "ctx": "#E0"
  },
  {
   "id": "12320:067e",
   "jp": "雇わない",
-  "en": "",
+  "en": "Don't hire her",
   "ctx": "#E0"
  },
  {
@@ -273,7 +273,7 @@
  {
   "id": "12320:06df",
   "jp": "!2そこまで言うんだったら、",
-  "en": "",
+  "en": "Well, if it means that much to you, she can work here. Come by the shop from tomorrow, if you like.",
   "ctx": "#10",
   "msg": "073c"
  },
@@ -301,7 +301,7 @@
  {
   "id": "12320:0762",
   "jp": "ほんとうですか、ありがとう",
-  "en": "",
+  "en": "Do you mean it? Thank you very much.",
   "ctx": "#10",
   "msg": "0794"
  },
@@ -322,7 +322,7 @@
  {
   "id": "12320:07b8",
   "jp": "それじゃ明日からよろしくね、",
-  "en": "",
+  "en": "Then I'll see you tomorrow, Alef-san.",
   "ctx": "#10",
   "msg": "07ec"
  },
@@ -343,7 +343,7 @@
  {
   "id": "12320:0810",
   "jp": "ええ、こちらこそ。",
-  "en": "",
+  "en": "Yes, glad to have you.",
   "ctx": "#10",
   "msg": "0825"
  },
@@ -357,7 +357,7 @@
  {
   "id": "12320:086c",
   "jp": "さて、働くところも決まったし、",
-  "en": "",
+  "en": "Well, that's my job settled. Shall we go out for a drink, Ford-kun?",
   "ctx": "#10",
   "msg": "08c1"
  },
@@ -385,7 +385,7 @@
  {
   "id": "12320:08e7",
   "jp": "ええ、そうですね。",
-  "en": "",
+  "en": "Yes, let's do that.",
   "ctx": "#10",
   "msg": "08fc"
  },
@@ -399,7 +399,7 @@
  {
   "id": "12320:095a",
   "jp": "!2ごめん、いまうちにはそんな",
-  "en": "",
+  "en": "Sorry, we just can't afford it right now.",
   "ctx": "#10",
   "msg": "0992"
  },
@@ -420,7 +420,7 @@
  {
   "id": "12320:09b8",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see... Then I have no choice but to ask elsewhere.",
   "ctx": "#10",
   "msg": "09ea"
  },

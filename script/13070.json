@@ -9,7 +9,7 @@
  {
   "id": "13070:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13070:0221",
   "jp": "よぉアニタ、こないだの仕事は",
-  "en": "",
+  "en": "Hey, Anita. How'd that last job go?",
   "ctx": "#10",
   "msg": "0259"
  },
@@ -51,7 +51,7 @@
  {
   "id": "13070:0292",
   "jp": "その話しはしたくないよ。",
-  "en": "",
+  "en": "I don't wanna talk about it.",
   "ctx": "#10",
   "msg": "02ad"
  },
@@ -65,7 +65,7 @@
  {
   "id": "13070:02d1",
   "jp": "え、あ、そうだったのか。",
-  "en": "",
+  "en": "Huh? Oh. It went like that...",
   "ctx": "#10",
   "msg": "02ec"
  },
@@ -85,7 +85,7 @@
  {
   "id": "13070:032f",
   "jp": "こないだ売ってもらったやつ、",
-  "en": "",
+  "en": "That stuff you sold me last time was totally useless.",
   "ctx": "#10",
   "msg": "036d"
  },
@@ -99,7 +99,7 @@
  {
   "id": "13070:037e",
   "jp": "今度はもっといい武器を売って",
-  "en": "",
+  "en": "This time you're gonna sell me a better weapon.",
   "ctx": "#10",
   "msg": "03b4"
  },
@@ -120,7 +120,7 @@
  {
   "id": "13070:043c",
   "jp": "こんなもんかな…",
-  "en": "",
+  "en": "Guess that's about right...",
   "ctx": "#10",
   "msg": "044f"
  },
@@ -134,7 +134,7 @@
  {
   "id": "13070:048d",
   "jp": "少しはまけろよ…",
-  "en": "",
+  "en": "You could knock a bit off...",
   "ctx": "#10",
   "msg": "04a0"
  },
@@ -148,7 +148,7 @@
  {
   "id": "13070:04d5",
   "jp": "高いよ…",
-  "en": "",
+  "en": "Too damn expensive...",
   "ctx": "#10",
   "msg": "04e0"
  },
@@ -162,7 +162,7 @@
  {
   "id": "13070:051e",
   "jp": "人のこと馬鹿にしてるの？",
-  "en": "",
+  "en": "Do you take me for an idiot?",
   "ctx": "#10",
   "msg": "0539"
  },
@@ -176,14 +176,14 @@
  {
   "id": "13070:057b",
   "jp": "ろくなのがないや…",
-  "en": "",
+  "en": "Nothing but junk here...",
   "ctx": "#10",
   "msg": "0590"
  },
  {
   "id": "13070:05a8",
   "jp": "今度こそ絶対に負けない！",
-  "en": "",
+  "en": "This time I'm not gonna lose! I've got nothing left to fall back on...",
   "ctx": "#10",
   "msg": "05de"
  },
@@ -204,7 +204,7 @@
  {
   "id": "13070:0684",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "069f"
  }

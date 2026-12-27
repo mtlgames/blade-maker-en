@@ -9,7 +9,7 @@
  {
   "id": "17030:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -37,14 +37,14 @@
  {
   "id": "17030:0252",
   "jp": "いらっしゃい…;",
-  "en": "",
+  "en": "Welcome...",
   "ctx": "#10",
   "msg": "0264"
  },
  {
   "id": "17030:026f",
   "jp": "ませ。",
-  "en": "",
+  "en": "...sir.",
   "ctx": "#10",
   "msg": "0278"
  },
@@ -58,7 +58,7 @@
  {
   "id": "17030:02a0",
   "jp": "………",
-  "en": "",
+  "en": "...It's good work.",
   "ctx": "#10",
   "msg": "02c0"
  },
@@ -79,7 +79,7 @@
  {
   "id": "17030:02e4",
   "jp": "はい？",
-  "en": "",
+  "en": "Pardon?",
   "ctx": "#10",
   "msg": "02ed"
  },
@@ -93,7 +93,7 @@
  {
   "id": "17030:0315",
   "jp": "いい仕事をしていると言った",
-  "en": "",
+  "en": "I said, you do good work.",
   "ctx": "#10",
   "msg": "0341"
  },
@@ -114,7 +114,7 @@
  {
   "id": "17030:0365",
   "jp": "いい仕事…ですか。",
-  "en": "",
+  "en": "Good work... you think so?",
   "ctx": "#10",
   "msg": "037a"
  },
@@ -128,7 +128,7 @@
  {
   "id": "17030:03a2",
   "jp": "多くの者に必要とされ、",
-  "en": "",
+  "en": "To be needed by many, and to answer that need. That is work worth doing.",
   "ctx": "#10",
   "msg": "03f5"
  },
@@ -149,13 +149,13 @@
  {
   "id": "17030:0438",
   "jp": "!0そんなものかな",
-  "en": "",
+  "en": "I suppose so",
   "ctx": "#E0"
  },
  {
   "id": "17030:0451",
   "jp": "よく分からない",
-  "en": "",
+  "en": "I'm not sure I follow",
   "ctx": "#E0"
  },
  {
@@ -168,7 +168,7 @@
  {
   "id": "17030:04b8",
   "jp": "!2確かに武器を必要としている人は",
-  "en": "",
+  "en": "Well, there are certainly plenty of people who need weapons. When I can give a customer what he's after and he goes away happy, it does feel pretty good.",
   "ctx": "#10",
   "msg": "0553"
  },
@@ -210,7 +210,7 @@
  {
   "id": "17030:057b",
   "jp": "その心を忘れぬ事だ。",
-  "en": "",
+  "en": "Never lose that spirit. Keep it, and you won't come to ruin.",
   "ctx": "#10",
   "msg": "05b9"
  },
@@ -252,7 +252,7 @@
  {
   "id": "17030:0645",
   "jp": "必要とされているかどうかとか、",
-  "en": "",
+  "en": "I can't say I ever really notice whether I'm needed or not.",
   "ctx": "#10",
   "msg": "0687"
  },
@@ -273,7 +273,7 @@
  {
   "id": "17030:06af",
   "jp": "今はな。",
-  "en": "",
+  "en": "Not now, no. But in time, you will come to understand.",
   "ctx": "#10",
   "msg": "06ee"
  },
@@ -301,7 +301,7 @@
  {
   "id": "17030:0712",
   "jp": "はぁ…",
-  "en": "",
+  "en": "Uh-huh...",
   "ctx": "#10",
   "msg": "071b"
  },
@@ -315,7 +315,7 @@
  {
   "id": "17030:0743",
   "jp": "うらやましいものだな。",
-  "en": "",
+  "en": "I envy you.",
   "ctx": "#10",
   "msg": "075c"
  },
@@ -329,7 +329,7 @@
  {
   "id": "17030:0780",
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#10",
   "msg": "0789"
  },
@@ -343,14 +343,14 @@
  {
   "id": "17030:07b1",
   "jp": "いや、なんでもない。",
-  "en": "",
+  "en": "No. It's nothing.",
   "ctx": "#10",
   "msg": "07c8"
  },
  {
   "id": "17030:07db",
   "jp": "そういえばこの間買ったやつは",
-  "en": "",
+  "en": "Come to think of it, what I bought the other day served me well. I hope you'll sell me something good today, too.",
   "ctx": "#10",
   "msg": "0851"
  },
@@ -385,7 +385,7 @@
  {
   "id": "17030:08e2",
   "jp": "すまんな。",
-  "en": "",
+  "en": "Much obliged.",
   "ctx": "#10",
   "msg": "08ef"
  },
@@ -413,7 +413,7 @@
  {
   "id": "17030:0985",
   "jp": "高いな…",
-  "en": "",
+  "en": "Expensive...",
   "ctx": "#10",
   "msg": "0990"
  },
@@ -427,7 +427,7 @@
  {
   "id": "17030:09db",
   "jp": "感心できんやり方だな。",
-  "en": "",
+  "en": "I don't care for your methods.",
   "ctx": "#10",
   "msg": "09f4"
  },
@@ -441,7 +441,7 @@
  {
   "id": "17030:0a3a",
   "jp": "品切れとはついてないな。",
-  "en": "",
+  "en": "Sold out. Just my luck.",
   "ctx": "#10",
   "msg": "0a55"
  },
@@ -455,7 +455,7 @@
  {
   "id": "17030:0afb",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0b16"
  },
@@ -469,7 +469,7 @@
  {
   "id": "17030:0b67",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Phew...",
   "ctx": "#10",
   "msg": "0b70"
  },
@@ -483,7 +483,7 @@
  {
   "id": "17030:0bb7",
   "jp": "なんだかいつもと違ったね。",
-  "en": "",
+  "en": "He was different today, huh?",
   "ctx": "#10",
   "msg": "0bd4"
  },
@@ -497,7 +497,7 @@
  {
   "id": "17030:0bf8",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah. I wonder if something happened.",
   "ctx": "#10",
   "msg": "0c20"
  },

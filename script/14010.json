@@ -9,7 +9,7 @@
  {
   "id": "14010:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14010:0221",
   "jp": "こんにちわ。",
-  "en": "",
+  "en": "Good day.",
   "ctx": "#10",
   "msg": "0230"
  },
@@ -37,7 +37,7 @@
  {
   "id": "14010:0254",
   "jp": "いらっしゃい、イリスさん。",
-  "en": "",
+  "en": "Welcome, Ylis-san.",
   "ctx": "#10",
   "msg": "0271"
  },
@@ -51,7 +51,7 @@
  {
   "id": "14010:0295",
   "jp": "もうお店には慣れましたか？",
-  "en": "",
+  "en": "Have you gotten used to the shop yet?",
   "ctx": "#10",
   "msg": "02b2"
  },
@@ -65,26 +65,26 @@
  {
   "id": "14010:02d6",
   "jp": "えっ、そうですね…",
-  "en": "",
+  "en": "Oh, well, let me see...",
   "ctx": "#10",
   "msg": "02eb"
  },
  {
   "id": "14010:032e",
   "jp": "!0慣れた",
-  "en": "",
+  "en": "I'm used to it",
   "ctx": "#E0"
  },
  {
   "id": "14010:033f",
   "jp": "まだまだ",
-  "en": "",
+  "en": "Not yet",
   "ctx": "#E0"
  },
  {
   "id": "14010:0350",
   "jp": "ぼちぼち",
-  "en": "",
+  "en": "Getting there",
   "ctx": "#E0"
  },
  {
@@ -97,7 +97,7 @@
  {
   "id": "14010:03b3",
   "jp": "!2もう慣れましたよ。",
-  "en": "",
+  "en": "I'm used to it now. I was made to help out with all sorts of things when I was little, after all.",
   "ctx": "#10",
   "msg": "040c"
  },
@@ -118,7 +118,7 @@
  {
   "id": "14010:0418",
   "jp": "悲しいことに身体の方が商売の",
-  "en": "",
+  "en": "Sad to say, my body seems to remember how to run the business.",
   "ctx": "#10",
   "msg": "045c"
  },
@@ -139,7 +139,7 @@
  {
   "id": "14010:0480",
   "jp": "小さい頃に覚えたことは一生",
-  "en": "",
+  "en": "They do say you never forget what you learn as a child.",
   "ctx": "#10",
   "msg": "04c2"
  },
@@ -160,7 +160,7 @@
  {
   "id": "14010:04e6",
   "jp": "どうやらそうらしいです。",
-  "en": "",
+  "en": "It looks like they're right.",
   "ctx": "#10",
   "msg": "0501"
  },
@@ -174,7 +174,7 @@
  {
   "id": "14010:0525",
   "jp": "今のアレスさんの姿を見れば、",
-  "en": "",
+  "en": "If Cliff-san could see you now, Alef-san, I am sure he would be glad.",
   "ctx": "#10",
   "msg": "0569"
  },
@@ -195,7 +195,7 @@
  {
   "id": "14010:058d",
   "jp": "いや、喜ぶと言うよりは、",
-  "en": "",
+  "en": "No, I'd say he'd be smirking more than glad. It seems Dad wanted me to take over from him.",
   "ctx": "#10",
   "msg": "0601"
  },
@@ -230,7 +230,7 @@
  {
   "id": "14010:0648",
   "jp": "!2まだまだですね。",
-  "en": "",
+  "en": "Not yet. I think it'll take a bit more time before I look like a proper shopkeeper.",
   "ctx": "#10",
   "msg": "06a1"
  },
@@ -258,7 +258,7 @@
  {
   "id": "14010:06c5",
   "jp": "そうでもないですよ。",
-  "en": "",
+  "en": "Oh, I would not say that. You look quite the part.",
   "ctx": "#10",
   "msg": "06fb"
  },
@@ -279,7 +279,7 @@
  {
   "id": "14010:071f",
   "jp": "そうですかねぇ…",
-  "en": "",
+  "en": "You really think so...?",
   "ctx": "#10",
   "msg": "0732"
  },
@@ -293,7 +293,7 @@
  {
   "id": "14010:0779",
   "jp": "!2ぼちぼちってとこですか。",
-  "en": "",
+  "en": "I'm getting there, I guess.",
   "ctx": "#10",
   "msg": "0796"
  },
@@ -307,7 +307,7 @@
  {
   "id": "14010:07ba",
   "jp": "ということは、だんだん慣れて",
-  "en": "",
+  "en": "Then that means you are getting used to it, little by little.",
   "ctx": "#10",
   "msg": "07fc"
  },
@@ -328,7 +328,7 @@
  {
   "id": "14010:0820",
   "jp": "まぁそういうことになりますね。",
-  "en": "",
+  "en": "Well, I suppose it does.",
   "ctx": "#10",
   "msg": "0841"
  },
@@ -342,7 +342,7 @@
  {
   "id": "14010:0865",
   "jp": "早くクリフさんみたいになれると",
-  "en": "",
+  "en": "I hope you will soon be just like Cliff-san.",
   "ctx": "#10",
   "msg": "089b"
  },
@@ -377,7 +377,7 @@
  {
   "id": "14010:08ec",
   "jp": "今度はどんなお仕事なんですか、",
-  "en": "",
+  "en": "So what kind of job is it this time, Ylis-san?",
   "ctx": "#10",
   "msg": "0922"
  },
@@ -398,7 +398,7 @@
  {
   "id": "14010:0946",
   "jp": "人捜しです。",
-  "en": "",
+  "en": "I am looking for some missing people. I have to go somewhere rather remote, so I thought I would buy a few things.",
   "ctx": "#10",
   "msg": "09c0"
  },
@@ -433,7 +433,7 @@
  {
   "id": "14010:09e4",
   "jp": "それじゃ、いっぱい買っていって",
-  "en": "",
+  "en": "Then please buy lots and lots!",
   "ctx": "#10",
   "msg": "0a16"
  },
@@ -454,7 +454,7 @@
  {
   "id": "14010:0a9e",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much. Please give me a good price next time, too.",
   "ctx": "#10",
   "msg": "0ad6"
  },
@@ -475,7 +475,7 @@
  {
   "id": "14010:0b0f",
   "jp": "これがあれば次の仕事は上手く",
-  "en": "",
+  "en": "With this, I think my next job will go well.",
   "ctx": "#10",
   "msg": "0b45"
  },
@@ -496,7 +496,7 @@
  {
   "id": "14010:0b75",
   "jp": "高い、ですね…",
-  "en": "",
+  "en": "That is... expensive...",
   "ctx": "#10",
   "msg": "0b86"
  },
@@ -510,7 +510,7 @@
  {
   "id": "14010:0bbf",
   "jp": "そうですか、残念です…",
-  "en": "",
+  "en": "I see. That is a shame...",
   "ctx": "#10",
   "msg": "0bd8"
  },
@@ -531,7 +531,7 @@
  {
   "id": "14010:0c2f",
   "jp": "どうやら私の欲しいものはない",
-  "en": "",
+  "en": "It seems you do not have anything I am looking for.",
   "ctx": "#10",
   "msg": "0c65"
  },
@@ -545,7 +545,7 @@
  {
   "id": "14010:0c7d",
   "jp": "それじゃ、またきますね。",
-  "en": "",
+  "en": "Well then, I will come again.",
   "ctx": "#10",
   "msg": "0c98"
  },
@@ -559,7 +559,7 @@
  {
   "id": "14010:0d3b",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0d56"
  }

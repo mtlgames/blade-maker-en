@@ -9,7 +9,7 @@
  {
   "id": "18040:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18040:0223",
   "jp": "おはようございます。",
-  "en": "",
+  "en": "Good morning.",
   "ctx": "#10",
   "msg": "023a"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18040:025e",
   "jp": "よお、フィアさんにでも会いに",
-  "en": "",
+  "en": "Hey there. Come to see Fia-san, have you?",
   "ctx": "#10",
   "msg": "0290"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18040:02b6",
   "jp": "………",
-  "en": "",
+  "en": "...Please don't joke about that.",
   "ctx": "#10",
   "msg": "02de"
  },
@@ -79,7 +79,7 @@
  {
   "id": "18040:0302",
   "jp": "照れなくてもいいのになぁ。",
-  "en": "",
+  "en": "Aw, no need to be shy.",
   "ctx": "#10",
   "msg": "031f"
  },
@@ -107,7 +107,7 @@
  {
   "id": "18040:0372",
   "jp": "名高い魔女に気に入られてるん",
-  "en": "",
+  "en": "A famous witch has taken a shine to you. Why not look a bit happier about it?",
   "ctx": "#10",
   "msg": "03b8"
  },
@@ -128,7 +128,7 @@
  {
   "id": "18040:03de",
   "jp": "喜べって…",
-  "en": "",
+  "en": "Happier, he says...",
   "ctx": "#10",
   "msg": "03eb"
  },
@@ -142,7 +142,7 @@
  {
   "id": "18040:040f",
   "jp": "なんだ、いやなのか？",
-  "en": "",
+  "en": "What, you don't like it?",
   "ctx": "#10",
   "msg": "0426"
  },
@@ -156,7 +156,7 @@
  {
   "id": "18040:044c",
   "jp": "いえ、そういうわけじゃ…",
-  "en": "",
+  "en": "No, it isn't that...",
   "ctx": "#10",
   "msg": "0467"
  },
@@ -170,7 +170,7 @@
  {
   "id": "18040:048b",
   "jp": "フォードでも困ることが",
-  "en": "",
+  "en": "So even you get flustered sometimes, Ford.",
   "ctx": "#10",
   "msg": "04b9"
  },
@@ -191,7 +191,7 @@
  {
   "id": "18040:04df",
   "jp": "もう勘弁して下さいよ…",
-  "en": "",
+  "en": "Have mercy, please...",
   "ctx": "#10",
   "msg": "04f8"
  },
@@ -205,7 +205,7 @@
  {
   "id": "18040:051c",
   "jp": "分かったよ。",
-  "en": "",
+  "en": "All right, all right. So, what are you buying today?",
   "ctx": "#10",
   "msg": "0552"
  },
@@ -226,7 +226,7 @@
  {
   "id": "18040:05dc",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
   "ctx": "#10",
   "msg": "0637"
  },
@@ -254,7 +254,7 @@
  {
   "id": "18040:0672",
   "jp": "今度は少しくらい安くしてくれる",
-  "en": "",
+  "en": "It would be a great help if you made it a little cheaper next time...",
   "ctx": "#10",
   "msg": "06b4"
  },
@@ -282,7 +282,7 @@
  {
   "id": "18040:06fb",
   "jp": "ふぅ、つらいですねぇ、",
-  "en": "",
+  "en": "Haah... Poverty is such a trial.",
   "ctx": "#10",
   "msg": "0731"
  },
@@ -303,7 +303,7 @@
  {
   "id": "18040:076c",
   "jp": "そういう商売のやり方は、いらぬ",
-  "en": "",
+  "en": "If you do business that way, I think you'll make needless enemies.",
   "ctx": "#10",
   "msg": "07b4"
  },
@@ -324,7 +324,7 @@
  {
   "id": "18040:07f8",
   "jp": "品切れですか…",
-  "en": "",
+  "en": "Sold out...? Ohh, just my luck. What a pity...",
   "ctx": "#10",
   "msg": "0841"
  },
@@ -352,7 +352,7 @@
  {
   "id": "18040:0871",
   "jp": "無茶すんなよ。",
-  "en": "",
+  "en": "Don't do anything crazy. You'd make Fia-san sad.",
   "ctx": "#10",
   "msg": "08a5"
  },
@@ -373,7 +373,7 @@
  {
   "id": "18040:08cb",
   "jp": "………頑張ってきますよ。",
-  "en": "",
+  "en": "...I'll go and do my best.",
   "ctx": "#10",
   "msg": "08e6"
  },
@@ -387,7 +387,7 @@
  {
   "id": "18040:0989",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "09a4"
  }

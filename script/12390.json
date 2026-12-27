@@ -9,7 +9,7 @@
  {
   "id": "12390:0121",
   "jp": "おや、その表情からして",
-  "en": "",
+  "en": "Well, well. From the look on your face, I take it the money is ready.",
   "ctx": "#10",
   "msg": "016e"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12390:0192",
   "jp": "ああ、できてる。",
-  "en": "",
+  "en": "Yeah, it's ready.",
   "ctx": "#10",
   "msg": "01a5"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12390:01c9",
   "jp": "ほぉ、ワシの目に狂いはなかった",
-  "en": "",
+  "en": "Oho, so my eye didn't fail me. You seem to be quite the businessman, you know.",
   "ctx": "#10",
   "msg": "0235"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12390:0259",
   "jp": "世辞はいい、さっさと持ってって",
-  "en": "",
+  "en": "Spare me the flattery. Just take it and go. The money's ready in the back.",
   "ctx": "#10",
   "msg": "02a8"
  },
@@ -114,7 +114,7 @@
  {
   "id": "12390:02ce",
   "jp": "こちらへ。",
-  "en": "",
+  "en": "This way, please.",
   "ctx": "#10",
   "msg": "02db"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12390:04a3",
   "jp": "確かに受け取ったよ。",
-  "en": "",
+  "en": "I have received it in full. Now, if you'll excuse me.",
   "ctx": "#10",
   "msg": "04db"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12390:05a8",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Phew... It's over.",
   "ctx": "#10",
   "msg": "05c6"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12390:05ec",
   "jp": "ええ、ご苦労様でした。",
-  "en": "",
+  "en": "Yes. You have worked very hard.",
   "ctx": "#10",
   "msg": "0605"
  },
@@ -233,7 +233,7 @@
  {
   "id": "12390:0629",
   "jp": "ロイターもご苦労さん。",
-  "en": "",
+  "en": "So have you, Reuter.",
   "ctx": "#10",
   "msg": "0642"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12390:0668",
   "jp": "これからどうなさるおつもり",
-  "en": "",
+  "en": "What do you intend to do from here on?",
   "ctx": "#10",
   "msg": "0696"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12390:06ba",
   "jp": "これから、か。",
-  "en": "",
+  "en": "From here on, huh. To be honest, I haven't thought about it yet.",
   "ctx": "#10",
   "msg": "06ec"
  },
@@ -289,7 +289,7 @@
  {
   "id": "12390:0712",
   "jp": "そうですか。",
-  "en": "",
+  "en": "I see.",
   "ctx": "#10",
   "msg": "0721"
  },
@@ -303,7 +303,7 @@
  {
   "id": "12390:0745",
   "jp": "ま、急ぐことも無いとは思って",
-  "en": "",
+  "en": "Well, I figure there's no need to rush.",
   "ctx": "#10",
   "msg": "077b"
  },
@@ -324,7 +324,7 @@
  {
   "id": "12390:07a1",
   "jp": "そうですな。",
-  "en": "",
+  "en": "Quite so.",
   "ctx": "#10",
   "msg": "07b0"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12390:091e",
   "jp": "おはよう。",
-  "en": "",
+  "en": "Good morning!",
   "ctx": "#10",
   "msg": "092b"
  },
@@ -352,7 +352,7 @@
  {
   "id": "12390:094f",
   "jp": "おはよう。今日くらい休めよ？",
-  "en": "",
+  "en": "Morning. Why not take today off? The debt's all paid back.",
   "ctx": "#10",
   "msg": "0991"
  },
@@ -373,7 +373,7 @@
  {
   "id": "12390:09b5",
   "jp": "う～ん、そうしたいところなん",
-  "en": "",
+  "en": "Hmm, I'd like to, but I do this every single day, so skipping it just for today would make me feel all restless, you know?",
   "ctx": "#10",
   "msg": "0a50"
  },
@@ -415,7 +415,7 @@
  {
   "id": "12390:0a74",
   "jp": "そんなもんかなぁ。",
-  "en": "",
+  "en": "Is that how it works? Then I'll give you a hand.",
   "ctx": "#10",
   "msg": "0aa6"
  },
@@ -436,7 +436,7 @@
  {
   "id": "12390:0aca",
   "jp": "あっ、いいよ、",
-  "en": "",
+  "en": "Oh, no, you don't have to do that. This is my job.",
   "ctx": "#10",
   "msg": "0b15"
  },
@@ -464,7 +464,7 @@
  {
   "id": "12390:0b39",
   "jp": "そうかぁ…",
-  "en": "",
+  "en": "You sure...?",
   "ctx": "#10",
   "msg": "0b46"
  },
@@ -478,7 +478,7 @@
  {
   "id": "12390:0b6a",
   "jp": "あっ、そうだ、",
-  "en": "",
+  "en": "Oh, I know! There is one thing you could do for me.",
   "ctx": "#10",
   "msg": "0b9e"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12390:0bc2",
   "jp": "へっ、なに？",
-  "en": "",
+  "en": "Huh? What?",
   "ctx": "#10",
   "msg": "0bd1"
  },
@@ -513,7 +513,7 @@
  {
   "id": "12390:0bf5",
   "jp": "交易商のグラードさんの",
-  "en": "",
+  "en": "I'd like you to go to Grad-san, the trader, and pick up a package.",
   "ctx": "#10",
   "msg": "0c4a"
  },
@@ -541,7 +541,7 @@
  {
   "id": "12390:0c6e",
   "jp": "荷物？",
-  "en": "",
+  "en": "A package?",
   "ctx": "#10",
   "msg": "0c77"
  },
@@ -555,7 +555,7 @@
  {
   "id": "12390:0c9b",
   "jp": "うん。おじいちゃんに頼まれて",
-  "en": "",
+  "en": "Yeah. Grandpa asked me to get it, and I forgot to go. But I can't leave what I'm doing here...",
   "ctx": "#10",
   "msg": "0d13"
  },
@@ -590,7 +590,7 @@
  {
   "id": "12390:0d37",
   "jp": "分かったよ、交易商だな。",
-  "en": "",
+  "en": "Got it. The trader's, right?",
   "ctx": "#10",
   "msg": "0d52"
  },
@@ -604,7 +604,7 @@
  {
   "id": "12390:0d76",
   "jp": "うん、よろしくね。",
-  "en": "",
+  "en": "Yep. Thanks!",
   "ctx": "#10",
   "msg": "0d8b"
  },
@@ -618,7 +618,7 @@
  {
   "id": "12390:0e28",
   "jp": "いってらっしゃーい。",
-  "en": "",
+  "en": "See you laterrr!",
   "ctx": "#10",
   "msg": "0e3f"
  },
@@ -632,7 +632,7 @@
  {
   "id": "12390:0fe4",
   "jp": "おう、アレフか。ロイターさんの",
-  "en": "",
+  "en": "Oh, Alef! Come to pick up Reuter-san's package, eh?",
   "ctx": "#10",
   "msg": "1024"
  },
@@ -653,7 +653,7 @@
  {
   "id": "12390:1048",
   "jp": "ああ。雑用係だからな、俺は。",
-  "en": "",
+  "en": "Yeah. I'm the errand boy, after all.",
   "ctx": "#10",
   "msg": "1067"
  },
@@ -667,7 +667,7 @@
  {
   "id": "12390:108d",
   "jp": "なにをぼやいてるんだよ。",
-  "en": "",
+  "en": "What are you grumbling about? Say, how's the shop doing these days?",
   "ctx": "#10",
   "msg": "10e2"
  },
@@ -695,7 +695,7 @@
  {
   "id": "12390:1106",
   "jp": "まぁ好調だよ。",
-  "en": "",
+  "en": "Pretty well, actually.",
   "ctx": "#10",
   "msg": "1117"
  },
@@ -709,7 +709,7 @@
  {
   "id": "12390:113d",
   "jp": "そうか、だろうな。",
-  "en": "",
+  "en": "I'll bet it is. Your goods go down well in other towns too.",
   "ctx": "#10",
   "msg": "1194"
  },
@@ -737,7 +737,7 @@
  {
   "id": "12390:11b8",
   "jp": "そういってもらえると嬉しいよ。",
-  "en": "",
+  "en": "Glad to hear you say so.",
   "ctx": "#10",
   "msg": "11d9"
  },
@@ -751,7 +751,7 @@
  {
   "id": "12390:11ff",
   "jp": "そうだ、ちょっと見て貰いたい",
-  "en": "",
+  "en": "Oh, right, there's something I'd like you to take a look at.",
   "ctx": "#10",
   "msg": "1237"
  },
@@ -772,7 +772,7 @@
  {
   "id": "12390:125b",
   "jp": "なんだよ。",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "1268"
  },
@@ -786,7 +786,7 @@
  {
   "id": "12390:128e",
   "jp": "いや、外国の方から入ってきたん",
-  "en": "",
+  "en": "Well, it came in from abroad, see, and it's a mighty fine piece of...",
   "ctx": "#10",
   "msg": "12e5"
  },
@@ -828,7 +828,7 @@
  {
   "id": "12390:1385",
   "jp": "二時間経過。",
-  "en": "",
+  "en": "Two hours pass.",
   "ctx": "#10",
   "msg": "1394"
  },
@@ -849,7 +849,7 @@
  {
   "id": "12390:14b6",
   "jp": "というわけだ。",
-  "en": "",
+  "en": "...and there you have it.",
   "ctx": "#10",
   "msg": "14c7"
  },
@@ -863,7 +863,7 @@
  {
   "id": "12390:14eb",
   "jp": "へぇ、なるほどね。",
-  "en": "",
+  "en": "Huh, I see. Oh, I've stayed way too long. I'd better be getting back.",
   "ctx": "#10",
   "msg": "154c"
  },
@@ -891,7 +891,7 @@
  {
   "id": "12390:1572",
   "jp": "ああ、またな。",
-  "en": "",
+  "en": "Sure, see you around.",
   "ctx": "#10",
   "msg": "1583"
  },
@@ -905,7 +905,7 @@
  {
   "id": "12390:15e0",
   "jp": "そろそろ準備は万端ってとこか…",
-  "en": "",
+  "en": "They should be about ready by now...",
   "ctx": "#10",
   "msg": "1601"
  },
@@ -919,7 +919,7 @@
  {
   "id": "12390:1678",
   "jp": "あれっ、真っ暗だ。",
-  "en": "",
+  "en": "Huh? It's pitch-dark. What is Velda up to...?",
   "ctx": "#30",
   "msg": "16b0"
  },
@@ -940,14 +940,14 @@
  {
   "id": "12390:16d0",
   "jp": "おかしいな、",
-  "en": "",
+  "en": "That's odd.",
   "ctx": "#30",
   "msg": "16df"
  },
  {
   "id": "12390:1706",
   "jp": "な、なんだ！！",
-  "en": "",
+  "en": "Wh-what the!?",
   "ctx": "#30",
   "msg": "1717"
  },
@@ -961,7 +961,7 @@
  {
   "id": "12390:173b",
   "jp": "おめでとー！！！",
-  "en": "",
+  "en": "Congratulationsss!!!",
   "ctx": "#30",
   "msg": "174e"
  },
@@ -975,7 +975,7 @@
  {
   "id": "12390:178d",
   "jp": "へっ？？？",
-  "en": "",
+  "en": "Huh???",
   "ctx": "#30",
   "msg": "179a"
  },
@@ -989,7 +989,7 @@
  {
   "id": "12390:17be",
   "jp": "やったー、びっくりしてる、",
-  "en": "",
+  "en": "We did it! He's surprised! Look how surprised he is!",
   "ctx": "#30",
   "msg": "17f4"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "12390:1818",
   "jp": "なんのつもりだよ、一体？",
-  "en": "",
+  "en": "What on earth is all this?",
   "ctx": "#30",
   "msg": "1833"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "12390:1857",
   "jp": "ふふーん、おいわいだよ、お祝い。",
-  "en": "",
+  "en": "Heh heh, it's a party! A celebration!",
   "ctx": "#30",
   "msg": "187a"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "12390:18a0",
   "jp": "見事に借金を返しきったお祝いですよ。",
-  "en": "",
+  "en": "To celebrate your paying off the debt so splendidly.",
   "ctx": "#30",
   "msg": "18c7"
  },
@@ -1052,7 +1052,7 @@
  {
   "id": "12390:18ed",
   "jp": "良かったなアレフ、心配事が無くなって。",
-  "en": "",
+  "en": "Good for you, Alef! No more worries, huh?",
   "ctx": "#30",
   "msg": "1916"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "12390:193a",
   "jp": "あ、ああ…",
-  "en": "",
+  "en": "Y-yeah...",
   "ctx": "#30",
   "msg": "1947"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "12390:196b",
   "jp": "なんだよ、もっと喜ぶかと思ったのに。",
-  "en": "",
+  "en": "What's this? I thought you'd be happier. Even us busy working folks came, so you could at least show us a tear or two!",
   "ctx": "#30",
   "msg": "19f4"
  },
@@ -1108,7 +1108,7 @@
  {
   "id": "12390:1a1a",
   "jp": "そーだよ、あたしたちがキミんとこの武器を",
-  "en": "",
+  "en": "That's right. You're only where you are today because we were good enough to use your shop's weapons.",
   "ctx": "#30",
   "msg": "1a87"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "12390:1aab",
   "jp": "感謝はするが、恩きせがましいにも程が",
-  "en": "",
+  "en": "I'm grateful, but don't you think there's a limit to how much you can rub it in?",
   "ctx": "#30",
   "msg": "1aeb"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "12390:1b11",
   "jp": "よかったですね、アレフさん。",
-  "en": "",
+  "en": "Congratulations, Alef-san. Now you can say goodbye to poverty.",
   "ctx": "#30",
   "msg": "1b57"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "12390:1b7b",
   "jp": "いや、別にびんぼーだったわけでは…",
-  "en": "",
+  "en": "Hey, it's not like I was poor, exactly...",
   "ctx": "#30",
   "msg": "1ba0"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "12390:1bc4",
   "jp": "よかったですね、アレフさん。",
-  "en": "",
+  "en": "I am so glad for you, Alef-san.",
   "ctx": "#30",
   "msg": "1be3"
  },
@@ -1206,7 +1206,7 @@
  {
   "id": "12390:1c09",
   "jp": "よかったですね！",
-  "en": "",
+  "en": "I'm so glad for you!",
   "ctx": "#30",
   "msg": "1c1c"
  },
@@ -1220,7 +1220,7 @@
  {
   "id": "12390:1c40",
   "jp": "え、ああ、ありがとう。",
-  "en": "",
+  "en": "Huh? Oh, right. Thanks.",
   "ctx": "#30",
   "msg": "1c59"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "12390:1c7d",
   "jp": "じゃ、主役も来たことだし、乾杯しよーか。",
-  "en": "",
+  "en": "Well, the guest of honor's here, so let's have a toast!",
   "ctx": "#30",
   "msg": "1ca8"
  },
@@ -1248,7 +1248,7 @@
  {
   "id": "12390:1cce",
   "jp": "かんぱーい！！！",
-  "en": "",
+  "en": "Cheeeers!!!",
   "ctx": "#30",
   "msg": "1ce1"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "12390:1e3f",
   "jp": "ふぅ、",
-  "en": "",
+  "en": "Phew. That was one wild party.",
   "ctx": "#10",
   "msg": "1e6d"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "12390:1e91",
   "jp": "みんなそれだけ喜んでくれたん",
-  "en": "",
+  "en": "That's how happy everyone was for you.",
   "ctx": "#10",
   "msg": "1ebf"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "12390:1ee3",
   "jp": "そうかぁ、自分が騒ぎたいだけ",
-  "en": "",
+  "en": "You think so? I got the feeling they just wanted an excuse to go wild.",
   "ctx": "#10",
   "msg": "1f25"
  },
@@ -1325,7 +1325,7 @@
  {
   "id": "12390:1f49",
   "jp": "ねぇ、お兄ちゃん。",
-  "en": "",
+  "en": "Hey, Onii-chan?",
   "ctx": "#10",
   "msg": "1f5e"
  },
@@ -1339,7 +1339,7 @@
  {
   "id": "12390:1f82",
   "jp": "なんだ？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "1f8d"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "12390:1fb1",
   "jp": "これから、お店はどうするの？",
-  "en": "",
+  "en": "What will you do about the shop now? Are you going away to Arkham after all...?",
   "ctx": "#10",
   "msg": "2004"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "12390:2028",
   "jp": "そのことか。",
-  "en": "",
+  "en": "Oh, that. To be honest, I haven't decided yet.",
   "ctx": "#10",
   "msg": "2058"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "12390:207c",
   "jp": "あのね、おにいちゃん、私の足の",
-  "en": "",
+  "en": "You know, Onii-chan, my legs really are all right. See?",
   "ctx": "#10",
   "msg": "20d5"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "12390:2162",
   "jp": "お、おい、アロア！",
-  "en": "",
+  "en": "H-hey, Aroa!",
   "ctx": "#30",
   "msg": "2177"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "12390:219b",
   "jp": "ねっ、ぜんぜん、だいじょうぶ、でしょ。",
-  "en": "",
+  "en": "See? I'm... perfectly... all right.",
   "ctx": "#30",
   "msg": "21c4"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "12390:21e8",
   "jp": "やめろって。",
-  "en": "",
+  "en": "Stop it.",
   "ctx": "#30",
   "msg": "21f7"
  },
@@ -1472,7 +1472,7 @@
  {
   "id": "12390:221b",
   "jp": "だから、アーカムに行かなくていいんだよ。",
-  "en": "",
+  "en": "So you don't have to go to Arkham. We can all stay together, just like this...",
   "ctx": "#30",
   "msg": "2267"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "12390:228b",
   "jp": "アロア…",
-  "en": "",
+  "en": "Aroa...",
   "ctx": "#30",
   "msg": "2296"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "12390:22ba",
   "jp": "私のことなんか気にしないで。",
-  "en": "",
+  "en": "Don't worry about me. I'm really, really all right.",
   "ctx": "#30",
   "msg": "22fe"
  },
@@ -1521,7 +1521,7 @@
  {
   "id": "12390:230a",
   "jp": "きゃあっ！",
-  "en": "",
+  "en": "Eek!",
   "ctx": "#30",
   "msg": "2317"
  },
@@ -1535,7 +1535,7 @@
  {
   "id": "12390:2363",
   "jp": "アロアっ！！",
-  "en": "",
+  "en": "Aroa!!",
   "ctx": "#30",
   "msg": "2372"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "12390:2458",
   "jp": "無茶するなよ。",
-  "en": "",
+  "en": "Don't do anything so reckless.",
   "ctx": "#10",
   "msg": "2469"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "12390:248d",
   "jp": "ごめんなさい…",
-  "en": "",
+  "en": "I'm sorry...",
   "ctx": "#10",
   "msg": "249e"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "12390:24c2",
   "jp": "いや、あやまるのは俺の方か。",
-  "en": "",
+  "en": "No, I'm the one who should be sorry. I made you worry this much, Aroa.",
   "ctx": "#10",
   "msg": "251f"
  },
@@ -1605,7 +1605,7 @@
  {
   "id": "12390:2543",
   "jp": "お兄ちゃん…",
-  "en": "",
+  "en": "Onii-chan...",
   "ctx": "#10",
   "msg": "2552"
  },
@@ -1619,7 +1619,7 @@
  {
   "id": "12390:2576",
   "jp": "これからどうするか、",
-  "en": "",
+  "en": "I really have to make up my mind what I'm going to do.",
   "ctx": "#10",
   "msg": "25ac"
  },
@@ -1654,20 +1654,20 @@
  {
   "id": "12390:260d",
   "jp": "お兄ちゃん…",
-  "en": "",
+  "en": "Onii-chan...",
   "ctx": "#10",
   "msg": "261c"
  },
  {
   "id": "12390:2659",
   "jp": "!0店を続ける",
-  "en": "",
+  "en": "Keep the shop going",
   "ctx": "#E0"
  },
  {
   "id": "12390:266e",
   "jp": "アーカムへ戻る",
-  "en": "",
+  "en": "Go back to Arkham",
   "ctx": "#E0"
  },
  {
@@ -1680,7 +1680,7 @@
  {
   "id": "12390:26d5",
   "jp": "!2もうちょっと、続けてみるか。",
-  "en": "",
+  "en": "Maybe I'll keep at it a while longer.",
   "ctx": "#10",
   "msg": "26f6"
  },
@@ -1694,7 +1694,7 @@
  {
   "id": "12390:271a",
   "jp": "ほんとう、お兄ちゃん！！",
-  "en": "",
+  "en": "Really, Onii-chan!?",
   "ctx": "#10",
   "msg": "2735"
  },
@@ -1708,7 +1708,7 @@
  {
   "id": "12390:2759",
   "jp": "ああ、本当だ。",
-  "en": "",
+  "en": "Yeah, really.",
   "ctx": "#10",
   "msg": "276a"
  },
@@ -1722,7 +1722,7 @@
  {
   "id": "12390:278e",
   "jp": "じゃ、明日からまた頑張ろうね。",
-  "en": "",
+  "en": "Then let's do our best again from tomorrow!",
   "ctx": "#10",
   "msg": "27af"
  },
@@ -1736,7 +1736,7 @@
  {
   "id": "12390:27d3",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah, let's.",
   "ctx": "#10",
   "msg": "27e0"
  },
@@ -1750,7 +1750,7 @@
  {
   "id": "12390:2804",
   "jp": "ふぅ、よかったぁ。",
-  "en": "",
+  "en": "Phew, I'm so glad.",
   "ctx": "#10",
   "msg": "2819"
  },
@@ -1778,7 +1778,7 @@
  {
   "id": "12390:286a",
   "jp": "なんだか今日は疲れたな。",
-  "en": "",
+  "en": "I'm kind of tired today. I'm off to bed.",
   "ctx": "#10",
   "msg": "289e"
  },
@@ -1799,7 +1799,7 @@
  {
   "id": "12390:28c2",
   "jp": "うん。",
-  "en": "",
+  "en": "Okay. Good night, Onii-chan.",
   "ctx": "#10",
   "msg": "28f0"
  },
@@ -1820,7 +1820,7 @@
  {
   "id": "12390:29af",
   "jp": "!2アーカムに戻るよ。",
-  "en": "",
+  "en": "I'm going back to Arkham.",
   "ctx": "#10",
   "msg": "29c6"
  },
@@ -1834,7 +1834,7 @@
  {
   "id": "12390:29ea",
   "jp": "えっ、どうして！",
-  "en": "",
+  "en": "What? Why!?",
   "ctx": "#10",
   "msg": "29fd"
  },
@@ -1848,7 +1848,7 @@
  {
   "id": "12390:2a21",
   "jp": "けじめはきっちりつけたいんだ。",
-  "en": "",
+  "en": "I want to see it through properly.",
   "ctx": "#10",
   "msg": "2a42"
  },
@@ -1862,7 +1862,7 @@
  {
   "id": "12390:2a66",
   "jp": "おにいちゃん…",
-  "en": "",
+  "en": "Onii-chan...",
   "ctx": "#10",
   "msg": "2a77"
  },
@@ -1876,7 +1876,7 @@
  {
   "id": "12390:2a9b",
   "jp": "医者になったら帰ってくる。",
-  "en": "",
+  "en": "I'll come back once I'm a doctor. I'll heal your legs, Aroa, then run the shop again. I promise.",
   "ctx": "#10",
   "msg": "2b00"
  },
@@ -1904,7 +1904,7 @@
  {
   "id": "12390:2b24",
   "jp": "でも…",
-  "en": "",
+  "en": "But...",
   "ctx": "#10",
   "msg": "2b2d"
  },
@@ -1918,7 +1918,7 @@
  {
   "id": "12390:2b51",
   "jp": "借金は無くなったからな、",
-  "en": "",
+  "en": "The debt's gone, so I'll leave the shop with Reuter for a while.",
   "ctx": "#10",
   "msg": "2ba2"
  },
@@ -1953,7 +1953,7 @@
  {
   "id": "12390:2bda",
   "jp": "約束だよ。",
-  "en": "",
+  "en": "It's a promise, okay?",
   "ctx": "#10",
   "msg": "2be7"
  },
@@ -1967,7 +1967,7 @@
  {
   "id": "12390:2c0b",
   "jp": "ああ、約束だ。",
-  "en": "",
+  "en": "Yeah, it's a promise.",
   "ctx": "#10",
   "msg": "2c1c"
  },
@@ -1981,7 +1981,7 @@
  {
   "id": "12390:2c9b",
   "jp": "翌日、俺はアーカムへ向かうこと",
-  "en": "",
+  "en": "The next day, I left for Arkham. I figured that with a thing like this, the sooner the better.",
   "ctx": "#10",
   "msg": "2d09"
  },
@@ -2016,7 +2016,7 @@
  {
   "id": "12390:2e53",
   "jp": "後のことはお任せ下さい。",
-  "en": "",
+  "en": "Please leave everything here to me.",
   "ctx": "#10",
   "msg": "2e6e"
  },
@@ -2030,7 +2030,7 @@
  {
   "id": "12390:2e92",
   "jp": "ああ、頼むよ。",
-  "en": "",
+  "en": "Yeah, I'm counting on you.",
   "ctx": "#10",
   "msg": "2ea3"
  },
@@ -2044,7 +2044,7 @@
  {
   "id": "12390:2ec7",
   "jp": "頑張ってね。",
-  "en": "",
+  "en": "Good luck out there.",
   "ctx": "#10",
   "msg": "2ed6"
  },
@@ -2058,7 +2058,7 @@
  {
   "id": "12390:2efa",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thanks.",
   "ctx": "#10",
   "msg": "2f09"
  },
@@ -2086,7 +2086,7 @@
  {
   "id": "12390:2f5a",
   "jp": "それじゃ、もう行くよ。",
-  "en": "",
+  "en": "Well, I'm off.",
   "ctx": "#10",
   "msg": "2f73"
  },
@@ -2100,7 +2100,7 @@
  {
   "id": "12390:307b",
   "jp": "一歩、一歩、遠ざかっていく。",
-  "en": "",
+  "en": "Step by step, I drew farther away. When I left six years ago, I couldn't get away from that place fast enough. Now, for some reason, it was hard to leave.",
   "ctx": "#30",
   "msg": "3107"
  },
@@ -2135,7 +2135,7 @@
  {
   "id": "12390:3134",
   "jp": "頑張ってきなさいよー。",
-  "en": "",
+  "en": "Go show 'em what you've got!",
   "ctx": "#30",
   "msg": "314d"
  },
@@ -2149,7 +2149,7 @@
  {
   "id": "12390:3171",
   "jp": "励ましの言葉に手を振って応える。",
-  "en": "",
+  "en": "I waved back at her words of encouragement. But I couldn't hear Aroa's voice.",
   "ctx": "#30",
   "msg": "31bb"
  },
@@ -2163,7 +2163,7 @@
  {
   "id": "12390:31c7",
   "jp": "構わずに歩みをすすめる。",
-  "en": "",
+  "en": "I kept on walking. If I stopped here, I might never make it to Arkham.",
   "ctx": "#30",
   "msg": "3230"
  },
@@ -2191,7 +2191,7 @@
  {
   "id": "12390:3254",
   "jp": "おにーちゃーん、約束だからね、",
-  "en": "",
+  "en": "Onii-chaaan! It's a promise, okay? You have to come back!",
   "ctx": "#30",
   "msg": "3294"
  },
@@ -2212,7 +2212,7 @@
  {
   "id": "12390:32b8",
   "jp": "大きな声。",
-  "en": "",
+  "en": "A loud voice. It was rare for her to shout as loudly as that.",
   "ctx": "#30",
   "msg": "3307"
  },
@@ -2240,7 +2240,7 @@
  {
   "id": "12390:332b",
   "jp": "待ってるから、",
-  "en": "",
+  "en": "I'll be waiting! I really will be waiting for you!",
   "ctx": "#30",
   "msg": "335d"
  },
@@ -2261,14 +2261,14 @@
  {
   "id": "12390:3381",
   "jp": "振り返らずに、手をふって応えた。",
-  "en": "",
+  "en": "I waved back without turning around.",
   "ctx": "#30",
   "msg": "33a4"
  },
  {
   "id": "12390:33b0",
   "jp": "振り返らなくても大丈夫だ。",
-  "en": "",
+  "en": "I didn't need to turn around. The home I had to return to was there, and there was someone waiting for me.",
   "ctx": "#30",
   "msg": "3421"
  },

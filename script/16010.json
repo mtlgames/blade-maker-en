@@ -9,7 +9,7 @@
  {
   "id": "16010:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16010:0223",
   "jp": "よっ、来てやったぜ。",
-  "en": "",
+  "en": "Hey! I came to see ya.",
   "ctx": "#10",
   "msg": "023a"
  },
@@ -37,7 +37,7 @@
  {
   "id": "16010:025e",
   "jp": "帰れ。",
-  "en": "",
+  "en": "Go home.",
   "ctx": "#10",
   "msg": "0267"
  },
@@ -51,7 +51,7 @@
  {
   "id": "16010:028d",
   "jp": "なんだよ、せっかく来て",
-  "en": "",
+  "en": "What the heck? I go to the trouble of coming, and that's what I get?",
   "ctx": "#10",
   "msg": "02c7"
  },
@@ -72,7 +72,7 @@
  {
   "id": "16010:02eb",
   "jp": "お前から恩きせがましいこと",
-  "en": "",
+  "en": "Don't act like you're doing me a favor.",
   "ctx": "#10",
   "msg": "0321"
  },
@@ -93,7 +93,7 @@
  {
   "id": "16010:0347",
   "jp": "あのなぁ、いくら幼なじみ",
-  "en": "",
+  "en": "Look, childhood friend or not, I'm still a customer. Treat me like one, will ya?",
   "ctx": "#10",
   "msg": "03a0"
  },
@@ -121,26 +121,26 @@
  {
   "id": "16010:03c4",
   "jp": "そうだな…",
-  "en": "",
+  "en": "Let's see...",
   "ctx": "#10",
   "msg": "03d1"
  },
  {
   "id": "16010:0414",
   "jp": "!0上客になればな",
-  "en": "",
+  "en": "Be a top customer first",
   "ctx": "#E0"
  },
  {
   "id": "16010:042d",
   "jp": "無理な相談だ",
-  "en": "",
+  "en": "That's impossible",
   "ctx": "#E0"
  },
  {
   "id": "16010:0442",
   "jp": "いやなら帰れ",
-  "en": "",
+  "en": "Don't like it? Go home",
   "ctx": "#E0"
  },
  {
@@ -153,7 +153,7 @@
  {
   "id": "16010:04a9",
   "jp": "!2上客になれば考えてやるよ。",
-  "en": "",
+  "en": "Be a top customer first, and I'll think about it.",
   "ctx": "#10",
   "msg": "04c8"
  },
@@ -167,7 +167,7 @@
  {
   "id": "16010:04ee",
   "jp": "上客って何だよ。",
-  "en": "",
+  "en": "What's a top customer?",
   "ctx": "#10",
   "msg": "0501"
  },
@@ -181,7 +181,7 @@
  {
   "id": "16010:0525",
   "jp": "まとめて三十本くらい剣を買って",
-  "en": "",
+  "en": "One who buys about 30 swords in one go.",
   "ctx": "#10",
   "msg": "0565"
  },
@@ -216,7 +216,7 @@
  {
   "id": "16010:05b8",
   "jp": "冗談だよ。",
-  "en": "",
+  "en": "I'm kidding. So, what can I get for you today, dear customer?",
   "ctx": "#10",
   "msg": "05f9"
  },
@@ -244,7 +244,7 @@
  {
   "id": "16010:061f",
   "jp": "そういうのもなんか気持ち",
-  "en": "",
+  "en": "Y'know, that's kinda creepy in its own way...",
   "ctx": "#10",
   "msg": "064b"
  },
@@ -265,7 +265,7 @@
  {
   "id": "16010:0692",
   "jp": "!2それは無理な相談だな。",
-  "en": "",
+  "en": "Sorry, that's impossible.",
   "ctx": "#10",
   "msg": "06ad"
  },
@@ -279,7 +279,7 @@
  {
   "id": "16010:06d3",
   "jp": "どうしてだよ。",
-  "en": "",
+  "en": "Why's that?",
   "ctx": "#10",
   "msg": "06e4"
  },
@@ -293,7 +293,7 @@
  {
   "id": "16010:0708",
   "jp": "理由なんか無い。",
-  "en": "",
+  "en": "No reason. What's impossible is impossible.",
   "ctx": "#10",
   "msg": "0738"
  },
@@ -314,7 +314,7 @@
  {
   "id": "16010:075e",
   "jp": "そんな応対してたんじゃ潰れるぞ",
-  "en": "",
+  "en": "Treat people like that and this shop's gonna go under.",
   "ctx": "#10",
   "msg": "0790"
  },
@@ -335,7 +335,7 @@
  {
   "id": "16010:07b4",
   "jp": "お前一人でどうこうなるほど",
-  "en": "",
+  "en": "We're not so flimsy that you alone could sink us.",
   "ctx": "#10",
   "msg": "07ea"
  },
@@ -356,7 +356,7 @@
  {
   "id": "16010:0810",
   "jp": "強情な奴だなぁ…",
-  "en": "",
+  "en": "Man, you're stubborn...",
   "ctx": "#10",
   "msg": "0823"
  },
@@ -370,7 +370,7 @@
  {
   "id": "16010:0847",
   "jp": "で、何を買ってくんだ？",
-  "en": "",
+  "en": "So, what are you buying?",
   "ctx": "#10",
   "msg": "0860"
  },
@@ -384,7 +384,7 @@
  {
   "id": "16010:0886",
   "jp": "ああ、そうだ。",
-  "en": "",
+  "en": "Oh, right. Uhh...",
   "ctx": "#10",
   "msg": "08aa"
  },
@@ -405,7 +405,7 @@
  {
   "id": "16010:08f1",
   "jp": "!2いやなら帰れ。",
-  "en": "",
+  "en": "Don't like it? Go home.",
   "ctx": "#10",
   "msg": "0904"
  },
@@ -426,7 +426,7 @@
  {
   "id": "16010:093e",
   "jp": "分かったよ、俺が悪かったよ。",
-  "en": "",
+  "en": "Okay, okay, my bad.",
   "ctx": "#10",
   "msg": "095d"
  },
@@ -440,7 +440,7 @@
  {
   "id": "16010:0981",
   "jp": "分かればいいんだ。",
-  "en": "",
+  "en": "As long as you understand. So, what are you buying today?",
   "ctx": "#10",
   "msg": "09bd"
  },
@@ -461,7 +461,7 @@
  {
   "id": "16010:09e3",
   "jp": "えーっと…",
-  "en": "",
+  "en": "Uhh...",
   "ctx": "#10",
   "msg": "09f0"
  },
@@ -475,7 +475,7 @@
  {
   "id": "16010:0a7f",
   "jp": "悪いな、まけて貰って。",
-  "en": "",
+  "en": "Thanks for the discount. I'll be back, so go easy on me next time, too.",
   "ctx": "#10",
   "msg": "0ace"
  },
@@ -503,7 +503,7 @@
  {
   "id": "16010:0b0e",
   "jp": "うしっ、これならどんな奴と",
-  "en": "",
+  "en": "All right! With this, I won't lose to anybody!",
   "ctx": "#10",
   "msg": "0b48"
  },
@@ -524,7 +524,7 @@
  {
   "id": "16010:0b7f",
   "jp": "おいおい…",
-  "en": "",
+  "en": "Whoa, whoa... You'd gouge your own childhood friend like that...?",
   "ctx": "#10",
   "msg": "0bb3"
  },
@@ -545,7 +545,7 @@
  {
   "id": "16010:0bf3",
   "jp": "………",
-  "en": "",
+  "en": "...I never thought you'd pull something like that on me.",
   "ctx": "#10",
   "msg": "0c36"
  },
@@ -573,7 +573,7 @@
  {
   "id": "16010:0c7a",
   "jp": "品切れか…",
-  "en": "",
+  "en": "Sold out, huh? Haah... That's too bad.",
   "ctx": "#10",
   "msg": "0ca0"
  },
@@ -594,7 +594,7 @@
  {
   "id": "16010:0cd0",
   "jp": "毎度あり。",
-  "en": "",
+  "en": "Thanks, come again! And I mean it!",
   "ctx": "#10",
   "msg": "0cf2"
  },
@@ -615,7 +615,7 @@
  {
   "id": "16010:0d18",
   "jp": "おう、またな。",
-  "en": "",
+  "en": "You bet. See ya.",
   "ctx": "#10",
   "msg": "0d29"
  },
@@ -629,7 +629,7 @@
  {
   "id": "16010:0d4d",
   "jp": "………変なの。",
-  "en": "",
+  "en": "...Weirdos.",
   "ctx": "#10",
   "msg": "0d5e"
  },
@@ -643,7 +643,7 @@
  {
   "id": "16010:0e01",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0e1c"
  }

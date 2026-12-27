@@ -9,7 +9,7 @@
  {
   "id": "12370:00b0",
   "jp": "あれっ、ベルダはまだ来て",
-  "en": "",
+  "en": "Huh, Velda isn't here yet...?",
   "ctx": "#10",
   "msg": "00de"
  },
@@ -30,7 +30,7 @@
  {
   "id": "12370:0102",
   "jp": "ねぇ、アレフすごいよ、",
-  "en": "",
+  "en": "Hey, Alef, it's amazing! Come outside and see!",
   "ctx": "#10",
   "msg": "0134"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12370:0158",
   "jp": "なんだ、外にいるのか。",
-  "en": "",
+  "en": "Oh, she's outside.",
   "ctx": "#10",
   "msg": "0171"
  },
@@ -65,7 +65,7 @@
  {
   "id": "12370:023e",
   "jp": "うわっ、なんだ…",
-  "en": "",
+  "en": "Whoa, what's this...?",
   "ctx": "#30",
   "msg": "0251"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12370:0275",
   "jp": "雪だよ、ゆき！",
-  "en": "",
+  "en": "It's snow! Snow!",
   "ctx": "#30",
   "msg": "0286"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12370:02aa",
   "jp": "ゆきって…",
-  "en": "",
+  "en": "Snow...? At this time of year?",
   "ctx": "#30",
   "msg": "02ce"
  },
@@ -114,7 +114,7 @@
  {
   "id": "12370:02f2",
   "jp": "不思議だよね、どうしてだろうね。",
-  "en": "",
+  "en": "It's strange, isn't it? I wonder why.",
   "ctx": "#30",
   "msg": "0315"
  },
@@ -170,7 +170,7 @@
  {
   "id": "12370:03c0",
   "jp": "積もったらいいなぁ。",
-  "en": "",
+  "en": "I hope it settles.",
   "ctx": "#30",
   "msg": "03d7"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12370:03fb",
   "jp": "無理だろ、これくらいじゃ。",
-  "en": "",
+  "en": "Not a chance. There's not enough of it.",
   "ctx": "#30",
   "msg": "0418"
  },
@@ -198,14 +198,14 @@
  {
   "id": "12370:043c",
   "jp": "無理かなぁ…",
-  "en": "",
+  "en": "No chance, huh...",
   "ctx": "#30",
   "msg": "044b"
  },
  {
   "id": "12370:0457",
   "jp": "ねぇ、みんなもこの雪をみてるのかな？",
-  "en": "",
+  "en": "Hey, do you think they can all see it too?",
   "ctx": "#30",
   "msg": "047e"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12370:04a2",
   "jp": "みんなって？",
-  "en": "",
+  "en": "They all who?",
   "ctx": "#30",
   "msg": "04b1"
  },
@@ -233,7 +233,7 @@
  {
   "id": "12370:04d5",
   "jp": "アニタとか、エイミーとか、お得意さんの",
-  "en": "",
+  "en": "Anita, Eimie, all our regulars.",
   "ctx": "#30",
   "msg": "0513"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12370:051f",
   "jp": "仕事先でこの雪を見てるのかなぁって。",
-  "en": "",
+  "en": "I wonder if they see it where they work.",
   "ctx": "#30",
   "msg": "0546"
  },
@@ -261,7 +261,7 @@
  {
   "id": "12370:056a",
   "jp": "さぁ、どうかな。",
-  "en": "",
+  "en": "Who knows. Not if they've gone out to the desert, I'd say.",
   "ctx": "#30",
   "msg": "05aa"
  },
@@ -282,7 +282,7 @@
  {
   "id": "12370:05ce",
   "jp": "元気にやってると良いね。",
-  "en": "",
+  "en": "I hope they're all doing well.",
   "ctx": "#30",
   "msg": "05e9"
  },
@@ -296,7 +296,7 @@
  {
   "id": "12370:060d",
   "jp": "うちの武器使ってるんだから大丈夫だろ。",
-  "en": "",
+  "en": "They're using our weapons. They're fine.",
   "ctx": "#30",
   "msg": "0636"
  },
@@ -310,7 +310,7 @@
  {
   "id": "12370:065a",
   "jp": "へぇ、そんなこと言えるようになったんだ。",
-  "en": "",
+  "en": "Oh? So you can say things like that now.",
   "ctx": "#30",
   "msg": "0685"
  },
@@ -324,7 +324,7 @@
  {
   "id": "12370:06a9",
   "jp": "まぁな。",
-  "en": "",
+  "en": "I guess so.",
   "ctx": "#30",
   "msg": "06b4"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12370:06d8",
   "jp": "ここに戻ってきたときは嫌がってたのにね、",
-  "en": "",
+  "en": "When you first came back here, you hated it, didn't you? This work.",
   "ctx": "#30",
   "msg": "0716"
  },
@@ -359,7 +359,7 @@
  {
   "id": "12370:073a",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah, I did.",
   "ctx": "#30",
   "msg": "0747"
  },
@@ -387,7 +387,7 @@
  {
   "id": "12370:0798",
   "jp": "そろそろ中に入るか。風邪ひくぞ。",
-  "en": "",
+  "en": "Shall we go in? You'll catch a cold.",
   "ctx": "#30",
   "msg": "07bb"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12370:07df",
   "jp": "うん…",
-  "en": "",
+  "en": "Mm... You go on ahead, Alef. I want to watch it a little longer.",
   "ctx": "#30",
   "msg": "082a"
  },
@@ -429,7 +429,7 @@
  {
   "id": "12370:084e",
   "jp": "そっか。",
-  "en": "",
+  "en": "All right. I'll be inside, then.",
   "ctx": "#30",
   "msg": "0876"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12370:08b5",
   "jp": "みんな、頑張ってるかな…",
-  "en": "",
+  "en": "I wonder if everyone's doing all right...",
   "ctx": "#30",
   "msg": "08d0"
  }

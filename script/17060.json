@@ -9,7 +9,7 @@
  {
   "id": "17060:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -37,7 +37,7 @@
  {
   "id": "17060:0252",
   "jp": "まさかラスティンさんまで",
-  "en": "",
+  "en": "I never imagined that even you would go looking for the Tower, Lasting-san.",
   "ctx": "#10",
   "msg": "02ab"
  },
@@ -65,7 +65,7 @@
  {
   "id": "17060:02d3",
   "jp": "何故だ？",
-  "en": "",
+  "en": "Why not?",
   "ctx": "#10",
   "msg": "02de"
  },
@@ -79,7 +79,7 @@
  {
   "id": "17060:0302",
   "jp": "いくら報酬が良いといっても",
-  "en": "",
+  "en": "The pay may be good, but I didn't expect you to go hunting for something out of a fairy tale.",
   "ctx": "#10",
   "msg": "0369"
  },
@@ -107,7 +107,7 @@
  {
   "id": "17060:0391",
   "jp": "そうは見えんか？",
-  "en": "",
+  "en": "I don't seem the type?",
   "ctx": "#10",
   "msg": "03a4"
  },
@@ -121,7 +121,7 @@
  {
   "id": "17060:03c8",
   "jp": "え、ええ、まぁ…",
-  "en": "",
+  "en": "W-Well, no, not really...",
   "ctx": "#10",
   "msg": "03db"
  },
@@ -135,7 +135,7 @@
  {
   "id": "17060:0403",
   "jp": "こういう仕事の方がいい。",
-  "en": "",
+  "en": "I prefer this kind of work. For one thing, it doesn't reek of blood.",
   "ctx": "#10",
   "msg": "0443"
  },
@@ -149,7 +149,7 @@
  {
   "id": "17060:044f",
   "jp": "もう俺も歳だからな、",
-  "en": "",
+  "en": "I'm getting old. A nice, leisurely job like this suits me better.",
   "ctx": "#10",
   "msg": "049c"
  },
@@ -177,7 +177,7 @@
  {
   "id": "17060:04c0",
   "jp": "のんびりって…",
-  "en": "",
+  "en": "Leisurely...? They say the Elnia Mountains, where the Tower is, are crawling with monsters...",
   "ctx": "#10",
   "msg": "050f"
  },
@@ -205,7 +205,7 @@
  {
   "id": "17060:0537",
   "jp": "モンスターの方が人間よりは",
-  "en": "",
+  "en": "Monsters are better than people. They listen, for one thing.",
   "ctx": "#10",
   "msg": "0582"
  },
@@ -233,7 +233,7 @@
  {
   "id": "17060:05a6",
   "jp": "そんなもんですかねぇ…",
-  "en": "",
+  "en": "If you say so...",
   "ctx": "#10",
   "msg": "05bf"
  },
@@ -247,7 +247,7 @@
  {
   "id": "17060:05e7",
   "jp": "残りの人生は自分のために使う。",
-  "en": "",
+  "en": "What life I have left, I'll use for myself. This job is the first step. You have my thanks for introducing me to it.",
   "ctx": "#10",
   "msg": "0667"
  },
@@ -282,7 +282,7 @@
  {
   "id": "17060:068b",
   "jp": "あ、いえ、そんな…",
-  "en": "",
+  "en": "Oh, no, it was nothing...",
   "ctx": "#10",
   "msg": "06a0"
  },
@@ -296,7 +296,7 @@
  {
   "id": "17060:06c8",
   "jp": "礼は態度で示した方がいいな。",
-  "en": "",
+  "en": "Thanks are better shown than spoken. I'll be buying plenty.",
   "ctx": "#10",
   "msg": "070a"
  },
@@ -317,7 +317,7 @@
  {
   "id": "17060:0796",
   "jp": "すまんな。",
-  "en": "",
+  "en": "Much obliged.",
   "ctx": "#10",
   "msg": "07a3"
  },
@@ -345,7 +345,7 @@
  {
   "id": "17060:081d",
   "jp": "高いな…",
-  "en": "",
+  "en": "Expensive...",
   "ctx": "#10",
   "msg": "0828"
  },
@@ -359,7 +359,7 @@
  {
   "id": "17060:0865",
   "jp": "感心できんやり方だな。",
-  "en": "",
+  "en": "I don't care for your methods.",
   "ctx": "#10",
   "msg": "087e"
  },
@@ -373,14 +373,14 @@
  {
   "id": "17060:08c4",
   "jp": "品切れとはついてないな。",
-  "en": "",
+  "en": "Sold out. Just my luck.",
   "ctx": "#10",
   "msg": "08df"
  },
  {
   "id": "17060:08f7",
   "jp": "邪魔したな。",
-  "en": "",
+  "en": "I'll be going.",
   "ctx": "#10",
   "msg": "0906"
  },
@@ -394,7 +394,7 @@
  {
   "id": "17060:09a9",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "09c4"
  }

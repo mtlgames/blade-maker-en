@@ -9,7 +9,7 @@
  {
   "id": "12010:0139",
   "jp": "おかえりなさい、お兄ちゃん。",
-  "en": "",
+  "en": "Welcome home, Onii-chan.",
   "ctx": "#10",
   "msg": "0158"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12010:017c",
   "jp": "なあアロア、親父の葬儀は…",
-  "en": "",
+  "en": "Hey, Aroa, about Dad's funeral...",
   "ctx": "#10",
   "msg": "0199"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12010:01bd",
   "jp": "あのね、お兄ちゃん…",
-  "en": "",
+  "en": "Um, you see, Onii-chan...",
   "ctx": "#10",
   "msg": "01d4"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12010:01fa",
   "jp": "クリフ様の葬儀は二日前に",
-  "en": "",
+  "en": "Cliff-sama's funeral was held two days ago.",
   "ctx": "#10",
   "msg": "022c"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12010:0250",
   "jp": "…そうか、間に合わなかったか。",
-  "en": "",
+  "en": "...I see. So I didn't make it.",
   "ctx": "#10",
   "msg": "0271"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12010:0295",
   "jp": "ほんとはね、",
-  "en": "",
+  "en": "The truth is, when Father collapsed six months ago, I wanted to send you a letter, Onii-chan. But...",
   "ctx": "#10",
   "msg": "0310"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12010:0336",
   "jp": "クリフ様がお止めになりました。",
-  "en": "",
+  "en": "Cliff-sama forbade it.",
   "ctx": "#10",
   "msg": "0357"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12010:037b",
   "jp": "余計なことをするなって。",
-  "en": "",
+  "en": "He said not to meddle. But you know, I think Father just didn't want to make you worry, Onii-chan.",
   "ctx": "#10",
   "msg": "03f9"
  },
@@ -170,7 +170,7 @@
  {
   "id": "12010:0405",
   "jp": "だって、お父さんはお兄ちゃんが",
-  "en": "",
+  "en": "Because Father knew all along. Where you were in Arkham, Onii-chan, and what you were doing there, too.",
   "ctx": "#10",
   "msg": "0485"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12010:04d6",
   "jp": "でも二週間前にお父さんの容態が",
-  "en": "",
+  "en": "But two weeks ago Father suddenly got a lot worse, so I hurried and wrote you a letter, but...",
   "ctx": "#10",
   "msg": "0544"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12010:0568",
   "jp": "もう、土の下…か。",
-  "en": "",
+  "en": "And now he's in the ground... huh.",
   "ctx": "#10",
   "msg": "057d"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12010:05a1",
   "jp": "参ったな。",
-  "en": "",
+  "en": "Damn. So I never got to see Dad's face one last time.",
   "ctx": "#10",
   "msg": "05d5"
  },
@@ -289,7 +289,7 @@
  {
   "id": "12010:05f9",
   "jp": "ごめんなさい。",
-  "en": "",
+  "en": "I'm sorry. If only I'd written the letter sooner...",
   "ctx": "#10",
   "msg": "0640"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12010:0664",
   "jp": "謝ることないさ。",
-  "en": "",
+  "en": "Don't apologize. What's done is done. I can still visit his grave, right?",
   "ctx": "#10",
   "msg": "06b1"
  },
@@ -345,7 +345,7 @@
  {
   "id": "12010:06d5",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah. Father will be happy if you go and visit him, Onii-chan.",
   "ctx": "#10",
   "msg": "071e"
  },
@@ -373,7 +373,7 @@
  {
   "id": "12010:0742",
   "jp": "ま、それで義理は果たせるしな。",
-  "en": "",
+  "en": "Well, that'll square things with him.",
   "ctx": "#10",
   "msg": "0763"
  },
@@ -394,7 +394,7 @@
  {
   "id": "12010:079c",
   "jp": "あの、",
-  "en": "",
+  "en": "Um, are you going back to Arkham after all?",
   "ctx": "#10",
   "msg": "07c8"
  },
@@ -415,7 +415,7 @@
  {
   "id": "12010:07ec",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Yeah. But I'll be back in two years. As a real doctor this time.",
   "ctx": "#10",
   "msg": "0845"
  },
@@ -443,7 +443,7 @@
  {
   "id": "12010:0869",
   "jp": "あのね、お兄ちゃん…",
-  "en": "",
+  "en": "Um, you see, Onii-chan...",
   "ctx": "#10",
   "msg": "0880"
  },
@@ -457,7 +457,7 @@
  {
   "id": "12010:08d1",
   "jp": "おじゃまさせて貰うよ。",
-  "en": "",
+  "en": "Pardon the intrusion.",
   "ctx": "#10",
   "msg": "08ea"
  },
@@ -471,7 +471,7 @@
  {
   "id": "12010:090e",
   "jp": "あっ…",
-  "en": "",
+  "en": "Oh...",
   "ctx": "#10",
   "msg": "0917"
  },
@@ -485,7 +485,7 @@
  {
   "id": "12010:093d",
   "jp": "ベルダ、アロア様を奥へ。",
-  "en": "",
+  "en": "Velda, take Aroa-sama inside.",
   "ctx": "#10",
   "msg": "0958"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12010:097c",
   "jp": "はい。",
-  "en": "",
+  "en": "Okay.",
   "ctx": "#10",
   "msg": "0985"
  },
@@ -513,7 +513,7 @@
  {
   "id": "12010:0b34",
   "jp": "今日は休みなんですがね、",
-  "en": "",
+  "en": "We are closed today, Barth-san.",
   "ctx": "#10",
   "msg": "0b64"
  },
@@ -534,7 +534,7 @@
  {
   "id": "12010:0b88",
   "jp": "そんなに迷惑そうな顔を",
-  "en": "",
+  "en": "Now, now, no need to look so put out.",
   "ctx": "#10",
   "msg": "0bb6"
  },
@@ -548,7 +548,7 @@
  {
   "id": "12010:0bc2",
   "jp": "なんでも跡取りが戻ってきた",
-  "en": "",
+  "en": "I hear the heir has come home, hasn't he? Thought I'd just drop by and have a little look at his face.",
   "ctx": "#10",
   "msg": "0c30"
  },
@@ -597,7 +597,7 @@
  {
   "id": "12010:0c81",
   "jp": "ああ、あんたかね。",
-  "en": "",
+  "en": "Ah, that would be you, would it? Ho, you certainly do take after poor dead Cliff. That good-natured look, especially. The very image of him.",
   "ctx": "#10",
   "msg": "0d0c"
  },
@@ -639,7 +639,7 @@
  {
   "id": "12010:0d30",
   "jp": "なんだ、あんたは。",
-  "en": "",
+  "en": "Who the hell are you?",
   "ctx": "#10",
   "msg": "0d45"
  },
@@ -653,7 +653,7 @@
  {
   "id": "12010:0d69",
   "jp": "おぉ、挨拶がまだだったな。",
-  "en": "",
+  "en": "Oh, I haven't introduced myself yet, have I? I'm Barth, and I lend money for a living. I happen to have lent a little to your father, too, and that's the connection that brings me here.",
   "ctx": "#10",
   "msg": "0e1d"
  },
@@ -702,14 +702,14 @@
  {
   "id": "12010:0e41",
   "jp": "貸し………;",
-  "en": "",
+  "en": "Lent him...",
   "ctx": "#10",
   "msg": "0e4f"
  },
  {
   "id": "12010:0e5a",
   "jp": "本当か、ロイター？",
-  "en": "",
+  "en": "Is that true, Reuter?",
   "ctx": "#10",
   "msg": "0e6f"
  },
@@ -723,7 +723,7 @@
  {
   "id": "12010:0e95",
   "jp": "はい。間違い御座いません。",
-  "en": "",
+  "en": "Yes, sir. It is quite true.",
   "ctx": "#10",
   "msg": "0eb2"
  },
@@ -737,7 +737,7 @@
  {
   "id": "12010:0ed6",
   "jp": "なぁに、大した額じゃない。",
-  "en": "",
+  "en": "Oh, it's no great sum. If push came to shove, you could sell this shop and still have change left over. Not counting the interest, mind you.",
   "ctx": "#10",
   "msg": "0f77"
  },
@@ -779,7 +779,7 @@
  {
   "id": "12010:0f9d",
   "jp": "返済のことについてはもう話が",
-  "en": "",
+  "en": "I believe the matter of repayment has already been settled.",
   "ctx": "#10",
   "msg": "0fd9"
  },
@@ -800,7 +800,7 @@
  {
   "id": "12010:0ffd",
   "jp": "おぉ、そうだったな。",
-  "en": "",
+  "en": "Ah, yes, so it has. Well, my business here is done, so I'll be going. Work hard and earn plenty for me, won't you, young master?",
   "ctx": "#10",
   "msg": "1080"
  },
@@ -842,7 +842,7 @@
  {
   "id": "12010:1126",
   "jp": "どういうことだ、ロイター？",
-  "en": "",
+  "en": "What's this all about, Reuter?",
   "ctx": "#10",
   "msg": "1143"
  },
@@ -856,7 +856,7 @@
  {
   "id": "12010:1169",
   "jp": "何がです？",
-  "en": "",
+  "en": "About what, sir?",
   "ctx": "#10",
   "msg": "1176"
  },
@@ -870,7 +870,7 @@
  {
   "id": "12010:119a",
   "jp": "借金のことだよ。",
-  "en": "",
+  "en": "The debt.",
   "ctx": "#10",
   "msg": "11ad"
  },
@@ -884,7 +884,7 @@
  {
   "id": "12010:11f6",
   "jp": "元金が２０万、利子が１０万、",
-  "en": "",
+  "en": "The principal is 200,000 and the interest 100,000. 300,000 G in all, due on the last day of May.",
   "ctx": "#10",
   "msg": "124b"
  },
@@ -912,14 +912,14 @@
  {
   "id": "12010:126f",
   "jp": "そんなに…",
-  "en": "",
+  "en": "That much...",
   "ctx": "#10",
   "msg": "127c"
  },
  {
   "id": "12010:1287",
   "jp": "いったいなんのために？",
-  "en": "",
+  "en": "What on earth was it for?",
   "ctx": "#10",
   "msg": "12a0"
  },
@@ -933,7 +933,7 @@
  {
   "id": "12010:12c6",
   "jp": "遺跡の探索です。",
-  "en": "",
+  "en": "Exploring ruins.",
   "ctx": "#10",
   "msg": "12d9"
  },
@@ -947,7 +947,7 @@
  {
   "id": "12010:12fd",
   "jp": "遺跡？",
-  "en": "",
+  "en": "Ruins? Treasure hunting again? But how do you run up that much debt just exploring?",
   "ctx": "#10",
   "msg": "1359"
  },
@@ -982,7 +982,7 @@
  {
   "id": "12010:137f",
   "jp": "探索隊が全滅して、",
-  "en": "",
+  "en": "The expedition was wiped out, and he paid compensation to the families, you see.",
   "ctx": "#10",
   "msg": "13cc"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "12010:1405",
   "jp": "親父らしいな。",
-  "en": "",
+  "en": "That's Dad for you. So, is there any prospect of paying it back?",
   "ctx": "#10",
   "msg": "143d"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "12010:1463",
   "jp": "ええ、まぁ…",
-  "en": "",
+  "en": "Well, yes, in a manner of speaking...",
   "ctx": "#10",
   "msg": "1472"
  },
@@ -1052,7 +1052,7 @@
  {
   "id": "12010:1496",
   "jp": "なんだよ、",
-  "en": "",
+  "en": "What's that? It's not like you to be so vague.",
   "ctx": "#10",
   "msg": "14c6"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "12010:14ec",
   "jp": "一つ条件がありまして。",
-  "en": "",
+  "en": "There is one condition.",
   "ctx": "#10",
   "msg": "1505"
  },
@@ -1087,7 +1087,7 @@
  {
   "id": "12010:1529",
   "jp": "条件？",
-  "en": "",
+  "en": "A condition?",
   "ctx": "#10",
   "msg": "1532"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "12010:1558",
   "jp": "アレフ様がクリフ様の",
-  "en": "",
+  "en": "That you, Alef-sama, take over from Cliff-sama.",
   "ctx": "#10",
   "msg": "158a"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "12010:15ae",
   "jp": "なんだと？",
-  "en": "",
+  "en": "What?",
   "ctx": "#10",
   "msg": "15bb"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "12010:15e1",
   "jp": "バースはこの店に借金を返す力が",
-  "en": "",
+  "en": "Barth believes that this shop has the power to repay the debt.",
   "ctx": "#10",
   "msg": "161d"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "12010:1629",
   "jp": "しかし、今この店には経営者",
-  "en": "",
+  "en": "At present, however, the shop has no proprietor. Barth wishes to see the proper person run this shop and pay off the debt in full.",
   "ctx": "#10",
   "msg": "16c0"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "12010:16e4",
   "jp": "ロイターが継いだらどうだ？",
-  "en": "",
+  "en": "Why don't you take it over, Reuter? You've worked here since before I was born.",
   "ctx": "#10",
   "msg": "173b"
  },
@@ -1220,7 +1220,7 @@
  {
   "id": "12010:1761",
   "jp": "ダーラントの法律では、",
-  "en": "",
+  "en": "Under the laws of Daland, the right to trade may pass only to family. That being so, the only ones who can inherit this shop are you, Alef-sama, or Aroa-sama.",
   "ctx": "#10",
   "msg": "1815"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "12010:1821",
   "jp": "アロア様はまだ１１才、",
-  "en": "",
+  "en": "Aroa-sama is still only 11. She is far too young to manage a shop.",
   "ctx": "#10",
   "msg": "1870"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "12010:1894",
   "jp": "だったらお前がアロアを",
-  "en": "",
+  "en": "Then you could just act as Aroa's guardian.",
   "ctx": "#10",
   "msg": "18ca"
  },
@@ -1311,7 +1311,7 @@
  {
   "id": "12010:18f0",
   "jp": "正当な後継者をさしおいて",
-  "en": "",
+  "en": "Were I to pass over the rightful successor and make Aroa-sama the heir, you can well imagine what people would say.",
   "ctx": "#10",
   "msg": "196c"
  },
@@ -1346,7 +1346,7 @@
  {
   "id": "12010:1990",
   "jp": "嫌だと言ったら？",
-  "en": "",
+  "en": "And if I say no?",
   "ctx": "#10",
   "msg": "19a3"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "12010:19c9",
   "jp": "この店は無くなって、",
-  "en": "",
+  "en": "The shop will be gone, and Velda and I will be out on the street. And Aroa-sama will be taken in by Barth.",
   "ctx": "#10",
   "msg": "1a4d"
  },
@@ -1395,7 +1395,7 @@
  {
   "id": "12010:1a71",
   "jp": "なんだと？",
-  "en": "",
+  "en": "What!? Why does Aroa have to--!",
   "ctx": "#10",
   "msg": "1a99"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "12010:1abf",
   "jp": "それがバースからの条件です。",
-  "en": "",
+  "en": "That is Barth's condition.",
   "ctx": "#10",
   "msg": "1ade"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "12010:1b02",
   "jp": "なぜ断らなかった！",
-  "en": "",
+  "en": "Why didn't you refuse!? You could've just sold the damn shop!",
   "ctx": "#10",
   "msg": "1b4b"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "12010:1b71",
   "jp": "アロア様が",
-  "en": "",
+  "en": "It was Aroa-sama's own decision.",
   "ctx": "#10",
   "msg": "1b9f"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "12010:1bc3",
   "jp": "アロアが？",
-  "en": "",
+  "en": "Aroa's?",
   "ctx": "#10",
   "msg": "1bd0"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "12010:1bf6",
   "jp": "お考えがあってのことでしょう。",
-  "en": "",
+  "en": "I am sure she had her reasons. What they are, I do not know.",
   "ctx": "#10",
   "msg": "1c3a"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "12010:1dfe",
   "jp": "あっ、お兄ちゃん。どうしたの？",
-  "en": "",
+  "en": "Oh, Onii-chan. What's wrong?",
   "ctx": "#10",
   "msg": "1e1f"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "12010:1e43",
   "jp": "なんで金貸しの",
-  "en": "",
+  "en": "Why'd you agree to that moneylender's crazy condition?",
   "ctx": "#10",
   "msg": "1e75"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "12010:1e99",
   "jp": "あっ、聞いちゃったの…",
-  "en": "",
+  "en": "Oh... You heard about that...",
   "ctx": "#10",
   "msg": "1eb2"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "12010:1ed6",
   "jp": "聞いちゃったのじゃないだろっ！",
-  "en": "",
+  "en": "Don't you 'heard about that' me! There's no telling what'd happen to you with a guy like him!",
   "ctx": "#10",
   "msg": "1f4c"
  },
@@ -1612,7 +1612,7 @@
  {
   "id": "12010:1f70",
   "jp": "そんなに怒らなくったって",
-  "en": "",
+  "en": "You don't have to get so angry about it.",
   "ctx": "#10",
   "msg": "1fa2"
  },
@@ -1633,7 +1633,7 @@
  {
   "id": "12010:1fc6",
   "jp": "とにかく理由を聞かせてみろ。",
-  "en": "",
+  "en": "Just tell me why you did it.",
   "ctx": "#10",
   "msg": "1fe5"
  },
@@ -1647,7 +1647,7 @@
  {
   "id": "12010:2009",
   "jp": "あのね、可哀想だと思ったの。",
-  "en": "",
+  "en": "Well, I felt sorry for you.",
   "ctx": "#10",
   "msg": "2028"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "12010:204c",
   "jp": "はぁ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#10",
   "msg": "2055"
  },
@@ -1675,7 +1675,7 @@
  {
   "id": "12010:2079",
   "jp": "だって、",
-  "en": "",
+  "en": "Because if this house was gone, you wouldn't have a place to come home to anymore, Onii-chan.",
   "ctx": "#10",
   "msg": "20ed"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "12010:20f9",
   "jp": "わたしはどうしても嫌だったの。",
-  "en": "",
+  "en": "I just couldn't stand it. You'd come home, Onii-chan, and I wouldn't be able to say \"Welcome home\" to you in this house. So... so...",
   "ctx": "#10",
   "msg": "21ad"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "12010:21d1",
   "jp": "だからって、",
-  "en": "",
+  "en": "Even so, you didn't have to go and make a promise like that to save the shop. Do you know what happens if we can't pay the money back?",
   "ctx": "#10",
   "msg": "225c"
  },
@@ -1794,7 +1794,7 @@
  {
   "id": "12010:2280",
   "jp": "大丈夫だよ。",
-  "en": "",
+  "en": "It'll be all right. I just know you'll find a way, Onii-chan.",
   "ctx": "#10",
   "msg": "22db"
  },
@@ -1836,7 +1836,7 @@
  {
   "id": "12010:232c",
   "jp": "怒ってるの？",
-  "en": "",
+  "en": "Are you mad at me?",
   "ctx": "#10",
   "msg": "233b"
  },
@@ -1850,7 +1850,7 @@
  {
   "id": "12010:235f",
   "jp": "いや。",
-  "en": "",
+  "en": "No.",
   "ctx": "#10",
   "msg": "2368"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "12010:238c",
   "jp": "あのね、",
-  "en": "",
+  "en": "Um, please don't worry about my legs. I don't think it's anything you have to feel responsible for, Onii-chan. You don't have to become a doctor just for me.",
   "ctx": "#10",
   "msg": "244f"
  },
@@ -1920,7 +1920,7 @@
  {
   "id": "12010:2473",
   "jp": "別にアロアのためじゃないさ。",
-  "en": "",
+  "en": "I'm not doing it for you, Aroa.",
   "ctx": "#10",
   "msg": "2492"
  },
@@ -1934,7 +1934,7 @@
  {
   "id": "12010:24b6",
   "jp": "ウソつかなくてもいいよ。",
-  "en": "",
+  "en": "You don't have to lie. Before I got like this, you always said you were going to take over from Father, Onii-chan. But then my legs...",
   "ctx": "#10",
   "msg": "2566"
  },
@@ -1983,7 +1983,7 @@
  {
   "id": "12010:258a",
   "jp": "俺が決めたことだ。",
-  "en": "",
+  "en": "It was my own decision. It's not because of your legs, Aroa.",
   "ctx": "#10",
   "msg": "25c2"
  },
@@ -2004,14 +2004,14 @@
  {
   "id": "12010:25e6",
   "jp": "お店………;",
-  "en": "",
+  "en": "The shop...",
   "ctx": "#10",
   "msg": "25f4"
  },
  {
   "id": "12010:25ff",
   "jp": "やっぱり継がないの？",
-  "en": "",
+  "en": "You won't take it over, then?",
   "ctx": "#10",
   "msg": "2616"
  },
@@ -2025,7 +2025,7 @@
  {
   "id": "12010:263a",
   "jp": "…お前が犠牲になるのを黙って",
-  "en": "",
+  "en": "...Well, I can't just stand by and watch you be sacrificed.",
   "ctx": "#10",
   "msg": "267e"
  },
@@ -2046,7 +2046,7 @@
  {
   "id": "12010:26a2",
   "jp": "じゃあ！",
-  "en": "",
+  "en": "Then you'll...!",
   "ctx": "#10",
   "msg": "26ad"
  },
@@ -2060,7 +2060,7 @@
  {
   "id": "12010:26d1",
   "jp": "夜逃げっていう手もある。",
-  "en": "",
+  "en": "There's always skipping town by night.",
   "ctx": "#10",
   "msg": "26ec"
  },
@@ -2074,7 +2074,7 @@
  {
   "id": "12010:2710",
   "jp": "お兄ちゃん…",
-  "en": "",
+  "en": "Onii-chan...",
   "ctx": "#10",
   "msg": "271f"
  },
@@ -2088,7 +2088,7 @@
  {
   "id": "12010:2743",
   "jp": "冗談だよ。でも、条件を一つ出す。",
-  "en": "",
+  "en": "Kidding. But I've got one condition.",
   "ctx": "#10",
   "msg": "2766"
  },
@@ -2102,7 +2102,7 @@
  {
   "id": "12010:278a",
   "jp": "なに？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "2793"
  },
@@ -2116,7 +2116,7 @@
  {
   "id": "12010:27b7",
   "jp": "俺が店をやるのは",
-  "en": "",
+  "en": "I'll only run the shop until the debt's paid off. Once that's done, I might go back to Arkham. Is that okay with you?",
   "ctx": "#10",
   "msg": "283e"
  },
@@ -2165,7 +2165,7 @@
  {
   "id": "12010:2877",
   "jp": "うんっ、いいよ。",
-  "en": "",
+  "en": "Yeah, that's okay! Thank you, Onii-chan!",
   "ctx": "#10",
   "msg": "28a9"
  },
@@ -2186,14 +2186,14 @@
  {
   "id": "12010:28cd",
   "jp": "ふぅ………",
-  "en": "",
+  "en": "Phew...",
   "ctx": "#10",
   "msg": "28da"
  },
  {
   "id": "12010:28e5",
   "jp": "向こう見ずな妹持つと大変だよ。",
-  "en": "",
+  "en": "It's hard work having a reckless little sister.",
   "ctx": "#10",
   "msg": "2906"
  },
@@ -2207,7 +2207,7 @@
  {
   "id": "12010:292a",
   "jp": "ごめんなさい…",
-  "en": "",
+  "en": "I'm sorry...",
   "ctx": "#10",
   "msg": "293b"
  },
@@ -2221,7 +2221,7 @@
  {
   "id": "12010:295f",
   "jp": "まぁいいさ。",
-  "en": "",
+  "en": "Ah, it's fine. Well, I'm going to get some rest. It was a long trip and I'm beat.",
   "ctx": "#10",
   "msg": "29b0"
  },
@@ -2249,7 +2249,7 @@
  {
   "id": "12010:29d4",
   "jp": "うん。",
-  "en": "",
+  "en": "Okay. Oh, your room's just the way it was, Onii-chan. Father said not to touch it, because you'd be sure to come back someday.",
   "ctx": "#10",
   "msg": "2a6e"
  },
@@ -2298,7 +2298,7 @@
  {
   "id": "12010:2a92",
   "jp": "………;",
-  "en": "",
+  "en": "... Did he.",
   "ctx": "#10",
   "msg": "2aad"
  },
@@ -2319,7 +2319,7 @@
  {
   "id": "12010:2ad1",
   "jp": "お休みなさい、お兄ちゃん。",
-  "en": "",
+  "en": "Good night, Onii-chan.",
   "ctx": "#10",
   "msg": "2aee"
  },
@@ -2333,7 +2333,7 @@
  {
   "id": "12010:2b12",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "2b1b"
  },
@@ -2347,7 +2347,7 @@
  {
   "id": "12010:2be2",
   "jp": "とは言ったものの、",
-  "en": "",
+  "en": "That's what I told her, but how am I supposed to pay back a fortune like that...",
   "ctx": "#10",
   "msg": "2c33"
  },
@@ -2375,7 +2375,7 @@
  {
   "id": "12010:2c54",
   "jp": "………ふぅ、",
-  "en": "",
+  "en": "...Phew. I'll just rest a little for now.",
   "ctx": "#10",
   "msg": "2c8a"
  },

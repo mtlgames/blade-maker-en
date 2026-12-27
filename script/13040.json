@@ -9,7 +9,7 @@
  {
   "id": "13040:011d",
   "jp": "あれっ、",
-  "en": "",
+  "en": "Huh? Where's Velda gotten to?",
   "ctx": "#10",
   "msg": "0149"
  },
@@ -30,7 +30,7 @@
  {
   "id": "13040:01bc",
   "jp": "なんだ、出かけてたのか？",
-  "en": "",
+  "en": "Oh, so you were out?",
   "ctx": "#10",
   "msg": "01d7"
  },
@@ -44,7 +44,7 @@
  {
   "id": "13040:01fb",
   "jp": "んー、ちょっとね。",
-  "en": "",
+  "en": "Mmm, just for a bit.",
   "ctx": "#10",
   "msg": "0210"
  },
@@ -58,7 +58,7 @@
  {
   "id": "13040:0234",
   "jp": "なんかあったのか。",
-  "en": "",
+  "en": "Did something happen?",
   "ctx": "#10",
   "msg": "0249"
  },
@@ -72,7 +72,7 @@
  {
   "id": "13040:026d",
   "jp": "あのね、お城で働いてる友達から",
-  "en": "",
+  "en": "Listen, a friend who works at the castle told me a juicy story!",
   "ctx": "#10",
   "msg": "02ab"
  },
@@ -86,7 +86,7 @@
  {
   "id": "13040:02b7",
   "jp": "なんでもデスピナのお姫様が",
-  "en": "",
+  "en": "They say a princess of Despina has run away and come here to Daland!",
   "ctx": "#10",
   "msg": "030a"
  },
@@ -114,7 +114,7 @@
  {
   "id": "13040:032e",
   "jp": "へ、なんでまた？",
-  "en": "",
+  "en": "Huh? What for?",
   "ctx": "#10",
   "msg": "0341"
  },
@@ -128,7 +128,7 @@
  {
   "id": "13040:0365",
   "jp": "それがね、駆け落ちらしいの。",
-  "en": "",
+  "en": "Well, it seems she's eloping!",
   "ctx": "#10",
   "msg": "0384"
  },
@@ -142,7 +142,7 @@
  {
   "id": "13040:03a8",
   "jp": "………",
-  "en": "",
+  "en": "... Sounds like a bit of a tall tale to me.",
   "ctx": "#10",
   "msg": "03d8"
  },
@@ -163,7 +163,7 @@
  {
   "id": "13040:03fc",
   "jp": "でも信用できる話だよ。",
-  "en": "",
+  "en": "But it's from a good source! It's all anyone in the castle is talking about, apparently.",
   "ctx": "#10",
   "msg": "044b"
  },
@@ -191,7 +191,7 @@
  {
   "id": "13040:046f",
   "jp": "で、駆け落ちの相手は誰なんだ？",
-  "en": "",
+  "en": "So who's she eloping with?",
   "ctx": "#10",
   "msg": "0490"
  },
@@ -205,7 +205,7 @@
  {
   "id": "13040:04b4",
   "jp": "ダーラントの貴族の誰からしいん",
-  "en": "",
+  "en": "Some noble from Daland, it seems. They say that when Daland and Despina held a conference, the two of them fell in love at first sight!",
   "ctx": "#10",
   "msg": "0551"
  },
@@ -247,26 +247,26 @@
  {
   "id": "13040:0575",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Huh.",
   "ctx": "#10",
   "msg": "0580"
  },
  {
   "id": "13040:05c3",
   "jp": "!0興味ない",
-  "en": "",
+  "en": "Not interested",
   "ctx": "#E0"
  },
  {
   "id": "13040:05d6",
   "jp": "興味ある",
-  "en": "",
+  "en": "Interested",
   "ctx": "#E0"
  },
  {
   "id": "13040:05e7",
   "jp": "ただの噂だろ",
-  "en": "",
+  "en": "It's just a rumor",
   "ctx": "#E0"
  },
  {
@@ -279,7 +279,7 @@
  {
   "id": "13040:064e",
   "jp": "!2興味ないな、そういう話は。",
-  "en": "",
+  "en": "That stuff doesn't interest me.",
   "ctx": "#10",
   "msg": "066d"
  },
@@ -293,7 +293,7 @@
  {
   "id": "13040:0691",
   "jp": "ちぇーっ、つまんないの。",
-  "en": "",
+  "en": "Boo! You're no fun.",
   "ctx": "#10",
   "msg": "06ac"
  },
@@ -307,7 +307,7 @@
  {
   "id": "13040:06d0",
   "jp": "本当だったら面白いだろうけど、",
-  "en": "",
+  "en": "It'd be interesting if it were true, but it's only a rumor.",
   "ctx": "#10",
   "msg": "0708"
  },
@@ -328,7 +328,7 @@
  {
   "id": "13040:072c",
   "jp": "そんなもんかなぁ。",
-  "en": "",
+  "en": "I guess that's one way to see it.",
   "ctx": "#10",
   "msg": "0741"
  },
@@ -342,7 +342,7 @@
  {
   "id": "13040:0765",
   "jp": "そんなもんだよ。",
-  "en": "",
+  "en": "That's how these things go.",
   "ctx": "#10",
   "msg": "0778"
  },
@@ -356,7 +356,7 @@
  {
   "id": "13040:07c8",
   "jp": "!2でも、よく国境を越えられた",
-  "en": "",
+  "en": "Still, I'm amazed she made it across the border.",
   "ctx": "#10",
   "msg": "07fa"
  },
@@ -377,7 +377,7 @@
  {
   "id": "13040:081e",
   "jp": "それはきっと、相手の人がうまく",
-  "en": "",
+  "en": "I bet her sweetheart found some clever way to sneak her out!",
   "ctx": "#10",
   "msg": "0862"
  },
@@ -398,7 +398,7 @@
  {
   "id": "13040:0886",
   "jp": "だとすれば相当な奴だろうな、",
-  "en": "",
+  "en": "If so, he must be quite something, that guy.",
   "ctx": "#10",
   "msg": "08ba"
  },
@@ -419,7 +419,7 @@
  {
   "id": "13040:08de",
   "jp": "愛の力のなせるワザなんだよ、",
-  "en": "",
+  "en": "It must be the power of love!",
   "ctx": "#10",
   "msg": "090e"
  },
@@ -440,7 +440,7 @@
  {
   "id": "13040:0932",
   "jp": "愛ねぇ。",
-  "en": "",
+  "en": "Love, huh.",
   "ctx": "#10",
   "msg": "093d"
  },
@@ -454,7 +454,7 @@
  {
   "id": "13040:098d",
   "jp": "!2でもただの噂なんだろ。",
-  "en": "",
+  "en": "It's just a rumor, though.",
   "ctx": "#10",
   "msg": "09a8"
  },
@@ -468,7 +468,7 @@
  {
   "id": "13040:09cc",
   "jp": "全てが真実とは思ってないけど、",
-  "en": "",
+  "en": "I don't think it's all true, but something must have happened to start the rumor, I'm sure of it!",
   "ctx": "#10",
   "msg": "0a33"
  },
@@ -496,7 +496,7 @@
  {
   "id": "13040:0a57",
   "jp": "まぁそうかもな。",
-  "en": "",
+  "en": "Yeah, maybe so. But even then, I don't know...",
   "ctx": "#10",
   "msg": "0a8b"
  },
@@ -517,7 +517,7 @@
  {
   "id": "13040:0aaf",
   "jp": "ひょっとして、",
-  "en": "",
+  "en": "Ooh, maybe they're both right here in this very town!",
   "ctx": "#10",
   "msg": "0ae5"
  },
@@ -538,7 +538,7 @@
  {
   "id": "13040:0b09",
   "jp": "それはないだろ。",
-  "en": "",
+  "en": "Not a chance.",
   "ctx": "#10",
   "msg": "0b1c"
  },
@@ -552,7 +552,7 @@
  {
   "id": "13040:0b9b",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0bb0"
  },
@@ -566,7 +566,7 @@
  {
   "id": "13040:0bd4",
   "jp": "おはよー。",
-  "en": "",
+  "en": "Morning!",
   "ctx": "#10",
   "msg": "0be1"
  },
@@ -580,7 +580,7 @@
  {
   "id": "13040:0cac",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome. Off to work now? Good on you.",
   "ctx": "#10",
   "msg": "0ce2"
  },
@@ -601,14 +601,14 @@
  {
   "id": "13040:0d06",
   "jp": "稼げるうちに稼いでおかないと。",
-  "en": "",
+  "en": "Gotta earn while I can!",
   "ctx": "#10",
   "msg": "0d27"
  },
  {
   "id": "13040:0d3a",
   "jp": "そういやこないだ売ってくれた",
-  "en": "",
+  "en": "Oh yeah, what you sold me last time came in pretty handy. Thanks!",
   "ctx": "#10",
   "msg": "0d8d"
  },
@@ -636,7 +636,7 @@
  {
   "id": "13040:0db6",
   "jp": "仕事の方は景気いいのか？",
-  "en": "",
+  "en": "So, is business good?",
   "ctx": "#10",
   "msg": "0dd1"
  },
@@ -650,7 +650,7 @@
  {
   "id": "13040:0df5",
   "jp": "まぁまぁかな。",
-  "en": "",
+  "en": "Eh, so-so. But I've got a feeling it's gonna get a lot better from here on.",
   "ctx": "#10",
   "msg": "0e4e"
  },
@@ -678,7 +678,7 @@
  {
   "id": "13040:0e72",
   "jp": "どうして？",
-  "en": "",
+  "en": "How come?",
   "ctx": "#10",
   "msg": "0e7f"
  },
@@ -692,7 +692,7 @@
  {
   "id": "13040:0ea3",
   "jp": "世の中が平和になったら、",
-  "en": "",
+  "en": "Once the world's at peace, there'll be more work for me.",
   "ctx": "#10",
   "msg": "0ee1"
  },
@@ -713,7 +713,7 @@
  {
   "id": "13040:0f05",
   "jp": "平和？",
-  "en": "",
+  "en": "Peace? True, they'd start settling the land near the border then, so there'd be more pest control and the like.",
   "ctx": "#10",
   "msg": "0f79"
  },
@@ -741,7 +741,7 @@
  {
   "id": "13040:0f85",
   "jp": "でもそれはデスピナの出方次第",
-  "en": "",
+  "en": "But that all depends on what Despina does.",
   "ctx": "#10",
   "msg": "0fb9"
  },
@@ -762,7 +762,7 @@
  {
   "id": "13040:0fdd",
   "jp": "まぁそうなんだけどね。",
-  "en": "",
+  "en": "Well, yeah, there is that.",
   "ctx": "#10",
   "msg": "0ff6"
  },
@@ -776,7 +776,7 @@
  {
   "id": "13040:101a",
   "jp": "で、今日は何を買っていく？",
-  "en": "",
+  "en": "So, what'll you have today?",
   "ctx": "#10",
   "msg": "1037"
  },
@@ -790,7 +790,7 @@
  {
   "id": "13040:105b",
   "jp": "えーっとね…",
-  "en": "",
+  "en": "Let's see...",
   "ctx": "#10",
   "msg": "106a"
  },
@@ -804,7 +804,7 @@
  {
   "id": "13040:10f2",
   "jp": "ありがと、まけてくれて。",
-  "en": "",
+  "en": "Thanks for the discount! Go cheap on me again, yeah?",
   "ctx": "#10",
   "msg": "1126"
  },
@@ -825,7 +825,7 @@
  {
   "id": "13040:115f",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "",
+  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
   "ctx": "#10",
   "msg": "11a3"
  },
@@ -846,7 +846,7 @@
  {
   "id": "13040:11d3",
   "jp": "う～、もうお金がないよぉ。",
-  "en": "",
+  "en": "Ugh, now I'm flat broke! I'm gonna have to squeeze a fat reward out of this job...",
   "ctx": "#10",
   "msg": "1226"
  },
@@ -881,7 +881,7 @@
  {
   "id": "13040:1274",
   "jp": "そういうことするとお客が",
-  "en": "",
+  "en": "Pull stuff like that and you'll stop getting customers, y'know.",
   "ctx": "#10",
   "msg": "12a6"
  },
@@ -902,7 +902,7 @@
  {
   "id": "13040:12e8",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "",
+  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "1328"
  },
@@ -916,7 +916,7 @@
  {
   "id": "13040:1340",
   "jp": "それじゃ、またね。",
-  "en": "",
+  "en": "Okay, see you around.",
   "ctx": "#10",
   "msg": "1355"
  },
@@ -930,7 +930,7 @@
  {
   "id": "13040:13f8",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "1413"
  }

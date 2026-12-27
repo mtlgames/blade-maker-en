@@ -9,14 +9,14 @@
  {
   "id": "13550:0178",
   "jp": "よぉ、アニタ久しぶりだな。",
-  "en": "",
+  "en": "Yo, Anita, long time no see.",
   "ctx": "#10",
   "msg": "0195"
  },
  {
   "id": "13550:01a1",
   "jp": "………",
-  "en": "",
+  "en": "...What's up? You look down in the dumps.",
   "ctx": "#10",
   "msg": "01da"
  },
@@ -44,7 +44,7 @@
  {
   "id": "13550:01fe",
   "jp": "え、あ、うん、ちょっとね。",
-  "en": "",
+  "en": "Huh? Oh, yeah, it's nothing much.",
   "ctx": "#10",
   "msg": "021b"
  },
@@ -58,7 +58,7 @@
  {
   "id": "13550:023b",
   "jp": "ここんとこ俺たちゃ冒険者に",
-  "en": "",
+  "en": "It's been nothin' but good news for us adventurers lately, so what are you so gloomy about?",
   "ctx": "#10",
   "msg": "02b3"
  },
@@ -93,7 +93,7 @@
  {
   "id": "13550:02d7",
   "jp": "良いことって…",
-  "en": "",
+  "en": "Good news... You mean the war starting?",
   "ctx": "#10",
   "msg": "0322"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13550:0342",
   "jp": "当然だろ。",
-  "en": "",
+  "en": "'Course I do. There's no better place to work. Do well enough and they might even make you a knight.",
   "ctx": "#10",
   "msg": "03b8"
  },
@@ -156,7 +156,7 @@
  {
   "id": "13550:03dc",
   "jp": "冗談じゃないよ。",
-  "en": "",
+  "en": "You've gotta be kidding. They'll just use us as sacrificial pawns, you can bet on it. And decent weapons are gonna be harder to get...",
   "ctx": "#10",
   "msg": "047b"
  },
@@ -198,7 +198,7 @@
  {
   "id": "13550:049b",
   "jp": "なんだ、戦争には反対なんだ。",
-  "en": "",
+  "en": "What, so you're against the war?",
   "ctx": "#10",
   "msg": "04ba"
  },
@@ -212,7 +212,7 @@
  {
   "id": "13550:04de",
   "jp": "そうだよ。",
-  "en": "",
+  "en": "That's right. This war's gotta be stopped, no matter what it takes.",
   "ctx": "#10",
   "msg": "052f"
  },
@@ -240,7 +240,7 @@
  {
   "id": "13550:054f",
   "jp": "そりゃ無理ってもんだ。",
-  "en": "",
+  "en": "That's just not possible. No way you can stop two countries from clashing all by yourself.",
   "ctx": "#10",
   "msg": "05aa"
  },
@@ -282,7 +282,7 @@
  {
   "id": "13550:05f7",
   "jp": "ま、ドラゴンででもない限り",
-  "en": "",
+  "en": "Well, not unless you're a dragon, anyway.",
   "ctx": "#10",
   "msg": "062b"
  },
@@ -303,7 +303,7 @@
  {
   "id": "13550:064f",
   "jp": "ドラゴン？",
-  "en": "",
+  "en": "A dragon?",
   "ctx": "#10",
   "msg": "065c"
  },
@@ -317,7 +317,7 @@
  {
   "id": "13550:067c",
   "jp": "なんだ、知らないのか。",
-  "en": "",
+  "en": "What, you don't know? The story of how a dragon stopped a war.",
   "ctx": "#10",
   "msg": "06bc"
  },
@@ -338,7 +338,7 @@
  {
   "id": "13550:06e0",
   "jp": "どういう話しなの？",
-  "en": "",
+  "en": "How does it go?",
   "ctx": "#10",
   "msg": "06f5"
  },
@@ -352,7 +352,7 @@
  {
   "id": "13550:0715",
   "jp": "十五年くらい前の話しかな。",
-  "en": "",
+  "en": "It was about fifteen years back, I think. Daland and Despina were still right in the thick of the war when a dragon showed up on the front line.",
   "ctx": "#10",
   "msg": "07b0"
  },
@@ -387,7 +387,7 @@
  {
   "id": "13550:07bc",
   "jp": "ドラゴンにとっちゃ死体や負傷者",
-  "en": "",
+  "en": "To a dragon, a battlefield littered with dead and wounded must've looked like nothin' but a feeding ground. It rampaged all over the place, and neither army could get on with the war.",
   "ctx": "#10",
   "msg": "0882"
  },
@@ -429,7 +429,7 @@
  {
   "id": "13550:088e",
   "jp": "で、このままじゃどうしようも",
-  "en": "",
+  "en": "They couldn't leave it like that, so they agreed on a truce until the dragon was dead. Then both armies sent out their very best warriors and took it down.",
   "ctx": "#10",
   "msg": "095a"
  },
@@ -478,7 +478,7 @@
  {
   "id": "13550:097e",
   "jp": "へぇ、そんなことがあったんだ…",
-  "en": "",
+  "en": "Wow, so that really happened...",
   "ctx": "#10",
   "msg": "099f"
  },
@@ -492,7 +492,7 @@
  {
   "id": "13550:09bf",
   "jp": "とはいえ休戦はたったの二日。",
-  "en": "",
+  "en": "Mind you, the truce only lasted two days. The second the dragon was dead, they went right back to how things were.",
   "ctx": "#10",
   "msg": "0a39"
  },
@@ -527,7 +527,7 @@
  {
   "id": "13550:0a5d",
   "jp": "そっか、ドラゴンかぁ…",
-  "en": "",
+  "en": "I see. A dragon, huh...",
   "ctx": "#10",
   "msg": "0a76"
  },
@@ -541,7 +541,7 @@
  {
   "id": "13550:0a96",
   "jp": "今、戦場にドラゴンがでたら",
-  "en": "",
+  "en": "Wonder what'd happen if a dragon showed up on the battlefield now.",
   "ctx": "#10",
   "msg": "0aca"
  },
@@ -555,7 +555,7 @@
  {
   "id": "13550:0ad6",
   "jp": "まだ両軍とも小競り合いの",
-  "en": "",
+  "en": "Both armies are still only skirmishing, and I hear quite a few of the knights don't want this war. So unlike last time, it might just stop the war for good.",
   "ctx": "#10",
   "msg": "0b92"
  },
@@ -604,7 +604,7 @@
  {
   "id": "13550:0bb6",
   "jp": "ねえ、そのドラゴンって",
-  "en": "",
+  "en": "Hey, where is this dragon!?",
   "ctx": "#10",
   "msg": "0be6"
  },
@@ -625,7 +625,7 @@
  {
   "id": "13550:0c06",
   "jp": "さぁ、そこまではちょっと…",
-  "en": "",
+  "en": "Beats me, I don't know that much...",
   "ctx": "#10",
   "msg": "0c23"
  },
@@ -639,7 +639,7 @@
  {
   "id": "13550:0c47",
   "jp": "ねえ、お願い、",
-  "en": "",
+  "en": "Come on, please, I've just gotta know!!",
   "ctx": "#10",
   "msg": "0c79"
  },
@@ -660,7 +660,7 @@
  {
   "id": "13550:0c99",
   "jp": "うーん………",
-  "en": "",
+  "en": "Hmm... The old man at the old bookshop might know. Maybe.",
   "ctx": "#10",
   "msg": "0cea"
  },
@@ -681,7 +681,7 @@
  {
   "id": "13550:0cf6",
   "jp": "あのじいさん、知識だけは",
-  "en": "",
+  "en": "If there's one thing that old man's got too much of, it's knowledge.",
   "ctx": "#10",
   "msg": "0d2c"
  },
@@ -702,7 +702,7 @@
  {
   "id": "13550:0d50",
   "jp": "古書店か。",
-  "en": "",
+  "en": "The old bookshop, huh. Thanks, I'll go and see!!",
   "ctx": "#10",
   "msg": "0d82"
  },
@@ -723,7 +723,7 @@
  {
   "id": "13550:0dd9",
   "jp": "………",
-  "en": "",
+  "en": "...What's she up to, that Anita? She can't seriously mean to...",
   "ctx": "#10",
   "msg": "0e20"
  },
@@ -751,7 +751,7 @@
  {
   "id": "13550:0f98",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome.",
   "ctx": "#10",
   "msg": "0fa9"
  },
@@ -765,7 +765,7 @@
  {
   "id": "13550:104b",
   "jp": "あ、あの、ドラゴンのことに",
-  "en": "",
+  "en": "U-Um, I'd like you to tell me about dragons, please.",
   "ctx": "#10",
   "msg": "108f"
  },
@@ -786,7 +786,7 @@
  {
   "id": "13550:10b1",
   "jp": "へ、なんだねいきなり。",
-  "en": "",
+  "en": "Eh? What's this, all of a sudden?",
   "ctx": "#10",
   "msg": "10ca"
  },
@@ -800,7 +800,7 @@
  {
   "id": "13550:10ee",
   "jp": "あの、あたし、どうしても",
-  "en": "",
+  "en": "Um, you see, I've just got to find a dragon, no matter what. And I heard that you'd know where they are, sir, so, um...",
   "ctx": "#10",
   "msg": "1189"
  },
@@ -842,7 +842,7 @@
  {
   "id": "13550:11ab",
   "jp": "ふむ、ドラゴンねぇ。",
-  "en": "",
+  "en": "Hmm, dragons, eh? The last one to appear was fifteen years ago...",
   "ctx": "#10",
   "msg": "11e5"
  },
@@ -863,7 +863,7 @@
  {
   "id": "13550:1209",
   "jp": "それは知ってます。",
-  "en": "",
+  "en": "I know about that one. I want to know where they are now.",
   "ctx": "#10",
   "msg": "1245"
  },
@@ -884,7 +884,7 @@
  {
   "id": "13550:1267",
   "jp": "そうか…",
-  "en": "",
+  "en": "I see... The trouble is, there's no record of anyone sighting one since that time fifteen years ago.",
   "ctx": "#10",
   "msg": "12be"
  },
@@ -912,7 +912,7 @@
  {
   "id": "13550:12e2",
   "jp": "そんな…",
-  "en": "",
+  "en": "Oh, no...",
   "ctx": "#10",
   "msg": "12ed"
  },
@@ -926,7 +926,7 @@
  {
   "id": "13550:130f",
   "jp": "ここ何年か大陸中に開拓が",
-  "en": "",
+  "en": "Settlers have been spreading all over the continent these past few years, and still no sightings. It may be that the one fifteen years ago was the last of its kind.",
   "ctx": "#10",
   "msg": "13b4"
  },
@@ -968,7 +968,7 @@
  {
   "id": "13550:13d8",
   "jp": "………",
-  "en": "",
+  "en": "...So there aren't any left...",
   "ctx": "#10",
   "msg": "13fa"
  },
@@ -989,7 +989,7 @@
  {
   "id": "13550:141c",
   "jp": "うーん…",
-  "en": "",
+  "en": "Hmm... Well, one might also say that they simply haven't been found.",
   "ctx": "#10",
   "msg": "146d"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "13550:1479",
   "jp": "もともとそう個体数の多い",
-  "en": "",
+  "en": "They were never very numerous creatures to begin with, so there may be one living quietly somewhere.",
   "ctx": "#10",
   "msg": "14ed"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "13550:1511",
   "jp": "ほんとに！！",
-  "en": "",
+  "en": "Really!? Where, where, where is it?",
   "ctx": "#10",
   "msg": "1545"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "13550:1567",
   "jp": "確証はないが…",
-  "en": "",
+  "en": "I can't be certain... But the Elnia Mountains are still almost entirely unsettled, and so is the great forest to the east of them. I couldn't rule those out.",
   "ctx": "#10",
   "msg": "15fc"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "13550:1608",
   "jp": "あの辺には旧文明の遺跡も",
-  "en": "",
+  "en": "I'm told a good many ruins of the old civilization still lie untouched around there. Dragons are said to make their lairs in ruins more often than not, so it may be worth looking into.",
   "ctx": "#10",
   "msg": "16db"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "13550:16e7",
   "jp": "それに…",
-  "en": "",
+  "en": "What's more...",
   "ctx": "#10",
   "msg": "16f2"
  },
@@ -1164,7 +1164,7 @@
  {
   "id": "13550:1716",
   "jp": "ありがとう！",
-  "en": "",
+  "en": "Thank you! The Elnia Mountains and the forest to the east, right!",
   "ctx": "#10",
   "msg": "174c"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "13550:17c0",
   "jp": "………",
-  "en": "",
+  "en": "...What in the world was that all about?",
   "ctx": "#10",
   "msg": "17ec"
  },
@@ -1206,7 +1206,7 @@
  {
   "id": "13550:19ab",
   "jp": "ふぅ、結構きついな。",
-  "en": "",
+  "en": "Whew, this is pretty rough going. But once I'm over this, I should be able to see the Elnia Mountains. Just one more push, I guess.",
   "ctx": "#10",
   "msg": "1a2f"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "13550:1a3b",
   "jp": "そういえばドラゴンって",
-  "en": "",
+  "en": "Come to think of it, how strong is a dragon, anyway? The last time one showed up, it went on a massive rampage, right...?",
   "ctx": "#10",
   "msg": "1ab1"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "13550:1ad2",
   "jp": "ちょっと懲らしめてやってから",
-  "en": "",
+  "en": "I was figuring I'd rough it up a little, make it do what I say, and take it along to the battlefield, but...",
   "ctx": "#10",
   "msg": "1b46"
  },
@@ -1297,7 +1297,7 @@
  {
   "id": "13550:1b52",
   "jp": "………",
-  "en": "",
+  "en": "...Can I beat it?",
   "ctx": "#10",
   "msg": "1b70"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "13550:1bcd",
   "jp": "ま、まぁ、大丈夫だよね。",
-  "en": "",
+  "en": "W-Well, I'll be fine, right? No use standing here fretting about it. And I'm a little bit to blame for this war myself, so this is the least I've gotta do.",
   "ctx": "#10",
   "msg": "1c8b"
  },
@@ -1374,7 +1374,7 @@
  {
   "id": "13550:1c97",
   "jp": "当たって砕けろっていうしね、",
-  "en": "",
+  "en": "Do or die, like they say. You never know until you try!",
   "ctx": "#10",
   "msg": "1cdd"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "13550:1ce9",
   "jp": "………砕けろ。",
-  "en": "",
+  "en": "...Die. That sounds kind of ominous...",
   "ctx": "#10",
   "msg": "1d13"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "13550:1d1f",
   "jp": "ああああ、だめだめだめ。",
-  "en": "",
+  "en": "Aaaah, no, no, no! It'll be fine, it'll be fine, I can absolutely do this! There's no way I'm ever gonna lose to some dragon!!",
   "ctx": "#10",
   "msg": "1dba"
  },
@@ -1437,7 +1437,7 @@
  {
   "id": "13550:1dc6",
   "jp": "さ、行こう！",
-  "en": "",
+  "en": "Right, let's go! I've got no time to stand around dithering in a place like this!",
   "ctx": "#10",
   "msg": "1e0f"
  },
@@ -1471,7 +1471,7 @@
  {
   "id": "13550:1ea7",
   "jp": "ドラゴンに比べたら小粒だけど、",
-  "en": "",
+  "en": "Small fry next to a dragon, but just right for a warm-up!",
   "ctx": "#10",
   "msg": "1eed"
  },
@@ -1492,14 +1492,14 @@
  {
   "id": "13550:200d",
   "jp": "へへっ、ちょろいもんだね。",
-  "en": "",
+  "en": "Heh heh, easy as pie.",
   "ctx": "#10",
   "msg": "202a"
  },
  {
   "id": "13550:2036",
   "jp": "うしっ、これならドラゴンにも",
-  "en": "",
+  "en": "All right! At this rate I can beat a dragon, too, for sure. Okay, let's get mooooving!",
   "ctx": "#10",
   "msg": "2093"
  },

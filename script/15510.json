@@ -9,14 +9,14 @@
  {
   "id": "15510:013f",
   "jp": "こんにちは！",
-  "en": "",
+  "en": "Hello!",
   "ctx": "#10",
   "msg": "014e"
  },
  {
   "id": "15510:0177",
   "jp": "えーっと、クレイさんって人を",
-  "en": "",
+  "en": "Umm, I'm looking for somebody called Clay-san...",
   "ctx": "#10",
   "msg": "01b1"
  },
@@ -37,7 +37,7 @@
  {
   "id": "15510:01d5",
   "jp": "おぉ、クレイは私だ。",
-  "en": "",
+  "en": "Ah, I'm Clay. Would you happen to be the one from Daland...?",
   "ctx": "#10",
   "msg": "0220"
  },
@@ -65,7 +65,7 @@
  {
   "id": "15510:0246",
   "jp": "そう、",
-  "en": "",
+  "en": "That's me. So you're my client this time.",
   "ctx": "#10",
   "msg": "0276"
  },
@@ -100,7 +100,7 @@
  {
   "id": "15510:02c9",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's wrong?",
   "ctx": "#10",
   "msg": "02d8"
  },
@@ -114,7 +114,7 @@
  {
   "id": "15510:02fc",
   "jp": "いや、まさか女の子が来るとは",
-  "en": "",
+  "en": "Oh, I just never expected a girl to show up.",
   "ctx": "#10",
   "msg": "033a"
  },
@@ -135,7 +135,7 @@
  {
   "id": "15510:0360",
   "jp": "ま、この歳からこういうこと",
-  "en": "",
+  "en": "Okay, I admit it's unusual to be doing this at my age. But I'll do the job right. Don't worry.",
   "ctx": "#10",
   "msg": "03e3"
  },
@@ -170,7 +170,7 @@
  {
   "id": "15510:03ef",
   "jp": "で、",
-  "en": "",
+  "en": "So, what's the job you want me to do?",
   "ctx": "#10",
   "msg": "041d"
  },
@@ -191,7 +191,7 @@
  {
   "id": "15510:0441",
   "jp": "遺跡の調査を手伝って欲しい。",
-  "en": "",
+  "en": "I'd like your help surveying some ruins. There may be monsters living in them, so I want you as my guard.",
   "ctx": "#10",
   "msg": "04cf"
  },
@@ -226,7 +226,7 @@
  {
   "id": "15510:04f5",
   "jp": "遺跡ねぇ。",
-  "en": "",
+  "en": "Ruins, huh. Did you buy the digging rights, by any chance?",
   "ctx": "#10",
   "msg": "0532"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15510:0556",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yes. They're ruins of the old civilization, and in rather good condition. They might just turn out to be a real find.",
   "ctx": "#10",
   "msg": "05db"
  },
@@ -296,7 +296,7 @@
  {
   "id": "15510:0601",
   "jp": "へぇ、いいなぁ。",
-  "en": "",
+  "en": "Wow, lucky you.",
   "ctx": "#10",
   "msg": "0614"
  },
@@ -310,7 +310,7 @@
  {
   "id": "15510:0638",
   "jp": "いいって、何がだい？",
-  "en": "",
+  "en": "Lucky? How so?",
   "ctx": "#10",
   "msg": "064f"
  },
@@ -324,7 +324,7 @@
  {
   "id": "15510:0675",
   "jp": "あ、いやいや、こっちのこと。",
-  "en": "",
+  "en": "Oh, no, nothing. Just talking to myself. So when do we leave?",
   "ctx": "#10",
   "msg": "06b5"
  },
@@ -345,7 +345,7 @@
  {
   "id": "15510:06d9",
   "jp": "これからすぐだ。",
-  "en": "",
+  "en": "Right away. We were only waiting for you to arrive.",
   "ctx": "#10",
   "msg": "0711"
  },
@@ -366,7 +366,7 @@
  {
   "id": "15510:0737",
   "jp": "え、そうだったの。",
-  "en": "",
+  "en": "Huh, you were? Then let's get going.",
   "ctx": "#10",
   "msg": "076b"
  },
@@ -387,7 +387,7 @@
  {
   "id": "15510:078f",
   "jp": "ああ、そうだな。",
-  "en": "",
+  "en": "Yes, let's.",
   "ctx": "#10",
   "msg": "07a2"
  },
@@ -401,7 +401,7 @@
  {
   "id": "15510:0952",
   "jp": "へぇ、",
-  "en": "",
+  "en": "Wow, these really are ruins from the Old Age.",
   "ctx": "#10",
   "msg": "097e"
  },
@@ -422,7 +422,7 @@
  {
   "id": "15510:09a2",
   "jp": "分かるのか？",
-  "en": "",
+  "en": "You can tell?",
   "ctx": "#10",
   "msg": "09b1"
  },
@@ -436,7 +436,7 @@
  {
   "id": "15510:09d7",
   "jp": "まあね。",
-  "en": "",
+  "en": "Pretty much. I go into ruins a lot in my line of work.",
   "ctx": "#10",
   "msg": "0a07"
  },
@@ -450,7 +450,7 @@
  {
   "id": "15510:0a13",
   "jp": "でも、盗掘されてたり、",
-  "en": "",
+  "en": "But they've been robbed, or they're in bad shape. You hardly ever get to see Old Age ruins as well preserved as this.",
   "ctx": "#10",
   "msg": "0aa6"
  },
@@ -485,7 +485,7 @@
  {
   "id": "15510:0ab2",
   "jp": "ひょっとしたら",
-  "en": "",
+  "en": "We might even find something to do with the Tower.",
   "ctx": "#10",
   "msg": "0b0c"
  },
@@ -520,7 +520,7 @@
  {
   "id": "15510:0b30",
   "jp": "塔って、",
-  "en": "",
+  "en": "The Tower? The one in the fairy tale? As I recall, a god is shut up inside, and if you free him, he'll grant any wish.",
   "ctx": "#10",
   "msg": "0bc7"
  },
@@ -562,7 +562,7 @@
  {
   "id": "15510:0bed",
   "jp": "おとぎ話じゃないよ。",
-  "en": "",
+  "en": "It's no fairy tale. I don't know if there's a god shut up in it, but a giant Tower definitely got built in the Old Age.",
   "ctx": "#10",
   "msg": "0c84"
  },
@@ -604,7 +604,7 @@
  {
   "id": "15510:0ca8",
   "jp": "へぇ、どうしてそんなこと",
-  "en": "",
+  "en": "Oh? And how do you know that?",
   "ctx": "#10",
   "msg": "0cd8"
  },
@@ -625,7 +625,7 @@
  {
   "id": "15510:0cfe",
   "jp": "旧世紀の遺跡でも、",
-  "en": "",
+  "en": "The oldest of the Old Age ruins always have murals or carvings about the Tower.",
   "ctx": "#10",
   "msg": "0d77"
  },
@@ -660,7 +660,7 @@
  {
   "id": "15510:0d83",
   "jp": "しかも、そのどれもが",
-  "en": "",
+  "en": "And every one of them shares the same elements.",
   "ctx": "#10",
   "msg": "0db9"
  },
@@ -681,7 +681,7 @@
  {
   "id": "15510:0ddd",
   "jp": "へぇ、それは知らなかったな。",
-  "en": "",
+  "en": "Well, I never knew that. So that fairy tale comes from Old Age ruins...",
   "ctx": "#10",
   "msg": "0e30"
  },
@@ -702,7 +702,7 @@
  {
   "id": "15510:0e3c",
   "jp": "でも中になにがあるかは",
-  "en": "",
+  "en": "But nobody knows what's inside, do they?",
   "ctx": "#10",
   "msg": "0e70"
  },
@@ -723,7 +723,7 @@
  {
   "id": "15510:0e96",
   "jp": "うん。",
-  "en": "",
+  "en": "Nope. Could be the treasure from the fairy tale, could be a god, could be something we can't even imagine.",
   "ctx": "#10",
   "msg": "0f23"
  },
@@ -765,7 +765,7 @@
  {
   "id": "15510:0f47",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. Well, if the Tower is real and there's a clue to it in these ruins, they'll be worth the high price I paid.",
   "ctx": "#10",
   "msg": "0fc5"
  },
@@ -800,7 +800,7 @@
  {
   "id": "15510:0feb",
   "jp": "うーん、",
-  "en": "",
+  "en": "Hmmm, I don't know if there's one here, but it looks like there are some pretty valuable items left.",
   "ctx": "#10",
   "msg": "1055"
  },
@@ -835,7 +835,7 @@
  {
   "id": "15510:1079",
   "jp": "なんか、目が輝いてるな。",
-  "en": "",
+  "en": "Your eyes are sparkling.",
   "ctx": "#10",
   "msg": "1094"
  },
@@ -849,7 +849,7 @@
  {
   "id": "15510:10ba",
   "jp": "え、そ、そうかな？",
-  "en": "",
+  "en": "Huh? Th-They are? Well, I just like ruins and stuff.",
   "ctx": "#10",
   "msg": "10f4"
  },
@@ -863,7 +863,7 @@
  {
   "id": "15510:1100",
   "jp": "（やば、一瞬まわりがお金に…）",
-  "en": "",
+  "en": "(Yikes, everything looked like money for a second...)",
   "ctx": "#10",
   "msg": "1121"
  },
@@ -877,7 +877,7 @@
  {
   "id": "15510:1145",
   "jp": "モンスターも棲みついて無い",
-  "en": "",
+  "en": "No monsters seem to be living here, either. This dig may be easier than I thought.",
   "ctx": "#10",
   "msg": "11ab"
  },
@@ -912,7 +912,7 @@
  {
   "id": "15510:11d1",
   "jp": "それはまだ分からないよ。",
-  "en": "",
+  "en": "We don't know that yet. Some ruins are rigged with traps that summon monsters. You can't be too careful.",
   "ctx": "#10",
   "msg": "126c"
  },
@@ -954,7 +954,7 @@
  {
   "id": "15510:1290",
   "jp": "そうだな。よく覚えておくよ。",
-  "en": "",
+  "en": "True. I'll keep that in mind. Well, let's go further in.",
   "ctx": "#10",
   "msg": "12d4"
  },
@@ -989,7 +989,7 @@
  {
   "id": "15510:135e",
   "jp": "どうした？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "136b"
  },
@@ -1003,7 +1003,7 @@
  {
   "id": "15510:1391",
   "jp": "この臭い…",
-  "en": "",
+  "en": "That smell... Guess we relaxed too soon. Monsters have gotten in!",
   "ctx": "#10",
   "msg": "13ea"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "15510:1474",
   "jp": "下がってて、",
-  "en": "",
+  "en": "Stay back. From here on, it's my job!",
   "ctx": "#10",
   "msg": "14a4"
  },
@@ -1052,7 +1052,7 @@
  {
   "id": "15510:160f",
   "jp": "銃か…",
-  "en": "",
+  "en": "A gun... That's an unusual weapon.",
   "ctx": "#10",
   "msg": "1639"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "15510:165f",
   "jp": "非力だからね、",
-  "en": "",
+  "en": "I'm not strong, so I can't use swords and stuff. But this doesn't take strength, and if you hit a vital spot, it beats a sword. It's pretty handy.",
   "ctx": "#10",
   "msg": "170d"
  },
@@ -1115,7 +1115,7 @@
  {
   "id": "15510:1719",
   "jp": "ま、弾丸にお金がかかるのが",
-  "en": "",
+  "en": "The downside is, bullets cost money.",
   "ctx": "#10",
   "msg": "174b"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "15510:176f",
   "jp": "ダーラントの武器商は",
-  "en": "",
+  "en": "I'd heard Daland's weapon dealers were good, but I never knew they made anything this precise...",
   "ctx": "#10",
   "msg": "17e1"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "15510:1807",
   "jp": "へぇ、優秀だったんだ。",
-  "en": "",
+  "en": "Huh, so he's actually good.",
   "ctx": "#10",
   "msg": "1820"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "15510:1844",
   "jp": "ああ、大したものだ。",
-  "en": "",
+  "en": "Yes, it's quite something. As a merchant, I find that weapon extremely attractive.",
   "ctx": "#10",
   "msg": "1899"
  },
@@ -1213,7 +1213,7 @@
  {
   "id": "15510:18bf",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh...",
   "ctx": "#10",
   "msg": "18c8"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "15510:18ec",
   "jp": "さて、もう少し先の方まで",
-  "en": "",
+  "en": "Now, let's look a little further ahead. Keep guarding me a while longer, please.",
   "ctx": "#10",
   "msg": "193f"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "15510:1965",
   "jp": "了解。",
-  "en": "",
+  "en": "Got it.",
   "ctx": "#10",
   "msg": "196e"
  }

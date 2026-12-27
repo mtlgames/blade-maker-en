@@ -9,7 +9,7 @@
  {
   "id": "15060:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15060:0223",
   "jp": "うーっす。",
-  "en": "",
+  "en": "Yo.",
   "ctx": "#10",
   "msg": "0230"
  },
@@ -37,7 +37,7 @@
  {
   "id": "15060:0254",
   "jp": "なんだか嬉しそうだな。",
-  "en": "",
+  "en": "You look happy.",
   "ctx": "#10",
   "msg": "026d"
  },
@@ -51,7 +51,7 @@
  {
   "id": "15060:0293",
   "jp": "そりゃそうでしょ。",
-  "en": "",
+  "en": "Well, of course. I might finally get to explore the Tower.",
   "ctx": "#10",
   "msg": "02e8"
  },
@@ -79,7 +79,7 @@
  {
   "id": "15060:030c",
   "jp": "発掘屋の本懐がいよいよ",
-  "en": "",
+  "en": "So you finally get to live the digger's dream.",
   "ctx": "#10",
   "msg": "0344"
  },
@@ -100,7 +100,7 @@
  {
   "id": "15060:036a",
   "jp": "まぁね。",
-  "en": "",
+  "en": "Pretty much. But hey, thanks for getting me this job.",
   "ctx": "#10",
   "msg": "03af"
  },
@@ -128,7 +128,7 @@
  {
   "id": "15060:03d3",
   "jp": "………",
-  "en": "",
+  "en": "... I feel kind of guilty, getting thanked for it.",
   "ctx": "#10",
   "msg": "0412"
  },
@@ -156,7 +156,7 @@
  {
   "id": "15060:0438",
   "jp": "どうして？",
-  "en": "",
+  "en": "How come?",
   "ctx": "#10",
   "msg": "0445"
  },
@@ -170,7 +170,7 @@
  {
   "id": "15060:0469",
   "jp": "無いかも知れないものを捜しに、",
-  "en": "",
+  "en": "You've got to go somewhere dangerous to look for something that might not even exist.",
   "ctx": "#10",
   "msg": "04c2"
  },
@@ -198,7 +198,7 @@
  {
   "id": "15060:04e8",
   "jp": "気にすること無いよ、",
-  "en": "",
+  "en": "Don't worry about it. I've had jobs like that before, and this is one of the better ones. Plus, the pay's good.",
   "ctx": "#10",
   "msg": "0566"
  },
@@ -233,7 +233,7 @@
  {
   "id": "15060:058a",
   "jp": "そう言ってくれると",
-  "en": "",
+  "en": "It takes a load off my mind to hear you say so.",
   "ctx": "#10",
   "msg": "05b8"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15060:05de",
   "jp": "でも楽しみだよ、本当に。",
-  "en": "",
+  "en": "I really can't wait, though.",
   "ctx": "#10",
   "msg": "05f9"
  },
@@ -268,7 +268,7 @@
  {
   "id": "15060:061d",
   "jp": "だけど塔のあるっていう",
-  "en": "",
+  "en": "But the Elnia Mountains, where they say the Tower is, are dangerous country, right? You'll need the gear for it.",
   "ctx": "#10",
   "msg": "0697"
  },
@@ -303,7 +303,7 @@
  {
   "id": "15060:06bd",
   "jp": "商売上手だね。",
-  "en": "",
+  "en": "You're a good salesman. Well, that's what I came here for anyway.",
   "ctx": "#10",
   "msg": "0706"
  },
@@ -331,7 +331,7 @@
  {
   "id": "15060:0790",
   "jp": "さんきゅ、助かるよ。",
-  "en": "",
+  "en": "Thanks, that helps. Give me a deal like this next time, too.",
   "ctx": "#10",
   "msg": "07dd"
  },
@@ -359,7 +359,7 @@
  {
   "id": "15060:0818",
   "jp": "うん、これなら大丈夫そうだね。",
-  "en": "",
+  "en": "Yeah, this should do the job. I'll be back, so knock some off next time.",
   "ctx": "#10",
   "msg": "0860"
  },
@@ -387,7 +387,7 @@
  {
   "id": "15060:08a7",
   "jp": "ちょっとぉ、高いんじゃないの？",
-  "en": "",
+  "en": "Heyyy, isn't that kind of steep? You could knock a little off, you know...",
   "ctx": "#10",
   "msg": "0902"
  },
@@ -422,7 +422,7 @@
  {
   "id": "15060:0952",
   "jp": "そういうことをするわけね。",
-  "en": "",
+  "en": "So that's how you do things. This shop's a joke.",
   "ctx": "#10",
   "msg": "0988"
  },
@@ -443,7 +443,7 @@
  {
   "id": "15060:09cc",
   "jp": "品切れかぁ…",
-  "en": "",
+  "en": "Sold out, huh... Oh well. These things happen.",
   "ctx": "#10",
   "msg": "0a15"
  },
@@ -471,7 +471,7 @@
  {
   "id": "15060:0a45",
   "jp": "じゃ、気をつけて。",
-  "en": "",
+  "en": "Well, take care.",
   "ctx": "#10",
   "msg": "0a5a"
  },
@@ -485,7 +485,7 @@
  {
   "id": "15060:0a80",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah. I'll come by again.",
   "ctx": "#10",
   "msg": "0aa6"
  },
@@ -506,7 +506,7 @@
  {
   "id": "15060:0b49",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0b64"
  }

@@ -9,14 +9,14 @@
  {
   "id": "13570:0123",
   "jp": "もう追ってこないね。",
-  "en": "",
+  "en": "They've stopped chasing me.",
   "ctx": "#10",
   "msg": "013a"
  },
  {
   "id": "13570:0146",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Whew... This just isn't my day. I blew the job, and then I got chased around by monsters...",
   "ctx": "#10",
   "msg": "01c1"
  },
@@ -51,7 +51,7 @@
  {
   "id": "13570:01cd",
   "jp": "ま、こんな日もあるよね…",
-  "en": "",
+  "en": "Oh well, we all have days like this... I can't stay down in the dumps forever. Time for a change of mood...",
   "ctx": "#10",
   "msg": "0234"
  },
@@ -72,7 +72,7 @@
  {
   "id": "13570:0240",
   "jp": "………",
-  "en": "",
+  "en": "...But still...",
   "ctx": "#10",
   "msg": "025c"
  },
@@ -86,7 +86,7 @@
  {
   "id": "13570:0268",
   "jp": "なにか、わりのいい仕事でも",
-  "en": "",
+  "en": "Isn't there some nice, well-paid job just lying around? I think I'm due a little luck like that once in a while.",
   "ctx": "#10",
   "msg": "02e8"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13570:030c",
   "jp": "仕事が欲しいのか？",
-  "en": "",
+  "en": "Is it work you want?",
   "ctx": "#10",
   "msg": "0321"
  },
@@ -135,7 +135,7 @@
  {
   "id": "13570:03b8",
   "jp": "………？",
-  "en": "",
+  "en": "...? Who are you?",
   "ctx": "#10",
   "msg": "03d8"
  },
@@ -156,7 +156,7 @@
  {
   "id": "13570:03fa",
   "jp": "俺はゼダ。",
-  "en": "",
+  "en": "I am Zeda. If you want work, would you care to lend me a hand?",
   "ctx": "#10",
   "msg": "044b"
  },
@@ -184,7 +184,7 @@
  {
   "id": "13570:046f",
   "jp": "なにをやるの？",
-  "en": "",
+  "en": "Doing what? I'm not gonna help with anything bad, you know.",
   "ctx": "#10",
   "msg": "04b8"
  },
@@ -212,7 +212,7 @@
  {
   "id": "13570:04da",
   "jp": "その心配はない。",
-  "en": "",
+  "en": "You need not worry about that.",
   "ctx": "#10",
   "msg": "04ed"
  },
@@ -226,7 +226,7 @@
  {
   "id": "13570:0511",
   "jp": "（なんか怪しいなぁ…）",
-  "en": "",
+  "en": "(Something's fishy here...)",
   "ctx": "#10",
   "msg": "052a"
  },
@@ -239,7 +239,7 @@
  {
   "id": "13570:054c",
   "jp": "報酬は言い値で払ってもいいぞ。",
-  "en": "",
+  "en": "I will pay whatever you ask.",
   "ctx": "#10"
  },
  {
@@ -252,7 +252,7 @@
  {
   "id": "13570:05ac",
   "jp": "やるよ。",
-  "en": "",
+  "en": "I'm in. I mean, I would be honored, sir.",
   "ctx": "#10",
   "msg": "05d6"
  },
@@ -273,7 +273,7 @@
  {
   "id": "13570:05f8",
   "jp": "そうか、ではついてこい。",
-  "en": "",
+  "en": "I see. Then follow me.",
   "ctx": "#10",
   "msg": "0613"
  },
@@ -287,7 +287,7 @@
  {
   "id": "13570:066e",
   "jp": "………",
-  "en": "",
+  "en": "...Well, if worst comes to worst, I can always run.",
   "ctx": "#10",
   "msg": "06ab"
  },

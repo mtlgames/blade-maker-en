@@ -9,7 +9,7 @@
  {
   "id": "14570:0173",
   "jp": "おぉ、いいところに来てくれた。",
-  "en": "",
+  "en": "Ohh, you're just in time!",
   "ctx": "#10",
   "msg": "0194"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14570:01b8",
   "jp": "えっ、なんでしょうか…",
-  "en": "",
+  "en": "Oh? What is it...?",
   "ctx": "#10",
   "msg": "01d1"
  },
@@ -37,7 +37,7 @@
  {
   "id": "14570:01f7",
   "jp": "ちょっとあんたに頼みたい仕事が",
-  "en": "",
+  "en": "Got a bit of a job I'd like to ask you to do. Though it's not me who's doing the hiring.",
   "ctx": "#10",
   "msg": "0261"
  },
@@ -72,7 +72,7 @@
  {
   "id": "14570:02a6",
   "jp": "腕はたつのか？",
-  "en": "",
+  "en": "Is she any good?",
   "ctx": "#10",
   "msg": "02b7"
  },
@@ -86,7 +86,7 @@
  {
   "id": "14570:02dd",
   "jp": "それは俺が保証する。",
-  "en": "",
+  "en": "You've got my word on that.",
   "ctx": "#10",
   "msg": "02f4"
  },
@@ -100,14 +100,14 @@
  {
   "id": "14570:0316",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "ctx": "#10",
   "msg": "0321"
  },
  {
   "id": "14570:032d",
   "jp": "あなたに頼みたい仕事がある。",
-  "en": "",
+  "en": "I have a job I want to ask of you. Would you at least hear me out for now?",
   "ctx": "#10",
   "msg": "0388"
  },
@@ -135,7 +135,7 @@
  {
   "id": "14570:03ac",
   "jp": "ええ、かまいません。",
-  "en": "",
+  "en": "Yes, I don't mind.",
   "ctx": "#10",
   "msg": "03c3"
  },
@@ -149,7 +149,7 @@
  {
   "id": "14570:03e5",
   "jp": "少し前のことだ、",
-  "en": "",
+  "en": "It was a short while ago. We were excavating a ruin in the Great Sand Sea when an adventurer attacked us. Everyone but me was killed.",
   "ctx": "#10",
   "msg": "0463"
  },
@@ -177,7 +177,7 @@
  {
   "id": "14570:046f",
   "jp": "やったのはエイミーという",
-  "en": "",
+  "en": "The one who did it is an adventurer named Eimie, who uses a gun. I'd given her work once before, but if I'd known it would come to this...",
   "ctx": "#10",
   "msg": "04fe"
  },
@@ -219,7 +219,7 @@
  {
   "id": "14570:0522",
   "jp": "私に仇をとれと？",
-  "en": "",
+  "en": "You want me to avenge them?",
   "ctx": "#10",
   "msg": "0535"
  },
@@ -233,7 +233,7 @@
  {
   "id": "14570:0557",
   "jp": "そうだ。",
-  "en": "",
+  "en": "Yes. I can't possibly let it end like this, you understand.",
   "ctx": "#10",
   "msg": "05a0"
  },
@@ -254,7 +254,7 @@
  {
   "id": "14570:05ac",
   "jp": "報酬はいくらでも出す。",
-  "en": "",
+  "en": "I'll pay any price you ask. Won't you do it for me somehow?",
   "ctx": "#10",
   "msg": "05ea"
  },
@@ -282,7 +282,7 @@
  {
   "id": "14570:0623",
   "jp": "難しいですね、",
-  "en": "",
+  "en": "That would be difficult. If she has done such a thing, she is sure to be in hiding, where nobody could ever find her...",
   "ctx": "#10",
   "msg": "069f"
  },
@@ -317,7 +317,7 @@
  {
   "id": "14570:06c1",
   "jp": "いや、そうでもない。",
-  "en": "",
+  "en": "No, not so. We already know where she's going, you see.",
   "ctx": "#10",
   "msg": "0718"
  },
@@ -345,7 +345,7 @@
  {
   "id": "14570:073c",
   "jp": "えっ？",
-  "en": "",
+  "en": "Oh?",
   "ctx": "#10",
   "msg": "0745"
  },
@@ -359,7 +359,7 @@
  {
   "id": "14570:0767",
   "jp": "あいつはエルニア山脈に",
-  "en": "",
+  "en": "She'll be making for the Elnia Mountains.",
   "ctx": "#10",
   "msg": "0797"
  },
@@ -380,7 +380,7 @@
  {
   "id": "14570:07bb",
   "jp": "エルニア…",
-  "en": "",
+  "en": "Elnia... That unexplored land?",
   "ctx": "#10",
   "msg": "07e1"
  },
@@ -401,7 +401,7 @@
  {
   "id": "14570:0803",
   "jp": "そうだ、あいつは絶対に",
-  "en": "",
+  "en": "Yes. That is where she's heading, without a doubt.",
   "ctx": "#10",
   "msg": "0839"
  },
@@ -415,7 +415,7 @@
  {
   "id": "14570:0845",
   "jp": "頼む、なんとか仇を討って",
-  "en": "",
+  "en": "I beg you, won't you avenge them somehow? If you set out quickly, you should still be able to catch up with her.",
   "ctx": "#10",
   "msg": "08b3"
  },
@@ -464,7 +464,7 @@
  {
   "id": "14570:0902",
   "jp": "お願いだ。",
-  "en": "",
+  "en": "Please. Won't you find it in you to take this on?",
   "ctx": "#10",
   "msg": "0936"
  },
@@ -485,7 +485,7 @@
  {
   "id": "14570:095c",
   "jp": "イリスさん、俺からも頼むよ。",
-  "en": "",
+  "en": "I'm asking you too, Ylis-san. What Eimie did can't ever be forgiven. It's something that's got to be settled, good and proper.",
   "ctx": "#10",
   "msg": "09fb"
  },
@@ -534,7 +534,7 @@
  {
   "id": "14570:0a34",
   "jp": "分かりました。",
-  "en": "",
+  "en": "I understand. I will accept the job.",
   "ctx": "#10",
   "msg": "0a60"
  },
@@ -555,7 +555,7 @@
  {
   "id": "14570:0a82",
   "jp": "そうか。ありがとう。",
-  "en": "",
+  "en": "You will? Thank you. Then let me tell you the way to the Elnia Mountains in detail.",
   "ctx": "#10",
   "msg": "0ad9"
  },

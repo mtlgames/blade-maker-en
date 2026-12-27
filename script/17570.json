@@ -9,7 +9,7 @@
  {
   "id": "17570:0107",
   "jp": "何年ぶりだろうな。",
-  "en": "",
+  "en": "How many years has it been? Though I never thought we would meet again like this.",
   "ctx": "#10",
   "msg": "015e"
  },
@@ -37,7 +37,7 @@
  {
   "id": "17570:0186",
   "jp": "デュランか…",
-  "en": "",
+  "en": "Duran...",
   "ctx": "#10",
   "msg": "0195"
  },
@@ -51,7 +51,7 @@
  {
   "id": "17570:01bb",
   "jp": "そんなに嫌そうな顔をせんでくれ。",
-  "en": "",
+  "en": "Please, don't look so displeased.",
   "ctx": "#10",
   "msg": "01de"
  },
@@ -65,7 +65,7 @@
  {
   "id": "17570:0206",
   "jp": "まさか宰相殿の前に引っぱり",
-  "en": "",
+  "en": "I never expected to be dragged before the chancellor himself. So, what will you do with me? Let me choose how I'm to be executed?",
   "ctx": "#10",
   "msg": "0293"
  },
@@ -107,7 +107,7 @@
  {
   "id": "17570:02b9",
   "jp": "そうではない。",
-  "en": "",
+  "en": "No, nothing like that. To put the conclusion first, you will not be put to death.",
   "ctx": "#10",
   "msg": "030a"
  },
@@ -135,7 +135,7 @@
  {
   "id": "17570:0332",
   "jp": "どういうことだ？",
-  "en": "",
+  "en": "What do you mean? I killed a royal. I killed His Majesty's only brother with these very hands.",
   "ctx": "#10",
   "msg": "03a4"
  },
@@ -170,7 +170,7 @@
  {
   "id": "17570:03ca",
   "jp": "王族殺しを認めると？",
-  "en": "",
+  "en": "You admit to killing a royal?",
   "ctx": "#10",
   "msg": "03e1"
  },
@@ -184,7 +184,7 @@
  {
   "id": "17570:0409",
   "jp": "そうだ、間違いなく俺が殺した。",
-  "en": "",
+  "en": "Yes. I killed him, beyond any doubt.",
   "ctx": "#10",
   "msg": "042a"
  },
@@ -198,7 +198,7 @@
  {
   "id": "17570:0450",
   "jp": "言い訳はしないか。",
-  "en": "",
+  "en": "And you make no excuses. That is very like you.",
   "ctx": "#10",
   "msg": "047a"
  },
@@ -219,7 +219,7 @@
  {
   "id": "17570:04a2",
   "jp": "言い訳するようなことも",
-  "en": "",
+  "en": "I have nothing to make excuses for. But what do you mean, I won't be put to death?",
   "ctx": "#10",
   "msg": "050a"
  },
@@ -254,7 +254,7 @@
  {
   "id": "17570:0530",
   "jp": "遅かれ早かれバスク様は",
-  "en": "",
+  "en": "Sooner or later, Bask-sama was fated to die. We had been aware of his plans for some time, you see. Treason is a grave crime. Even a royal cannot escape death for it.",
   "ctx": "#10",
   "msg": "05f0"
  },
@@ -303,7 +303,7 @@
  {
   "id": "17570:0618",
   "jp": "………",
-  "en": "",
+  "en": "...So that's how it was... I was the only one being made to dance...",
   "ctx": "#10",
   "msg": "065f"
  },
@@ -324,7 +324,7 @@
  {
   "id": "17570:066b",
   "jp": "だが、俺は奴の命令で何人も",
-  "en": "",
+  "en": "But I killed many people on his orders. What will you do about that?",
   "ctx": "#10",
   "msg": "06be"
  },
@@ -352,7 +352,7 @@
  {
   "id": "17570:06e4",
   "jp": "形はどうあれ国が割れることなく",
-  "en": "",
+  "en": "However it came about, a revolt was nipped in the bud with the least possible harm, and the country was not split. We can overlook that much sacrifice.",
   "ctx": "#10",
   "msg": "0777"
  },
@@ -387,7 +387,7 @@
  {
   "id": "17570:0783",
   "jp": "幸いなことに、君のせいで",
-  "en": "",
+  "en": "Fortunately, nothing you did has had any ill effect on our negotiations with Despina.",
   "ctx": "#10",
   "msg": "07e2"
  },
@@ -415,7 +415,7 @@
  {
   "id": "17570:080a",
   "jp": "だが、罪は罪だ。",
-  "en": "",
+  "en": "Even so, a crime is a crime. I must be punished.",
   "ctx": "#10",
   "msg": "0840"
  },
@@ -436,7 +436,7 @@
  {
   "id": "17570:0866",
   "jp": "そうだな。",
-  "en": "",
+  "en": "True. But that is not what His Majesty wishes.",
   "ctx": "#10",
   "msg": "08a7"
  },
@@ -464,7 +464,7 @@
  {
   "id": "17570:08cf",
   "jp": "陛下が？",
-  "en": "",
+  "en": "His Majesty?",
   "ctx": "#10",
   "msg": "08da"
  },
@@ -478,7 +478,7 @@
  {
   "id": "17570:0900",
   "jp": "陛下は今回のことを全て",
-  "en": "",
+  "en": "His Majesty has decided to let this entire matter drop. All of it will be treated as if it had never happened.",
   "ctx": "#10",
   "msg": "0972"
  },
@@ -506,7 +506,7 @@
  {
   "id": "17570:097e",
   "jp": "バスク様も表向きは病死と",
-  "en": "",
+  "en": "Officially, Bask-sama will have died of an illness.",
   "ctx": "#10",
   "msg": "09b2"
  },
@@ -520,7 +520,7 @@
  {
   "id": "17570:09be",
   "jp": "君は無罪だ。",
-  "en": "",
+  "en": "You are not guilty.",
   "ctx": "#10",
   "msg": "09cd"
  },
@@ -548,7 +548,7 @@
  {
   "id": "17570:0a24",
   "jp": "それからもう一つ。",
-  "en": "",
+  "en": "And one more thing. There is one more message from His Majesty.",
   "ctx": "#10",
   "msg": "0a60"
  },
@@ -569,7 +569,7 @@
  {
   "id": "17570:0a88",
   "jp": "陛下が？",
-  "en": "",
+  "en": "From His Majesty?",
   "ctx": "#10",
   "msg": "0a93"
  },
@@ -583,7 +583,7 @@
  {
   "id": "17570:0ab9",
   "jp": "「そなたの忠誠に一点の曇りも",
-  "en": "",
+  "en": "\"No one knows better than I that there is not a single cloud upon your loyalty. Forgive me for being too blind to repay it.\" Those were his words.",
   "ctx": "#10",
   "msg": "0b58"
  },
@@ -639,7 +639,7 @@
  {
   "id": "17570:0baf",
   "jp": "十年前のあの事件は、",
-  "en": "",
+  "en": "Too many misfortunes came together in that affair ten years ago. To this day, it pains His Majesty how you were punished.",
   "ctx": "#10",
   "msg": "0c2f"
  },
@@ -688,7 +688,7 @@
  {
   "id": "17570:0c86",
   "jp": "君はもう自由の身だ。",
-  "en": "",
+  "en": "You are a free man now. Go wherever you like, anywhere at all.",
   "ctx": "#10",
   "msg": "0cd7"
  },

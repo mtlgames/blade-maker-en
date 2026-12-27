@@ -2,7 +2,7 @@
  {
   "id": "12000:0016",
   "jp": "プロローグイベントを見ますか？",
-  "en": "",
+  "en": "Watch the prologue? Or start from the second day?",
   "ctx": "#10",
   "msg": "005e"
  },
@@ -16,19 +16,19 @@
  {
   "id": "12000:00a1",
   "jp": "!0プロローグから",
-  "en": "",
+  "en": "From the prologue",
   "ctx": "#E0"
  },
  {
   "id": "12000:00ba",
   "jp": "二日目から",
-  "en": "",
+  "en": "From the second day",
   "ctx": "#E0"
  },
  {
   "id": "12000:01b0",
   "jp": "密林の奥深く、濃密な霧の帳の中に",
-  "en": "",
+  "en": "Deep in the jungle, behind a veil of dense mist, the Tower is said to lie sleeping.",
   "ctx": "!2P-@#30",
   "msg": "01f6"
  },
@@ -42,56 +42,56 @@
  {
   "id": "12000:0202",
   "jp": "誰も見たことはない。",
-  "en": "",
+  "en": "No one has ever seen it.",
   "ctx": "#30",
   "msg": "0219"
  },
  {
   "id": "12000:0224",
   "jp": "誰も入ったことはない。",
-  "en": "",
+  "en": "No one has ever entered it.",
   "ctx": "#30",
   "msg": "023d"
  },
  {
   "id": "12000:0248",
   "jp": "誰もその存在の真否を確かめてはいない。",
-  "en": "",
+  "en": "No one has confirmed whether it is real.",
   "ctx": "#30",
   "msg": "0271"
  },
  {
   "id": "12000:027d",
   "jp": "なのに、『塔』はあるという。",
-  "en": "",
+  "en": "And yet, they say, the Tower exists.",
   "ctx": "#30",
   "msg": "029c"
  },
  {
   "id": "12000:02a8",
   "jp": "古の書物の中に",
-  "en": "",
+  "en": "In ancient books",
   "ctx": "#30",
   "msg": "02b9"
  },
  {
   "id": "12000:02c4",
   "jp": "神の言葉の中に",
-  "en": "",
+  "en": "In the words of gods",
   "ctx": "#30",
   "msg": "02d5"
  },
  {
   "id": "12000:02e0",
   "jp": "偽りの甘言の中に",
-  "en": "",
+  "en": "In sweet lies",
   "ctx": "#30",
   "msg": "02f3"
  },
  {
   "id": "12000:02ff",
   "jp": "多くの勇敢な者と、",
-  "en": "",
+  "en": "Many brave souls, and many more fools, have set out for the Tower.",
   "ctx": "#30",
   "msg": "0343"
  },
@@ -105,28 +105,28 @@
  {
   "id": "12000:034f",
   "jp": "ある者は富を求め",
-  "en": "",
+  "en": "Some sought wealth",
   "ctx": "#30",
   "msg": "0362"
  },
  {
   "id": "12000:036d",
   "jp": "ある者は権力を求め",
-  "en": "",
+  "en": "Some sought power",
   "ctx": "#30",
   "msg": "0382"
  },
  {
   "id": "12000:038d",
   "jp": "ある者は名誉を求め",
-  "en": "",
+  "en": "Some sought fame",
   "ctx": "#30",
   "msg": "03a2"
  },
  {
   "id": "12000:03ae",
   "jp": "だが、誰も何も得られなかった。",
-  "en": "",
+  "en": "But not one of them gained a thing. Not even a glimpse of the Tower.",
   "ctx": "#30",
   "msg": "03ea"
  },
@@ -140,28 +140,28 @@
  {
   "id": "12000:03f6",
   "jp": "それでも人々は信じ続ける。",
-  "en": "",
+  "en": "Still, people go on believing.",
   "ctx": "#30",
   "msg": "0413"
  },
  {
   "id": "12000:041e",
   "jp": "天高く積み上げられた財宝を",
-  "en": "",
+  "en": "In treasure heaped to the heavens",
   "ctx": "#30",
   "msg": "043b"
  },
  {
   "id": "12000:0446",
   "jp": "失われた万能の神を",
-  "en": "",
+  "en": "In a lost, almighty god",
   "ctx": "#30",
   "msg": "045b"
  },
  {
   "id": "12000:0467",
   "jp": "夢が幻でないことを",
-  "en": "",
+  "en": "That dreams are not illusions",
   "ctx": "#30",
   "msg": "047c"
  },
@@ -175,7 +175,7 @@
  {
   "id": "12000:04f3",
   "jp": "そーいや親父も信じてたよなぁ。",
-  "en": "",
+  "en": "Come to think of it, Dad believed in it too. That old fairy tale...",
   "ctx": "#30",
   "msg": "052b"
  },
@@ -189,14 +189,14 @@
  {
   "id": "12000:0540",
   "jp": "ガキの頃、しょっちゅう話してたっけ。",
-  "en": "",
+  "en": "He was always telling it when I was a kid.",
   "ctx": "#30",
   "msg": "0567"
  },
  {
   "id": "12000:057b",
   "jp": "俺は再び手紙に眼を向けた。",
-  "en": "",
+  "en": "I turned my eyes back to the letter. I'd read it over and over. Word from home, bringing back my childhood.",
   "ctx": "!2P2@#30",
   "msg": "05e8"
  },
@@ -217,7 +217,7 @@
  {
   "id": "12000:05f4",
   "jp": "拙い筆致で構成された『悪い知らせ』は",
-  "en": "",
+  "en": "The 'bad news', set down in a clumsy hand, never changed however often I read it.",
   "ctx": "#30",
   "msg": "064a"
  },
@@ -238,21 +238,21 @@
  {
   "id": "12000:066e",
   "jp": "死んだ………か",
-  "en": "",
+  "en": "Dead... huh.",
   "ctx": "#30",
   "msg": "067f"
  },
  {
   "id": "12000:0693",
   "jp": "父親の死。",
-  "en": "",
+  "en": "My father's death.",
   "ctx": "!2P2@#30",
   "msg": "06a0"
  },
  {
   "id": "12000:06ac",
   "jp": "６年ぶりの故郷からの便りは突然の不幸と、",
-  "en": "",
+  "en": "My first word from home in six years was all sudden tragedy and pleas for my return.",
   "ctx": "#30",
   "msg": "0708"
  },
@@ -273,7 +273,7 @@
  {
   "id": "12000:072c",
   "jp": "そういや、ちゃんと手紙が書ける歳に",
-  "en": "",
+  "en": "So she's old enough to write a proper letter now, huh.",
   "ctx": "#30",
   "msg": "0766"
  },
@@ -287,7 +287,7 @@
  {
   "id": "12000:077a",
   "jp": "手紙の一番最後には妹の名前が書いてある。",
-  "en": "",
+  "en": "At the very end of the letter was my sister's name. She'd gone and grown up while I wasn't looking, it seemed.",
   "ctx": "!2P2@#30",
   "msg": "07e5"
  },
@@ -308,7 +308,7 @@
  {
   "id": "12000:07f1",
   "jp": "俺の中での彼女の姿は、まだ幼い子供のままなのだが。",
-  "en": "",
+  "en": "In my mind, she was still a little girl.",
   "ctx": "#30",
   "msg": "0826"
  },
@@ -322,14 +322,14 @@
  {
   "id": "12000:084a",
   "jp": "あいつの成長した姿を見に行くのもいいか…",
-  "en": "",
+  "en": "Might be nice to go see how she's grown...",
   "ctx": "#30",
   "msg": "0875"
  },
  {
   "id": "12000:0889",
   "jp": "親父の葬儀のために故郷に帰るのを、",
-  "en": "",
+  "en": "I was hesitating over going home for Dad's funeral. I couldn't believe it. No, I didn't want to believe it.",
   "ctx": "!2P2@#30",
   "msg": "08f8"
  },
@@ -357,14 +357,14 @@
  {
   "id": "12000:091c",
   "jp": "勝手に死なれちゃ困るんだよな",
-  "en": "",
+  "en": "He can't just go and die on me like that.",
   "ctx": "#30",
   "msg": "093b"
  },
  {
   "id": "12000:094f",
   "jp": "外の風景。頂を白く染めている山脈の",
-  "en": "",
+  "en": "The view outside. I strained my eyes past the mountains, their peaks dyed white. Home was over there.",
   "ctx": "!2P2@#30",
   "msg": "09ac"
  },
@@ -385,7 +385,7 @@
  {
   "id": "12000:09b8",
   "jp": "志を果たすまで二度と戻るつもりは無かった",
-  "en": "",
+  "en": "A place I'd never meant to go back to until I'd done what I set out to do.",
   "ctx": "#30",
   "msg": "09f4"
  },
@@ -406,14 +406,14 @@
  {
   "id": "12000:0a18",
   "jp": "末期の別れくらいしておくか…",
-  "en": "",
+  "en": "Guess I should at least say goodbye...",
   "ctx": "#30",
   "msg": "0a37"
  },
  {
   "id": "12000:0a4b",
   "jp": "急いで準備すれば明後日には親父の死に顔が",
-  "en": "",
+  "en": "If I got ready fast, I could see Dad's face one last time the day after tomorrow. I folded the letter, stuffed it in my pocket, and started packing for the trip.",
   "ctx": "!2P2@#30",
   "msg": "0ad5"
  },
@@ -441,14 +441,14 @@
  {
   "id": "12000:0b1e",
   "jp": "馬車がごとごと揺れている。",
-  "en": "",
+  "en": "The coach rattled and swayed.",
   "ctx": "!2P2@#30",
   "msg": "0b3b"
  },
  {
   "id": "12000:0b47",
   "jp": "妹からの手紙を見てからの二日間、",
-  "en": "",
+  "en": "For the two days since I'd read my sister's letter, I'd been jolting along in coaches.",
   "ctx": "#30",
   "msg": "0b8f"
  },
@@ -462,7 +462,7 @@
  {
   "id": "12000:0b9b",
   "jp": "乗り合い馬車を乗り継ぐこと４回。",
-  "en": "",
+  "en": "I'd changed coaches four times. The scenery outside the window was just starting to match my scraps of memory.",
   "ctx": "#30",
   "msg": "0c0c"
  },
@@ -483,14 +483,14 @@
  {
   "id": "12000:0c18",
   "jp": "どうやら故郷のダーラントが近いらしい。",
-  "en": "",
+  "en": "My hometown, Daland, had to be close.",
   "ctx": "#30",
   "msg": "0c41"
  },
  {
   "id": "12000:0c4d",
   "jp": "車輪が刻む単調なリズムと振動の中、",
-  "en": "",
+  "en": "Amid the steady beat and sway of the wheels, in a corner of my mind half lost to sleep, old memories came floating up.",
   "ctx": "#30",
   "msg": "0cc2"
  },
@@ -511,21 +511,21 @@
  {
   "id": "12000:0cda",
   "jp": "…家出同然。;",
-  "en": "",
+  "en": "...I'd as good as run away from home.",
   "ctx": "#30",
   "msg": "0cea"
  },
  {
   "id": "12000:0cf5",
   "jp": "いや、家出だなあれは。",
-  "en": "",
+  "en": "No, that was running away, all right.",
   "ctx": "#30",
   "msg": "0d0e"
  },
  {
   "id": "12000:0d1a",
   "jp": "１７の時、親父との意見の相違から、",
-  "en": "",
+  "en": "At 17, after a clash of opinions with Dad, I stormed out of the house. Dad, dead set on making me take over the family trade,",
   "ctx": "#30",
   "msg": "0d8d"
  },
@@ -546,7 +546,7 @@
  {
   "id": "12000:0d99",
   "jp": "医者になりたかった俺。",
-  "en": "",
+  "en": "and me, wanting to be a doctor. In the end neither of us gave an inch, and now Dad was gone.",
   "ctx": "#30",
   "msg": "0dfe"
  },
@@ -574,7 +574,7 @@
  {
   "id": "12000:0e22",
   "jp": "そーいや、あいつはよく泣いてたな。",
-  "en": "",
+  "en": "Come to think of it, she used to cry a lot.",
   "ctx": "#30",
   "msg": "0e47"
  },
@@ -588,14 +588,14 @@
  {
   "id": "12000:0ea8",
   "jp": "だめだよぉ、けんかばっかりしちゃ。",
-  "en": "",
+  "en": "Nooo, you mustn't fight all the time.",
   "ctx": "#30",
   "msg": "0ecd"
  },
  {
   "id": "12000:0ee1",
   "jp": "親父と衝突するたびに、",
-  "en": "",
+  "en": "Whenever I clashed with Dad, my little sister Aroa would step in, crying. That was the signal for the fight to end.",
   "ctx": "!2P2@#30",
   "msg": "0f5c"
  },
@@ -623,7 +623,7 @@
  {
   "id": "12000:0f80",
   "jp": "お兄ちゃん。",
-  "en": "",
+  "en": "Onii-chan. Please, please get along with Father.",
   "ctx": "#30",
   "msg": "0fbc"
  },
@@ -637,7 +637,7 @@
  {
   "id": "12000:0fd0",
   "jp": "ぼろぼろと涙を流すアロアの頭を、",
-  "en": "",
+  "en": "Aroa would shed great big tears, and I'd stroke her head until she calmed down. Somehow it became a daily routine.",
   "ctx": "!2P2@#30",
   "msg": "1043"
  },
@@ -658,7 +658,7 @@
  {
   "id": "12000:104f",
   "jp": "そうするうちにアロアはうとうとし始め、",
-  "en": "",
+  "en": "Before long Aroa would start to nod off. Once I'd carried her to bed, my work as a big brother was done.",
   "ctx": "#30",
   "msg": "10ba"
  },
@@ -679,7 +679,7 @@
  {
   "id": "12000:10c6",
   "jp": "だが、あの日。",
-  "en": "",
+  "en": "But that day. The day I left home was a little different.",
   "ctx": "#30",
   "msg": "1100"
  },
@@ -700,14 +700,14 @@
  {
   "id": "12000:1124",
   "jp": "いなくなっちゃうの、お兄ちゃん？",
-  "en": "",
+  "en": "Are you going away, Onii-chan?",
   "ctx": "#30",
   "msg": "1147"
  },
  {
   "id": "12000:115b",
   "jp": "いつものようには泣きやまず、",
-  "en": "",
+  "en": "Aroa didn't stop crying the way she usually did. Out of nowhere, she asked me that.",
   "ctx": "!2P2@#30",
   "msg": "11ab"
  },
@@ -721,7 +721,7 @@
  {
   "id": "12000:11b7",
   "jp": "俺が家を出る決心をしたことを",
-  "en": "",
+  "en": "Maybe she'd sensed that I'd made up my mind to leave home.",
   "ctx": "#30",
   "msg": "11f7"
  },
@@ -742,14 +742,14 @@
  {
   "id": "12000:121b",
   "jp": "いなくなったりしないよね。",
-  "en": "",
+  "en": "You're not going away, are you?",
   "ctx": "#30",
   "msg": "1238"
  },
  {
   "id": "12000:124c",
   "jp": "何と言葉を返したかは良く覚えていない。",
-  "en": "",
+  "en": "I don't really remember what I told her. I think I made up something to dodge it.",
   "ctx": "!2P2@#30",
   "msg": "12a6"
  },
@@ -763,7 +763,7 @@
  {
   "id": "12000:12b2",
   "jp": "ただ、その時感じた良心の痛みだけが",
-  "en": "",
+  "en": "Only the pang of conscience I felt back then has stayed with me, sharp and clear.",
   "ctx": "#30",
   "msg": "12f2"
  },
@@ -784,14 +784,14 @@
  {
   "id": "12000:1350",
   "jp": "ウソは良くないよなぁ、ウソは…",
-  "en": "",
+  "en": "Lying's no good, is it. No good at all...",
   "ctx": "#30",
   "msg": "1371"
  },
  {
   "id": "12000:1385",
   "jp": "結局俺は家を出て、アーカムへの旅に出た。",
-  "en": "",
+  "en": "In the end I left home and set out for Arkham, where medical research thrives, to learn what I'd need to become a doctor.",
   "ctx": "!2P2@#30",
   "msg": "1406"
  },
@@ -812,7 +812,7 @@
  {
   "id": "12000:1412",
   "jp": "あれから６年。",
-  "en": "",
+  "en": "Six years since then. I never dreamed that what brought me back would be seeing my father off for the last time.",
   "ctx": "#30",
   "msg": "1479"
  },
@@ -833,7 +833,7 @@
  {
   "id": "12000:1485",
   "jp": "本当は立派な医者になって………",
-  "en": "",
+  "en": "I'd meant to be a fine doctor by then...",
   "ctx": "#30",
   "msg": "14a6"
  },
@@ -847,7 +847,7 @@
  {
   "id": "12000:14ca",
   "jp": "ま、親父の死に顔拝んで",
-  "en": "",
+  "en": "Well, I'll just see Dad's face one last time and head straight back.",
   "ctx": "#30",
   "msg": "1502"
  },
@@ -861,7 +861,7 @@
  {
   "id": "12000:1516",
   "jp": "言い様のない不安感を、",
-  "en": "",
+  "en": "I shook my head to drive off an unease I couldn't put into words.",
   "ctx": "!2P2@#30",
   "msg": "154c"
  },
@@ -875,7 +875,7 @@
  {
   "id": "12000:1564",
   "jp": "馬車が停まった。",
-  "en": "",
+  "en": "The coach stopped. The passengers began to stir and murmur. It looked like I was back.",
   "ctx": "#30",
   "msg": "15c3"
  },
@@ -896,7 +896,7 @@
  {
   "id": "12000:15cf",
   "jp": "生まれ故郷、ダーラントへ。",
-  "en": "",
+  "en": "Back in Daland, where I was born.",
   "ctx": "#30",
   "msg": "15ec"
  },
@@ -910,14 +910,14 @@
  {
   "id": "12000:164a",
   "jp": "なんか、入りづらいものがあるよな",
-  "en": "",
+  "en": "Kind of hard to just walk in, isn't it.",
   "ctx": "#30",
   "msg": "166d"
  },
  {
   "id": "12000:1681",
   "jp": "大きなドアの前で足が止まった。",
-  "en": "",
+  "en": "My feet stopped in front of the big door. I may have been born in this house, but I'd as good as run away from it and hadn't sent a word since. It all felt pretty awkward.",
   "ctx": "!2P2@#30",
   "msg": "172e"
  },
@@ -952,14 +952,14 @@
  {
   "id": "12000:173a",
   "jp": "最後にこのドアを見てから６年が経つ。",
-  "en": "",
+  "en": "It'd been six years since I last saw it.",
   "ctx": "#30",
   "msg": "1761"
  },
  {
   "id": "12000:176d",
   "jp": "空白の時間を染み込ませた一枚板の扉は",
-  "en": "",
+  "en": "The door, a single slab of wood steeped in all those empty years, stood huge and heavy in my way.",
   "ctx": "#30",
   "msg": "17d4"
  },
@@ -987,28 +987,28 @@
  {
   "id": "12000:17f8",
   "jp": "やっぱ休みなのか？",
-  "en": "",
+  "en": "Are they closed today or something?",
   "ctx": "#30",
   "msg": "180d"
  },
  {
   "id": "12000:1821",
   "jp": "ドアの取っ手に手をかける。",
-  "en": "",
+  "en": "I put my hand on the door handle.",
   "ctx": "!2P2@#30",
   "msg": "183e"
  },
  {
   "id": "12000:184a",
   "jp": "大きく深呼吸。",
-  "en": "",
+  "en": "One big, deep breath.",
   "ctx": "#30",
   "msg": "185b"
  },
  {
   "id": "12000:1867",
   "jp": "そしてゆっくりと引き開け………",
-  "en": "",
+  "en": "Then, slowly, I pulled it open...",
   "ctx": "#30",
   "msg": "1888"
  },
@@ -1022,7 +1022,7 @@
  {
   "id": "12000:18cc",
   "jp": "あーっ、ごめんなさい。",
-  "en": "",
+  "en": "Ahh, I'm sorry! I didn't think there'd be anybody there.",
   "ctx": "#30",
   "msg": "190c"
  },
@@ -1036,7 +1036,7 @@
  {
   "id": "12000:1920",
   "jp": "慌てふためいている女の声が聞こえるが、",
-  "en": "",
+  "en": "I could hear a girl's voice, all in a fluster, but I couldn't see who it belonged to.",
   "ctx": "!2P2@#30",
   "msg": "1968"
  },
@@ -1050,7 +1050,7 @@
  {
   "id": "12000:1974",
   "jp": "ドアの角が額に直撃したせいで、",
-  "en": "",
+  "en": "The corner of the door had hit me square in the forehead, and stars were twinkling behind my eyelids.",
   "ctx": "#30",
   "msg": "19ba"
  },
@@ -1071,7 +1071,7 @@
  {
   "id": "12000:19de",
   "jp": "あっ、あの、大丈夫？",
-  "en": "",
+  "en": "Oh! Um, are you okay?",
   "ctx": "#30",
   "msg": "19f5"
  },
@@ -1085,14 +1085,14 @@
  {
   "id": "12000:1a5d",
   "jp": "誰だっけ？）",
-  "en": "",
+  "en": "(Who's this again?)",
   "ctx": "#30",
   "msg": "1a6c"
  },
  {
   "id": "12000:1a78",
   "jp": "全く見覚えのない顔が目の前にある。",
-  "en": "",
+  "en": "A face I'd never seen before was right in front of me.",
   "ctx": "#30",
   "msg": "1a9d"
  },
@@ -1106,7 +1106,7 @@
  {
   "id": "12000:1ac1",
   "jp": "大丈夫？",
-  "en": "",
+  "en": "Are you okay?",
   "ctx": "#30",
   "msg": "1acc"
  },
@@ -1120,14 +1120,14 @@
  {
   "id": "12000:1af0",
   "jp": "え、ああ。なんともない",
-  "en": "",
+  "en": "Uh, yeah. It's nothing.",
   "ctx": "#30",
   "msg": "1b09"
  },
  {
   "id": "12000:1b1d",
   "jp": "実際はくらくらしている頭を押さえつつ",
-  "en": "",
+  "en": "In truth my head was spinning. I held it with one hand and straightened up.",
   "ctx": "!2P2@#30",
   "msg": "1b5b"
  },
@@ -1141,7 +1141,7 @@
  {
   "id": "12000:1b67",
   "jp": "そして目の前の女の子をもう一回よく見る。",
-  "en": "",
+  "en": "Then I took another good look at the girl in front of me. ...",
   "ctx": "#30",
   "msg": "1ba2"
  },
@@ -1155,7 +1155,7 @@
  {
   "id": "12000:1bad",
   "jp": "が、やっぱり覚えがない。",
-  "en": "",
+  "en": "But no, I still didn't know her.",
   "ctx": "#30",
   "msg": "1bc8"
  },
@@ -1169,7 +1169,7 @@
  {
   "id": "12000:1bec",
   "jp": "あの、なにか？",
-  "en": "",
+  "en": "Um, is something wrong?",
   "ctx": "#30",
   "msg": "1bfd"
  },
@@ -1183,14 +1183,14 @@
  {
   "id": "12000:1c21",
   "jp": "え、あ、ここってピースメーカー…",
-  "en": "",
+  "en": "Uh, er, this is the Peacemaker...",
   "ctx": "#30",
   "msg": "1c44"
  },
  {
   "id": "12000:1c4f",
   "jp": "だよな？",
-  "en": "",
+  "en": "Isn't it?",
   "ctx": "#30",
   "msg": "1c5a"
  },
@@ -1204,7 +1204,7 @@
  {
   "id": "12000:1c7e",
   "jp": "うん、そうだけど。",
-  "en": "",
+  "en": "Yeah, it is. Oh, are you a customer, by any chance?",
   "ctx": "#30",
   "msg": "1cba"
  },
@@ -1225,7 +1225,7 @@
  {
   "id": "12000:1cde",
   "jp": "いや、そうじゃ",
-  "en": "",
+  "en": "No, I'm not--",
   "ctx": "#30",
   "msg": "1cef"
  },
@@ -1239,14 +1239,14 @@
  {
   "id": "12000:1d13",
   "jp": "申し訳ないですけど今日はお休みなんです。",
-  "en": "",
+  "en": "I'm very sorry, but we're closed today.",
   "ctx": "#30",
   "msg": "1d3e"
  },
  {
   "id": "12000:1d4a",
   "jp": "ここ最近いろいろと不幸が重なっちゃって、",
-  "en": "",
+  "en": "We've had one misfortune after another lately, so we've decided to keep the shop shut for a while. But...",
   "ctx": "#30",
   "msg": "1db5"
  },
@@ -1274,7 +1274,7 @@
  {
   "id": "12000:1dd9",
   "jp": "あ、あのな",
-  "en": "",
+  "en": "H-hey, listen...",
   "ctx": "#30",
   "msg": "1de6"
  },
@@ -1288,7 +1288,7 @@
  {
   "id": "12000:1e0a",
   "jp": "ご迷惑をおかけしているのは承知しています",
-  "en": "",
+  "en": "I do realize we're causing you a lot of trouble, but...",
   "ctx": "#30",
   "msg": "1e46"
  },
@@ -1309,7 +1309,7 @@
  {
   "id": "12000:1e6a",
   "jp": "いや、だからさ",
-  "en": "",
+  "en": "No, what I'm saying is...",
   "ctx": "#30",
   "msg": "1e7b"
  },
@@ -1323,7 +1323,7 @@
  {
   "id": "12000:1e9f",
   "jp": "ですから今日はお引き取り願いたいんです。",
-  "en": "",
+  "en": "So we'd like to ask you to leave for today. And after you came all this way...",
   "ctx": "#30",
   "msg": "1ee7"
  },
@@ -1337,7 +1337,7 @@
  {
   "id": "12000:1efb",
   "jp": "俺の声は彼女の耳に届いてないらしい。",
-  "en": "",
+  "en": "My voice didn't seem to be reaching her ears. Still, I couldn't just go on listening to apologies that plainly meant 'hurry up and go home'.",
   "ctx": "!2P2@#30",
   "msg": "1f84"
  },
@@ -1365,7 +1365,7 @@
  {
   "id": "12000:1fa8",
   "jp": "ちょっと…",
-  "en": "",
+  "en": "Look...",
   "ctx": "#30",
   "msg": "1fb5"
  },
@@ -1379,7 +1379,7 @@
  {
   "id": "12000:1fd9",
   "jp": "お兄ちゃん！！",
-  "en": "",
+  "en": "Onii-chan!!",
   "ctx": "#30",
   "msg": "1fea"
  },
@@ -1393,7 +1393,7 @@
  {
   "id": "12000:2050",
   "jp": "アロア………か？",
-  "en": "",
+  "en": "Aroa... is that you?",
   "ctx": "#30",
   "msg": "2063"
  },
@@ -1407,14 +1407,14 @@
  {
   "id": "12000:2087",
   "jp": "うんっ！！",
-  "en": "",
+  "en": "Yeah!!",
   "ctx": "#30",
   "msg": "2094"
  },
  {
   "id": "12000:20a8",
   "jp": "６年という歳月は、",
-  "en": "",
+  "en": "Six years, it seems, can really change how a person looks.",
   "ctx": "!2P2@#30",
   "msg": "20ee"
  },
@@ -1428,7 +1428,7 @@
  {
   "id": "12000:20fa",
   "jp": "あんなに小さかった妹は見違えるほどに",
-  "en": "",
+  "en": "My tiny little sister had grown almost beyond recognition. Her face, with just a trace of the old days left in it, now wore glasses.",
   "ctx": "#30",
   "msg": "216f"
  },
@@ -1449,7 +1449,7 @@
  {
   "id": "12000:217b",
   "jp": "ただ、アロアを乗せている車椅子だけは",
-  "en": "",
+  "en": "Only the wheelchair Aroa sat in was exactly the same as it was back then.",
   "ctx": "#30",
   "msg": "21bf"
  },
@@ -1470,7 +1470,7 @@
  {
   "id": "12000:21e3",
   "jp": "おかえりなさい。お兄ちゃん",
-  "en": "",
+  "en": "Welcome home, Onii-chan.",
   "ctx": "#30",
   "msg": "2200"
  },
@@ -1484,14 +1484,14 @@
  {
   "id": "12000:2226",
   "jp": "おかえりなさいませ。アレフ様",
-  "en": "",
+  "en": "Welcome home, Alef-sama.",
   "ctx": "#30",
   "msg": "2245"
  },
  {
   "id": "12000:2259",
   "jp": "アロアの後ろに立っている老人、",
-  "en": "",
+  "en": "The old man standing behind Aroa, Reuter, the steward who runs the shop, bowed his head courteously.",
   "ctx": "!2P2@#30",
   "msg": "22c2"
  },
@@ -1519,14 +1519,14 @@
  {
   "id": "12000:22e6",
   "jp": "お兄ちゃん………アレフ様………？",
-  "en": "",
+  "en": "Onii-chan...? Alef-sama...?",
   "ctx": "#30",
   "msg": "2309"
  },
  {
   "id": "12000:231d",
   "jp": "銀髪の女の子が怪訝な顔で俺を見ている。",
-  "en": "",
+  "en": "The silver-haired girl was eyeing me doubtfully. So we really hadn't ever met.",
   "ctx": "!2P2@#30",
   "msg": "2375"
  },
@@ -1547,7 +1547,7 @@
  {
   "id": "12000:2399",
   "jp": "あっ、お姉ちゃんはお兄ちゃんと会うのは",
-  "en": "",
+  "en": "Oh, that's right. This is the first time you've met Onii-chan, isn't it, Onee-chan?",
   "ctx": "#30",
   "msg": "23dd"
  },
@@ -1568,7 +1568,7 @@
  {
   "id": "12000:2401",
   "jp": "う、うん。",
-  "en": "",
+  "en": "Y-yeah.",
   "ctx": "#30",
   "msg": "240e"
  },
@@ -1582,7 +1582,7 @@
  {
   "id": "12000:2432",
   "jp": "紹介するね。",
-  "en": "",
+  "en": "Let me introduce you. This is Alef Onii-chan. He's studying to be a doctor in a city called Arkham.",
   "ctx": "#30",
   "msg": "249b"
  },
@@ -1603,7 +1603,7 @@
  {
   "id": "12000:24a7",
   "jp": "で、お兄ちゃん。こっちはベルダ姉ちゃん。",
-  "en": "",
+  "en": "And Onii-chan, this is Velda Onee-chan. She's Reuter-san's granddaughter, and she helps us out with the shop.",
   "ctx": "#30",
   "msg": "2522"
  },
@@ -1624,7 +1624,7 @@
  {
   "id": "12000:2536",
   "jp": "俺とベルダはお互いに軽く頭を下げた。",
-  "en": "",
+  "en": "Velda and I gave each other a little bow. It was somehow embarrassing.",
   "ctx": "!2P2@#30",
   "msg": "2586"
  },
@@ -1645,7 +1645,7 @@
  {
   "id": "12000:25aa",
   "jp": "あ、あの、さっきはすみませんでした…",
-  "en": "",
+  "en": "U-um, I'm really sorry about before...",
   "ctx": "#30",
   "msg": "25d1"
  },
@@ -1659,7 +1659,7 @@
  {
   "id": "12000:25f5",
   "jp": "え、いや",
-  "en": "",
+  "en": "Oh, no, it's...",
   "ctx": "#30",
   "msg": "2600"
  },
@@ -1673,7 +1673,7 @@
  {
   "id": "12000:2624",
   "jp": "二人ともこんなとこで喋ってないで",
-  "en": "",
+  "en": "Don't just stand out here talking, you two. Let's go inside.",
   "ctx": "#30",
   "msg": "265e"
  },
@@ -1687,7 +1687,7 @@
  {
   "id": "12000:266a",
   "jp": "わたしもお兄ちゃんと喋りたいこと",
-  "en": "",
+  "en": "I've got lots and lots I want to talk to you about too, Onii-chan.",
   "ctx": "#30",
   "msg": "26aa"
  },
@@ -1708,14 +1708,14 @@
  {
   "id": "12000:26ce",
   "jp": "ああ",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#30",
   "msg": "26d5"
  },
  {
   "id": "12000:270d",
   "jp": "ゆっくりと、",
-  "en": "",
+  "en": "Slowly, I stepped into the place where I was born. The old familiar smells wrapped themselves around me.",
   "ctx": "!2P2@#30",
   "msg": "276c"
  },
@@ -1736,14 +1736,14 @@
  {
   "id": "12000:2778",
   "jp": "金属、皮革、獣脂、薬草、香油、石炭、蜜",
-  "en": "",
+  "en": "Metal, leather, tallow, herbs, scented oil, coal, honey",
   "ctx": "#30",
   "msg": "27a1"
  },
  {
   "id": "12000:27ac",
   "jp": "………そして血。",
-  "en": "",
+  "en": "...and blood.",
   "ctx": "#30",
   "msg": "27bf"
  },
@@ -1757,7 +1757,7 @@
  {
   "id": "12000:27e3",
   "jp": "ただいま",
-  "en": "",
+  "en": "I'm home.",
   "ctx": "#30",
   "msg": "27ee"
  }

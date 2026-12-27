@@ -9,7 +9,7 @@
  {
   "id": "15560:00aa",
   "jp": "やっと見えてきたか。",
-  "en": "",
+  "en": "There it is, finally. That's the Tower...",
   "ctx": "#10",
   "msg": "00d4"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15560:00e0",
   "jp": "へぇ、思ったよりボロっちいね。",
-  "en": "",
+  "en": "Huh, it's shabbier than I thought. I figured it'd be a little more majestic. Well, it's been left alone for ages, so no wonder.",
   "ctx": "#10",
   "msg": "0177"
  },
@@ -58,7 +58,7 @@
  {
   "id": "15560:0183",
   "jp": "でも待ってなよ。",
-  "en": "",
+  "en": "But just you wait. After thousands of years, I'll put you back the way you were.",
   "ctx": "#10",
   "msg": "01d6"
  },
@@ -79,7 +79,7 @@
  {
   "id": "15560:01e2",
   "jp": "あいつらなんかに渡さない。",
-  "en": "",
+  "en": "I'm not giving it to them. I'm going to make it mine.",
   "ctx": "#10",
   "msg": "0224"
  },
@@ -100,7 +100,7 @@
  {
   "id": "15560:037b",
   "jp": "思った通りだ。",
-  "en": "",
+  "en": "Just as I thought. It's easy to get in.",
   "ctx": "#10",
   "msg": "03b1"
  },
@@ -114,7 +114,7 @@
  {
   "id": "15560:03bd",
   "jp": "いったいなんのために犠牲に",
-  "en": "",
+  "en": "So what did that little guy get sacrificed for...",
   "ctx": "#10",
   "msg": "03ff"
  },
@@ -128,14 +128,14 @@
  {
   "id": "15560:044b",
   "jp": "あいつらの好きにはさせない。",
-  "en": "",
+  "en": "I won't let them get their way.",
   "ctx": "#10",
   "msg": "046a"
  },
  {
   "id": "15560:0476",
   "jp": "絶対に復讐してやるんだ、",
-  "en": "",
+  "en": "I swear I'll get revenge. The kind that'll gall them the most.",
   "ctx": "#10",
   "msg": "04b8"
  },
@@ -156,7 +156,7 @@
  {
   "id": "15560:0563",
   "jp": "あれ、まっくらだ…",
-  "en": "",
+  "en": "Huh, it's pitch-black... Tch, is this a dead end?",
   "ctx": "#30",
   "msg": "05a1"
  },
@@ -170,7 +170,7 @@
  {
   "id": "15560:05ad",
   "jp": "なんだかなぁ、",
-  "en": "",
+  "en": "Oh, come on. This is no different from any old ruins...",
   "ctx": "#30",
   "msg": "05e9"
  },
@@ -191,7 +191,7 @@
  {
   "id": "15560:066f",
   "jp": "こ、これは…",
-  "en": "",
+  "en": "Wh-What is this...",
   "ctx": "#30",
   "msg": "067e"
  },
@@ -205,7 +205,7 @@
  {
   "id": "15560:06a2",
   "jp": "汝が望みを述べよ。",
-  "en": "",
+  "en": "Speak your wish.",
   "ctx": "#30",
   "msg": "06b7"
  },
@@ -219,7 +219,7 @@
  {
   "id": "15560:06dd",
   "jp": "…グロいなぁ。",
-  "en": "",
+  "en": "...Gross. But if it's saying that, maybe I'll try telling it something.",
   "ctx": "#30",
   "msg": "073a"
  },
@@ -240,7 +240,7 @@
  {
   "id": "15560:0746",
   "jp": "この塔の財宝を全てボクの物にして。",
-  "en": "",
+  "en": "Make all this Tower's treasure mine.",
   "ctx": "#30",
   "msg": "076b"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15560:078f",
   "jp": "かしこまりました。",
-  "en": "",
+  "en": "As you wish, ma'am.",
   "ctx": "#30",
   "msg": "07a4"
  },
@@ -268,7 +268,7 @@
  {
   "id": "15560:07ca",
   "jp": "………",
-  "en": "",
+  "en": "... Huh, what's this? Something's flowing into my head...",
   "ctx": "#30",
   "msg": "0817"
  },
@@ -310,14 +310,14 @@
  {
   "id": "15560:0874",
   "jp": "へぇ、そういうことか。",
-  "en": "",
+  "en": "Ohhh, so that's how it is.",
   "ctx": "#30",
   "msg": "088d"
  },
  {
   "id": "15560:0899",
   "jp": "なるほど、この塔自体が旧文明の",
-  "en": "",
+  "en": "I get it. The Tower itself is an item from the old civilization. Pretty handy, having all the information burned into my head on its own.",
   "ctx": "#30",
   "msg": "092b"
  },
@@ -345,7 +345,7 @@
  {
   "id": "15560:0937",
   "jp": "でもどうりであいつらが欲しがるはずだよ。",
-  "en": "",
+  "en": "But no wonder they wanted it. Everything the wisdom of the ancient civilization ever produced is still here in this Tower. With this Tower, you could even become the god of this world...",
   "ctx": "#30",
   "msg": "09fa"
  },
@@ -380,7 +380,7 @@
  {
   "id": "15560:0a06",
   "jp": "でもこれでこの塔はボクのもの。",
-  "en": "",
+  "en": "But now this Tower's mine. Using its power to become a god of destruction wouldn't be bad, but I really should keep it as my trump card.",
   "ctx": "#30",
   "msg": "0a9e"
  },
@@ -408,7 +408,7 @@
  {
   "id": "15560:0aaa",
   "jp": "どうせやるんなら、",
-  "en": "",
+  "en": "If I'm going to do something, it's got to be more fun than that...",
   "ctx": "#30",
   "msg": "0ae4"
  },
@@ -422,7 +422,7 @@
  {
   "id": "15560:0af0",
   "jp": "ねぇキミ、ちょっと仕事を頼みたいんだ。",
-  "en": "",
+  "en": "Hey, you. I've got a little job for you.",
   "ctx": "#30",
   "msg": "0b19"
  },
@@ -436,7 +436,7 @@
  {
   "id": "15560:0b3d",
   "jp": "なんなりと。",
-  "en": "",
+  "en": "Whatever you desire, ma'am.",
   "ctx": "#30",
   "msg": "0b4c"
  },
@@ -450,7 +450,7 @@
  {
   "id": "15560:0b72",
   "jp": "ボクが戻ってくるまでこの塔を閉鎖して",
-  "en": "",
+  "en": "Close this Tower until I get back, and don't let anybody in.",
   "ctx": "#30",
   "msg": "0bc2"
  },
@@ -471,7 +471,7 @@
  {
   "id": "15560:0be6",
   "jp": "かしこまりました。",
-  "en": "",
+  "en": "As you wish, ma'am.",
   "ctx": "#30",
   "msg": "0bfb"
  },
@@ -485,7 +485,7 @@
  {
   "id": "15560:0c21",
   "jp": "じゃ、頼んだよ。",
-  "en": "",
+  "en": "Okay, I'm counting on you. There's somewhere I've got to go.",
   "ctx": "#30",
   "msg": "0c78"
  },
@@ -513,7 +513,7 @@
  {
   "id": "15560:0d84",
   "jp": "今日もごくろうさまでした。",
-  "en": "",
+  "en": "Good work again today.",
   "ctx": "#10",
   "msg": "0da1"
  },
@@ -527,7 +527,7 @@
  {
   "id": "15560:0dc5",
   "jp": "おつかれさま。",
-  "en": "",
+  "en": "Good work! Let's do our best tomorrow, too!",
   "ctx": "#10",
   "msg": "0df3"
  },
@@ -548,7 +548,7 @@
  {
   "id": "15560:0e17",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "0e20"
  },
@@ -562,7 +562,7 @@
  {
   "id": "15560:0ea0",
   "jp": "さて、後かたづけでもやるかね…",
-  "en": "",
+  "en": "Now, guess I'll clean up...",
   "ctx": "#10",
   "msg": "0ec1"
  },
@@ -576,7 +576,7 @@
  {
   "id": "15560:0f35",
   "jp": "すいませ、もう閉店…",
-  "en": "",
+  "en": "Sor-- We're already closed...",
   "ctx": "#10",
   "msg": "0f4c"
  },
@@ -590,7 +590,7 @@
  {
   "id": "15560:0f9b",
   "jp": "な、なんだエイミーか、",
-  "en": "",
+  "en": "O-Oh, it's just you, Eimie. What's up? The shop's already closed...",
   "ctx": "#10",
   "msg": "0fe4"
  },
@@ -618,7 +618,7 @@
  {
   "id": "15560:1071",
   "jp": "な、なんのマネだ…",
-  "en": "",
+  "en": "Wh-What's the big idea...",
   "ctx": "#30",
   "msg": "1086"
  },
@@ -632,7 +632,7 @@
  {
   "id": "15560:10ac",
   "jp": "ちょっとお願いがあるんだ。",
-  "en": "",
+  "en": "I've got a little favor to ask.",
   "ctx": "#30",
   "msg": "10c9"
  },
@@ -646,7 +646,7 @@
  {
   "id": "15560:10ed",
   "jp": "そんな物騒なもん突きつけてか？",
-  "en": "",
+  "en": "With that dangerous thing pointed at me?",
   "ctx": "#30",
   "msg": "110e"
  },
@@ -660,7 +660,7 @@
  {
   "id": "15560:1134",
   "jp": "少し強引にやらないと、",
-  "en": "",
+  "en": "I figured you wouldn't listen unless I got a little pushy.",
   "ctx": "#30",
   "msg": "117a"
  },
@@ -681,7 +681,7 @@
  {
   "id": "15560:119e",
   "jp": "で、どういうお願いなんだ？",
-  "en": "",
+  "en": "So, what kind of favor?",
   "ctx": "#30",
   "msg": "11bb"
  },
@@ -695,7 +695,7 @@
  {
   "id": "15560:11e1",
   "jp": "ボクの野望の手伝いをしてもらいたいんだ。",
-  "en": "",
+  "en": "I want you to help me with my ambition.",
   "ctx": "#30",
   "msg": "120c"
  },
@@ -709,7 +709,7 @@
  {
   "id": "15560:1230",
   "jp": "やぼうって？",
-  "en": "",
+  "en": "Ambition?",
   "ctx": "#30",
   "msg": "123f"
  },
@@ -723,7 +723,7 @@
  {
   "id": "15560:1265",
   "jp": "世界征服。",
-  "en": "",
+  "en": "World domination.",
   "ctx": "#30",
   "msg": "1272"
  },
@@ -737,7 +737,7 @@
  {
   "id": "15560:1296",
   "jp": "………",
-  "en": "",
+  "en": "... Are you serious?",
   "ctx": "#30",
   "msg": "12b0"
  },
@@ -758,7 +758,7 @@
  {
   "id": "15560:12d6",
   "jp": "寝言なんかじゃないよ",
-  "en": "",
+  "en": "I'm not talking in my sleep. I'm dead serious. I've gotten my hands on enough power to do it.",
   "ctx": "#30",
   "msg": "134e"
  },
@@ -793,7 +793,7 @@
  {
   "id": "15560:1372",
   "jp": "………",
-  "en": "",
+  "en": "... Huh. So what do you want me to do?",
   "ctx": "#30",
   "msg": "13a4"
  },
@@ -814,7 +814,7 @@
  {
   "id": "15560:13ca",
   "jp": "ボクは古代文明の叡智を手に入れた。",
-  "en": "",
+  "en": "I've got the wisdom of the ancient civilization. If I felt like it, I could even turn the whole continent into a sea of fire.",
   "ctx": "#30",
   "msg": "142d"
  },
@@ -835,7 +835,7 @@
  {
   "id": "15560:1439",
   "jp": "でも、ボクはそんなことに興味はないんだ。",
-  "en": "",
+  "en": "But I'm not interested in that. What I want is to bring the ancient civilization back. To do that, I've got to make ancient civilization items and spread them all over the world. That's why I need your head for business.",
   "ctx": "#30",
   "msg": "1529"
  },
@@ -877,7 +877,7 @@
  {
   "id": "15560:1535",
   "jp": "遺跡から発掘したガラクタでも",
-  "en": "",
+  "en": "Even junk dug up from ruins sells for a lot. Don't you think stuff made from scratch would sell for even more?",
   "ctx": "#30",
   "msg": "15b9"
  },
@@ -912,7 +912,7 @@
  {
   "id": "15560:15dd",
   "jp": "本当だとしたら魅力的な話だ。",
-  "en": "",
+  "en": "If that's true, it's a tempting offer. But what are you going to do with all that?",
   "ctx": "#30",
   "msg": "162b"
  },
@@ -933,7 +933,7 @@
  {
   "id": "15560:1651",
   "jp": "ボクらが作るものが世界中に普及すれば、",
-  "en": "",
+  "en": "Once the things we make spread all over the world, sooner or later people won't be able to live without them.",
   "ctx": "#30",
   "msg": "16ba"
  },
@@ -954,7 +954,7 @@
  {
   "id": "15560:16c6",
   "jp": "つまり、ボクらが大陸中の人間の命を",
-  "en": "",
+  "en": "In other words, we'd hold the life of everybody on the continent in our hands. You know what that means, right?",
   "ctx": "#30",
   "msg": "173f"
  },
@@ -975,7 +975,7 @@
  {
   "id": "15560:174b",
   "jp": "さ、どうする、",
-  "en": "",
+  "en": "So, what'll it be? Will you do me that favor?",
   "ctx": "#30",
   "msg": "1781"
  },
@@ -989,13 +989,13 @@
  {
   "id": "15560:17bb",
   "jp": "!0きく",
-  "en": "",
+  "en": "Do her the favor",
   "ctx": "#E0"
  },
  {
   "id": "15560:17ca",
   "jp": "きかない",
-  "en": "",
+  "en": "Refuse",
   "ctx": "#E0"
  },
  {
@@ -1008,7 +1008,7 @@
  {
   "id": "15560:1820",
   "jp": "おもしろそうだな、やろう。",
-  "en": "",
+  "en": "Sounds like fun. Let's do it.",
   "ctx": "#30",
   "msg": "183d"
  },
@@ -1022,7 +1022,7 @@
  {
   "id": "15560:1863",
   "jp": "そう言ってくれると思ったよ。",
-  "en": "",
+  "en": "I knew you'd say that. I'll be counting on you, Alef.",
   "ctx": "#30",
   "msg": "18ad"
  },
@@ -1043,7 +1043,7 @@
  {
   "id": "15560:18d1",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. So, think you could put that gun down now?",
   "ctx": "#30",
   "msg": "190b"
  },
@@ -1064,7 +1064,7 @@
  {
   "id": "15560:1951",
   "jp": "そんなヨタ話に首を突っ込む気はないな。",
-  "en": "",
+  "en": "I'm not sticking my neck into a tall tale like that.",
   "ctx": "#30",
   "msg": "197a"
  },
@@ -1085,7 +1085,7 @@
  {
   "id": "15560:19b5",
   "jp": "バカな奴。",
-  "en": "",
+  "en": "What an idiot. And I thought you were a little smarter.",
   "ctx": "#30",
   "msg": "19ed"
  },
@@ -1099,14 +1099,14 @@
  {
   "id": "15560:19f9",
   "jp": "ま、仕方がないか。",
-  "en": "",
+  "en": "Oh well. Too bad.",
   "ctx": "#30",
   "msg": "1a0e"
  },
  {
   "id": "15560:1a1a",
   "jp": "ボクはバカは嫌いなんだ。",
-  "en": "",
+  "en": "I hate idiots. Time for you to disappear.",
   "ctx": "#30",
   "msg": "1a4c"
  },
@@ -1127,7 +1127,7 @@
  {
   "id": "15560:1a92",
   "jp": "まぁいいさ、",
-  "en": "",
+  "en": "Whatever. You're not the only merchant around. There are plenty more.",
   "ctx": "#30",
   "msg": "1acc"
  },

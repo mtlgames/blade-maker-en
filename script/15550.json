@@ -9,7 +9,7 @@
  {
   "id": "15550:0120",
   "jp": "そうか、それは大発見だな！！",
-  "en": "",
+  "en": "Is that so? What a discovery!!",
   "ctx": "#10",
   "msg": "013f"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15550:0163",
   "jp": "おとぎ話とばかり思っていた塔が",
-  "en": "",
+  "en": "To think the Tower is real... I always took it for a fairy tale.",
   "ctx": "#10",
   "msg": "01a3"
  },
@@ -44,7 +44,7 @@
  {
   "id": "15550:01c7",
   "jp": "石板に書いてあることは、",
-  "en": "",
+  "en": "We should take what's on the stone tablet as fact. I can't say for sure until I see it with my own eyes, but it's well worth looking into.",
   "ctx": "#10",
   "msg": "0266"
  },
@@ -86,7 +86,7 @@
  {
   "id": "15550:028a",
   "jp": "で、場所はどこなんだ？",
-  "en": "",
+  "en": "So, where is it?",
   "ctx": "#10",
   "msg": "02a3"
  },
@@ -100,7 +100,7 @@
  {
   "id": "15550:02c7",
   "jp": "エルニア山脈の東にある森だ。",
-  "en": "",
+  "en": "The forest east of the Elnia Mountains.",
   "ctx": "#10",
   "msg": "02e6"
  },
@@ -114,7 +114,7 @@
  {
   "id": "15550:030a",
   "jp": "エルニア山脈…",
-  "en": "",
+  "en": "The Elnia Mountains... That place is still practically untouched.",
   "ctx": "#10",
   "msg": "0342"
  },
@@ -135,7 +135,7 @@
  {
   "id": "15550:0366",
   "jp": "手をつけようにも、",
-  "en": "",
+  "en": "Nobody could touch it if they tried.",
   "ctx": "#10",
   "msg": "0398"
  },
@@ -149,7 +149,7 @@
  {
   "id": "15550:03a4",
   "jp": "地形は険しい上にモンスターが",
-  "en": "",
+  "en": "The terrain is rough, and it's crawling with monsters. A few adventurers have made their way in, but most of them never came back alive...",
   "ctx": "#10",
   "msg": "0450"
  },
@@ -198,7 +198,7 @@
  {
   "id": "15550:0474",
   "jp": "だが塔が本当にあるのなら、",
-  "en": "",
+  "en": "But if the Tower is really there, it's worth any danger.",
   "ctx": "#10",
   "msg": "04b6"
  },
@@ -219,7 +219,7 @@
  {
   "id": "15550:04da",
   "jp": "そうだな。",
-  "en": "",
+  "en": "True. And it may not be just the Tower. There could be undiscovered ruins, too.",
   "ctx": "#10",
   "msg": "0538"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15550:055c",
   "jp": "いや、まちがいなくあるだろう。",
-  "en": "",
+  "en": "No, there are, without a doubt. If we could dig them all up ourselves...",
   "ctx": "#10",
   "msg": "05b1"
  },
@@ -282,7 +282,7 @@
  {
   "id": "15550:05d5",
   "jp": "大儲けになるな。",
-  "en": "",
+  "en": "We'd make a fortune. We could control the market all by ourselves.",
   "ctx": "#10",
   "msg": "0620"
  },
@@ -310,7 +310,7 @@
  {
   "id": "15550:0644",
   "jp": "………やろう！",
-  "en": "",
+  "en": "... Let's do it! We'll find it, no matter what!",
   "ctx": "#10",
   "msg": "0672"
  },
@@ -331,7 +331,7 @@
  {
   "id": "15550:0696",
   "jp": "楽しそうな話しだね。",
-  "en": "",
+  "en": "Sounds like fun.",
   "ctx": "#10",
   "msg": "06ad"
  },
@@ -345,7 +345,7 @@
  {
   "id": "15550:06d1",
   "jp": "誰だ！！",
-  "en": "",
+  "en": "Who's there!!",
   "ctx": "#10",
   "msg": "06dc"
  },
@@ -359,7 +359,7 @@
  {
   "id": "15550:077a",
   "jp": "塔についての手がかりはこの",
-  "en": "",
+  "en": "I had a hunch there'd be a clue to the Tower in these ruins. Looks like I was right.",
   "ctx": "#10",
   "msg": "07e3"
  },
@@ -380,7 +380,7 @@
  {
   "id": "15550:07ef",
   "jp": "しかももう答えを用意しておいて",
-  "en": "",
+  "en": "And you even had the answer all ready for me. Saves me the trouble. Thanks.",
   "ctx": "#10",
   "msg": "0850"
  },
@@ -408,7 +408,7 @@
  {
   "id": "15550:0874",
   "jp": "お前は…",
-  "en": "",
+  "en": "You... I've met you before. You're that adventurer, Eimie, if I remember right...",
   "ctx": "#10",
   "msg": "08dc"
  },
@@ -443,7 +443,7 @@
  {
   "id": "15550:0902",
   "jp": "へぇ、知ってる人がいたんだ。",
-  "en": "",
+  "en": "Huh, somebody here knows me.",
   "ctx": "#10",
   "msg": "0921"
  },
@@ -457,7 +457,7 @@
  {
   "id": "15550:0945",
   "jp": "塔の手がかりがどうとか",
-  "en": "",
+  "en": "You said something about a clue to the Tower. What business does an adventurer have here!",
   "ctx": "#10",
   "msg": "099e"
  },
@@ -485,7 +485,7 @@
  {
   "id": "15550:09c4",
   "jp": "欲しい情報はもう手に入れた。",
-  "en": "",
+  "en": "I've already got the information I want. Now I just keep it all to myself, and that's that.",
   "ctx": "#10",
   "msg": "0a1b"
  },
@@ -513,7 +513,7 @@
  {
   "id": "15550:0a3f",
   "jp": "なんだと、ま、まさか…",
-  "en": "",
+  "en": "What? Y-You don't mean...",
   "ctx": "#10",
   "msg": "0a58"
  },
@@ -527,7 +527,7 @@
  {
   "id": "15550:0aad",
   "jp": "これがなんだか分かるよね。",
-  "en": "",
+  "en": "You know what this is, right? How about moving further back?",
   "ctx": "#10",
   "msg": "0aed"
  },
@@ -548,7 +548,7 @@
  {
   "id": "15550:0b11",
   "jp": "や、やめろ、よせ！",
-  "en": "",
+  "en": "S-Stop! Don't do it!",
   "ctx": "#10",
   "msg": "0b26"
  },
@@ -562,7 +562,7 @@
  {
   "id": "15550:0b98",
   "jp": "塔に入るのはボク一人でいい。",
-  "en": "",
+  "en": "I'm the only one who needs to get into the Tower. I don't want anybody in my way.",
   "ctx": "#10",
   "msg": "0bd8"
  },
@@ -583,7 +583,7 @@
  {
   "id": "15550:0bfc",
   "jp": "こんなことをしてただで済むと",
-  "en": "",
+  "en": "Don't think you'll get away with this!",
   "ctx": "#10",
   "msg": "0c2e"
  },
@@ -604,7 +604,7 @@
  {
   "id": "15550:0c54",
   "jp": "あんたも早くあっちに行きな。",
-  "en": "",
+  "en": "You'd better get over there fast, too. If you're lucky, you might get away.",
   "ctx": "#10",
   "msg": "0cab"
  },
@@ -632,7 +632,7 @@
  {
   "id": "15550:0ccf",
   "jp": "く、くそっ…",
-  "en": "",
+  "en": "D-Damn it...",
   "ctx": "#10",
   "msg": "0cde"
  },
@@ -646,7 +646,7 @@
  {
   "id": "15550:0e67",
   "jp": "ふぅ、思ったより時間が",
-  "en": "",
+  "en": "Phew, that took longer than I thought. But once I'm through here, I'll be out at the Elnia Mountains. Just one last push.",
   "ctx": "#10",
   "msg": "0efa"
  },
@@ -681,7 +681,7 @@
  {
   "id": "15550:0f06",
   "jp": "あの仮面野郎より早く塔に",
-  "en": "",
+  "en": "If I don't get into the Tower before that masked jerk, there's no point to any of it. Got to hurry!",
   "ctx": "#10",
   "msg": "0f6c"
  },
@@ -723,7 +723,7 @@
  {
   "id": "15550:0fd0",
   "jp": "誰だ、誰かそこにいるんだろ！",
-  "en": "",
+  "en": "Who is it? I know you're there!",
   "ctx": "#10",
   "msg": "0fef"
  },
@@ -751,7 +751,7 @@
  {
   "id": "15550:1079",
   "jp": "誰だよ、あんた。",
-  "en": "",
+  "en": "Who the heck are you?",
   "ctx": "#10",
   "msg": "108c"
  },
@@ -765,7 +765,7 @@
  {
   "id": "15550:10b0",
   "jp": "ここから先に行かせる訳には",
-  "en": "",
+  "en": "I cannot let you go any further. You will atone for the crime you have committed.",
   "ctx": "#10",
   "msg": "1122"
  },
@@ -800,7 +800,7 @@
  {
   "id": "15550:1148",
   "jp": "罪？",
-  "en": "",
+  "en": "Crime? What crime?",
   "ctx": "#10",
   "msg": "1168"
  },
@@ -821,7 +821,7 @@
  {
   "id": "15550:118c",
   "jp": "遺跡であなたは二人の商人の",
-  "en": "",
+  "en": "You took the lives of two merchants in those ruins.",
   "ctx": "#10",
   "msg": "11c4"
  },
@@ -842,7 +842,7 @@
  {
   "id": "15550:11ea",
   "jp": "二人…",
-  "en": "",
+  "en": "Two... That's funny. It should've been three...",
   "ctx": "#10",
   "msg": "1227"
  },
@@ -863,7 +863,7 @@
  {
   "id": "15550:1233",
   "jp": "ああ、そうか、",
-  "en": "",
+  "en": "Oh, I get it. I messed one up. So he hired you to avenge the others, is that it?",
   "ctx": "#10",
   "msg": "12af"
  },
@@ -898,7 +898,7 @@
  {
   "id": "15550:12d3",
   "jp": "覚悟しなさい。",
-  "en": "",
+  "en": "Prepare yourself.",
   "ctx": "#10",
   "msg": "12e4"
  },
@@ -912,7 +912,7 @@
  {
   "id": "15550:130a",
   "jp": "冗談じゃない、",
-  "en": "",
+  "en": "You've got to be kidding. Like I'd let myself get beaten in a place like this!",
   "ctx": "#10",
   "msg": "1351"
  },
@@ -940,7 +940,7 @@
  {
   "id": "15550:1473",
   "jp": "やられるわけにはいかないんだ、",
-  "en": "",
+  "en": "I can't let myself get beaten. No matter what...",
   "ctx": "#10",
   "msg": "14a5"
  },

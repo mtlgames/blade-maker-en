@@ -9,7 +9,7 @@
  {
   "id": "15500:0138",
   "jp": "あ～あ…",
-  "en": "",
+  "en": "Aw, man...",
   "ctx": "#10",
   "msg": "0143"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15500:01c8",
   "jp": "ついてないなぁ、",
-  "en": "",
+  "en": "Just my luck. At this rate, the ammo alone will put me in the red...",
   "ctx": "#10",
   "msg": "0213"
  },
@@ -51,7 +51,7 @@
  {
   "id": "15500:0335",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Phew... Last time I came, there wasn't so much as a whiff of a monster. Maybe they built a nest around here.",
   "ctx": "#10",
   "msg": "03cd"
  },
@@ -93,7 +93,7 @@
  {
   "id": "15500:03d9",
   "jp": "これじゃ遺跡の中も",
-  "en": "",
+  "en": "Then I can't let my guard down inside the ruins, either. Better watch my step.",
   "ctx": "#10",
   "msg": "0426"
  },
@@ -121,7 +121,7 @@
  {
   "id": "15500:05df",
   "jp": "ふぅ、よかった。",
-  "en": "",
+  "en": "Phew, good. So they didn't build their nest in here.",
   "ctx": "#10",
   "msg": "0624"
  },
@@ -149,7 +149,7 @@
  {
   "id": "15500:064a",
   "jp": "でもなんか、",
-  "en": "",
+  "en": "But something feels different from last time... Or is it just me?",
   "ctx": "#10",
   "msg": "0699"
  },
@@ -177,7 +177,7 @@
  {
   "id": "15500:076f",
   "jp": "………",
-  "en": "",
+  "en": "... It IS different. Somebody's been in here.",
   "ctx": "#10",
   "msg": "07a8"
  },
@@ -198,7 +198,7 @@
  {
   "id": "15500:07b4",
   "jp": "でも荒らした様子もないし、",
-  "en": "",
+  "en": "But the place isn't torn up and the items are still here, so it doesn't look like a digger.",
   "ctx": "#10",
   "msg": "081b"
  },
@@ -219,7 +219,7 @@
  {
   "id": "15500:0827",
   "jp": "いったい誰が何のために",
-  "en": "",
+  "en": "So who came in here, and what for?",
   "ctx": "#10",
   "msg": "0857"
  },
@@ -233,7 +233,7 @@
  {
   "id": "15500:0863",
   "jp": "発掘屋以外に",
-  "en": "",
+  "en": "I can't see anybody but a digger being weird enough to come to a place like this.",
   "ctx": "#10",
   "msg": "08b2"
  },
@@ -261,7 +261,7 @@
  {
   "id": "15500:08d6",
   "jp": "そこにいるのは誰だ！！",
-  "en": "",
+  "en": "Who's there!!",
   "ctx": "#10",
   "msg": "08ef"
  },
@@ -275,7 +275,7 @@
  {
   "id": "15500:09a3",
   "jp": "盗掘屋か？",
-  "en": "",
+  "en": "A tomb robber?",
   "ctx": "#10",
   "msg": "09b0"
  },
@@ -289,7 +289,7 @@
  {
   "id": "15500:09d6",
   "jp": "いきなり失礼な奴だな。",
-  "en": "",
+  "en": "Well, that's rude. Don't lump me in with tomb robbers.",
   "ctx": "#10",
   "msg": "0a16"
  },
@@ -310,7 +310,7 @@
  {
   "id": "15500:0a3c",
   "jp": "ここで何をしている。",
-  "en": "",
+  "en": "What are you doing here?",
   "ctx": "#10",
   "msg": "0a53"
  },
@@ -324,7 +324,7 @@
  {
   "id": "15500:0a79",
   "jp": "あんたこそ何してるんだよ。",
-  "en": "",
+  "en": "What are YOU doing here?",
   "ctx": "#10",
   "msg": "0a96"
  },
@@ -338,7 +338,7 @@
  {
   "id": "15500:0abc",
   "jp": "ここはお前のような者が来る",
-  "en": "",
+  "en": "This is no place for the likes of you. Begone at once.",
   "ctx": "#10",
   "msg": "0b11"
  },
@@ -366,7 +366,7 @@
  {
   "id": "15500:0b37",
   "jp": "はぁ？",
-  "en": "",
+  "en": "Huh? What kind of garbage is that?",
   "ctx": "#10",
   "msg": "0b67"
  },
@@ -387,7 +387,7 @@
  {
   "id": "15500:0b8d",
   "jp": "この遺跡は我が教団の聖地だ。",
-  "en": "",
+  "en": "These ruins are the holy ground of our Order. The likes of you are forbidden to enter.",
   "ctx": "#10",
   "msg": "0be4"
  },
@@ -415,7 +415,7 @@
  {
   "id": "15500:0c0a",
   "jp": "教団………！",
-  "en": "",
+  "en": "Order...! Ahaaa. You're from that Elysis cult, aren't you? The one famous for its delusions of grandeur.",
   "ctx": "#10",
   "msg": "0c85"
  },
@@ -457,7 +457,7 @@
  {
   "id": "15500:0cab",
   "jp": "誇大妄想だと。",
-  "en": "",
+  "en": "Delusions of grandeur?",
   "ctx": "#10",
   "msg": "0cbc"
  },
@@ -471,7 +471,7 @@
  {
   "id": "15500:0ce2",
   "jp": "自分達を旧文明人の",
-  "en": "",
+  "en": "You think you're descended from the people of the old civilization, right? Talk about delusions.",
   "ctx": "#10",
   "msg": "0d3d"
  },
@@ -499,7 +499,7 @@
  {
   "id": "15500:0d63",
   "jp": "教団の侮辱は許さんぞ。",
-  "en": "",
+  "en": "I will not suffer insults to our Order.",
   "ctx": "#10",
   "msg": "0d7c"
  },
@@ -513,7 +513,7 @@
  {
   "id": "15500:0da2",
   "jp": "だって全然違うんだもん。",
-  "en": "",
+  "en": "But it's totally wrong. Poke around some ruins and you can tell. The people of the old civilization were nothing like us.",
   "ctx": "#10",
   "msg": "0e2f"
  },
@@ -548,7 +548,7 @@
  {
   "id": "15500:0e3b",
   "jp": "どっちかっていうとモンスターの",
-  "en": "",
+  "en": "If anything, monsters are closer to them.",
   "ctx": "#10",
   "msg": "0e79"
  },
@@ -569,7 +569,7 @@
  {
   "id": "15500:0e9f",
   "jp": "器は違えど、",
-  "en": "",
+  "en": "The vessel may differ, but we have without doubt inherited the souls of our great forebears.",
   "ctx": "#10",
   "msg": "0ef2"
  },
@@ -597,7 +597,7 @@
  {
   "id": "15500:0f18",
   "jp": "なにを都合のいいこと",
-  "en": "",
+  "en": "Well, isn't that convenient for you.",
   "ctx": "#10",
   "msg": "0f48"
  },
@@ -611,7 +611,7 @@
  {
   "id": "15500:0f54",
   "jp": "どうせうたた寝して見た夢でも",
-  "en": "",
+  "en": "Bet you dozed off, had a dream, and took it for real. Daydream alone all you like, but you people do it in a group. That's what makes it so nasty.",
   "ctx": "#10",
   "msg": "0ffd"
  },
@@ -653,7 +653,7 @@
  {
   "id": "15500:1023",
   "jp": "愚か者が…",
-  "en": "",
+  "en": "Fool... Receive your punishment from the messenger of the forebears.",
   "ctx": "#10",
   "msg": "1062"
  },
@@ -695,7 +695,7 @@
  {
   "id": "15500:11e8",
   "jp": "あの世でその罪を悔いるがいい。",
-  "en": "",
+  "en": "Repent of your sins in the next world.",
   "ctx": "#10",
   "msg": "1209"
  },
@@ -709,7 +709,7 @@
  {
   "id": "15500:122f",
   "jp": "なにが先人の使いだか。",
-  "en": "",
+  "en": "Messenger of the forebears, my foot. It's just a spirit summoned by a trap.",
   "ctx": "#10",
   "msg": "1284"
  },
@@ -737,7 +737,7 @@
  {
   "id": "15500:12aa",
   "jp": "まぁいいや。",
-  "en": "",
+  "en": "Oh well. If I don't clean this up fast and get to work, it'll be dark out.",
   "ctx": "#10",
   "msg": "12ff"
  },
@@ -765,7 +765,7 @@
  {
   "id": "15500:1421",
   "jp": "こないだ来た時は奥の方まで",
-  "en": "",
+  "en": "I couldn't check all the way to the back last time, so I've got to do it right this time.",
   "ctx": "#10",
   "msg": "1482"
  },
@@ -793,7 +793,7 @@
  {
   "id": "15500:14a8",
   "jp": "思ったより余計に弾を",
-  "en": "",
+  "en": "I used way more ammo than I figured. If I don't find some items to sell, I really will be in the red. Aw, man...",
   "ctx": "#10",
   "msg": "1531"
  },

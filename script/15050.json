@@ -9,7 +9,7 @@
  {
   "id": "15050:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -37,7 +37,7 @@
  {
   "id": "15050:0250",
   "jp": "？？",
-  "en": "",
+  "en": "?? What's up? You seem kind of down.",
   "ctx": "#10",
   "msg": "027c"
  },
@@ -58,7 +58,7 @@
  {
   "id": "15050:02a2",
   "jp": "別に…",
-  "en": "",
+  "en": "Nothing...",
   "ctx": "#10",
   "msg": "02ab"
  },
@@ -72,7 +72,7 @@
  {
   "id": "15050:02cf",
   "jp": "別にって？",
-  "en": "",
+  "en": "What do you mean, nothing?",
   "ctx": "#10",
   "msg": "02dc"
  },
@@ -86,7 +86,7 @@
  {
   "id": "15050:0302",
   "jp": "いつもと同じだよ。",
-  "en": "",
+  "en": "Same as always. Don't worry about it.",
   "ctx": "#10",
   "msg": "032e"
  },
@@ -107,26 +107,26 @@
  {
   "id": "15050:0352",
   "jp": "そうかぁ…",
-  "en": "",
+  "en": "If you say so...",
   "ctx": "#10",
   "msg": "035f"
  },
  {
   "id": "15050:03a2",
   "jp": "!0気にしない",
-  "en": "",
+  "en": "Let it go",
   "ctx": "#E0"
  },
  {
   "id": "15050:03b7",
   "jp": "やっぱりおかしい",
-  "en": "",
+  "en": "Something IS wrong",
   "ctx": "#E0"
  },
  {
   "id": "15050:03d0",
   "jp": "怒ってる",
-  "en": "",
+  "en": "Are you mad?",
   "ctx": "#E0"
  },
  {
@@ -139,7 +139,7 @@
  {
   "id": "15050:0433",
   "jp": "!2………",
-  "en": "",
+  "en": "... Well, all right.",
   "ctx": "#10",
   "msg": "0453"
  },
@@ -153,7 +153,7 @@
  {
   "id": "15050:045f",
   "jp": "ところで今度はどんな仕事だ。",
-  "en": "",
+  "en": "So what's the job this time? Another dig?",
   "ctx": "#10",
   "msg": "0497"
  },
@@ -174,7 +174,7 @@
  {
   "id": "15050:04bd",
   "jp": "………",
-  "en": "",
+  "en": "... Yeah, something like that, I guess. But it'll be the biggest job I've ever done.",
   "ctx": "#10",
   "msg": "0532"
  },
@@ -216,7 +216,7 @@
  {
   "id": "15050:0556",
   "jp": "へぇ、そうなのか。",
-  "en": "",
+  "en": "Oh yeah? Did you find some good ruins?",
   "ctx": "#10",
   "msg": "058e"
  },
@@ -237,7 +237,7 @@
  {
   "id": "15050:05b4",
   "jp": "そうだね。",
-  "en": "",
+  "en": "I guess.",
   "ctx": "#10",
   "msg": "05c1"
  },
@@ -251,7 +251,7 @@
  {
   "id": "15050:0608",
   "jp": "!2………",
-  "en": "",
+  "en": "... Something IS wrong. Are you in some kind of trouble?",
   "ctx": "#10",
   "msg": "066a"
  },
@@ -286,7 +286,7 @@
  {
   "id": "15050:0690",
   "jp": "しつこいなぁ、いつもと同じ",
-  "en": "",
+  "en": "You don't quit, do you? I told you, same as always.",
   "ctx": "#10",
   "msg": "06ca"
  },
@@ -307,7 +307,7 @@
  {
   "id": "15050:06ee",
   "jp": "でもなぁ…",
-  "en": "",
+  "en": "But still...",
   "ctx": "#10",
   "msg": "06fb"
  },
@@ -321,7 +321,7 @@
  {
   "id": "15050:0721",
   "jp": "いい加減にしないと怒るよ。",
-  "en": "",
+  "en": "Drop it, or I'll get mad.",
   "ctx": "#10",
   "msg": "073e"
  },
@@ -335,7 +335,7 @@
  {
   "id": "15050:0762",
   "jp": "………",
-  "en": "",
+  "en": "... Okay. I won't ask anymore.",
   "ctx": "#10",
   "msg": "078e"
  },
@@ -356,7 +356,7 @@
  {
   "id": "15050:07d5",
   "jp": "!2なぁ、俺ってエイミーを怒らせる",
-  "en": "",
+  "en": "Hey, did I do something to make you mad, Eimie?",
   "ctx": "#10",
   "msg": "0815"
  },
@@ -377,7 +377,7 @@
  {
   "id": "15050:083b",
   "jp": "身に覚えでもあるの？",
-  "en": "",
+  "en": "Why, got a guilty conscience?",
   "ctx": "#10",
   "msg": "0852"
  },
@@ -391,21 +391,21 @@
  {
   "id": "15050:0876",
   "jp": "いや、そういうことは…",
-  "en": "",
+  "en": "No, I never did anything...",
   "ctx": "#10",
   "msg": "088f"
  },
  {
   "id": "15050:089a",
   "jp": "多分…",
-  "en": "",
+  "en": "Probably...",
   "ctx": "#10",
   "msg": "08a3"
  },
  {
   "id": "15050:08ae",
   "jp": "ない…よな？",
-  "en": "",
+  "en": "...Did I?",
   "ctx": "#10",
   "msg": "08bd"
  },
@@ -419,7 +419,7 @@
  {
   "id": "15050:08e3",
   "jp": "ボクは大丈夫、気にしないで。",
-  "en": "",
+  "en": "I'm fine. Don't worry about it.",
   "ctx": "#10",
   "msg": "0902"
  },
@@ -447,7 +447,7 @@
  {
   "id": "15050:0953",
   "jp": "今日はなにを買っていく？",
-  "en": "",
+  "en": "What are you buying today?",
   "ctx": "#10",
   "msg": "096e"
  },
@@ -461,7 +461,7 @@
  {
   "id": "15050:0994",
   "jp": "そうだね…",
-  "en": "",
+  "en": "Let's see...",
   "ctx": "#10",
   "msg": "09a1"
  },
@@ -475,7 +475,7 @@
  {
   "id": "15050:0a2b",
   "jp": "ありがと…",
-  "en": "",
+  "en": "Thanks...",
   "ctx": "#10",
   "msg": "0a38"
  },
@@ -489,7 +489,7 @@
  {
   "id": "15050:0a73",
   "jp": "ありがと…",
-  "en": "",
+  "en": "Thanks...",
   "ctx": "#10",
   "msg": "0a80"
  },
@@ -503,7 +503,7 @@
  {
   "id": "15050:0ab2",
   "jp": "ちょっと高いね…",
-  "en": "",
+  "en": "That's kind of steep...",
   "ctx": "#10",
   "msg": "0ac5"
  },
@@ -531,7 +531,7 @@
  {
   "id": "15050:0b4d",
   "jp": "品切れかぁ…",
-  "en": "",
+  "en": "Sold out, huh... Oh well, then.",
   "ctx": "#10",
   "msg": "0b7b"
  },
@@ -545,7 +545,7 @@
  {
   "id": "15050:0b93",
   "jp": "それじゃ。",
-  "en": "",
+  "en": "Bye.",
   "ctx": "#10",
   "msg": "0ba0"
  },
@@ -559,7 +559,7 @@
  {
   "id": "15050:0c43",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0c5e"
  },
@@ -573,7 +573,7 @@
  {
   "id": "15050:0caf",
   "jp": "………",
-  "en": "",
+  "en": "... She was acting kind of weird, wasn't she?",
   "ctx": "#10",
   "msg": "0cd5"
  },
@@ -594,7 +594,7 @@
  {
   "id": "15050:0cf9",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "0d06"
  }

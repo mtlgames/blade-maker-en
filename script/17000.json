@@ -9,7 +9,7 @@
  {
   "id": "17000:011d",
   "jp": "おはよう。",
-  "en": "",
+  "en": "Morning.",
   "ctx": "#10",
   "msg": "012a"
  },
@@ -23,7 +23,7 @@
  {
   "id": "17000:014e",
   "jp": "おはよう。",
-  "en": "",
+  "en": "Good morning! The weather's so nice today, I bet we'll get lots of customers. Let's work hard!",
   "ctx": "#10",
   "msg": "01b8"
  },
@@ -58,7 +58,7 @@
  {
   "id": "17000:01dc",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "01e5"
  },
@@ -72,7 +72,7 @@
  {
   "id": "17000:0209",
   "jp": "そういえばさっきグラードさんが",
-  "en": "",
+  "en": "Oh, Grad-san was here a minute ago, and he told me a lot of people have been selling off their weapons lately.",
   "ctx": "#10",
   "msg": "0283"
  },
@@ -107,7 +107,7 @@
  {
   "id": "17000:02a7",
   "jp": "武器を？",
-  "en": "",
+  "en": "Their weapons? Why's that?",
   "ctx": "#10",
   "msg": "02c7"
  },
@@ -128,7 +128,7 @@
  {
   "id": "17000:02eb",
   "jp": "なんでもね、",
-  "en": "",
+  "en": "Well, from what he says, there hasn't been any war lately, so the knights and warriors at the castle are out of work.",
   "ctx": "#10",
   "msg": "035f"
  },
@@ -156,7 +156,7 @@
  {
   "id": "17000:036b",
   "jp": "あの人達は戦争が無いと",
-  "en": "",
+  "en": "Those people can't earn a living without a war, right? So when it's peaceful like now, they sell their swords and armor.",
   "ctx": "#10",
   "msg": "03e9"
  },
@@ -191,7 +191,7 @@
  {
   "id": "17000:040d",
   "jp": "そうか、戦争が終わってから結構",
-  "en": "",
+  "en": "I see. It's been quite a while since the war ended, hasn't it?",
   "ctx": "#10",
   "msg": "0443"
  },
@@ -212,7 +212,7 @@
  {
   "id": "17000:0467",
   "jp": "１０年くらいかな、確か。",
-  "en": "",
+  "en": "About ten years, I think. But they say there's more work for adventurers instead.",
   "ctx": "#10",
   "msg": "04c0"
  },
@@ -233,7 +233,7 @@
  {
   "id": "17000:04cc",
   "jp": "グラードさんも引き取った",
-  "en": "",
+  "en": "Grad-san says he's making good money, too, passing the weapons he takes in on to adventurers.",
   "ctx": "#10",
   "msg": "0523"
  },
@@ -261,7 +261,7 @@
  {
   "id": "17000:0547",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Huh. Well, they've been settling the frontier like mad since the war ended, so there are more clashes with monsters. And that means more work for adventurers.",
   "ctx": "#10",
   "msg": "05f3"
  },
@@ -310,7 +310,7 @@
  {
   "id": "17000:0617",
   "jp": "騎士の人達も冒険者に",
-  "en": "",
+  "en": "The knights should just switch jobs and become adventurers, too. But they're so proud, they'd never do it.",
   "ctx": "#10",
   "msg": "069a"
  },
@@ -352,7 +352,7 @@
  {
   "id": "17000:06be",
   "jp": "フォードなんか珍しい例だよな。",
-  "en": "",
+  "en": "Ford's a rare case, then. His family's nobility, if I remember right.",
   "ctx": "#10",
   "msg": "0704"
  },
@@ -373,7 +373,7 @@
  {
   "id": "17000:0728",
   "jp": "うん。",
-  "en": "",
+  "en": "Yep. But there's one more customer who's a regular here, you know. A former knight.",
   "ctx": "#10",
   "msg": "0792"
  },
@@ -408,7 +408,7 @@
  {
   "id": "17000:07b6",
   "jp": "へ、誰？",
-  "en": "",
+  "en": "Huh, who?",
   "ctx": "#10",
   "msg": "07c1"
  },
@@ -422,7 +422,7 @@
  {
   "id": "17000:07e5",
   "jp": "あのね…",
-  "en": "",
+  "en": "Well, you see...",
   "ctx": "#10",
   "msg": "07f0"
  },
@@ -436,7 +436,7 @@
  {
   "id": "17000:0864",
   "jp": "いらっしゃいませ…",
-  "en": "",
+  "en": "Welcome... Oh, speak of the devil. Here he is.",
   "ctx": "#10",
   "msg": "089a"
  },
@@ -485,7 +485,7 @@
  {
   "id": "17000:0a61",
   "jp": "高いな…",
-  "en": "",
+  "en": "Expensive...",
   "ctx": "#10",
   "msg": "0a6c"
  },
@@ -499,7 +499,7 @@
  {
   "id": "17000:0aae",
   "jp": "ふざけたことを…",
-  "en": "",
+  "en": "Is this a joke...",
   "ctx": "#10",
   "msg": "0ac1"
  },
@@ -513,7 +513,7 @@
  {
   "id": "17000:0b07",
   "jp": "品切れとはついてないな。",
-  "en": "",
+  "en": "Sold out. Just my luck.",
   "ctx": "#10",
   "msg": "0b22"
  },
@@ -527,20 +527,20 @@
  {
   "id": "17000:0b52",
   "jp": "どうもありがとうございます…",
-  "en": "",
+  "en": "Thank you very much...",
   "ctx": "#10",
   "msg": "0b71"
  },
  {
   "id": "17000:0bb4",
   "jp": "!0仕事のことを聞く",
-  "en": "",
+  "en": "Ask about his job",
   "ctx": "#E0"
  },
  {
   "id": "17000:0bcf",
   "jp": "なにも聞かない",
-  "en": "",
+  "en": "Don't ask anything",
   "ctx": "#E0"
  },
  {
@@ -553,7 +553,7 @@
  {
   "id": "17000:0c36",
   "jp": "!2今回はどんな仕事なんです？",
-  "en": "",
+  "en": "What's the job this time, sir?",
   "ctx": "#10",
   "msg": "0c55"
  },
@@ -567,7 +567,7 @@
  {
   "id": "17000:0c7d",
   "jp": "第三者に仕事内容は教えられん。",
-  "en": "",
+  "en": "I do not discuss my work with third parties. I am bound to confidentiality.",
   "ctx": "#10",
   "msg": "0cc1"
  },
@@ -602,7 +602,7 @@
  {
   "id": "17000:0d16",
   "jp": "お前も武器屋なら、",
-  "en": "",
+  "en": "If you run a weapon shop, take no interest in what does not concern you and think only of your trade. Idle prying can make people uncomfortable.",
   "ctx": "#10",
   "msg": "0db1"
  },
@@ -644,7 +644,7 @@
  {
   "id": "17000:0dd5",
   "jp": "すいません…",
-  "en": "",
+  "en": "I'm sorry, sir...",
   "ctx": "#10",
   "msg": "0de4"
  },
@@ -658,7 +658,7 @@
  {
   "id": "17000:0e0c",
   "jp": "まぁいい。",
-  "en": "",
+  "en": "Never mind. Be careful from now on.",
   "ctx": "#10",
   "msg": "0e3c"
  },
@@ -679,7 +679,7 @@
  {
   "id": "17000:0e8c",
   "jp": "!2ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0ea9"
  },
@@ -693,7 +693,7 @@
  {
   "id": "17000:0ed1",
   "jp": "また来る。",
-  "en": "",
+  "en": "I'll be back.",
   "ctx": "#10",
   "msg": "0ede"
  },
@@ -707,7 +707,7 @@
  {
   "id": "17000:0f86",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0fa1"
  },
@@ -721,7 +721,7 @@
  {
   "id": "17000:0ff2",
   "jp": "………",
-  "en": "",
+  "en": "...You know, Grandpa once told me about Lasting-san. He used to be a famous knight, way back when.",
   "ctx": "#10",
   "msg": "1077"
  },
@@ -763,7 +763,7 @@
  {
   "id": "17000:109b",
   "jp": "へぇ。",
-  "en": "",
+  "en": "Huh.",
   "ctx": "#10",
   "msg": "10a4"
  },
@@ -777,7 +777,7 @@
  {
   "id": "17000:10eb",
   "jp": "近衛師団の",
-  "en": "",
+  "en": "He was a commander in the Royal Guard! Isn't that something?",
   "ctx": "#10",
   "msg": "112e"
  },
@@ -805,7 +805,7 @@
  {
   "id": "17000:1152",
   "jp": "団将…",
-  "en": "",
+  "en": "A commander... So what's a man like that doing here?",
   "ctx": "#10",
   "msg": "1182"
  },
@@ -826,7 +826,7 @@
  {
   "id": "17000:11a6",
   "jp": "さぁ、",
-  "en": "",
+  "en": "Beats me. I've never heard why he became an adventurer.",
   "ctx": "#10",
   "msg": "11f5"
  },
@@ -847,7 +847,7 @@
  {
   "id": "17000:1201",
   "jp": "ま、いろいろあるんじゃないの。",
-  "en": "",
+  "en": "Well, there must be a story there. You know, some murky, stickyyy reason that folks like us could never understand.",
   "ctx": "#10",
   "msg": "127d"
  },
@@ -882,7 +882,7 @@
  {
   "id": "17000:12a1",
   "jp": "王宮のことだからな、",
-  "en": "",
+  "en": "That's the royal palace for you. It's beyond the likes of us.",
   "ctx": "#10",
   "msg": "12d5"
  },
@@ -903,7 +903,7 @@
  {
   "id": "17000:12f9",
   "jp": "でもいいじゃない。",
-  "en": "",
+  "en": "Who cares, though? He's a good customer, and that's what counts. Even if he's not exactly friendly.",
   "ctx": "#10",
   "msg": "1367"
  },
@@ -938,7 +938,7 @@
  {
   "id": "17000:138b",
   "jp": "そうだな",
-  "en": "",
+  "en": "True enough.",
   "ctx": "#10",
   "msg": "1396"
  }

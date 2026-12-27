@@ -9,7 +9,7 @@
  {
   "id": "15010:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15010:0223",
   "jp": "うーっす、",
-  "en": "",
+  "en": "Yo. Lucky you, I'm here to buy all sorts of stuff.",
   "ctx": "#10",
   "msg": "0255"
  },
@@ -44,7 +44,7 @@
  {
   "id": "15010:0279",
   "jp": "ずいぶんと恩着せがましい",
-  "en": "",
+  "en": "You sure make it sound like I owe you one.",
   "ctx": "#10",
   "msg": "02a9"
  },
@@ -65,7 +65,7 @@
  {
   "id": "15010:02cf",
   "jp": "客に恩を感じるのは",
-  "en": "",
+  "en": "You're supposed to feel you owe your customers. So what's the problem?",
   "ctx": "#10",
   "msg": "0309"
  },
@@ -100,7 +100,7 @@
  {
   "id": "15010:035a",
   "jp": "今度はどんな仕事なの？",
-  "en": "",
+  "en": "What's the job this time?",
   "ctx": "#10",
   "msg": "0373"
  },
@@ -114,7 +114,7 @@
  {
   "id": "15010:0399",
   "jp": "遺跡調査の露払い。",
-  "en": "",
+  "en": "Clearing the way for a ruins survey. They found some new ruins, but who knows what's in there, so they want me to check.",
   "ctx": "#10",
   "msg": "0421"
  },
@@ -149,20 +149,20 @@
  {
   "id": "15010:0445",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh...",
   "ctx": "#10",
   "msg": "044e"
  },
  {
   "id": "15010:0491",
   "jp": "!0いつものとは違うんだな",
-  "en": "",
+  "en": "Not your usual job, huh",
   "ctx": "#E0"
  },
  {
   "id": "15010:04b2",
   "jp": "面白いものでもあるのか？",
-  "en": "",
+  "en": "Anything good in there?",
   "ctx": "#E0"
  },
  {
@@ -175,7 +175,7 @@
  {
   "id": "15010:0523",
   "jp": "!2いつものとは違うんだな。",
-  "en": "",
+  "en": "Not your usual job, huh.",
   "ctx": "#10",
   "msg": "0540"
  },
@@ -189,7 +189,7 @@
  {
   "id": "15010:0566",
   "jp": "どういうこと？",
-  "en": "",
+  "en": "How do you mean?",
   "ctx": "#10",
   "msg": "0577"
  },
@@ -203,7 +203,7 @@
  {
   "id": "15010:059b",
   "jp": "発掘の仕事じゃないってこと。",
-  "en": "",
+  "en": "I mean it's not a dig.",
   "ctx": "#10",
   "msg": "05ba"
  },
@@ -217,7 +217,7 @@
  {
   "id": "15010:05e0",
   "jp": "遺跡がらみの仕事だったら",
-  "en": "",
+  "en": "If it's got to do with ruins, it's right up my alley. I can handle any of it.",
   "ctx": "#10",
   "msg": "0639"
  },
@@ -245,7 +245,7 @@
  {
   "id": "15010:065d",
   "jp": "ふーん、俺はそういうのに",
-  "en": "",
+  "en": "Huh. I'm not that interested in that stuff, so I wouldn't know.",
   "ctx": "#10",
   "msg": "06b2"
  },
@@ -273,7 +273,7 @@
  {
   "id": "15010:06d8",
   "jp": "親父さんはかなり好きだった",
-  "en": "",
+  "en": "Sounds like your dad was really into it. Not you, though, huh.",
   "ctx": "#10",
   "msg": "0725"
  },
@@ -301,7 +301,7 @@
  {
   "id": "15010:0749",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Not really.",
   "ctx": "#10",
   "msg": "0754"
  },
@@ -315,7 +315,7 @@
  {
   "id": "15010:079b",
   "jp": "!2面白い物でもありそうなのか？",
-  "en": "",
+  "en": "Think there's anything good in there?",
   "ctx": "#10",
   "msg": "07bc"
  },
@@ -329,7 +329,7 @@
  {
   "id": "15010:07e2",
   "jp": "手つかずの遺跡らしいから、",
-  "en": "",
+  "en": "They say the ruins are untouched, so there could be. Truth is, I took this job because I wanted to see it.",
   "ctx": "#10",
   "msg": "0864"
  },
@@ -364,7 +364,7 @@
  {
   "id": "15010:0888",
   "jp": "趣味と実益を兼ねてるわけか。",
-  "en": "",
+  "en": "Mixing business and pleasure.",
   "ctx": "#10",
   "msg": "08a7"
  },
@@ -378,7 +378,7 @@
  {
   "id": "15010:08cd",
   "jp": "まぁね。",
-  "en": "",
+  "en": "Pretty much.",
   "ctx": "#10",
   "msg": "08d8"
  },
@@ -392,7 +392,7 @@
  {
   "id": "15010:08fc",
   "jp": "そんなところに行くんだったら",
-  "en": "",
+  "en": "If you're going somewhere like that, you might run into monsters, right?",
   "ctx": "#10",
   "msg": "0953"
  },
@@ -420,7 +420,7 @@
  {
   "id": "15010:0979",
   "jp": "多分そうだろうね。",
-  "en": "",
+  "en": "Yeah, probably.",
   "ctx": "#10",
   "msg": "098e"
  },
@@ -434,7 +434,7 @@
  {
   "id": "15010:09b2",
   "jp": "じゃ、ちゃんと装備を調えて",
-  "en": "",
+  "en": "Then you'd better get yourself properly geared up!",
   "ctx": "#10",
   "msg": "09e6"
  },
@@ -455,14 +455,14 @@
  {
   "id": "15010:0a13",
   "jp": "うん、そうだね。",
-  "en": "",
+  "en": "Yeah, guess so.",
   "ctx": "#10",
   "msg": "0a26"
  },
  {
   "id": "15010:0a32",
   "jp": "そういやこないだ売ってくれた",
-  "en": "",
+  "en": "By the way, that thing you sold me last time was pretty useful. Sell me something good this time, too.",
   "ctx": "#10",
   "msg": "0a93"
  },
@@ -490,7 +490,7 @@
  {
   "id": "15010:0b22",
   "jp": "さんきゅ、助かるよ。",
-  "en": "",
+  "en": "Thanks, that helps. Give me a deal like this next time, too.",
   "ctx": "#10",
   "msg": "0b6f"
  },
@@ -518,7 +518,7 @@
  {
   "id": "15010:0baf",
   "jp": "うん、これなら大丈夫そうだね。",
-  "en": "",
+  "en": "Yeah, this should do the job. I'll be back, so knock some off next time.",
   "ctx": "#10",
   "msg": "0bf7"
  },
@@ -546,7 +546,7 @@
  {
   "id": "15010:0c43",
   "jp": "ちょっとぉ、高いんじゃないの？",
-  "en": "",
+  "en": "Heyyy, isn't that kind of steep? You could knock a little off, you know...",
   "ctx": "#10",
   "msg": "0c9e"
  },
@@ -581,7 +581,7 @@
  {
   "id": "15010:0cf3",
   "jp": "そういうことをするわけね。",
-  "en": "",
+  "en": "So that's how you do things. This shop's a joke.",
   "ctx": "#10",
   "msg": "0d29"
  },
@@ -602,7 +602,7 @@
  {
   "id": "15010:0d6d",
   "jp": "品切れかぁ…",
-  "en": "",
+  "en": "Sold out, huh... Oh well. These things happen.",
   "ctx": "#10",
   "msg": "0db6"
  },
@@ -630,7 +630,7 @@
  {
   "id": "15010:0de6",
   "jp": "仕事頑張ってこいよ。",
-  "en": "",
+  "en": "Good luck on the job.",
   "ctx": "#10",
   "msg": "0dfd"
  },
@@ -644,7 +644,7 @@
  {
   "id": "15010:0e23",
   "jp": "うん、ありがと。",
-  "en": "",
+  "en": "Yeah, thanks.",
   "ctx": "#10",
   "msg": "0e36"
  },
@@ -658,7 +658,7 @@
  {
   "id": "15010:0ed9",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0ef4"
  }

@@ -9,7 +9,7 @@
  {
   "id": "14030:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14030:0221",
   "jp": "こんにちわ。",
-  "en": "",
+  "en": "Good day.",
   "ctx": "#10",
   "msg": "0230"
  },
@@ -37,7 +37,7 @@
  {
   "id": "14030:0254",
   "jp": "いらっしゃいませ。",
-  "en": "",
+  "en": "Welcome! ...Hm? You're looking a little pale, aren't you?",
   "ctx": "#10",
   "msg": "02ac"
  },
@@ -72,7 +72,7 @@
  {
   "id": "14030:02d0",
   "jp": "えっ、そうですか？",
-  "en": "",
+  "en": "Oh? Am I?",
   "ctx": "#10",
   "msg": "02e5"
  },
@@ -86,26 +86,26 @@
  {
   "id": "14030:0309",
   "jp": "ひょっとして…",
-  "en": "",
+  "en": "Could it be...",
   "ctx": "#10",
   "msg": "031a"
  },
  {
   "id": "14030:035d",
   "jp": "!0悩み事でも",
-  "en": "",
+  "en": "Something on your mind",
   "ctx": "#E0"
  },
  {
   "id": "14030:0372",
   "jp": "仕事の疲れ",
-  "en": "",
+  "en": "Tired from work",
   "ctx": "#E0"
  },
  {
   "id": "14030:0385",
   "jp": "病気にでも",
-  "en": "",
+  "en": "Feeling ill",
   "ctx": "#E0"
  },
  {
@@ -118,7 +118,7 @@
  {
   "id": "14030:03ea",
   "jp": "!2悩み事でもあるんですか？",
-  "en": "",
+  "en": "Do you have something on your mind?",
   "ctx": "#10",
   "msg": "0407"
  },
@@ -132,7 +132,7 @@
  {
   "id": "14030:042b",
   "jp": "いえ、そんなわけでは…",
-  "en": "",
+  "en": "No, it isn't that... I have been busy with one thing and another lately, so perhaps I am a little tired.",
   "ctx": "#10",
   "msg": "04a7"
  },
@@ -167,7 +167,7 @@
  {
   "id": "14030:04cb",
   "jp": "ほんとに？",
-  "en": "",
+  "en": "Really?",
   "ctx": "#10",
   "msg": "04d8"
  },
@@ -181,7 +181,7 @@
  {
   "id": "14030:04fc",
   "jp": "ええ、ただの疲れです。",
-  "en": "",
+  "en": "Yes, I am only tired. Thank you very much for worrying about me.",
   "ctx": "#10",
   "msg": "054d"
  },
@@ -209,7 +209,7 @@
  {
   "id": "14030:0571",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#10",
   "msg": "0580"
  },
@@ -223,7 +223,7 @@
  {
   "id": "14030:05c7",
   "jp": "!2仕事がきついんですか？",
-  "en": "",
+  "en": "Is your work wearing you out?",
   "ctx": "#10",
   "msg": "05e2"
  },
@@ -237,7 +237,7 @@
  {
   "id": "14030:0606",
   "jp": "そうですね…",
-  "en": "",
+  "en": "Let me see... I do not think of it as hard, but when things do not go the way I hope, it does rather...",
   "ctx": "#10",
   "msg": "0672"
  },
@@ -272,7 +272,7 @@
  {
   "id": "14030:0696",
   "jp": "仕事が上手く進まないと",
-  "en": "",
+  "en": "It does wear you down when a job isn't going well, doesn't it...",
   "ctx": "#10",
   "msg": "06d0"
  },
@@ -293,7 +293,7 @@
  {
   "id": "14030:06f4",
   "jp": "ええ…",
-  "en": "",
+  "en": "Yes... But I will be all right. I have a goal, so I cannot let myself be worn out that easily.",
   "ctx": "#10",
   "msg": "0768"
  },
@@ -328,7 +328,7 @@
  {
   "id": "14030:078c",
   "jp": "目標ってなんです？",
-  "en": "",
+  "en": "What is this goal?",
   "ctx": "#10",
   "msg": "07a1"
  },
@@ -342,7 +342,7 @@
  {
   "id": "14030:07c5",
   "jp": "それは内緒です。",
-  "en": "",
+  "en": "That's a secret.",
   "ctx": "#10",
   "msg": "07d8"
  },
@@ -356,7 +356,7 @@
  {
   "id": "14030:07fc",
   "jp": "………",
-  "en": "",
+  "en": "...That's too bad.",
   "ctx": "#10",
   "msg": "081a"
  },
@@ -377,7 +377,7 @@
  {
   "id": "14030:0861",
   "jp": "!2病気にでもかかったんですか？",
-  "en": "",
+  "en": "Have you come down with something?",
   "ctx": "#10",
   "msg": "0882"
  },
@@ -391,7 +391,7 @@
  {
   "id": "14030:08a6",
   "jp": "いえ、そういうことは",
-  "en": "",
+  "en": "No, it is nothing like that at all. I am so sorry to have worried you.",
   "ctx": "#10",
   "msg": "08fd"
  },
@@ -419,7 +419,7 @@
  {
   "id": "14030:0921",
   "jp": "いえ、謝られても…",
-  "en": "",
+  "en": "No, there's no need to apologize...",
   "ctx": "#10",
   "msg": "0936"
  },
@@ -433,7 +433,7 @@
  {
   "id": "14030:095a",
   "jp": "あ、でもアレフさんはお医者様",
-  "en": "",
+  "en": "Oh, but you were a doctor, Alef-san, so perhaps there is something to it after all.",
   "ctx": "#10",
   "msg": "09d0"
  },
@@ -468,7 +468,7 @@
  {
   "id": "14030:09f4",
   "jp": "お医者様って…",
-  "en": "",
+  "en": "A doctor? Well... I stopped a long way short of becoming one, you know.",
   "ctx": "#10",
   "msg": "0a47"
  },
@@ -496,7 +496,7 @@
  {
   "id": "14030:0a6b",
   "jp": "一度きちんと診て頂いた方が",
-  "en": "",
+  "en": "Perhaps I should have you give me a proper examination sometime.",
   "ctx": "#10",
   "msg": "0aa9"
  },
@@ -517,7 +517,7 @@
  {
   "id": "14030:0acd",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#10",
   "msg": "0ad4"
  },
@@ -531,7 +531,7 @@
  {
   "id": "14030:0af8",
   "jp": "その時はお願いしますね、",
-  "en": "",
+  "en": "When that time comes, I will be in your hands, Alef-san.",
   "ctx": "#10",
   "msg": "0b28"
  },
@@ -552,7 +552,7 @@
  {
   "id": "14030:0b4c",
   "jp": "え゛っ…",
-  "en": "",
+  "en": "Gah...",
   "ctx": "#10",
   "msg": "0b57"
  },
@@ -566,7 +566,7 @@
  {
   "id": "14030:0b7b",
   "jp": "イリスさん、",
-  "en": "",
+  "en": "Ylis-san, what are you looking for today?",
   "ctx": "#10",
   "msg": "0bb1"
  },
@@ -587,7 +587,7 @@
  {
   "id": "14030:0bd5",
   "jp": "あっ、そうでした。",
-  "en": "",
+  "en": "Oh, yes, of course. Let me see...",
   "ctx": "#10",
   "msg": "0bfd"
  },
@@ -608,7 +608,7 @@
  {
   "id": "14030:0c85",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much. Please give me a good price next time, too.",
   "ctx": "#10",
   "msg": "0cbd"
  },
@@ -629,7 +629,7 @@
  {
   "id": "14030:0cf6",
   "jp": "これがあれば次の仕事は上手く",
-  "en": "",
+  "en": "With this, I think my next job will go well.",
   "ctx": "#10",
   "msg": "0d2c"
  },
@@ -650,7 +650,7 @@
  {
   "id": "14030:0d5c",
   "jp": "高い、ですね…",
-  "en": "",
+  "en": "That is... expensive...",
   "ctx": "#10",
   "msg": "0d6d"
  },
@@ -664,7 +664,7 @@
  {
   "id": "14030:0da6",
   "jp": "そうですか、残念です…",
-  "en": "",
+  "en": "I see. That is a shame...",
   "ctx": "#10",
   "msg": "0dbf"
  },
@@ -685,7 +685,7 @@
  {
   "id": "14030:0e16",
   "jp": "どうやら私の欲しいものはない",
-  "en": "",
+  "en": "It seems you do not have anything I am looking for.",
   "ctx": "#10",
   "msg": "0e4c"
  },
@@ -699,7 +699,7 @@
  {
   "id": "14030:0e64",
   "jp": "それでは失礼します。",
-  "en": "",
+  "en": "I'll be on my way, then.",
   "ctx": "#10",
   "msg": "0e7b"
  },
@@ -713,7 +713,7 @@
  {
   "id": "14030:0e9f",
   "jp": "お気をつけて。",
-  "en": "",
+  "en": "Take care of yourself.",
   "ctx": "#10",
   "msg": "0eb0"
  },
@@ -727,7 +727,7 @@
  {
   "id": "14030:0f53",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0f6e"
  }

@@ -122,6 +122,23 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 聖水 | Holy Water / holy water | | | Consecrated Water |
 | 希聖水 | Divine Water | | | |
 | 不老長寿 | eternal youth | | | |
+| 魔導師 / 魔導士 | mage | | 魔法使い is "wizard" | sorcerer |
+| 魔導アイテム | magic item | | | |
+| 旧世紀 | Old Age | | Eimie's story | |
+| 盗掘屋 | tomb robber | | 盗掘 "tomb robbing" | grave robber |
+| 発掘屋 | digger | | Eimie's trade | |
+| 石板 | stone tablet | | | |
+| 平和条約 | peace treaty | | | |
+| 停戦条約 | armistice | | ten years ago | |
+| 主戦派 | war party | | | |
+| 和平派 | peace party | | | |
+| 討伐隊 | punitive force / posse | | "posse" only in the village elder's dialect | |
+| 首領 | chief | | also 頭目, 頭領 | |
+| 組織 | organization / organized | | | |
+| 害獣退治 | pest control / pests | | | |
+| 神獣 | divine beast | | | |
+| 営業許可 | business license | | | |
+| ブギーベア | Boogie Bear | | | |
 | 遠見の法 | Farsight | | Aroa's spell | Far-Sight |
 | 屍変液 | corpse fluid | | | |
 | ドラゴンスレイヤー | Dragonslayer | | title | Dragon Slayer |

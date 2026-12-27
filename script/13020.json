@@ -9,7 +9,7 @@
  {
   "id": "13020:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13020:0221",
   "jp": "聞いたぞ、",
-  "en": "",
+  "en": "I heard you took down that wanted man.",
   "ctx": "#10",
   "msg": "0253"
  },
@@ -44,7 +44,7 @@
  {
   "id": "13020:0277",
   "jp": "すごいね、アニタ。",
-  "en": "",
+  "en": "That's amazing, Anita!",
   "ctx": "#10",
   "msg": "028c"
  },
@@ -58,7 +58,7 @@
  {
   "id": "13020:02b0",
   "jp": "えっ、あー、まーね。",
-  "en": "",
+  "en": "Huh? Oh, uh, yeah.",
   "ctx": "#10",
   "msg": "02c7"
  },
@@ -72,7 +72,7 @@
  {
   "id": "13020:02eb",
   "jp": "なんだ、",
-  "en": "",
+  "en": "What's this? You don't look all that happy.",
   "ctx": "#10",
   "msg": "031b"
  },
@@ -93,7 +93,7 @@
  {
   "id": "13020:033f",
   "jp": "んー、まぁね。",
-  "en": "",
+  "en": "Mmm, yeah. Something kinda messy came up...",
   "ctx": "#10",
   "msg": "0377"
  },
@@ -107,19 +107,19 @@
  {
   "id": "13020:03ba",
   "jp": "!0何かあったのか？",
-  "en": "",
+  "en": "Something happen?",
   "ctx": "#E0"
  },
  {
   "id": "13020:03d5",
   "jp": "何も聞かない",
-  "en": "",
+  "en": "Don't ask anything",
   "ctx": "#E0"
  },
  {
   "id": "13020:03ea",
   "jp": "気にするな",
-  "en": "",
+  "en": "Don't let it get to you",
   "ctx": "#E0"
  },
  {
@@ -132,7 +132,7 @@
  {
   "id": "13020:044f",
   "jp": "!2何かあったのか？",
-  "en": "",
+  "en": "Something happen?",
   "ctx": "#10",
   "msg": "0464"
  },
@@ -146,7 +146,7 @@
  {
   "id": "13020:0488",
   "jp": "頭を潰しても、",
-  "en": "",
+  "en": "You can crush the head, but evil doesn't die so easily.",
   "ctx": "#10",
   "msg": "04c0"
  },
@@ -167,7 +167,7 @@
  {
   "id": "13020:04e4",
   "jp": "山賊団の生き残りのことか？",
-  "en": "",
+  "en": "You mean what's left of the bandits? Without their chief, they'll slowly fade out, and before long they'll be gone.",
   "ctx": "#10",
   "msg": "0560"
  },
@@ -202,7 +202,7 @@
  {
   "id": "13020:0584",
   "jp": "だといいんだけど…",
-  "en": "",
+  "en": "I sure hope so...",
   "ctx": "#10",
   "msg": "0599"
  },
@@ -216,7 +216,7 @@
  {
   "id": "13020:05bd",
   "jp": "確かに山賊が一人もいなくなる",
-  "en": "",
+  "en": "Sure, the bandits won't all vanish, but they can't do anything near as bad as before, so there's no need to worry that much.",
   "ctx": "#10",
   "msg": "065c"
  },
@@ -258,7 +258,7 @@
  {
   "id": "13020:0680",
   "jp": "………",
-  "en": "",
+  "en": "... You're right.",
   "ctx": "#10",
   "msg": "069c"
  },
@@ -279,7 +279,7 @@
  {
   "id": "13020:06e3",
   "jp": "!2そうか。",
-  "en": "",
+  "en": "I see. Sounds like you've got a lot on your plate.",
   "ctx": "#10",
   "msg": "0711"
  },
@@ -300,7 +300,7 @@
  {
   "id": "13020:0735",
   "jp": "そう、大変なんだよ。",
-  "en": "",
+  "en": "Yeah, I really do.",
   "ctx": "#10",
   "msg": "074c"
  },
@@ -314,7 +314,7 @@
  {
   "id": "13020:0793",
   "jp": "!2らしくないな。",
-  "en": "",
+  "en": "That's not like you. Brood too much and you'll trip over something stupid.",
   "ctx": "#10",
   "msg": "07ee"
  },
@@ -342,7 +342,7 @@
  {
   "id": "13020:0812",
   "jp": "悩んでるってわけでもないん",
-  "en": "",
+  "en": "It's not like I'm really brooding. But yeah, it's no good to think too hard. Nobody knows how things'll turn out anyway.",
   "ctx": "#10",
   "msg": "08b0"
  },
@@ -391,7 +391,7 @@
  {
   "id": "13020:08d4",
   "jp": "そういうこと。",
-  "en": "",
+  "en": "Exactly. Instead of worrying about what might happen, it's better to be ready to handle anything when it does.",
   "ctx": "#10",
   "msg": "0963"
  },
@@ -426,7 +426,7 @@
  {
   "id": "13020:096f",
   "jp": "幸い、ここにはそのための",
-  "en": "",
+  "en": "Luckily, we've got just the gear for that right here.",
   "ctx": "#10",
   "msg": "09a9"
  },
@@ -447,7 +447,7 @@
  {
   "id": "13020:09cd",
   "jp": "商売上手だね…",
-  "en": "",
+  "en": "You're a good salesman...",
   "ctx": "#10",
   "msg": "09de"
  },
@@ -461,7 +461,7 @@
  {
   "id": "13020:0a02",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Yeah, I try.",
   "ctx": "#10",
   "msg": "0a0d"
  },
@@ -475,7 +475,7 @@
  {
   "id": "13020:0a31",
   "jp": "じゃ、",
-  "en": "",
+  "en": "Okay, then I guess I'll take you up on that advice.",
   "ctx": "#10",
   "msg": "0a5f"
  },
@@ -496,7 +496,7 @@
  {
   "id": "13020:0a83",
   "jp": "で、今回はどんな仕事なんだ？",
-  "en": "",
+  "en": "So, what's the job this time?",
   "ctx": "#10",
   "msg": "0aa2"
  },
@@ -510,7 +510,7 @@
  {
   "id": "13020:0ac6",
   "jp": "害獣退治。",
-  "en": "",
+  "en": "Pest control. Easier to handle than a bandit chief.",
   "ctx": "#10",
   "msg": "0afa"
  },
@@ -531,7 +531,7 @@
  {
   "id": "13020:0b1e",
   "jp": "それでも装備はちゃんとして",
-  "en": "",
+  "en": "You've still got to be properly equipped, though! So, what are you buying today?",
   "ctx": "#10",
   "msg": "0b71"
  },
@@ -559,7 +559,7 @@
  {
   "id": "13020:0bfe",
   "jp": "ありがと、まけてくれて。",
-  "en": "",
+  "en": "Thanks for the discount! Go cheap on me again, yeah?",
   "ctx": "#10",
   "msg": "0c32"
  },
@@ -580,7 +580,7 @@
  {
   "id": "13020:0c70",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "",
+  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
   "ctx": "#10",
   "msg": "0cb4"
  },
@@ -601,7 +601,7 @@
  {
   "id": "13020:0ce9",
   "jp": "う～、もうお金がないよぉ。",
-  "en": "",
+  "en": "Ugh, now I'm flat broke! I'm gonna have to squeeze a fat reward out of this job...",
   "ctx": "#10",
   "msg": "0d3c"
  },
@@ -636,7 +636,7 @@
  {
   "id": "13020:0d8f",
   "jp": "そういうことするとお客が",
-  "en": "",
+  "en": "Pull stuff like that and you'll stop getting customers, y'know.",
   "ctx": "#10",
   "msg": "0dc1"
  },
@@ -657,7 +657,7 @@
  {
   "id": "13020:0e03",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "",
+  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0e43"
  },
@@ -678,7 +678,7 @@
  {
   "id": "13020:0e73",
   "jp": "毎度ありがとさん。",
-  "en": "",
+  "en": "Thanks, come again!",
   "ctx": "#10",
   "msg": "0e88"
  },
@@ -692,7 +692,7 @@
  {
   "id": "13020:0eac",
   "jp": "それじゃ、またね。",
-  "en": "",
+  "en": "Okay, see you around.",
   "ctx": "#10",
   "msg": "0ec1"
  },
@@ -706,7 +706,7 @@
  {
   "id": "13020:0f64",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0f7f"
  }

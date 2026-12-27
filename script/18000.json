@@ -9,7 +9,7 @@
  {
   "id": "18000:0115",
   "jp": "こんにちわ。",
-  "en": "",
+  "en": "Good day to you.",
   "ctx": "#10",
   "msg": "0124"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18000:0196",
   "jp": "あっ、い、いらっしゃいませ。",
-  "en": "",
+  "en": "Oh! W-Welcome!",
   "ctx": "#10",
   "msg": "01b5"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18000:01d9",
   "jp": "どうしたんだ、ベルダ。",
-  "en": "",
+  "en": "What's the matter, Velda? Your voice just cracked.",
   "ctx": "#10",
   "msg": "020f"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18000:0268",
   "jp": "な、なんでもないわよ。",
-  "en": "",
+  "en": "I-It's nothing!",
   "ctx": "#10",
   "msg": "0281"
  },
@@ -72,7 +72,7 @@
  {
   "id": "18000:0331",
   "jp": "ちゃんと営業は",
-  "en": "",
+  "en": "I see you really have opened for business. That's a great help to me.",
   "ctx": "#10",
   "msg": "0378"
  },
@@ -100,7 +100,7 @@
  {
   "id": "18000:039c",
   "jp": "約束通り来てくれて嬉しいよ。",
-  "en": "",
+  "en": "Glad you came, just like you promised. So, what are you going to buy from us?",
   "ctx": "#10",
   "msg": "03ef"
  },
@@ -128,7 +128,7 @@
  {
   "id": "18000:0479",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
   "ctx": "#10",
   "msg": "04d4"
  },
@@ -156,7 +156,7 @@
  {
   "id": "18000:0514",
   "jp": "今度は少しくらい安くしてくれる",
-  "en": "",
+  "en": "It would be a great help if you made it a little cheaper next time...",
   "ctx": "#10",
   "msg": "0556"
  },
@@ -184,7 +184,7 @@
  {
   "id": "18000:05a2",
   "jp": "ふぅ、つらいですねぇ、",
-  "en": "",
+  "en": "Haah... Poverty is such a trial.",
   "ctx": "#10",
   "msg": "05d8"
  },
@@ -205,7 +205,7 @@
  {
   "id": "18000:0618",
   "jp": "そういう商売のやり方は、いらぬ",
-  "en": "",
+  "en": "If you do business that way, I think you'll make needless enemies.",
   "ctx": "#10",
   "msg": "0660"
  },
@@ -226,7 +226,7 @@
  {
   "id": "18000:06a4",
   "jp": "品切れですか…",
-  "en": "",
+  "en": "Sold out...? Ohh, just my luck. What a pity...",
   "ctx": "#10",
   "msg": "06ed"
  },
@@ -254,7 +254,7 @@
  {
   "id": "18000:071d",
   "jp": "今度はどんなお仕事なんですか？",
-  "en": "",
+  "en": "What sort of job is it this time?",
   "ctx": "#10",
   "msg": "073e"
  },
@@ -268,7 +268,7 @@
  {
   "id": "18000:0787",
   "jp": "怪物退治ですよ。",
-  "en": "",
+  "en": "Slaying monsters. I'm told they attacked a fort on the border.",
   "ctx": "#10",
   "msg": "07d6"
  },
@@ -289,7 +289,7 @@
  {
   "id": "18000:07e2",
   "jp": "撃退はしたのですが、",
-  "en": "",
+  "en": "They were driven off, but it seems a few are still lurking around the fort. I've been roped in to help mop them up.",
   "ctx": "#10",
   "msg": "0864"
  },
@@ -324,7 +324,7 @@
  {
   "id": "18000:0888",
   "jp": "が、頑張って下さいね。",
-  "en": "",
+  "en": "P-Please do your best!",
   "ctx": "#10",
   "msg": "08a1"
  },
@@ -338,7 +338,7 @@
  {
   "id": "18000:08c7",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you.",
   "ctx": "#10",
   "msg": "08d6"
  },
@@ -352,7 +352,7 @@
  {
   "id": "18000:091f",
   "jp": "それじゃアレフさん、",
-  "en": "",
+  "en": "Well then, Alef-san, I'll stop by again once I'm back.",
   "ctx": "#10",
   "msg": "096c"
  },
@@ -380,7 +380,7 @@
  {
   "id": "18000:0990",
   "jp": "ああ、気をつけてな。",
-  "en": "",
+  "en": "Sure. Take care out there.",
   "ctx": "#10",
   "msg": "09a7"
  },
@@ -394,7 +394,7 @@
  {
   "id": "18000:0a6a",
   "jp": "おい、ベルダ。",
-  "en": "",
+  "en": "Hey, Velda.",
   "ctx": "#10",
   "msg": "0a7b"
  },
@@ -415,13 +415,13 @@
  {
   "id": "18000:0aeb",
   "jp": "!0ベルダをからかってみる",
-  "en": "",
+  "en": "Tease Velda",
   "ctx": "#E0"
  },
  {
   "id": "18000:0b0c",
   "jp": "もう一度呼ぶ",
-  "en": "",
+  "en": "Call her again",
   "ctx": "#E0"
  },
  {
@@ -434,7 +434,7 @@
  {
   "id": "18000:0b71",
   "jp": "!2なにを見とれてるんだよ。",
-  "en": "",
+  "en": "What are you gawking at?",
   "ctx": "#10",
   "msg": "0b8e"
  },
@@ -448,7 +448,7 @@
  {
   "id": "18000:0bcf",
   "jp": "な、なによ。",
-  "en": "",
+  "en": "Wh-What do you mean?",
   "ctx": "#10",
   "msg": "0bde"
  },
@@ -462,7 +462,7 @@
  {
   "id": "18000:0c02",
   "jp": "フォードの後ろ姿に",
-  "en": "",
+  "en": "You were gawking at Ford's back as he left, weren't you?",
   "ctx": "#10",
   "msg": "0c30"
  },
@@ -483,7 +483,7 @@
  {
   "id": "18000:0c54",
   "jp": "そ、そんなことないわよ。",
-  "en": "",
+  "en": "I-I was not!",
   "ctx": "#10",
   "msg": "0c6f"
  },
@@ -497,7 +497,7 @@
  {
   "id": "18000:0c93",
   "jp": "おまけに顔が赤いし。",
-  "en": "",
+  "en": "And your face is all red.",
   "ctx": "#10",
   "msg": "0caa"
  },
@@ -511,7 +511,7 @@
  {
   "id": "18000:0cce",
   "jp": "えっ、そうなの。",
-  "en": "",
+  "en": "Huh? It is? Oh, no, I can't believe it shows on my face...",
   "ctx": "#10",
   "msg": "0d04"
  },
@@ -532,7 +532,7 @@
  {
   "id": "18000:0d28",
   "jp": "やっぱり見てたんだ。",
-  "en": "",
+  "en": "So you were looking.",
   "ctx": "#10",
   "msg": "0d3f"
  },
@@ -546,7 +546,7 @@
  {
   "id": "18000:0d63",
   "jp": "まぁね。",
-  "en": "",
+  "en": "Well, yeah. I mean, Ford-san's just so beautiful, isn't he?",
   "ctx": "#10",
   "msg": "0da6"
  },
@@ -567,7 +567,7 @@
  {
   "id": "18000:0db2",
   "jp": "あのさらさらの髪なんて男の人",
-  "en": "",
+  "en": "That silky hair of his, you'd never think it was a man's. I'm so jealous...",
   "ctx": "#10",
   "msg": "0dff"
  },
@@ -595,7 +595,7 @@
  {
   "id": "18000:0e23",
   "jp": "綺麗ねぇ…",
-  "en": "",
+  "en": "Beautiful, huh...",
   "ctx": "#10",
   "msg": "0e30"
  },
@@ -609,7 +609,7 @@
  {
   "id": "18000:0e77",
   "jp": "!2おーい、ベルダさーん。",
-  "en": "",
+  "en": "Heyyy, Velda-saaan.",
   "ctx": "#10",
   "msg": "0e92"
  },
@@ -623,7 +623,7 @@
  {
   "id": "18000:0ed9",
   "jp": "えっ、あっ、な、なに？",
-  "en": "",
+  "en": "Huh? Oh! Wh-What?",
   "ctx": "#10",
   "msg": "0ef2"
  },
@@ -637,7 +637,7 @@
  {
   "id": "18000:0f16",
   "jp": "どうしたんだよ、",
-  "en": "",
+  "en": "What's with you? You were totally spaced out.",
   "ctx": "#10",
   "msg": "0f40"
  },
@@ -658,7 +658,7 @@
  {
   "id": "18000:0f64",
   "jp": "えっ、ぼーっとしてた？",
-  "en": "",
+  "en": "Huh? I was spaced out?",
   "ctx": "#10",
   "msg": "0f7d"
  },
@@ -672,7 +672,7 @@
  {
   "id": "18000:0fa1",
   "jp": "思いっきりな。",
-  "en": "",
+  "en": "Completely.",
   "ctx": "#10",
   "msg": "0fb2"
  },
@@ -686,7 +686,7 @@
  {
   "id": "18000:0fd6",
   "jp": "はは、ごめん。",
-  "en": "",
+  "en": "Haha, sorry. I got lost in Ford-san's hair, that's all.",
   "ctx": "#10",
   "msg": "101d"
  },
@@ -714,7 +714,7 @@
  {
   "id": "18000:1041",
   "jp": "かみ？",
-  "en": "",
+  "en": "His hair?",
   "ctx": "#10",
   "msg": "104a"
  },
@@ -728,7 +728,7 @@
  {
   "id": "18000:106e",
   "jp": "うん。だって綺麗じゃない、",
-  "en": "",
+  "en": "Yeah. I mean, Ford-san's hair is so beautiful, isn't it? All silky and straight. I'm so jealous...",
   "ctx": "#10",
   "msg": "10e2"
  },
@@ -763,7 +763,7 @@
  {
   "id": "18000:1106",
   "jp": "ふーん…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "1111"
  },
@@ -777,7 +777,7 @@
  {
   "id": "18000:1135",
   "jp": "さて、朝からいいもの見れたし。",
-  "en": "",
+  "en": "Well, what a sight to start the morning! Today's bound to be a good day. Let's work hard, Alef!",
   "ctx": "#10",
   "msg": "11a4"
  },

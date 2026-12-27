@@ -9,7 +9,7 @@
  {
   "id": "12610:014f",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0164"
  },
@@ -22,7 +22,7 @@
  {
   "id": "12610:023c",
   "jp": "ほぉ、店を再会したというのは",
-  "en": "",
+  "en": "Oh? So it is true that the shop has reopened.",
   "ctx": "#10",
   "msg": "0276"
  },
@@ -36,7 +36,7 @@
  {
   "id": "12610:0282",
   "jp": "私の名はラディッシュ。",
-  "en": "",
+  "en": "My name is Radish. Cliff did a great deal for me. I should like our good relations to continue.",
   "ctx": "#10",
   "msg": "02fe"
  },
@@ -64,7 +64,7 @@
  {
   "id": "12610:030f",
   "jp": "さて、どういう商品があるのか",
-  "en": "",
+  "en": "Now then, would you show me what goods you have?",
   "ctx": "#10",
   "msg": "034d"
  },
@@ -85,7 +85,7 @@
  {
   "id": "12610:03d0",
   "jp": "安いな…",
-  "en": "",
+  "en": "That is cheap... This is the genuine article, I trust?",
   "ctx": "#10",
   "msg": "0402"
  },
@@ -106,7 +106,7 @@
  {
   "id": "12610:0438",
   "jp": "あこぎな店だな、今日は帰らせて",
-  "en": "",
+  "en": "What a grasping shop. I shall be leaving for today.",
   "ctx": "#10",
   "msg": "046a"
  },
@@ -134,7 +134,7 @@
  {
   "id": "12610:04b5",
   "jp": "まあいい、他にも店はある。",
-  "en": "",
+  "en": "Fine. There are other shops.",
   "ctx": "#10",
   "msg": "04d2"
  },
@@ -169,7 +169,7 @@
  {
   "id": "12610:0559",
   "jp": "大した物はないな。",
-  "en": "",
+  "en": "Nothing much here. I shall drop in again before long.",
   "ctx": "#10",
   "msg": "0595"
  },
@@ -183,7 +183,7 @@
  {
   "id": "12610:05d5",
   "jp": "今度は２月の中頃に来ることに",
-  "en": "",
+  "en": "I shall come again in the middle of February.",
   "ctx": "#10",
   "msg": "0605"
  },
@@ -197,7 +197,7 @@
  {
   "id": "12610:0611",
   "jp": "それまでにいいものが揃っている",
-  "en": "",
+  "en": "I expect you to have some good things in stock by then.",
   "ctx": "#10",
   "msg": "0651"
  },
@@ -211,7 +211,7 @@
  {
   "id": "12610:0660",
   "jp": "今度は３月の前半に来ることに",
-  "en": "",
+  "en": "I shall come again in the first half of March.",
   "ctx": "#10",
   "msg": "0690"
  },
@@ -225,7 +225,7 @@
  {
   "id": "12610:069c",
   "jp": "それまでにいいものが揃っている",
-  "en": "",
+  "en": "I expect you to have some good things in stock by then.",
   "ctx": "#10",
   "msg": "06dc"
  },
@@ -239,7 +239,7 @@
  {
   "id": "12610:06eb",
   "jp": "今度は４月の前半に来ることに",
-  "en": "",
+  "en": "I shall come again in the first half of April.",
   "ctx": "#10",
   "msg": "071b"
  },
@@ -253,7 +253,7 @@
  {
   "id": "12610:0727",
   "jp": "それまでにいいものが揃っている",
-  "en": "",
+  "en": "I expect you to have some good things in stock by then.",
   "ctx": "#10",
   "msg": "0767"
  },
@@ -274,7 +274,7 @@
  {
   "id": "12610:080d",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0828"
  },
@@ -288,7 +288,7 @@
  {
   "id": "12610:09e4",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "09f9"
  },
@@ -301,7 +301,7 @@
  {
   "id": "12610:0acd",
   "jp": "へぇ、あなたがクリフの息子か…",
-  "en": "",
+  "en": "Oh, so you're Cliff's son... Lucky for you the shop didn't go under.",
   "ctx": "#10",
   "msg": "0b24"
  },
@@ -322,7 +322,7 @@
  {
   "id": "12610:0b30",
   "jp": "私はシガニー。",
-  "en": "",
+  "en": "I'm Sigourney. I deal in medicines. I did a lot of business with Cliff, so I'll go on dealing with this shop even now that you're the owner.",
   "ctx": "#10",
   "msg": "0bdc"
  },
@@ -364,7 +364,7 @@
  {
   "id": "12610:0be8",
   "jp": "もっとも、あなたのやり方に",
-  "en": "",
+  "en": "Though how long that lasts will depend on the way you do things.",
   "ctx": "#10",
   "msg": "0c3d"
  },
@@ -385,7 +385,7 @@
  {
   "id": "12610:0c4e",
   "jp": "今日はどういう物があるか見せて",
-  "en": "",
+  "en": "Show me what you've got today, would you?",
   "ctx": "#10",
   "msg": "0c7e"
  },
@@ -406,7 +406,7 @@
  {
   "id": "12610:0cfd",
   "jp": "ありがとう、また来るわ。",
-  "en": "",
+  "en": "Thanks. I'll be back.",
   "ctx": "#10",
   "msg": "0d18"
  },
@@ -420,7 +420,7 @@
  {
   "id": "12610:0d4a",
   "jp": "もう少し商売ってもんを勉強する",
-  "en": "",
+  "en": "You'd do well to learn a bit more about doing business.",
   "ctx": "#10",
   "msg": "0d7c"
  },
@@ -434,7 +434,7 @@
  {
   "id": "12610:0d88",
   "jp": "こんなやり方じゃ潰れるわよ。",
-  "en": "",
+  "en": "You'll go under at this rate.",
   "ctx": "#10",
   "msg": "0da7"
  },
@@ -455,7 +455,7 @@
  {
   "id": "12610:0dee",
   "jp": "失礼な店ね。",
-  "en": "",
+  "en": "What a rude shop.",
   "ctx": "#10",
   "msg": "0dfd"
  },
@@ -490,14 +490,14 @@
  {
   "id": "12610:0e80",
   "jp": "欲しい物はないわね。",
-  "en": "",
+  "en": "There's nothing here I want.",
   "ctx": "#10",
   "msg": "0e97"
  },
  {
   "id": "12610:0ea3",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Haah... What a useless shop. Well, fine. There are others, you know.",
   "ctx": "#10",
   "msg": "0ef9"
  },
@@ -525,7 +525,7 @@
  {
   "id": "12610:0f2e",
   "jp": "今度は４月の終わり頃に来ること",
-  "en": "",
+  "en": "I'll come again around the end of April.",
   "ctx": "#10",
   "msg": "0f62"
  },
@@ -539,7 +539,7 @@
  {
   "id": "12610:0f6e",
   "jp": "それまでに、良い商品を揃えて",
-  "en": "",
+  "en": "Have some good products in stock for me by then.",
   "ctx": "#10",
   "msg": "0fa0"
  },
@@ -553,7 +553,7 @@
  {
   "id": "12610:0faf",
   "jp": "今度は６月のはじめに来ること",
-  "en": "",
+  "en": "I'll come again at the beginning of June.",
   "ctx": "#10",
   "msg": "0fe1"
  },
@@ -567,7 +567,7 @@
  {
   "id": "12610:0fed",
   "jp": "それまでに、良い商品を揃えて",
-  "en": "",
+  "en": "Have some good products in stock for me by then.",
   "ctx": "#10",
   "msg": "101f"
  },
@@ -588,7 +588,7 @@
  {
   "id": "12610:10c5",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "10e0"
  },
@@ -602,7 +602,7 @@
  {
   "id": "12610:129c",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "12b1"
  },
@@ -615,14 +615,14 @@
  {
   "id": "12610:1383",
   "jp": "ほぉ、君が新しい主人かね。",
-  "en": "",
+  "en": "Oh, so you are the new owner.",
   "ctx": "#10",
   "msg": "13a0"
  },
  {
   "id": "12610:13ac",
   "jp": "私の名はローズ。",
-  "en": "",
+  "en": "My name is Rhodes. Cliff, the previous owner, gave me many a good deal.",
   "ctx": "#10",
   "msg": "1409"
  },
@@ -643,7 +643,7 @@
  {
   "id": "12610:1415",
   "jp": "君ともいい取り引きが出来ると",
-  "en": "",
+  "en": "I should hope you and I can do good business as well.",
   "ctx": "#10",
   "msg": "144b"
  },
@@ -657,7 +657,7 @@
  {
   "id": "12610:145c",
   "jp": "まずはどういうものがあるのか",
-  "en": "",
+  "en": "First, let me see what sort of things you have.",
   "ctx": "#10",
   "msg": "1494"
  },
@@ -678,7 +678,7 @@
  {
   "id": "12610:1511",
   "jp": "うむ、ごくろう。",
-  "en": "",
+  "en": "Mm, good work. If the mood takes me, I may return.",
   "ctx": "#10",
   "msg": "1549"
  },
@@ -699,7 +699,7 @@
  {
   "id": "12610:1579",
   "jp": "………",
-  "en": "",
+  "en": "... What an appalling shop.",
   "ctx": "#10",
   "msg": "159b"
  },
@@ -720,7 +720,7 @@
  {
   "id": "12610:15cb",
   "jp": "なんと、売れないと言うのか？",
-  "en": "",
+  "en": "What, you refuse to sell it? This shop is an utter farce!!",
   "ctx": "#10",
   "msg": "160d"
  },
@@ -762,7 +762,7 @@
  {
   "id": "12610:168e",
   "jp": "欲しい物があったのだがここには",
-  "en": "",
+  "en": "The item I wanted does not seem to be here.",
   "ctx": "#10",
   "msg": "16c6"
  },
@@ -776,7 +776,7 @@
  {
   "id": "12610:16d2",
   "jp": "残念なことだ、ここにはあると",
-  "en": "",
+  "en": "A pity. I thought I would find it here. No matter, I shall call again another time.",
   "ctx": "#10",
   "msg": "172f"
  },
@@ -797,7 +797,7 @@
  {
   "id": "12610:1759",
   "jp": "今度は３月末のあたりに来ること",
-  "en": "",
+  "en": "I shall come again around the end of March.",
   "ctx": "#10",
   "msg": "178b"
  },
@@ -811,7 +811,7 @@
  {
   "id": "12610:1797",
   "jp": "それまでにいいものを揃えて",
-  "en": "",
+  "en": "I should like to see good things in stock by then.",
   "ctx": "#10",
   "msg": "17d3"
  },
@@ -832,7 +832,7 @@
  {
   "id": "12610:1879",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "1894"
  },
@@ -846,7 +846,7 @@
  {
   "id": "12610:1a50",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "1a65"
  },
@@ -859,7 +859,7 @@
  {
   "id": "12610:1b37",
   "jp": "………",
-  "en": "",
+  "en": "... You're a very young owner.",
   "ctx": "#10",
   "msg": "1b5d"
  },
@@ -873,7 +873,7 @@
  {
   "id": "12610:1b69",
   "jp": "私の名はトッド。",
-  "en": "",
+  "en": "My name is Todd. I traded in weapons with Cliff, the previous owner.",
   "ctx": "#10",
   "msg": "1bbe"
  },
@@ -894,7 +894,7 @@
  {
   "id": "12610:1bca",
   "jp": "前と変わらず良い取り引きが",
-  "en": "",
+  "en": "I pray we can do business as well as before.",
   "ctx": "#10",
   "msg": "1c0a"
  },
@@ -908,7 +908,7 @@
  {
   "id": "12610:1c1b",
   "jp": "さて、まずは何があるのか見せて",
-  "en": "",
+  "en": "Now, first show me what you have.",
   "ctx": "#10",
   "msg": "1c4f"
  },
@@ -929,7 +929,7 @@
  {
   "id": "12610:1ccc",
   "jp": "うむ、確かに。",
-  "en": "",
+  "en": "Mm, all in order. If I have the chance, I'll come again.",
   "ctx": "#10",
   "msg": "1d11"
  },
@@ -957,7 +957,7 @@
  {
   "id": "12610:1d41",
   "jp": "冗談は相手を見て言うことだな。",
-  "en": "",
+  "en": "Choose who you joke with. At the wrong time and place, it could cost you your life.",
   "ctx": "#10",
   "msg": "1d9e"
  },
@@ -985,14 +985,14 @@
  {
   "id": "12610:1dce",
   "jp": "売れぬと言うのか。",
-  "en": "",
+  "en": "You refuse to sell it?",
   "ctx": "#10",
   "msg": "1de3"
  },
  {
   "id": "12610:1def",
   "jp": "ふん、まぁよかろう。",
-  "en": "",
+  "en": "Hmph, very well. I only hope you don't come to regret it...",
   "ctx": "#10",
   "msg": "1e2d"
  },
@@ -1034,14 +1034,14 @@
  {
   "id": "12610:1eae",
   "jp": "どうやらここにはないようだ。",
-  "en": "",
+  "en": "It seems you don't have it.",
   "ctx": "#10",
   "msg": "1ecd"
  },
  {
   "id": "12610:1ed9",
   "jp": "ふぅ、仕方がない他をあたる",
-  "en": "",
+  "en": "Haah... Then I'll have to look elsewhere.",
   "ctx": "#10",
   "msg": "1f09"
  },
@@ -1055,7 +1055,7 @@
  {
   "id": "12610:1f33",
   "jp": "５月の末にまた来る。",
-  "en": "",
+  "en": "I'll be back at the end of May. If it's good, I'll buy.",
   "ctx": "#10",
   "msg": "1f71"
  },
@@ -1076,7 +1076,7 @@
  {
   "id": "12610:2017",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "2032"
  },
@@ -1090,7 +1090,7 @@
  {
   "id": "12610:21ee",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "2203"
  },
@@ -1103,7 +1103,7 @@
  {
   "id": "12610:22d7",
   "jp": "あなたがこの店の新しい主人",
-  "en": "",
+  "en": "So you are the new owner of this shop. My name is Scott.",
   "ctx": "#10",
   "msg": "2320"
  },
@@ -1124,7 +1124,7 @@
  {
   "id": "12610:232c",
   "jp": "クリフさんとはいろいろと懇意",
-  "en": "",
+  "en": "Cliff-san and I were on very good terms. I trust that you and I will continue the same way.",
   "ctx": "#10",
   "msg": "23a4"
  },
@@ -1152,7 +1152,7 @@
  {
   "id": "12610:23b5",
   "jp": "どういう商品があるのか、ざっと",
-  "en": "",
+  "en": "Might I have a quick look at what goods you have?",
   "ctx": "#10",
   "msg": "23f5"
  },
@@ -1173,7 +1173,7 @@
  {
   "id": "12610:2474",
   "jp": "確かに受け取りました。",
-  "en": "",
+  "en": "Received with thanks. If you have more good things, I will call again.",
   "ctx": "#10",
   "msg": "24c9"
  },
@@ -1201,7 +1201,7 @@
  {
   "id": "12610:24fb",
   "jp": "残念ですが、また今度お伺い",
-  "en": "",
+  "en": "Unfortunately, I will have to call again another time.",
   "ctx": "#10",
   "msg": "253b"
  },
@@ -1215,7 +1215,7 @@
  {
   "id": "12610:2547",
   "jp": "その時にはもう少し頭が良く",
-  "en": "",
+  "en": "I do hope you will have grown a little smarter by then.",
   "ctx": "#10",
   "msg": "2585"
  },
@@ -1236,7 +1236,7 @@
  {
   "id": "12610:25b7",
   "jp": "客を選ぶつもりかね。",
-  "en": "",
+  "en": "So you pick your customers? In all my long years in business, I have never once been treated like this.",
   "ctx": "#10",
   "msg": "2627"
  },
@@ -1292,7 +1292,7 @@
  {
   "id": "12610:26aa",
   "jp": "ここにもなかったか。",
-  "en": "",
+  "en": "So it is not here either. How am I to face that person now...?",
   "ctx": "#10",
   "msg": "26f7"
  },
@@ -1313,7 +1313,7 @@
  {
   "id": "12610:274d",
   "jp": "今度は２月の中頃にお邪魔させて",
-  "en": "",
+  "en": "I will call on you again in the middle of February.",
   "ctx": "#10",
   "msg": "2783"
  },
@@ -1327,7 +1327,7 @@
  {
   "id": "12610:278f",
   "jp": "それまでにいいものを揃えて",
-  "en": "",
+  "en": "Do have some good things in stock by then.",
   "ctx": "#10",
   "msg": "27c5"
  },
@@ -1341,7 +1341,7 @@
  {
   "id": "12610:27d4",
   "jp": "今度は３月の中頃にお邪魔させて",
-  "en": "",
+  "en": "I will call on you again in the middle of March.",
   "ctx": "#10",
   "msg": "280a"
  },
@@ -1355,7 +1355,7 @@
  {
   "id": "12610:2816",
   "jp": "それまでにいいものを揃えて",
-  "en": "",
+  "en": "Do have some good things in stock by then.",
   "ctx": "#10",
   "msg": "284c"
  },
@@ -1369,7 +1369,7 @@
  {
   "id": "12610:285b",
   "jp": "今度は４月の終わり頃にお邪魔",
-  "en": "",
+  "en": "I will call on you again around the end of April.",
   "ctx": "#10",
   "msg": "2895"
  },
@@ -1383,7 +1383,7 @@
  {
   "id": "12610:28a1",
   "jp": "それまでにいいものを揃えて",
-  "en": "",
+  "en": "Do have some good things in stock by then.",
   "ctx": "#10",
   "msg": "28d7"
  },
@@ -1397,7 +1397,7 @@
  {
   "id": "12610:28e6",
   "jp": "今度は５月の終わり頃にお邪魔",
-  "en": "",
+  "en": "I will call on you again around the end of May.",
   "ctx": "#10",
   "msg": "2920"
  },
@@ -1411,7 +1411,7 @@
  {
   "id": "12610:292c",
   "jp": "それまでにいいものを揃えて",
-  "en": "",
+  "en": "Do have some good things in stock by then.",
   "ctx": "#10",
   "msg": "2962"
  },
@@ -1425,7 +1425,7 @@
  {
   "id": "12610:2971",
   "jp": "今度は６月の初め頃にお邪魔",
-  "en": "",
+  "en": "I will call on you again around the beginning of June.",
   "ctx": "#10",
   "msg": "29a9"
  },
@@ -1439,7 +1439,7 @@
  {
   "id": "12610:29b5",
   "jp": "それまでにいいものを揃えて",
-  "en": "",
+  "en": "Do have some good things in stock by then.",
   "ctx": "#10",
   "msg": "29eb"
  },
@@ -1460,7 +1460,7 @@
  {
   "id": "12610:2a91",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "2aac"
  },
@@ -1474,7 +1474,7 @@
  {
   "id": "12610:2c68",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "2c7d"
  },
@@ -1487,14 +1487,14 @@
  {
   "id": "12610:2d51",
   "jp": "おっ、あんたが新しい主人だな。",
-  "en": "",
+  "en": "Oh, so you're the new owner!",
   "ctx": "#10",
   "msg": "2d72"
  },
  {
   "id": "12610:2d7e",
   "jp": "わしはカイエン。",
-  "en": "",
+  "en": "The name's Cayenne. Cliff and I used to trade in weapons.",
   "ctx": "#10",
   "msg": "2dd1"
  },
@@ -1515,7 +1515,7 @@
  {
   "id": "12610:2ddd",
   "jp": "これからもあんたんとこと",
-  "en": "",
+  "en": "I plan to keep doing business with your place, so I'm counting on you.",
   "ctx": "#10",
   "msg": "2e36"
  },
@@ -1536,7 +1536,7 @@
  {
   "id": "12610:2e47",
   "jp": "どういう商品が揃っているか",
-  "en": "",
+  "en": "Mind showing me what goods you've got in?",
   "ctx": "#10",
   "msg": "2e7f"
  },
@@ -1557,7 +1557,7 @@
  {
   "id": "12610:2efe",
   "jp": "確かに受け取ったよ。",
-  "en": "",
+  "en": "Got it, all in order. Well, I'll stop by again when you have something good in.",
   "ctx": "#10",
   "msg": "2f53"
  },
@@ -1585,7 +1585,7 @@
  {
   "id": "12610:2f85",
   "jp": "残念だが今日はやめておこう。",
-  "en": "",
+  "en": "Sorry, but not today. I'll come back another day.",
   "ctx": "#10",
   "msg": "2fc9"
  },
@@ -1606,14 +1606,14 @@
  {
   "id": "12610:2ffb",
   "jp": "なんてこったい。",
-  "en": "",
+  "en": "Well, I'll be damned.",
   "ctx": "#10",
   "msg": "300e"
  },
  {
   "id": "12610:301a",
   "jp": "ま、客を選ぶのも商売のやり方の",
-  "en": "",
+  "en": "Picking customers may be one way to do business, but judge their quality first, or you'll regret it someday.",
   "ctx": "#10",
   "msg": "30ac"
  },
@@ -1669,7 +1669,7 @@
  {
   "id": "12610:312f",
   "jp": "ここに無いとはついてないな。",
-  "en": "",
+  "en": "Not here, eh? Just my luck. I had plenty of customers wanting this one...",
   "ctx": "#10",
   "msg": "318a"
  },
@@ -1690,14 +1690,14 @@
  {
   "id": "12610:3196",
   "jp": "まぁいい、今日はあきらめるよ。",
-  "en": "",
+  "en": "Ah well. I'll give up today.",
   "ctx": "#10",
   "msg": "31b7"
  },
  {
   "id": "12610:31ec",
   "jp": "次は２月の末頃に来させて貰う。",
-  "en": "",
+  "en": "I'll be back around the end of February. I expect you to have good things in by then.",
   "ctx": "#10",
   "msg": "3251"
  },
@@ -1718,7 +1718,7 @@
  {
   "id": "12610:3260",
   "jp": "次は５月の中頃に来させて貰う。",
-  "en": "",
+  "en": "I'll be back around the middle of May. I expect you to have good things in by then.",
   "ctx": "#10",
   "msg": "32c5"
  },
@@ -1746,7 +1746,7 @@
  {
   "id": "12610:336b",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "3386"
  },
@@ -1760,7 +1760,7 @@
  {
   "id": "12610:3542",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "3557"
  },
@@ -1773,14 +1773,14 @@
  {
   "id": "12610:3629",
   "jp": "おぉ、あんたが今度の主人か。",
-  "en": "",
+  "en": "Hey, so you're the new owner.",
   "ctx": "#10",
   "msg": "3648"
  },
  {
   "id": "12610:3654",
   "jp": "俺はキース。",
-  "en": "",
+  "en": "I'm Keith. I used to buy and sell weapons with Cliff.",
   "ctx": "#10",
   "msg": "369d"
  },
@@ -1801,7 +1801,7 @@
  {
   "id": "12610:36a9",
   "jp": "あんたが主人になっても、",
-  "en": "",
+  "en": "Even with you in charge, I plan to keep doing business with this shop. Good to meet you.",
   "ctx": "#10",
   "msg": "370f"
  },
@@ -1829,7 +1829,7 @@
  {
   "id": "12610:3720",
   "jp": "ちょっと欲しい物があるんだが",
-  "en": "",
+  "en": "There's something I'm after. Mind showing me what you've got here?",
   "ctx": "#10",
   "msg": "377f"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "12610:37fc",
   "jp": "うしっ、間違いないな。",
-  "en": "",
+  "en": "Yup, that's right. Well, get some good stuff in before I come again.",
   "ctx": "#10",
   "msg": "3859"
  },
@@ -1885,7 +1885,7 @@
  {
   "id": "12610:3889",
   "jp": "う～ん、今日はやめておくよ。",
-  "en": "",
+  "en": "Hmmm, not today. If our paths cross, I'll come again.",
   "ctx": "#10",
   "msg": "38cd"
  },
@@ -1913,7 +1913,7 @@
  {
   "id": "12610:3912",
   "jp": "呆れたもんだな。",
-  "en": "",
+  "en": "Unbelievable. I never figured you for a guy who picks and chooses his customers.",
   "ctx": "#10",
   "msg": "3969"
  },
@@ -1962,7 +1962,7 @@
  {
   "id": "12610:39ea",
   "jp": "ついてないなぁ。",
-  "en": "",
+  "en": "Just my luck. I come all this way to buy, and you don't have the goods...",
   "ctx": "#10",
   "msg": "3a3d"
  },
@@ -1983,7 +1983,7 @@
  {
   "id": "12610:3a49",
   "jp": "まぁいいや、また来るときには",
-  "en": "",
+  "en": "Oh well. Have some good stuff in for me next time, okay?",
   "ctx": "#10",
   "msg": "3a8d"
  },
@@ -1997,7 +1997,7 @@
  {
   "id": "12610:3ac2",
   "jp": "４月の終わりにまた来るよ。",
-  "en": "",
+  "en": "I'll be back at the end of April. Here's hoping you've got something good then.",
   "ctx": "#10",
   "msg": "3b19"
  },
@@ -2018,7 +2018,7 @@
  {
   "id": "12610:3b28",
   "jp": "５月の終わりにまた来るよ。",
-  "en": "",
+  "en": "I'll be back at the end of May. Here's hoping you've got something good then.",
   "ctx": "#10",
   "msg": "3b7f"
  },
@@ -2046,7 +2046,7 @@
  {
   "id": "12610:3c25",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "3c40"
  },
@@ -2060,7 +2060,7 @@
  {
   "id": "12610:3dfc",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "3e11"
  },
@@ -2073,7 +2073,7 @@
  {
   "id": "12610:3ee3",
   "jp": "ほぉ、あなたのような若い方が",
-  "en": "",
+  "en": "Well, well. I never imagined that such a young person would become the owner.",
   "ctx": "#10",
   "msg": "3f3c"
  },
@@ -2094,7 +2094,7 @@
  {
   "id": "12610:3f48",
   "jp": "私の名はセイル。",
-  "en": "",
+  "en": "My name is Sail. Cliff-san and I did business for many years. I hope that you and I will have a long association as well.",
   "ctx": "#10",
   "msg": "3fe1"
  },
@@ -2129,7 +2129,7 @@
  {
   "id": "12610:3ff2",
   "jp": "どうしても手に入れたいものが",
-  "en": "",
+  "en": "There is something I must have at any cost. Whether this shop has it, I wonder...",
   "ctx": "#10",
   "msg": "404d"
  },
@@ -2157,14 +2157,14 @@
  {
   "id": "12610:40ca",
   "jp": "ふむ、確かに。",
-  "en": "",
+  "en": "Hm, all in order.",
   "ctx": "#10",
   "msg": "40db"
  },
  {
   "id": "12610:40e7",
   "jp": "あなたの店はなかなか良い物を",
-  "en": "",
+  "en": "Your shop keeps quite a good stock, I see. I will use it again if I have the chance.",
   "ctx": "#10",
   "msg": "4157"
  },
@@ -2199,7 +2199,7 @@
  {
   "id": "12610:4187",
   "jp": "交渉決裂だな。",
-  "en": "",
+  "en": "Then negotiations have failed. Unfortunately, I cannot agree to a deal with you.",
   "ctx": "#10",
   "msg": "41dc"
  },
@@ -2227,7 +2227,7 @@
  {
   "id": "12610:420c",
   "jp": "まさかそんな仕打ちをされる",
-  "en": "",
+  "en": "I never expected to be treated like that. Do you bear me some grudge?",
   "ctx": "#10",
   "msg": "4261"
  },
@@ -2248,7 +2248,7 @@
  {
   "id": "12610:426d",
   "jp": "まったく、不愉快な店だ！！",
-  "en": "",
+  "en": "What an unpleasant shop!!",
   "ctx": "#10",
   "msg": "428a"
  },
@@ -2283,7 +2283,7 @@
  {
   "id": "12610:430b",
   "jp": "参ったな、ここにはあると",
-  "en": "",
+  "en": "This is a problem. I was sure you would have it...",
   "ctx": "#10",
   "msg": "433d"
  },
@@ -2297,14 +2297,14 @@
  {
   "id": "12610:4349",
   "jp": "仕方ない、他をあたるとするよ。",
-  "en": "",
+  "en": "Oh, well. I'll look elsewhere.",
   "ctx": "#10",
   "msg": "436a"
  },
  {
   "id": "12610:439f",
   "jp": "今度は５月の中頃に来ることに",
-  "en": "",
+  "en": "I will come again in the middle of May. I hope to see good things in stock by then.",
   "ctx": "#10",
   "msg": "4413"
  },
@@ -2332,7 +2332,7 @@
  {
   "id": "12610:4422",
   "jp": "今度は６月の中頃に来ることに",
-  "en": "",
+  "en": "I will come again in the middle of June. I hope to see good things in stock by then.",
   "ctx": "#10",
   "msg": "4496"
  },
@@ -2367,7 +2367,7 @@
  {
   "id": "12610:453c",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "4557"
  }

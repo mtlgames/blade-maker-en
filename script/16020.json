@@ -9,7 +9,7 @@
  {
   "id": "16020:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16020:0223",
   "jp": "おはよう、真面目にやってるか。",
-  "en": "",
+  "en": "Mornin'! Keeping it honest?",
   "ctx": "#10",
   "msg": "0244"
  },
@@ -37,7 +37,7 @@
  {
   "id": "16020:0268",
   "jp": "昔、店の品物勝手に持ち出してた",
-  "en": "",
+  "en": "Rich, coming from a guy who used to walk off with our stock.",
   "ctx": "#10",
   "msg": "02b0"
  },
@@ -58,7 +58,7 @@
  {
   "id": "16020:02d6",
   "jp": "それを言うなって。",
-  "en": "",
+  "en": "Aw, don't bring that up. Call it the folly of youth, y'know?",
   "ctx": "#10",
   "msg": "0323"
  },
@@ -86,7 +86,7 @@
  {
   "id": "16020:0347",
   "jp": "それにしては高いのだけを",
-  "en": "",
+  "en": "Funny how you only ever picked out the expensive stuff, then.",
   "ctx": "#10",
   "msg": "0387"
  },
@@ -121,7 +121,7 @@
  {
   "id": "16020:03da",
   "jp": "そんなことしてた奴が、",
-  "en": "",
+  "en": "And now the guy who did that goes around catching thieves. Just goes to show, you never know in this world.",
   "ctx": "#10",
   "msg": "044e"
  },
@@ -156,7 +156,7 @@
  {
   "id": "16020:0474",
   "jp": "そういや今度はそういう仕事だ。",
-  "en": "",
+  "en": "That's my next job, actually.",
   "ctx": "#10",
   "msg": "0495"
  },
@@ -170,7 +170,7 @@
  {
   "id": "16020:04b9",
   "jp": "盗賊退治か？",
-  "en": "",
+  "en": "Hunting thieves?",
   "ctx": "#10",
   "msg": "04c8"
  },
@@ -184,7 +184,7 @@
  {
   "id": "16020:04ee",
   "jp": "盗賊かどうかはまだ分からないが",
-  "en": "",
+  "en": "Dunno if it's thieves yet, but somebody attacked a wagon loaded with ore.",
   "ctx": "#10",
   "msg": "054f"
  },
@@ -212,20 +212,20 @@
  {
   "id": "16020:0573",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh...",
   "ctx": "#10",
   "msg": "057c"
  },
  {
   "id": "16020:05bf",
   "jp": "!0商品をすすめる",
-  "en": "",
+  "en": "Recommend some goods",
   "ctx": "#E0"
  },
  {
   "id": "16020:05d8",
   "jp": "からかう",
-  "en": "",
+  "en": "Tease him",
   "ctx": "#E0"
  },
  {
@@ -238,7 +238,7 @@
  {
   "id": "16020:0639",
   "jp": "!2じゃ、念のために良い武器",
-  "en": "",
+  "en": "Then you'd better buy a good weapon, just in case.",
   "ctx": "#10",
   "msg": "0677"
  },
@@ -259,7 +259,7 @@
  {
   "id": "16020:069d",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "06a6"
  },
@@ -273,7 +273,7 @@
  {
   "id": "16020:06ed",
   "jp": "!2そういや似たようなことお前も",
-  "en": "",
+  "en": "Come to think of it, you pulled jobs like that yourself.",
   "ctx": "#10",
   "msg": "0723"
  },
@@ -294,7 +294,7 @@
  {
   "id": "16020:0749",
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#10",
   "msg": "0752"
  },
@@ -308,7 +308,7 @@
  {
   "id": "16020:0776",
   "jp": "光る鉱石とか、",
-  "en": "",
+  "en": "Glowing ores and such. You were always swiping those.",
   "ctx": "#10",
   "msg": "07a8"
  },
@@ -336,7 +336,7 @@
  {
   "id": "16020:07e2",
   "jp": "頼むから忘れてくれ。",
-  "en": "",
+  "en": "I'm begging ya, forget it.",
   "ctx": "#10",
   "msg": "07f9"
  },
@@ -350,7 +350,7 @@
  {
   "id": "16020:081d",
   "jp": "忘れようにも数が多すぎてな。",
-  "en": "",
+  "en": "I'd try, but there's too many.",
   "ctx": "#10",
   "msg": "083c"
  },
@@ -364,7 +364,7 @@
  {
   "id": "16020:0862",
   "jp": "そんなにいろいろやったのか、",
-  "en": "",
+  "en": "Did I really do that much stuff?",
   "ctx": "#10",
   "msg": "088e"
  },
@@ -385,7 +385,7 @@
  {
   "id": "16020:08b2",
   "jp": "全部聞きたいか？",
-  "en": "",
+  "en": "Want to hear the whole list?",
   "ctx": "#10",
   "msg": "08c5"
  },
@@ -399,7 +399,7 @@
  {
   "id": "16020:08eb",
   "jp": "勘弁してくれ。",
-  "en": "",
+  "en": "Have mercy.",
   "ctx": "#10",
   "msg": "08fc"
  },
@@ -413,7 +413,7 @@
  {
   "id": "16020:0920",
   "jp": "まぁそのうちにゆっくり",
-  "en": "",
+  "en": "Well, I'll help you remember, nice and slow, one of these days. So, what are you buying today?",
   "ctx": "#10",
   "msg": "0988"
  },
@@ -448,7 +448,7 @@
  {
   "id": "16020:09b5",
   "jp": "そういやこないだ売ってくれた",
-  "en": "",
+  "en": "Hey, that gear you sold me the other day really helped me out. Sell me more good stuff, will ya?",
   "ctx": "#10",
   "msg": "0a1e"
  },
@@ -476,7 +476,7 @@
  {
   "id": "16020:0aad",
   "jp": "悪いな、まけて貰って。",
-  "en": "",
+  "en": "Thanks for the discount. I'll be back, so go easy on me next time, too.",
   "ctx": "#10",
   "msg": "0afc"
  },
@@ -504,7 +504,7 @@
  {
   "id": "16020:0b3c",
   "jp": "うしっ、これならどんな奴と",
-  "en": "",
+  "en": "All right! With this, I won't lose to anybody!",
   "ctx": "#10",
   "msg": "0b76"
  },
@@ -525,7 +525,7 @@
  {
   "id": "16020:0bad",
   "jp": "おいおい…",
-  "en": "",
+  "en": "Whoa, whoa... You'd gouge your own childhood friend like that...?",
   "ctx": "#10",
   "msg": "0be1"
  },
@@ -546,7 +546,7 @@
  {
   "id": "16020:0c21",
   "jp": "………",
-  "en": "",
+  "en": "...I never thought you'd pull something like that on me.",
   "ctx": "#10",
   "msg": "0c64"
  },
@@ -574,7 +574,7 @@
  {
   "id": "16020:0ca8",
   "jp": "品切れか…",
-  "en": "",
+  "en": "Sold out, huh? Haah... That's too bad.",
   "ctx": "#10",
   "msg": "0cce"
  },
@@ -595,7 +595,7 @@
  {
   "id": "16020:0cfe",
   "jp": "気をつけて行ってこいよ。",
-  "en": "",
+  "en": "Be careful out there.",
   "ctx": "#10",
   "msg": "0d19"
  },
@@ -609,7 +609,7 @@
  {
   "id": "16020:0d3f",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "0d48"
  },
@@ -623,7 +623,7 @@
  {
   "id": "16020:0deb",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0e06"
  }

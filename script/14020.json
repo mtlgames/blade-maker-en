@@ -9,7 +9,7 @@
  {
   "id": "14020:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14020:0221",
   "jp": "こんにちわ。",
-  "en": "",
+  "en": "Good day.",
   "ctx": "#10",
   "msg": "0230"
  },
@@ -37,7 +37,7 @@
  {
   "id": "14020:0254",
   "jp": "これから仕事ですか？",
-  "en": "",
+  "en": "Are you off to a job now?",
   "ctx": "#10",
   "msg": "026b"
  },
@@ -51,7 +51,7 @@
  {
   "id": "14020:028f",
   "jp": "ええ。",
-  "en": "",
+  "en": "Yes. I have had a request to exterminate some pests.",
   "ctx": "#10",
   "msg": "02d2"
  },
@@ -79,7 +79,7 @@
  {
   "id": "14020:02f6",
   "jp": "害獣退治…",
-  "en": "",
+  "en": "Pests... That means a job fighting monsters, doesn't it? Will you be all right?",
   "ctx": "#10",
   "msg": "0345"
  },
@@ -107,7 +107,7 @@
  {
   "id": "14020:0369",
   "jp": "えっ、何がですか？",
-  "en": "",
+  "en": "Oh? In what way?",
   "ctx": "#10",
   "msg": "037e"
  },
@@ -121,20 +121,20 @@
  {
   "id": "14020:03a2",
   "jp": "何がって…",
-  "en": "",
+  "en": "In what way? Well...",
   "ctx": "#10",
   "msg": "03af"
  },
  {
   "id": "14020:03f2",
   "jp": "!0向いてないような",
-  "en": "",
+  "en": "It doesn't suit you",
   "ctx": "#E0"
  },
  {
   "id": "14020:040d",
   "jp": "装備のこと",
-  "en": "",
+  "en": "About your gear",
   "ctx": "#E0"
  },
  {
@@ -147,7 +147,7 @@
  {
   "id": "14020:0470",
   "jp": "!2いや、こう言ってはなんですけど",
-  "en": "",
+  "en": "Well, I hate to put it this way, but rough work like that doesn't really seem like your kind of job, Ylis-san...",
   "ctx": "#10",
   "msg": "04db"
  },
@@ -175,7 +175,7 @@
  {
   "id": "14020:04ff",
   "jp": "人を見かけで判断しては",
-  "en": "",
+  "en": "You mustn't judge people by their looks. I may not seem it, but I am quite skilled, you know.",
   "ctx": "#10",
   "msg": "0561"
  },
@@ -210,7 +210,7 @@
  {
   "id": "14020:0585",
   "jp": "そうだよ、",
-  "en": "",
+  "en": "Yeah, that's a rude thing to say!",
   "ctx": "#10",
   "msg": "05b7"
  },
@@ -231,7 +231,7 @@
  {
   "id": "14020:05db",
   "jp": "でもなぁ…",
-  "en": "",
+  "en": "Yeah, but...",
   "ctx": "#10",
   "msg": "05e8"
  },
@@ -245,7 +245,7 @@
  {
   "id": "14020:060c",
   "jp": "確かに男の人に比べれば",
-  "en": "",
+  "en": "It is true that I am weak compared to a man, but strength is not the only thing one needs in a fight.",
   "ctx": "#10",
   "msg": "0676"
  },
@@ -280,7 +280,7 @@
  {
   "id": "14020:069a",
   "jp": "そうだよ、的確な判断力と",
-  "en": "",
+  "en": "That's right! With good judgment and a weapon to make up for what you lack in strength, you can fight just fine.",
   "ctx": "#10",
   "msg": "0704"
  },
@@ -315,7 +315,7 @@
  {
   "id": "14020:0728",
   "jp": "その通りです。",
-  "en": "",
+  "en": "Exactly so.",
   "ctx": "#10",
   "msg": "0739"
  },
@@ -329,7 +329,7 @@
  {
   "id": "14020:075d",
   "jp": "ふーん、そういうもんなのか。",
-  "en": "",
+  "en": "Huh. So that's how it works.",
   "ctx": "#10",
   "msg": "077c"
  },
@@ -343,7 +343,7 @@
  {
   "id": "14020:07a0",
   "jp": "そういうこと。",
-  "en": "",
+  "en": "That's how it works! Which is why we need her to buy lots of our weapons.",
   "ctx": "#10",
   "msg": "07f9"
  },
@@ -371,7 +371,7 @@
  {
   "id": "14020:0840",
   "jp": "!2そういう仕事だったら、",
-  "en": "",
+  "en": "For a job like that, you need to be properly equipped before you go.",
   "ctx": "#10",
   "msg": "0897"
  },
@@ -399,7 +399,7 @@
  {
   "id": "14020:08bb",
   "jp": "ええ、その通りです。",
-  "en": "",
+  "en": "Yes, exactly so. That is why I am going to buy all sorts of things.",
   "ctx": "#10",
   "msg": "0906"
  },
@@ -427,7 +427,7 @@
  {
   "id": "14020:098e",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much. Please give me a good price next time, too.",
   "ctx": "#10",
   "msg": "09c6"
  },
@@ -448,7 +448,7 @@
  {
   "id": "14020:0a08",
   "jp": "これがあれば次の仕事は上手く",
-  "en": "",
+  "en": "With this, I think my next job will go well.",
   "ctx": "#10",
   "msg": "0a3e"
  },
@@ -469,7 +469,7 @@
  {
   "id": "14020:0a77",
   "jp": "高い、ですね…",
-  "en": "",
+  "en": "That is... expensive...",
   "ctx": "#10",
   "msg": "0a88"
  },
@@ -483,7 +483,7 @@
  {
   "id": "14020:0aca",
   "jp": "そうですか、残念です…",
-  "en": "",
+  "en": "I see. That is a shame...",
   "ctx": "#10",
   "msg": "0ae3"
  },
@@ -504,7 +504,7 @@
  {
   "id": "14020:0b3a",
   "jp": "どうやら私の欲しいものはない",
-  "en": "",
+  "en": "It seems you do not have anything I am looking for.",
   "ctx": "#10",
   "msg": "0b70"
  },
@@ -525,7 +525,7 @@
  {
   "id": "14020:0c16",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0c31"
  }

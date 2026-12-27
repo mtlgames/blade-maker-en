@@ -9,7 +9,7 @@
  {
   "id": "18020:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18020:017c",
   "jp": "おはようございます。",
-  "en": "",
+  "en": "Good morning.",
   "ctx": "#10",
   "msg": "0193"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18020:025e",
   "jp": "どうしたんだ、",
-  "en": "",
+  "en": "What's wrong? You look kind of worn out.",
   "ctx": "#10",
   "msg": "0292"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18020:02b8",
   "jp": "えっ、そうですか？",
-  "en": "",
+  "en": "Oh? Do I really?",
   "ctx": "#10",
   "msg": "02cd"
  },
@@ -72,20 +72,20 @@
  {
   "id": "18020:02f1",
   "jp": "ああ、ひょっとして…",
-  "en": "",
+  "en": "Yeah. Let me guess...",
   "ctx": "#10",
   "msg": "0308"
  },
  {
   "id": "18020:034b",
   "jp": "!0寝てないのか？",
-  "en": "",
+  "en": "Haven't you slept?",
   "ctx": "#E0"
  },
  {
   "id": "18020:0364",
   "jp": "心配事か？",
-  "en": "",
+  "en": "Something on your mind?",
   "ctx": "#E0"
  },
  {
@@ -98,7 +98,7 @@
  {
   "id": "18020:03c7",
   "jp": "!2寝てないのか？",
-  "en": "",
+  "en": "Haven't you slept?",
   "ctx": "#10",
   "msg": "03da"
  },
@@ -112,7 +112,7 @@
  {
   "id": "18020:0400",
   "jp": "え、ええ、まぁ。",
-  "en": "",
+  "en": "Ah, well... no, I haven't.",
   "ctx": "#10",
   "msg": "0413"
  },
@@ -126,7 +126,7 @@
  {
   "id": "18020:0437",
   "jp": "何かあったのか？",
-  "en": "",
+  "en": "Something happen?",
   "ctx": "#10",
   "msg": "044a"
  },
@@ -140,7 +140,7 @@
  {
   "id": "18020:0470",
   "jp": "ちょっと考え事をしてたら",
-  "en": "",
+  "en": "I was mulling something over, and before I knew it, it was morning.",
   "ctx": "#10",
   "msg": "04aa"
  },
@@ -161,7 +161,7 @@
  {
   "id": "18020:04ce",
   "jp": "で、これから仕事か？",
-  "en": "",
+  "en": "And now you're off to work?",
   "ctx": "#10",
   "msg": "04e5"
  },
@@ -175,7 +175,7 @@
  {
   "id": "18020:050b",
   "jp": "はい、そうです。",
-  "en": "",
+  "en": "Yes, that's right.",
   "ctx": "#10",
   "msg": "051e"
  },
@@ -189,7 +189,7 @@
  {
   "id": "18020:0542",
   "jp": "大丈夫なのか、そんな状態で？",
-  "en": "",
+  "en": "In that state? You sure?",
   "ctx": "#10",
   "msg": "0561"
  },
@@ -203,7 +203,7 @@
  {
   "id": "18020:0587",
   "jp": "まぁ、なんとかなりますよ。",
-  "en": "",
+  "en": "Oh, I'll manage somehow.",
   "ctx": "#10",
   "msg": "05a4"
  },
@@ -217,7 +217,7 @@
  {
   "id": "18020:05c8",
   "jp": "ホントかよ…",
-  "en": "",
+  "en": "If you say so...",
   "ctx": "#10",
   "msg": "05d7"
  },
@@ -231,7 +231,7 @@
  {
   "id": "18020:061e",
   "jp": "!2なにか心配事でもあるのか？",
-  "en": "",
+  "en": "Something on your mind?",
   "ctx": "#10",
   "msg": "063d"
  },
@@ -245,7 +245,7 @@
  {
   "id": "18020:0663",
   "jp": "えっ、別に、",
-  "en": "",
+  "en": "Pardon? No, nothing in particular.",
   "ctx": "#10",
   "msg": "0691"
  },
@@ -266,7 +266,7 @@
  {
   "id": "18020:06b5",
   "jp": "怪しいなぁ…",
-  "en": "",
+  "en": "That's suspicious...",
   "ctx": "#10",
   "msg": "06c4"
  },
@@ -280,7 +280,7 @@
  {
   "id": "18020:06ea",
   "jp": "あえてあるなら、",
-  "en": "",
+  "en": "If I had to name something, it would be whether I can get today's shopping done cheaply.",
   "ctx": "#10",
   "msg": "075c"
  },
@@ -315,7 +315,7 @@
  {
   "id": "18020:0780",
   "jp": "お前なぁ…",
-  "en": "",
+  "en": "Oh, for the love of...",
   "ctx": "#10",
   "msg": "078d"
  },
@@ -329,7 +329,7 @@
  {
   "id": "18020:07b1",
   "jp": "まぁいいや、",
-  "en": "",
+  "en": "Ah, never mind. So, what are you buying?",
   "ctx": "#10",
   "msg": "07df"
  },
@@ -350,7 +350,7 @@
  {
   "id": "18020:086e",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
   "ctx": "#10",
   "msg": "08c9"
  },
@@ -378,7 +378,7 @@
  {
   "id": "18020:0909",
   "jp": "今度は少しくらい安くしてくれる",
-  "en": "",
+  "en": "It would be a great help if you made it a little cheaper next time...",
   "ctx": "#10",
   "msg": "094b"
  },
@@ -406,7 +406,7 @@
  {
   "id": "18020:0997",
   "jp": "ふぅ、つらいですねぇ、",
-  "en": "",
+  "en": "Haah... Poverty is such a trial.",
   "ctx": "#10",
   "msg": "09cd"
  },
@@ -427,7 +427,7 @@
  {
   "id": "18020:0a0d",
   "jp": "そういう商売のやり方は、いらぬ",
-  "en": "",
+  "en": "If you do business that way, I think you'll make needless enemies.",
   "ctx": "#10",
   "msg": "0a55"
  },
@@ -448,7 +448,7 @@
  {
   "id": "18020:0a99",
   "jp": "品切れですか…",
-  "en": "",
+  "en": "Sold out...? Ohh, just my luck. What a pity...",
   "ctx": "#10",
   "msg": "0ae2"
  },
@@ -476,7 +476,7 @@
  {
   "id": "18020:0b12",
   "jp": "気をつけて行けよ。",
-  "en": "",
+  "en": "Watch yourself out there.",
   "ctx": "#10",
   "msg": "0b27"
  },
@@ -490,7 +490,7 @@
  {
   "id": "18020:0b4d",
   "jp": "大丈夫ですよ、それじゃ。",
-  "en": "",
+  "en": "I'll be fine. Goodbye, then.",
   "ctx": "#10",
   "msg": "0b68"
  },
@@ -504,7 +504,7 @@
  {
   "id": "18020:0c0b",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0c26"
  }

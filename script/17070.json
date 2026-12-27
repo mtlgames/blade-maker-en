@@ -9,7 +9,7 @@
  {
   "id": "17070:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -37,7 +37,7 @@
  {
   "id": "17070:0259",
   "jp": "この前売って貰ったやつは",
-  "en": "",
+  "en": "What you sold me last time was useless. Today I'd like you to sell me something a little more decent.",
   "ctx": "#10",
   "msg": "02d9"
  },
@@ -72,7 +72,7 @@
  {
   "id": "17070:036a",
   "jp": "すまんな。",
-  "en": "",
+  "en": "Much obliged.",
   "ctx": "#10",
   "msg": "0377"
  },
@@ -100,7 +100,7 @@
  {
   "id": "17070:03fb",
   "jp": "高いな…",
-  "en": "",
+  "en": "Expensive...",
   "ctx": "#10",
   "msg": "0406"
  },
@@ -114,7 +114,7 @@
  {
   "id": "17070:0448",
   "jp": "感心できんやり方だな。",
-  "en": "",
+  "en": "I don't care for your methods.",
   "ctx": "#10",
   "msg": "0461"
  },
@@ -128,14 +128,14 @@
  {
   "id": "17070:04a7",
   "jp": "品切れとはついてないな。",
-  "en": "",
+  "en": "Sold out. Just my luck.",
   "ctx": "#10",
   "msg": "04c2"
  },
  {
   "id": "17070:04da",
   "jp": "邪魔したな。",
-  "en": "",
+  "en": "I'll be going.",
   "ctx": "#10",
   "msg": "04e9"
  },
@@ -149,7 +149,7 @@
  {
   "id": "17070:058c",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "05a7"
  }

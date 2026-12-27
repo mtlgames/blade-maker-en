@@ -9,7 +9,7 @@
  {
   "id": "12100:00fd",
   "jp": "!1おかえりなさい、お兄ちゃん。",
-  "en": "",
+  "en": "Welcome home, Onii-chan.",
   "msg": "011e"
  },
  {
@@ -22,7 +22,7 @@
  {
   "id": "12100:0138",
   "jp": "なぁ、アロア。親父は………",
-  "en": "",
+  "en": "Hey, Aroa. About Dad...",
   "msg": "0155"
  },
  {
@@ -35,7 +35,7 @@
  {
   "id": "12100:016f",
   "jp": "あのね、お兄ちゃん。",
-  "en": "",
+  "en": "Um, listen, Onii-chan.",
   "msg": "0186"
  },
  {
@@ -48,7 +48,7 @@
  {
   "id": "12100:01a2",
   "jp": "クリフ様の葬儀は二日前に",
-  "en": "",
+  "en": "Cliff-sama's funeral was held two days ago.",
   "msg": "01ce"
  },
  {
@@ -67,7 +67,7 @@
  {
   "id": "12100:01e8",
   "jp": "…そうか、間に合わなかったか。",
-  "en": "",
+  "en": "...I see. So I didn't make it.",
   "msg": "0209"
  },
  {
@@ -80,7 +80,7 @@
  {
   "id": "12100:0223",
   "jp": "ほんとはね、",
-  "en": "",
+  "en": "The truth is, when Father collapsed six months ago, I wanted to send you a letter, Onii-chan. But...",
   "msg": "0286"
  },
  {
@@ -117,7 +117,7 @@
  {
   "id": "12100:02a2",
   "jp": "クリフ様がお止めになりました。",
-  "en": "",
+  "en": "Cliff-sama forbade it.",
   "msg": "02c3"
  },
  {
@@ -130,7 +130,7 @@
  {
   "id": "12100:02dd",
   "jp": "余計なことをするなって。",
-  "en": "",
+  "en": "He said not to meddle. But you know, I think Father just didn't want to make you worry, Onii-chan.",
   "msg": "0349"
  },
  {
@@ -154,7 +154,7 @@
  {
   "id": "12100:034f",
   "jp": "だって、お父さんはお兄ちゃんが",
-  "en": "",
+  "en": "Because Father knew all along. Where you were in Arkham, Onii-chan, and what you were doing there, too.",
   "msg": "03bd"
  },
  {
@@ -198,7 +198,7 @@
  {
   "id": "12100:03fa",
   "jp": "でも二週間前にお父さんの容態が",
-  "en": "",
+  "en": "But two weeks ago Father suddenly got a lot worse, so I hurried and wrote you a letter, but...",
   "msg": "0456"
  },
  {
@@ -229,7 +229,7 @@
  {
   "id": "12100:0470",
   "jp": "もう、土の下…か。",
-  "en": "",
+  "en": "And now he's in the ground... huh.",
   "msg": "0485"
  },
  {
@@ -242,7 +242,7 @@
  {
   "id": "12100:049f",
   "jp": "参ったな。",
-  "en": "",
+  "en": "Damn. So I never got to see Dad's face one last time.",
   "msg": "04cd"
  },
  {
@@ -261,7 +261,7 @@
  {
   "id": "12100:04e7",
   "jp": "ごめんなさい。",
-  "en": "",
+  "en": "I'm sorry. If only I'd written the letter sooner...",
   "msg": "0522"
  },
  {
@@ -286,7 +286,7 @@
  {
   "id": "12100:053c",
   "jp": "謝ることないさ。",
-  "en": "",
+  "en": "Don't apologize. What's done is done. I can still visit his grave, right?",
   "msg": "057d"
  },
  {
@@ -311,7 +311,7 @@
  {
   "id": "12100:0597",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah. Father will be happy if you go and visit him, Onii-chan.",
   "msg": "05d4"
  },
  {
@@ -336,7 +336,7 @@
  {
   "id": "12100:05ee",
   "jp": "ま、それで義理は果たせるしな。",
-  "en": "",
+  "en": "Well, that'll square things with him.",
   "msg": "060f"
  },
  {
@@ -355,7 +355,7 @@
  {
   "id": "12100:0638",
   "jp": "あの、",
-  "en": "",
+  "en": "Um, are you going back to Arkham after all?",
   "msg": "065e"
  },
  {
@@ -374,7 +374,7 @@
  {
   "id": "12100:0678",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Yeah. But I'll be back in two years. As a real doctor this time.",
   "msg": "06c5"
  },
  {
@@ -399,7 +399,7 @@
  {
   "id": "12100:06df",
   "jp": "あのね、お兄ちゃん…",
-  "en": "",
+  "en": "Um, you see, Onii-chan...",
   "msg": "06f6"
  },
  {
@@ -412,7 +412,7 @@
  {
   "id": "12100:0710",
   "jp": "おじゃまさせて貰うよ。",
-  "en": "",
+  "en": "Pardon the intrusion.",
   "msg": "0729"
  },
  {
@@ -425,7 +425,7 @@
  {
   "id": "12100:0743",
   "jp": "あっ…",
-  "en": "",
+  "en": "Oh...",
   "msg": "074c"
  },
  {
@@ -438,7 +438,7 @@
  {
   "id": "12100:0768",
   "jp": "ベルダ、アロア様を奥へ。",
-  "en": "",
+  "en": "Velda, take Aroa-sama inside.",
   "msg": "0783"
  },
  {
@@ -451,7 +451,7 @@
  {
   "id": "12100:079d",
   "jp": "はい。",
-  "en": "",
+  "en": "Okay.",
   "msg": "07a6"
  },
  {
@@ -464,7 +464,7 @@
  {
   "id": "12100:094b",
   "jp": "今日は休みなんですがね、",
-  "en": "",
+  "en": "We are closed today, Barth-san.",
   "msg": "0975"
  },
  {
@@ -483,7 +483,7 @@
  {
   "id": "12100:098f",
   "jp": "そんなに迷惑そうな顔を",
-  "en": "",
+  "en": "Now, now, no need to look so put out.",
   "msg": "09b7"
  },
  {
@@ -495,7 +495,7 @@
  {
   "id": "12100:09bd",
   "jp": "なんでも跡取りが戻ってきた",
-  "en": "",
+  "en": "I hear the heir has come home, hasn't he? Thought I'd just drop by and have a little look at his face.",
   "msg": "0a19"
  },
  {
@@ -539,7 +539,7 @@
  {
   "id": "12100:0a56",
   "jp": "ああ、あんたかね。",
-  "en": "",
+  "en": "Ah, that would be you, would it? Ho, you certainly do take after poor dead Cliff. That good-natured look, especially. The very image of him.",
   "msg": "0ac9"
  },
  {
@@ -576,7 +576,7 @@
  {
   "id": "12100:0ae3",
   "jp": "なんだ、あんたは。",
-  "en": "",
+  "en": "Who the hell are you?",
   "msg": "0af8"
  },
  {
@@ -589,7 +589,7 @@
  {
   "id": "12100:0b12",
   "jp": "おぉ、挨拶がまだだったな。",
-  "en": "",
+  "en": "Oh, I haven't introduced myself yet, have I? I'm Barth, and I lend money for a living. I happen to have lent a little to your father, too, and that's the connection that brings me here.",
   "msg": "0ba8"
  },
  {
@@ -632,13 +632,13 @@
  {
   "id": "12100:0bc2",
   "jp": "貸し………;",
-  "en": "",
+  "en": "Lent him...",
   "msg": "0bd0"
  },
  {
   "id": "12100:0bd5",
   "jp": "本当か、ロイター？",
-  "en": "",
+  "en": "Is that true, Reuter?",
   "msg": "0bea"
  },
  {
@@ -651,7 +651,7 @@
  {
   "id": "12100:0c06",
   "jp": "はい。間違い御座いません。",
-  "en": "",
+  "en": "Yes, sir. It is quite true.",
   "msg": "0c23"
  },
  {
@@ -664,7 +664,7 @@
  {
   "id": "12100:0c3d",
   "jp": "なぁに、大した額じゃない。",
-  "en": "",
+  "en": "Oh, it's no great sum. If push came to shove, you could sell this shop and still have change left over. Not counting the interest, mind you.",
   "msg": "0cc6"
  },
  {
@@ -701,7 +701,7 @@
  {
   "id": "12100:0ce2",
   "jp": "返済のことについてはもう話が",
-  "en": "",
+  "en": "I believe the matter of repayment has already been settled.",
   "msg": "0d18"
  },
  {
@@ -720,7 +720,7 @@
  {
   "id": "12100:0d32",
   "jp": "おぉ、そうだったな。",
-  "en": "",
+  "en": "Ah, yes, so it has. Well, my business here is done, so I'll be going. Work hard and earn plenty for me, won't you, young master?",
   "msg": "0d9d"
  },
  {
@@ -757,7 +757,7 @@
  {
   "id": "12100:0e1e",
   "jp": "どういうことだ、ロイター？",
-  "en": "",
+  "en": "What's this all about, Reuter?",
   "msg": "0e3b"
  },
  {
@@ -770,7 +770,7 @@
  {
   "id": "12100:0e57",
   "jp": "何がです？",
-  "en": "",
+  "en": "About what, sir?",
   "msg": "0e64"
  },
  {
@@ -783,7 +783,7 @@
  {
   "id": "12100:0e7e",
   "jp": "借金のことだよ。",
-  "en": "",
+  "en": "The debt.",
   "msg": "0e91"
  },
  {
@@ -796,7 +796,7 @@
  {
   "id": "12100:0ed0",
   "jp": "元金が××万、利子が××万、",
-  "en": "",
+  "en": "The principal is ?? G and the interest ?? G, for a total of ?? G. It is due on the last day of ??.",
   "msg": "0f19"
  },
  {
@@ -821,13 +821,13 @@
  {
   "id": "12100:0f33",
   "jp": "そんなに………",
-  "en": "",
+  "en": "That much...",
   "msg": "0f44"
  },
  {
   "id": "12100:0f49",
   "jp": "いったいなんのために？",
-  "en": "",
+  "en": "What on earth was it for?",
   "msg": "0f62"
  },
  {
@@ -840,7 +840,7 @@
  {
   "id": "12100:0f7e",
   "jp": "遺跡の探索です。",
-  "en": "",
+  "en": "Exploring ruins.",
   "msg": "0f91"
  },
  {
@@ -853,7 +853,7 @@
  {
   "id": "12100:0fab",
   "jp": "遺跡？",
-  "en": "",
+  "en": "Ruins? Treasure hunting again? But how do you run up that much debt just exploring?",
   "msg": "0ff5"
  },
  {
@@ -884,7 +884,7 @@
  {
   "id": "12100:1011",
   "jp": "探索隊が全滅して、",
-  "en": "",
+  "en": "The expedition was wiped out, and he paid compensation to the families, you see.",
   "msg": "1052"
  },
  {
@@ -915,7 +915,7 @@
  {
   "id": "12100:107b",
   "jp": "親父らしいな。",
-  "en": "",
+  "en": "That's Dad for you. So, is there any prospect of paying it back?",
   "msg": "10ad"
  },
  {
@@ -934,7 +934,7 @@
  {
   "id": "12100:10c9",
   "jp": "ええ、まぁ…",
-  "en": "",
+  "en": "Well, yes, in a manner of speaking...",
   "msg": "10d8"
  },
  {
@@ -947,7 +947,7 @@
  {
   "id": "12100:10f2",
   "jp": "なんだよ、",
-  "en": "",
+  "en": "What's that? It's not like you to be so vague.",
   "msg": "111c"
  },
  {
@@ -966,7 +966,7 @@
  {
   "id": "12100:1138",
   "jp": "一つ条件がありまして。",
-  "en": "",
+  "en": "There is one condition.",
   "msg": "1151"
  },
  {
@@ -979,7 +979,7 @@
  {
   "id": "12100:116b",
   "jp": "条件？",
-  "en": "",
+  "en": "A condition?",
   "msg": "1174"
  },
  {
@@ -992,7 +992,7 @@
  {
   "id": "12100:1190",
   "jp": "アレフ様がクリフ様の",
-  "en": "",
+  "en": "That you, Alef-sama, take over from Cliff-sama.",
   "msg": "11bc"
  },
  {
@@ -1011,7 +1011,7 @@
  {
   "id": "12100:11d6",
   "jp": "なんだと？",
-  "en": "",
+  "en": "What?",
   "msg": "11e3"
  },
  {
@@ -1024,7 +1024,7 @@
  {
   "id": "12100:11ff",
   "jp": "バースはこの店に借金を返す力が",
-  "en": "",
+  "en": "Barth believes that this shop has the power to repay the debt.",
   "msg": "1235"
  },
  {
@@ -1036,7 +1036,7 @@
  {
   "id": "12100:123b",
   "jp": "しかし、今この店には経営者",
-  "en": "",
+  "en": "At present, however, the shop has no proprietor. Barth wishes to see the proper person run this shop and pay off the debt in full.",
   "msg": "12ba"
  },
  {
@@ -1073,7 +1073,7 @@
  {
   "id": "12100:12d4",
   "jp": "ロイターが継いだらどうだ？",
-  "en": "",
+  "en": "Why don't you take it over, Reuter? You've worked here since before I was born.",
   "msg": "131f"
  },
  {
@@ -1098,7 +1098,7 @@
  {
   "id": "12100:133b",
   "jp": "ダーラントの法律では、",
-  "en": "",
+  "en": "Under the laws of Daland, the right to trade may pass only to family. That being so, the only ones who can inherit this shop are you, Alef-sama, or Aroa-sama.",
   "msg": "13d1"
  },
  {
@@ -1134,7 +1134,7 @@
  {
   "id": "12100:13d7",
   "jp": "アロア様はまだ１１才、",
-  "en": "",
+  "en": "Aroa-sama is still only 11. She is far too young to manage a shop.",
   "msg": "141a"
  },
  {
@@ -1159,7 +1159,7 @@
  {
   "id": "12100:1434",
   "jp": "だったらお前がアロアを",
-  "en": "",
+  "en": "Then you could just act as Aroa's guardian.",
   "msg": "1464"
  },
  {
@@ -1178,7 +1178,7 @@
  {
   "id": "12100:1480",
   "jp": "正当な後継者をさしおいて",
-  "en": "",
+  "en": "Were I to pass over the rightful successor and make Aroa-sama the heir, you can well imagine what people would say.",
   "msg": "14ea"
  },
  {
@@ -1209,7 +1209,7 @@
  {
   "id": "12100:1504",
   "jp": "嫌だと言ったら？",
-  "en": "",
+  "en": "And if I say no?",
   "msg": "1517"
  },
  {
@@ -1222,7 +1222,7 @@
  {
   "id": "12100:1533",
   "jp": "この店は無くなって、",
-  "en": "",
+  "en": "The shop will be gone, and Velda and I will be out on the street. And Aroa-sama will be taken in by Barth.",
   "msg": "15a5"
  },
  {
@@ -1253,7 +1253,7 @@
  {
   "id": "12100:15bf",
   "jp": "なんだと？",
-  "en": "",
+  "en": "What!? Why does Aroa have to--!",
   "msg": "15e1"
  },
  {
@@ -1272,7 +1272,7 @@
  {
   "id": "12100:15fd",
   "jp": "それがバースからの条件です。",
-  "en": "",
+  "en": "That is Barth's condition.",
   "msg": "161c"
  },
  {
@@ -1285,7 +1285,7 @@
  {
   "id": "12100:1636",
   "jp": "なぜ断らなかった！",
-  "en": "",
+  "en": "Why didn't you refuse!? You could've just sold the damn shop!",
   "msg": "1673"
  },
  {
@@ -1310,7 +1310,7 @@
  {
   "id": "12100:168f",
   "jp": "アロア様が",
-  "en": "",
+  "en": "It was Aroa-sama's own decision.",
   "msg": "16b7"
  },
  {
@@ -1329,7 +1329,7 @@
  {
   "id": "12100:16d1",
   "jp": "アロアが？",
-  "en": "",
+  "en": "Aroa's?",
   "msg": "16de"
  },
  {
@@ -1342,7 +1342,7 @@
  {
   "id": "12100:16fa",
   "jp": "お考えがあってのことでしょう。",
-  "en": "",
+  "en": "I am sure she had her reasons. What they are, I do not know.",
   "msg": "1738"
  },
  {
@@ -1374,7 +1374,7 @@
  {
   "id": "12100:17d3",
   "jp": "はーい、開いてますよー。",
-  "en": "",
+  "en": "Yeees, it's open!",
   "msg": "17ee"
  },
  {
@@ -1387,7 +1387,7 @@
  {
   "id": "12100:1808",
   "jp": "あっ、お兄ちゃん。どうしたの？",
-  "en": "",
+  "en": "Oh, Onii-chan. What's wrong?",
   "msg": "1829"
  },
  {
@@ -1400,7 +1400,7 @@
  {
   "id": "12100:1843",
   "jp": "なんで金貸しの",
-  "en": "",
+  "en": "Why'd you agree to that moneylender's crazy condition?",
   "msg": "186f"
  },
  {
@@ -1419,7 +1419,7 @@
  {
   "id": "12100:1889",
   "jp": "あっ、聞いちゃったの…",
-  "en": "",
+  "en": "Oh... You heard about that...",
   "msg": "18a2"
  },
  {
@@ -1432,7 +1432,7 @@
  {
   "id": "12100:18bc",
   "jp": "聞いちゃったのじゃないだろっ！",
-  "en": "",
+  "en": "Don't you 'heard about that' me! There's no telling what'd happen to you with a guy like him!",
   "msg": "1920"
  },
  {
@@ -1463,7 +1463,7 @@
  {
   "id": "12100:193a",
   "jp": "そんなに怒らなくったって",
-  "en": "",
+  "en": "You don't have to get so angry about it.",
   "msg": "1966"
  },
  {
@@ -1482,7 +1482,7 @@
  {
   "id": "12100:1980",
   "jp": "とにかく理由を聞かせてみろ。",
-  "en": "",
+  "en": "Just tell me why you did it.",
   "msg": "199f"
  },
  {
@@ -1495,7 +1495,7 @@
  {
   "id": "12100:19b9",
   "jp": "あのね、可哀想だと思ったの。",
-  "en": "",
+  "en": "Well, I felt sorry for you.",
   "msg": "19d8"
  },
  {
@@ -1508,7 +1508,7 @@
  {
   "id": "12100:19f2",
   "jp": "はぁ？",
-  "en": "",
+  "en": "Huh?",
   "msg": "19fb"
  },
  {
@@ -1521,7 +1521,7 @@
  {
   "id": "12100:1a15",
   "jp": "だって、",
-  "en": "",
+  "en": "Because if this house was gone, you wouldn't have a place to come home to anymore, Onii-chan.",
   "msg": "1a77"
  },
  {
@@ -1545,7 +1545,7 @@
  {
   "id": "12100:1a7d",
   "jp": "わたしはどうしても嫌だったの。",
-  "en": "",
+  "en": "I just couldn't stand it. You'd come home, Onii-chan, and I wouldn't be able to say \"Welcome home\" to you in this house. So... so...",
   "msg": "1b13"
  },
  {
@@ -1588,7 +1588,7 @@
  {
   "id": "12100:1b2d",
   "jp": "だからって、",
-  "en": "",
+  "en": "Even so, you didn't have to go and make a promise like that to save the shop. Do you know what happens if we can't pay the money back?",
   "msg": "1ba0"
  },
  {
@@ -1625,7 +1625,7 @@
  {
   "id": "12100:1bba",
   "jp": "大丈夫だよ。",
-  "en": "",
+  "en": "It'll be all right. I just know you'll find a way, Onii-chan.",
   "msg": "1c09"
  },
  {
@@ -1663,7 +1663,7 @@
  {
   "id": "12100:1c46",
   "jp": "怒ってるの？",
-  "en": "",
+  "en": "Are you mad at me?",
   "msg": "1c55"
  },
  {
@@ -1676,7 +1676,7 @@
  {
   "id": "12100:1c6f",
   "jp": "いや。",
-  "en": "",
+  "en": "No.",
   "msg": "1c78"
  },
  {
@@ -1689,7 +1689,7 @@
  {
   "id": "12100:1c92",
   "jp": "あのね、",
-  "en": "",
+  "en": "Um, please don't worry about my legs. I don't think it's anything you have to feel responsible for, Onii-chan. You don't have to become a doctor just for me.",
   "msg": "1d31"
  },
  {
@@ -1738,7 +1738,7 @@
  {
   "id": "12100:1d4b",
   "jp": "別にアロアのためじゃないさ。",
-  "en": "",
+  "en": "I'm not doing it for you, Aroa.",
   "msg": "1d6a"
  },
  {
@@ -1751,7 +1751,7 @@
  {
   "id": "12100:1d84",
   "jp": "ウソつかなくてもいいよ。",
-  "en": "",
+  "en": "You don't have to lie. Before I got like this, you always said you were going to take over from Father, Onii-chan. But then my legs...",
   "msg": "1e1a"
  },
  {
@@ -1794,7 +1794,7 @@
  {
   "id": "12100:1e34",
   "jp": "俺が決めたことだ。",
-  "en": "",
+  "en": "It was my own decision. It's not because of your legs, Aroa.",
   "msg": "1e66"
  },
  {
@@ -1813,13 +1813,13 @@
  {
   "id": "12100:1e80",
   "jp": "お店………;",
-  "en": "",
+  "en": "The shop...",
   "msg": "1e8e"
  },
  {
   "id": "12100:1e93",
   "jp": "やっぱり継がないの？",
-  "en": "",
+  "en": "You won't take it over, then?",
   "msg": "1eaa"
  },
  {
@@ -1832,7 +1832,7 @@
  {
   "id": "12100:1ec4",
   "jp": "…お前が犠牲になるのを黙って",
-  "en": "",
+  "en": "...Well, I can't just stand by and watch you be sacrificed.",
   "msg": "1f02"
  },
  {
@@ -1851,7 +1851,7 @@
  {
   "id": "12100:1f1c",
   "jp": "じゃあ！",
-  "en": "",
+  "en": "Then you'll...!",
   "msg": "1f27"
  },
  {
@@ -1864,7 +1864,7 @@
  {
   "id": "12100:1f41",
   "jp": "夜逃げっていう手もある。",
-  "en": "",
+  "en": "There's always skipping town by night.",
   "msg": "1f5c"
  },
  {
@@ -1877,7 +1877,7 @@
  {
   "id": "12100:1f76",
   "jp": "お兄ちゃん…",
-  "en": "",
+  "en": "Onii-chan...",
   "msg": "1f85"
  },
  {
@@ -1890,7 +1890,7 @@
  {
   "id": "12100:1f9f",
   "jp": "冗談だよ。でも、条件を一つ出す。",
-  "en": "",
+  "en": "Kidding. But I've got one condition.",
   "msg": "1fc2"
  },
  {
@@ -1903,7 +1903,7 @@
  {
   "id": "12100:1fdc",
   "jp": "なに？",
-  "en": "",
+  "en": "What is it?",
   "msg": "1fe5"
  },
  {
@@ -1916,7 +1916,7 @@
  {
   "id": "12100:1fff",
   "jp": "俺が店をやるのは",
-  "en": "",
+  "en": "I'll only run the shop until the debt's paid off. Once that's done, I might go back to Arkham. Is that okay with you?",
   "msg": "206e"
  },
  {
@@ -1959,7 +1959,7 @@
  {
   "id": "12100:2097",
   "jp": "うんっ、いいよ。",
-  "en": "",
+  "en": "Yeah, that's okay! Thank you, Onii-chan!",
   "msg": "20c3"
  },
  {
@@ -1978,13 +1978,13 @@
  {
   "id": "12100:20dd",
   "jp": "ふぅ………",
-  "en": "",
+  "en": "Phew...",
   "msg": "20ea"
  },
  {
   "id": "12100:20ef",
   "jp": "向こう見ずな妹持つと大変だよ。",
-  "en": "",
+  "en": "It's hard work having a reckless little sister.",
   "msg": "2110"
  },
  {
@@ -1997,7 +1997,7 @@
  {
   "id": "12100:212a",
   "jp": "ごめんなさい…",
-  "en": "",
+  "en": "I'm sorry...",
   "msg": "213b"
  },
  {
@@ -2010,7 +2010,7 @@
  {
   "id": "12100:2155",
   "jp": "まぁいいさ。",
-  "en": "",
+  "en": "Ah, it's fine. Well, I'm going to get some rest. It was a long trip and I'm beat.",
   "msg": "219a"
  },
  {
@@ -2035,7 +2035,7 @@
  {
   "id": "12100:21b4",
   "jp": "うん。",
-  "en": "",
+  "en": "Okay. Oh, your room's just the way it was, Onii-chan. Father said not to touch it, because you'd be sure to come back someday.",
   "msg": "2230"
  },
  {
@@ -2078,7 +2078,7 @@
  {
   "id": "12100:224a",
   "jp": "………;",
-  "en": "",
+  "en": "... Did he.",
   "msg": "225f"
  },
  {
@@ -2097,7 +2097,7 @@
  {
   "id": "12100:2279",
   "jp": "お休みなさい、お兄ちゃん。",
-  "en": "",
+  "en": "Good night, Onii-chan.",
   "msg": "2296"
  },
  {
@@ -2110,13 +2110,13 @@
  {
   "id": "12100:22b0",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "msg": "22b9"
  },
  {
   "id": "12100:22bf",
   "jp": "とは言ったものの、",
-  "en": "",
+  "en": "That's what I told her, but how am I supposed to pay back a fortune like that...",
   "msg": "2304"
  },
  {
@@ -2140,7 +2140,7 @@
  {
   "id": "12100:2319",
   "jp": "………ふぅ、",
-  "en": "",
+  "en": "...Phew. I'll just rest a little for now.",
   "msg": "2349"
  },
  {

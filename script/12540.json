@@ -9,7 +9,7 @@
  {
   "id": "12540:039d",
   "jp": "あんたクレイブの知り合い",
-  "en": "",
+  "en": "So you're a friend of Crave's. Any friend of his ought to be a man I can trust. Come by whenever you like and make yourself at home.",
   "ctx": "#10",
   "msg": "0445"
  },
@@ -58,7 +58,7 @@
  {
   "id": "12540:0478",
   "jp": "この店は冒険者連中の",
-  "en": "",
+  "en": "I opened this place to give adventurers a spot to trade information.",
   "ctx": "#10",
   "msg": "04c7"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12540:04d3",
   "jp": "そのせいで連中の溜まり場に",
-  "en": "",
+  "en": "That's made it their regular haunt. If you've got dealings with that bunch, drop in now and then. You might hear something interesting.",
   "ctx": "#10",
   "msg": "0584"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12540:05b2",
   "jp": "商売の方の調子はどうだい？",
-  "en": "",
+  "en": "How's business? Don't go moping just 'cause things went a little sour.",
   "ctx": "#10",
   "msg": "0619"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12540:0625",
   "jp": "俺だってここを始めた頃は",
-  "en": "",
+  "en": "When I first opened up here, I had a hard time getting it going myself.",
   "ctx": "#10",
   "msg": "0674"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12540:0680",
   "jp": "あきらめずに、気長にやる",
-  "en": "",
+  "en": "Don't give up. Just take it slow and steady.",
   "ctx": "#10",
   "msg": "06ae"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12540:06e8",
   "jp": "クレイブのやつ、",
-  "en": "",
+  "en": "That Crave sure looked happy to have met you.",
   "ctx": "#10",
   "msg": "0733"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12540:073f",
   "jp": "あいつがああいう顔をするの",
-  "en": "",
+  "en": "Haven't seen a look like that on him in ages. He's been kinda down lately. Somebody he owed a lot to passed away, from what I hear...",
   "ctx": "#10",
   "msg": "07f1"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12540:0822",
   "jp": "こないだ大勢を敵にして戦ったん",
-  "en": "",
+  "en": "The other day I had to fight a whole crowd, but I won, all thanks to my bombs.",
   "ctx": "#10",
   "msg": "0885"
  },
@@ -275,7 +275,7 @@
  {
   "id": "12540:0891",
   "jp": "大勢の敵と戦うときは爆弾を",
-  "en": "",
+  "en": "When you're up against a crowd, nothing beats bombs.",
   "ctx": "#10",
   "msg": "08c5"
  },
@@ -296,7 +296,7 @@
  {
   "id": "12540:08f1",
   "jp": "あらいらっしゃい、",
-  "en": "",
+  "en": "Oh, welcome. Make yourself at home, won't you?",
   "ctx": "#10",
   "msg": "0925"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12540:0ad4",
   "jp": "国境の方できな臭いことが",
-  "en": "",
+  "en": "Sounds like there's trouble brewing out by the border.",
   "ctx": "#10",
   "msg": "0b0e"
  },
@@ -331,7 +331,7 @@
  {
   "id": "12540:0b1a",
   "jp": "戦争が終わってから１０年経った",
-  "en": "",
+  "en": "Sure, the war ended ten years ago, but the embers are still smoldering.",
   "ctx": "#10",
   "msg": "0b79"
  },
@@ -352,7 +352,7 @@
  {
   "id": "12540:0b85",
   "jp": "ちょっとでもおかしなことが",
-  "en": "",
+  "en": "One thing out of the ordinary, and we might have another war on our hands.",
   "ctx": "#10",
   "msg": "0bdc"
  },
@@ -373,7 +373,7 @@
  {
   "id": "12540:0be8",
   "jp": "そうなればおまえさんとこは",
-  "en": "",
+  "en": "That might make money for you, but it'd be the ruin of my trade.",
   "ctx": "#10",
   "msg": "0c4b"
  },
@@ -394,7 +394,7 @@
  {
   "id": "12540:0c57",
   "jp": "なんとか平和なままでいて欲しい",
-  "en": "",
+  "en": "I just hope things stay peaceful somehow.",
   "ctx": "#10",
   "msg": "0c8b"
  },
@@ -415,7 +415,7 @@
  {
   "id": "12540:0cbe",
   "jp": "ここんとこ冒険者連中の景気が",
-  "en": "",
+  "en": "Adventurers have been flush lately. Maybe that's why my place is doing quite well too.",
   "ctx": "#10",
   "msg": "0d19"
  },
@@ -436,7 +436,7 @@
  {
   "id": "12540:0d25",
   "jp": "アレフのとこも冒険者相手だから",
-  "en": "",
+  "en": "You sell to adventurers too, Alef. Making a bundle, eh?",
   "ctx": "#10",
   "msg": "0d63"
  },
@@ -457,7 +457,7 @@
  {
   "id": "12540:0d9c",
   "jp": "おう、アレフ",
-  "en": "",
+  "en": "Oho, Alef! I hear you're saddled with some frightful debt.",
   "ctx": "#10",
   "msg": "0ddf"
  },
@@ -478,7 +478,7 @@
  {
   "id": "12540:0deb",
   "jp": "ま、金以外のことなら相談に",
-  "en": "",
+  "en": "Well, if it's anything but money, I'll lend you an ear.",
   "ctx": "#10",
   "msg": "0e19"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12540:0e50",
   "jp": "辺境の方じゃ盗賊だの山賊だのが",
-  "en": "",
+  "en": "Thieves and bandits run riot out on the frontier, I hear.",
   "ctx": "#10",
   "msg": "0e90"
  },
@@ -513,7 +513,7 @@
  {
   "id": "12540:0e9c",
   "jp": "こんな時こそ冒険者連中の",
-  "en": "",
+  "en": "It's times like these we need adventurers, but nowadays some of them are worse than the bandits, they tell me.",
   "ctx": "#10",
   "msg": "0f20"
  },
@@ -541,7 +541,7 @@
  {
   "id": "12540:0f2c",
   "jp": "アレフもあいつらとつきあう時は",
-  "en": "",
+  "en": "You watch yourself too, Alef, when you deal with that lot.",
   "ctx": "#10",
   "msg": "0f6a"
  },
@@ -562,7 +562,7 @@
  {
   "id": "12540:0fa1",
   "jp": "あたしの知り合いにアニタっての",
-  "en": "",
+  "en": "I know this girl, Anita. She says she's after the chief of some bandit gang, a wanted man, if you can believe it.",
   "ctx": "#10",
   "msg": "1021"
  },
@@ -590,7 +590,7 @@
  {
   "id": "12540:102d",
   "jp": "大丈夫なのかしら？",
-  "en": "",
+  "en": "I wonder if she'll be all right. She's still so green, she really ought to stay away from dangerous jobs.",
   "ctx": "#10",
   "msg": "109d"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12540:10d2",
   "jp": "ゾンビやファントムなんかの",
-  "en": "",
+  "en": "Undead monsters, your zombie or your phantom, are a real pain to fight, but with a weapon made just for killing them, it's a breeze.",
   "ctx": "#10",
   "msg": "118c"
  },
@@ -674,7 +674,7 @@
  {
   "id": "12540:12fb",
   "jp": "ダーラントを荒らし回ってた",
-  "en": "",
+  "en": "I hear an adventurer took down the chief of those bandits who were running riot all over Daland. A woman, they say. Good for her.",
   "ctx": "#10",
   "msg": "1394"
  },
@@ -709,7 +709,7 @@
  {
   "id": "12540:13a0",
   "jp": "これで冒険者の地位ってのも少し",
-  "en": "",
+  "en": "That ought to raise the standing of adventurers a bit.",
   "ctx": "#10",
   "msg": "13dc"
  },
@@ -730,7 +730,7 @@
  {
   "id": "12540:1415",
   "jp": "大昔この世界には今とは全然",
-  "en": "",
+  "en": "Ages ago, they say, a whole other world flourished here.",
   "ctx": "#10",
   "msg": "1459"
  },
@@ -744,7 +744,7 @@
  {
   "id": "12540:1465",
   "jp": "大砂海などでみつかる遺跡はその",
-  "en": "",
+  "en": "The ruins in the Great Sand Sea and such are its remains. What was it like, I wonder...",
   "ctx": "#10",
   "msg": "14ce"
  },
@@ -772,7 +772,7 @@
  {
   "id": "12540:1505",
   "jp": "すまない、アレフ",
-  "en": "",
+  "en": "Sorry, Alef. Could you stand me a drink? My purse is feeling lonely just now.",
   "ctx": "#10",
   "msg": "1558"
  },
@@ -800,14 +800,14 @@
  {
   "id": "12540:158f",
   "jp": "フォードって知ってる？",
-  "en": "",
+  "en": "You know Ford?",
   "ctx": "#10",
   "msg": "15a8"
  },
  {
   "id": "12540:15b4",
   "jp": "あいつって結構有名な貴族の息子",
-  "en": "",
+  "en": "I hear he's the son of some pretty famous noble.",
   "ctx": "#10",
   "msg": "15ee"
  },
@@ -821,7 +821,7 @@
  {
   "id": "12540:15fa",
   "jp": "なんでも親父さんが政争に巻き込",
-  "en": "",
+  "en": "Seems his dad got caught up in a power struggle and they were ruined. In other times, he'd be a knight by now.",
   "ctx": "#10",
   "msg": "1688"
  },
@@ -856,7 +856,7 @@
  {
   "id": "12540:16bd",
   "jp": "こないだヒールリングっていうの",
-  "en": "",
+  "en": "I bought this thing called a Heal Ring the other day, and it's incredibly handy.",
   "ctx": "#10",
   "msg": "171e"
  },
@@ -877,7 +877,7 @@
  {
   "id": "12540:172a",
   "jp": "これさえあれば薬を冒険に",
-  "en": "",
+  "en": "With this, I don't need to take medicine on a job at all.",
   "ctx": "#10",
   "msg": "176a"
  },
@@ -898,7 +898,7 @@
  {
   "id": "12540:18f7",
   "jp": "冒険者の中には、騎士をやっとっ",
-  "en": "",
+  "en": "Some adventurers used to be knights.",
   "ctx": "#10",
   "msg": "192d"
  },
@@ -912,7 +912,7 @@
  {
   "id": "12540:1939",
   "jp": "戦争が無くなって稼ぎ場所が無く",
-  "en": "",
+  "en": "Most just lost their livelihood when the war ended, but some were ruined in power struggles, and some committed crimes past mending and were stripped of their rank.",
   "ctx": "#10",
   "msg": "19fd"
  },
@@ -954,7 +954,7 @@
  {
   "id": "12540:1a09",
   "jp": "このまま平和が続けば、そういう",
-  "en": "",
+  "en": "If the peace goes on, there'll be even more of that sort. Some adventurers might even end up becoming knights.",
   "ctx": "#10",
   "msg": "1a8b"
  },
@@ -989,7 +989,7 @@
  {
   "id": "12540:1abb",
   "jp": "フィンという街を治めているのは",
-  "en": "",
+  "en": "Bask, the king's brother, runs the town of Fin. I don't trust that man one bit.",
   "ctx": "#10",
   "msg": "1b24"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "12540:1b30",
   "jp": "表面ではデスピナとの和平を指示",
-  "en": "",
+  "en": "In public he backs peace with Despina, but they say he's quietly rallying knights with a grudge against the kingdom.",
   "ctx": "#10",
   "msg": "1bb4"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "12540:1bc0",
   "jp": "下手すればダーラントは二つに",
-  "en": "",
+  "en": "If it goes badly, Daland could split right in two.",
   "ctx": "#10",
   "msg": "1bfc"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "12540:1c2c",
   "jp": "モンスターっていうのはたいてい",
-  "en": "",
+  "en": "Most monsters are weak against magic, see.",
   "ctx": "#10",
   "msg": "1c66"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "12540:1c72",
   "jp": "だから魔法の宿った武器って",
-  "en": "",
+  "en": "So a weapon with magic in it is handy, but they cost so much I can't get one...",
   "ctx": "#10",
   "msg": "1cdb"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "12540:1e4a",
   "jp": "こないだ冒険者から聞いた話し",
-  "en": "",
+  "en": "An adventurer told me the other day that you can create monsters with sorcery.",
   "ctx": "#10",
   "msg": "1eb7"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "12540:1ec3",
   "jp": "なんでもそんなことを出来る奴が",
-  "en": "",
+  "en": "Somebody who can do that has settled in the Rutania Mountains, they say, making new monsters every night.",
   "ctx": "#10",
   "msg": "1f4d"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "12540:1f79",
   "jp": "さっきまでいた交易商人が",
-  "en": "",
+  "en": "A merchant was just griping in here. Seems lots of people are looting ruins lately.",
   "ctx": "#10",
   "msg": "1fdc"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "12540:1fe8",
   "jp": "せっかく国に高いお金を払って",
-  "en": "",
+  "en": "You pay the kingdom good money for digging rights, then you go inside and, often as not, the place is empty.",
   "ctx": "#10",
   "msg": "2068"
  },
@@ -1206,7 +1206,7 @@
  {
   "id": "12540:2074",
   "jp": "ま、お宝が埋まっている場所が、",
-  "en": "",
+  "en": "Well, no place with treasure buried in it is going to sit untouched all those years.",
   "ctx": "#10",
   "msg": "20cf"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "12540:2101",
   "jp": "ほんの５０年くらいまでは、",
-  "en": "",
+  "en": "Until just fifty years ago or so, there was many a dragon on this continent.",
   "ctx": "#10",
   "msg": "215e"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "12540:216a",
   "jp": "だが、牙や角が珍重されるように",
-  "en": "",
+  "en": "But once folk began to prize their fangs and horns, their numbers fell off. And once weapons made just for dragons came along, they were gone before you knew it...",
   "ctx": "#10",
   "msg": "2232"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "12540:23a1",
   "jp": "俺の夢はこの店をもっとでっかく",
-  "en": "",
+  "en": "My dream is to make this place a whole lot bigger, so famous there's not an adventurer alive who hasn't heard of it.",
   "ctx": "#10",
   "msg": "2431"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "12540:243d",
   "jp": "お前さんにはそういう夢っていう",
-  "en": "",
+  "en": "How about you? Got a dream like that yourself?",
   "ctx": "#10",
   "msg": "2477"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "12540:24ae",
   "jp": "うちのじいさんが若かった頃、",
-  "en": "",
+  "en": "When my grandpa was young... so a hundred years ago or so.",
   "ctx": "#10",
   "msg": "24f0"
  },
@@ -1367,7 +1367,7 @@
  {
   "id": "12540:24fc",
   "jp": "そのころはまだダーラントの",
-  "en": "",
+  "en": "Back then, he said, you'd often see a dragon soaring in the skies of Daland.",
   "ctx": "#10",
   "msg": "2555"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "12540:2561",
   "jp": "人間に殺されすぎていまじゃ幻の",
-  "en": "",
+  "en": "Humans killed so many, they're next to a legend now. I'd sure like to see one, just once, before I die.",
   "ctx": "#10",
   "msg": "25eb"
  },
@@ -1423,7 +1423,7 @@
  {
   "id": "12540:2620",
   "jp": "ドラゴンってのは人を食う凶暴",
-  "en": "",
+  "en": "Some dragons were savage man-eaters, but there were good-natured ones you could befriend too, I hear.",
   "ctx": "#10",
   "msg": "268b"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "12540:2697",
   "jp": "気のいいやつが生きてれば、",
-  "en": "",
+  "en": "If a good-natured one's still alive, I'd like to meet it.",
   "ctx": "#10",
   "msg": "26d3"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "12540:2706",
   "jp": "金貸しのバースから聞いたん",
-  "en": "",
+  "en": "Barth, the moneylender, told me he blew a fortune on searching for the Tower.",
   "ctx": "#10",
   "msg": "2769"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "12540:2775",
   "jp": "ばっかよねー、おとぎ話を信じる",
-  "en": "",
+  "en": "What a dummy! Believing in a fairy tale like that.",
   "ctx": "#10",
   "msg": "27a7"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "12540:27b3",
   "jp": "お金使うんだったら、私に",
-  "en": "",
+  "en": "If he's got money to burn, burn it on me. I'd show him a much better dream.",
   "ctx": "#10",
   "msg": "2816"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "12540:2847",
   "jp": "子供の頃はおとぎ話って夢を",
-  "en": "",
+  "en": "As a kid I could believe in the dreams in fairy tales, but at my age...",
   "ctx": "#10",
   "msg": "289a"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "12540:28a6",
   "jp": "お酒の方がよっぽど良い夢を",
-  "en": "",
+  "en": "Liquor shows me far sweeter dreams. Don't you think so too, honey?",
   "ctx": "#10",
   "msg": "28f9"
  },

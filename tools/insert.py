@@ -271,9 +271,13 @@ def english(text):
     out = bytearray()
     chunks = re.split(r'\{([^{}]+)\}', text)
     for i in range(0, len(chunks) - 2, 2):
-        # a run of odd length ends on half a blank cell: before a colour change, let it take the space or mark after it
-        if len(chunks[i]) % 2 and chunks[i + 1][0] == '#' and chunks[i + 2][:1] in tuple(' .,!?'):
-            chunks[i], chunks[i + 2] = chunks[i] + chunks[i + 2][0], chunks[i + 2][1:]
+        # a run of odd length ends on half a blank cell: before a colour change, let it take the space or mark after it,
+        # or give its own last space to the next run
+        if len(chunks[i]) % 2 and chunks[i + 1][0] == '#':
+            if chunks[i + 2][:1] in tuple(' .,!?'):
+                chunks[i], chunks[i + 2] = chunks[i] + chunks[i + 2][0], chunks[i + 2][1:]
+            elif chunks[i].endswith(' ') and chunks[i + 2]:
+                chunks[i], chunks[i + 2] = chunks[i][:-1], ' ' + chunks[i + 2]
     for i, chunk in enumerate(chunks):
         if i % 2:
             if not CONTROL.fullmatch(chunk):

@@ -9,7 +9,7 @@
  {
   "id": "16520:0129",
   "jp": "ひどいもんだよ。",
-  "en": "",
+  "en": "It's terrible, just terrible. You don't see this kind of thing much these days.",
   "ctx": "#10",
   "msg": "0172"
  },
@@ -37,7 +37,7 @@
  {
   "id": "16520:0198",
   "jp": "で、その襲われた馬車の",
-  "en": "",
+  "en": "So what happened to the driver of the wagon that got hit?",
   "ctx": "#10",
   "msg": "01ce"
  },
@@ -58,7 +58,7 @@
  {
   "id": "16520:01f4",
   "jp": "街まで逃げてきて、",
-  "en": "",
+  "en": "He made it back to town, then died right away. And what a cruel way to go...",
   "ctx": "#10",
   "msg": "024d"
  },
@@ -86,7 +86,7 @@
  {
   "id": "16520:0271",
   "jp": "いったいなにが起こったんだか。",
-  "en": "",
+  "en": "What in the world happened out there? Even thieves don't do things that cruel.",
   "ctx": "#10",
   "msg": "02d0"
  },
@@ -114,7 +114,7 @@
  {
   "id": "16520:02f0",
   "jp": "おそらく積み荷のミスリルを",
-  "en": "",
+  "en": "They were likely after the Mithril it was carrying, but I never dreamed it would come to this... The poor man.",
   "ctx": "#10",
   "msg": "0368"
  },
@@ -149,7 +149,7 @@
  {
   "id": "16520:038e",
   "jp": "馬車が襲われたのは湖の方で",
-  "en": "",
+  "en": "You're sure the wagon was attacked out by the lake?",
   "ctx": "#10",
   "msg": "03c4"
  },
@@ -170,7 +170,7 @@
  {
   "id": "16520:03e4",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yes. I saw the wagon sunk in the lake. There wasn't a scrap of the cargo left.",
   "ctx": "#10",
   "msg": "0457"
  },
@@ -212,7 +212,7 @@
  {
   "id": "16520:047b",
   "jp": "あれだけの量をそう遠くまで",
-  "en": "",
+  "en": "Nobody could haul that much very far, so whoever did it must still be near the lake, don't you think?",
   "ctx": "#10",
   "msg": "04f1"
  },
@@ -247,7 +247,7 @@
  {
   "id": "16520:0511",
   "jp": "クレイブさん、",
-  "en": "",
+  "en": "Crave-san, of course I want you to get the cargo back, but I also want you to avenge the driver.",
   "ctx": "#10",
   "msg": "057f"
  },
@@ -275,7 +275,7 @@
  {
   "id": "16520:058b",
   "jp": "犯人が何者かは知らんが、",
-  "en": "",
+  "en": "I don't know who did this, but I can't just let them get away with it.",
   "ctx": "#10",
   "msg": "05cd"
  },
@@ -296,7 +296,7 @@
  {
   "id": "16520:05f3",
   "jp": "わかってる。",
-  "en": "",
+  "en": "I know. I'll get him his revenge, and get ya your stolen cargo, too.",
   "ctx": "#10",
   "msg": "0638"
  },
@@ -324,7 +324,7 @@
  {
   "id": "16520:0658",
   "jp": "頼んだぞ。",
-  "en": "",
+  "en": "I'm counting on you.",
   "ctx": "#10",
   "msg": "0665"
  },
@@ -338,7 +338,7 @@
  {
   "id": "16520:07a8",
   "jp": "わだちが途切れてる。",
-  "en": "",
+  "en": "The wheel tracks stop here. Looks like this is where the wagon got hit.",
   "ctx": "#10",
   "msg": "07e6"
  },
@@ -366,7 +366,7 @@
  {
   "id": "16520:0887",
   "jp": "この足跡、人間のじゃないな。",
-  "en": "",
+  "en": "These footprints aren't human. A monster's, maybe?",
   "ctx": "#10",
   "msg": "08bf"
  },
@@ -380,7 +380,7 @@
  {
   "id": "16520:08cb",
   "jp": "でもなんでモンスターが",
-  "en": "",
+  "en": "But why would monsters attack a wagon?",
   "ctx": "#10",
   "msg": "08f9"
  },
@@ -394,7 +394,7 @@
  {
   "id": "16520:0905",
   "jp": "しかも積み荷は鉱石だ、",
-  "en": "",
+  "en": "And the cargo was ore. I can't see those things caring about that.",
   "ctx": "#10",
   "msg": "0954"
  },
@@ -415,7 +415,7 @@
  {
   "id": "16520:0960",
   "jp": "人間にしか価値の無いものが、",
-  "en": "",
+  "en": "Monsters attacking for something only humans put any value on...",
   "ctx": "#10",
   "msg": "099e"
  },
@@ -429,7 +429,7 @@
  {
   "id": "16520:09aa",
   "jp": "そういえばいたな、",
-  "en": "",
+  "en": "Come to think of it, I do know some who'd go after that kinda thing. Could it be them again?",
   "ctx": "#10",
   "msg": "0a0b"
  },
@@ -450,7 +450,7 @@
  {
   "id": "16520:0a17",
   "jp": "ここで考えていても仕方ないな。",
-  "en": "",
+  "en": "No use standing here thinking. For now, I'll follow these tracks as far as they go.",
   "ctx": "#10",
   "msg": "0a78"
  },
@@ -478,7 +478,7 @@
  {
   "id": "16520:0c13",
   "jp": "鉱石は全て運び終わったな。",
-  "en": "",
+  "en": "So all the ore has been moved.",
   "ctx": "#10",
   "msg": "0c30"
  },
@@ -492,7 +492,7 @@
  {
   "id": "16520:0c54",
   "jp": "ああ、終わった。",
-  "en": "",
+  "en": "Yeah. All done.",
   "ctx": "#10",
   "msg": "0c67"
  },
@@ -506,7 +506,7 @@
  {
   "id": "16520:0c8d",
   "jp": "ご苦労だったな。鉱石を",
-  "en": "",
+  "en": "Good work. What of the wagon that was carrying the ore?",
   "ctx": "#10",
   "msg": "0cc9"
  },
@@ -527,7 +527,7 @@
  {
   "id": "16520:0ced",
   "jp": "湖に沈めた。",
-  "en": "",
+  "en": "Sank it in the lake. Ate the horses. The human got away.",
   "ctx": "#10",
   "msg": "0d23"
  },
@@ -548,7 +548,7 @@
  {
   "id": "16520:0d49",
   "jp": "逃がしただと…",
-  "en": "",
+  "en": "Got away, you say... This could become troublesome.",
   "ctx": "#10",
   "msg": "0d7d"
  },
@@ -569,7 +569,7 @@
  {
   "id": "16520:0da1",
   "jp": "心配するな。",
-  "en": "",
+  "en": "Don't worry. Hurt like that, he won't live long.",
   "ctx": "#10",
   "msg": "0dd7"
  },
@@ -590,7 +590,7 @@
  {
   "id": "16520:0dfd",
   "jp": "まあいい。",
-  "en": "",
+  "en": "Very well. We return to the hideout. I have more work for you there.",
   "ctx": "#10",
   "msg": "0e4e"
  },
@@ -618,7 +618,7 @@
  {
   "id": "16520:0e72",
   "jp": "わかった。",
-  "en": "",
+  "en": "Got it.",
   "ctx": "#10",
   "msg": "0e7f"
  },
@@ -632,7 +632,7 @@
  {
   "id": "16520:0ef5",
   "jp": "またあいつの仕業か…",
-  "en": "",
+  "en": "Him again, huh... But what the heck's going on? It's like they're some kinda human organization...",
   "ctx": "#10",
   "msg": "0f54"
  },
@@ -653,7 +653,7 @@
  {
   "id": "16520:0f60",
   "jp": "まぁいい、",
-  "en": "",
+  "en": "Never mind. If I tail 'em, I might find something out.",
   "ctx": "#10",
   "msg": "0fa7"
  },
@@ -681,7 +681,7 @@
  {
   "id": "16520:1117",
   "jp": "材料はすべてそろった、",
-  "en": "",
+  "en": "All the materials are here. You can have no complaints now.",
   "ctx": "#10",
   "msg": "114f"
  },
@@ -702,7 +702,7 @@
  {
   "id": "16520:116f",
   "jp": "………",
-  "en": "",
+  "en": "...The materials are all here, true enough.",
   "ctx": "#10",
   "msg": "119d"
  },
@@ -723,7 +723,7 @@
  {
   "id": "16520:11c3",
   "jp": "まだなにか不満があるのか。",
-  "en": "",
+  "en": "What, are you still not satisfied?",
   "ctx": "#10",
   "msg": "11e0"
  },
@@ -737,7 +737,7 @@
  {
   "id": "16520:1200",
   "jp": "気がのらん。",
-  "en": "",
+  "en": "I'm not in the mood.",
   "ctx": "#10",
   "msg": "120f"
  },
@@ -751,7 +751,7 @@
  {
   "id": "16520:1235",
   "jp": "き、きさま、何様のつもりだ！",
-  "en": "",
+  "en": "Wh-Who do you think you are!?",
   "ctx": "#10",
   "msg": "1254"
  },
@@ -765,7 +765,7 @@
  {
   "id": "16520:1274",
   "jp": "仕方あるまい。",
-  "en": "",
+  "en": "What do you expect? You're forcing a job on me that I don't care to do.",
   "ctx": "#10",
   "msg": "12bf"
  },
@@ -793,7 +793,7 @@
  {
   "id": "16520:12e5",
   "jp": "文句を言う立場に無いことを",
-  "en": "",
+  "en": "It's high time you realized you're in no position to complain. You may be the chief's favorite, but disobeying orders will not be tolerated.",
   "ctx": "#10",
   "msg": "136f"
  },
@@ -828,7 +828,7 @@
  {
   "id": "16520:138f",
   "jp": "人間のためならともかく、",
-  "en": "",
+  "en": "If it were for humans, that'd be one thing. But making weapons for monsters like you...",
   "ctx": "#10",
   "msg": "13e8"
  },
@@ -849,7 +849,7 @@
  {
   "id": "16520:13f4",
   "jp": "ワシの武器はな、",
-  "en": "",
+  "en": "My weapons choose who wields them. They're far more than the likes of you could ever handle.",
   "ctx": "#10",
   "msg": "1454"
  },
@@ -877,7 +877,7 @@
  {
   "id": "16520:1460",
   "jp": "つまり、今回の仕事は",
-  "en": "",
+  "en": "In other words, this job means making something that will only go to waste.",
   "ctx": "#10",
   "msg": "14ad"
  },
@@ -898,7 +898,7 @@
  {
   "id": "16520:14b9",
   "jp": "そのために貴重な鉱石が無駄に",
-  "en": "",
+  "en": "And when I think of that precious ore being wasted on it, I just can't get in the mood.",
   "ctx": "#10",
   "msg": "1510"
  },
@@ -926,7 +926,7 @@
  {
   "id": "16520:1536",
   "jp": "い、いわせておけば…",
-  "en": "",
+  "en": "Y-You dare...! If you want to live a long life, be quiet and do as you're told!",
   "ctx": "#10",
   "msg": "158d"
  },
@@ -954,7 +954,7 @@
  {
   "id": "16520:15ad",
   "jp": "能が無い脅しだな。",
-  "en": "",
+  "en": "Not much imagination in that threat. This is why I can't stand you lot.",
   "ctx": "#10",
   "msg": "15e9"
  },
@@ -975,7 +975,7 @@
  {
   "id": "16520:160f",
   "jp": "口の減らんじじいだ。",
-  "en": "",
+  "en": "You never run out of lip, old man. No matter. If you won't make them, it simply means you lose your life. Do as you please.",
   "ctx": "#10",
   "msg": "1698"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "16520:16b8",
   "jp": "ああ、そうさせてもらうよ。",
-  "en": "",
+  "en": "Yes, I'll do just that.",
   "ctx": "#10",
   "msg": "16d5"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "16520:1747",
   "jp": "そろそろ出てきたらどうだ。",
-  "en": "",
+  "en": "Isn't it time you came out? I know perfectly well that you followed us.",
   "ctx": "#10",
   "msg": "179a"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "16520:182d",
   "jp": "ここまでのこのこついてくるとは",
-  "en": "",
+  "en": "Blundering after us all the way in here... It seems you're not as clever as I thought.",
   "ctx": "#10",
   "msg": "188a"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "16520:18b0",
   "jp": "敵のど真ん中だろうが",
-  "en": "",
+  "en": "Smack in the middle of the enemy or not, it's all the same to me. Don't go acting tough just 'cause you're back home.",
   "ctx": "#10",
   "msg": "191c"
  },
@@ -1129,7 +1129,7 @@
  {
   "id": "16520:1942",
   "jp": "もうこれ以上、",
-  "en": "",
+  "en": "I'll not have you interfere with our plans any longer. You will disappear, here and now.",
   "ctx": "#10",
   "msg": "1997"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "16520:19bd",
   "jp": "今日こそとっつかまえてやるぜ、",
-  "en": "",
+  "en": "Today's the day I catch ya, bird-brain!",
   "ctx": "#10",
   "msg": "19ef"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "16520:1b88",
   "jp": "なかなか見事なものだ。",
-  "en": "",
+  "en": "Quite impressive. But you still waste a lot of movement. Think about fighting in a way that makes better use of what a sword can do.",
   "ctx": "#30",
   "msg": "1c0a"
  },
@@ -1213,7 +1213,7 @@
  {
   "id": "16520:1c30",
   "jp": "あんたは？",
-  "en": "",
+  "en": "Who are you?",
   "ctx": "#30",
   "msg": "1c3d"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "16520:1c5d",
   "jp": "警戒せんでもいい。",
-  "en": "",
+  "en": "No need to be on your guard. I'm Gaia. I work as a smith.",
   "ctx": "#30",
   "msg": "1ca6"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "16520:1ccc",
   "jp": "なんでこんなところに？",
-  "en": "",
+  "en": "What are you doing in a place like this?",
   "ctx": "#30",
   "msg": "1ce5"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "16520:1d09",
   "jp": "武器を作れと無理矢理に",
-  "en": "",
+  "en": "They dragged me here by force to make weapons for them. A real nuisance, it was.",
   "ctx": "#30",
   "msg": "1d58"
  },
@@ -1297,7 +1297,7 @@
  {
   "id": "16520:1d7e",
   "jp": "武器…",
-  "en": "",
+  "en": "Weapons... I get it. So that's why they stole the ore.",
   "ctx": "#30",
   "msg": "1dbb"
  },
@@ -1325,7 +1325,7 @@
  {
   "id": "16520:1ddf",
   "jp": "もう五年も捕まっとったんだが、",
-  "en": "",
+  "en": "They've had me locked up for five years now. At last I can get outside. I'm grateful to you.",
   "ctx": "#30",
   "msg": "1e36"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "16520:1e5c",
   "jp": "五年も…",
-  "en": "",
+  "en": "Five years... You've been shut up in here that whole time?",
   "ctx": "#30",
   "msg": "1e9b"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "16520:1ebf",
   "jp": "まあな。",
-  "en": "",
+  "en": "More or less.",
   "ctx": "#30",
   "msg": "1eca"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "16520:1f05",
   "jp": "戻るあてはあるのかい？",
-  "en": "",
+  "en": "You got anywhere to go back to?",
   "ctx": "#30",
   "msg": "1f1e"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "16520:1f42",
   "jp": "いや、",
-  "en": "",
+  "en": "No. I was always on my own. I've no family waiting, and no home.",
   "ctx": "#30",
   "msg": "1f95"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "16520:1fbb",
   "jp": "そっか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#30",
   "msg": "1fc6"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "16520:1fe7",
   "jp": "あのさ、",
-  "en": "",
+  "en": "Say, why don't ya come to Daland with me?",
   "ctx": "#30",
   "msg": "2026"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "16520:204a",
   "jp": "ダーラント、王都にか？",
-  "en": "",
+  "en": "Daland? The royal capital, you mean?",
   "ctx": "#30",
   "msg": "2063"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "16520:2089",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. You're a smith, right, old man? Then I know a place where you can find work and a home all in one go.",
   "ctx": "#30",
   "msg": "210c"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "16520:2130",
   "jp": "ふむ、そうだな。",
-  "en": "",
+  "en": "Hmm, I see. If the man who saved me says so, I'll take him up on his kindness.",
   "ctx": "#30",
   "msg": "218b"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "16520:21b1",
   "jp": "恩人だなんて、そんな…",
-  "en": "",
+  "en": "'Saved' you? Aw, it wasn't anything like that... Oh, I'm Crave. Nice to meet ya.",
   "ctx": "#30",
   "msg": "2204"
  },
@@ -1598,14 +1598,14 @@
  {
   "id": "16520:2228",
   "jp": "ああ、よろしく。",
-  "en": "",
+  "en": "Yes, likewise.",
   "ctx": "#30",
   "msg": "223b"
  },
  {
   "id": "16520:2247",
   "jp": "それでは",
-  "en": "",
+  "en": "Well then, I'll have you show me the way to Daland, Crave-kun.",
   "ctx": "#30",
   "msg": "2290"
  },

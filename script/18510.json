@@ -9,7 +9,7 @@
  {
   "id": "18510:015f",
   "jp": "隠したってためにならねえぜ。",
-  "en": "",
+  "en": "Hidin' stuff won't do ya no good. Hurry up and hand it over.",
   "ctx": "#10",
   "msg": "01a3"
  },
@@ -30,7 +30,7 @@
  {
   "id": "18510:01c9",
   "jp": "もうなにもない。",
-  "en": "",
+  "en": "There's nothing left! You lot have already taken every last thing we had!",
   "ctx": "#10",
   "msg": "0227"
  },
@@ -65,7 +65,7 @@
  {
   "id": "18510:0249",
   "jp": "ふん、",
-  "en": "",
+  "en": "Hmph. Talk about a dirt-poor village. Nothin' worth any money, and not a woman in sight.",
   "ctx": "#10",
   "msg": "02a9"
  },
@@ -93,7 +93,7 @@
  {
   "id": "18510:02b5",
   "jp": "こんなとこ襲って",
-  "en": "",
+  "en": "What the hell's the point of raidin' a dump like this?",
   "ctx": "#10",
   "msg": "02ed"
  },
@@ -114,7 +114,7 @@
  {
   "id": "18510:0311",
   "jp": "黙って指示に従え。",
-  "en": "",
+  "en": "Shut up and follow orders. You have been paid for the job.",
   "ctx": "#10",
   "msg": "034d"
  },
@@ -135,7 +135,7 @@
  {
   "id": "18510:0392",
   "jp": "なぁ、あんた一体",
-  "en": "",
+  "en": "Hey, just what are you thinkin', anyway? You pay us to raid this place, and then you say we can keep whatever we loot.",
   "ctx": "#10",
   "msg": "041f"
  },
@@ -170,7 +170,7 @@
  {
   "id": "18510:042b",
   "jp": "ま、俺達にとっちゃ",
-  "en": "",
+  "en": "Sure, it's a sweet job for us, but when a deal's nothin' but sweet, it kinda gives me the creeps. Ain't there some catch to it?",
   "ctx": "#10",
   "msg": "04c6"
  },
@@ -212,7 +212,7 @@
  {
   "id": "18510:04ea",
   "jp": "道具が余計なことを",
-  "en": "",
+  "en": "Tools would do better not to think about needless things.",
   "ctx": "#10",
   "msg": "051a"
  },
@@ -226,7 +226,7 @@
  {
   "id": "18510:0526",
   "jp": "盗みか殺ししか出来ない",
-  "en": "",
+  "en": "Stealing and killing are all you can do. Put those brains of yours to work and nothing will come out. It is a waste of effort.",
   "ctx": "#10",
   "msg": "0596"
  },
@@ -261,7 +261,7 @@
  {
   "id": "18510:05b8",
   "jp": "なんだとこの野郎！",
-  "en": "",
+  "en": "What'd you say, you bastard!?",
   "ctx": "#10",
   "msg": "05cd"
  },
@@ -275,7 +275,7 @@
  {
   "id": "18510:0612",
   "jp": "俺達はあんたの道具に",
-  "en": "",
+  "en": "We ain't your tools, and we never said we were. We took a deal, that's all.",
   "ctx": "#10",
   "msg": "0663"
  },
@@ -303,7 +303,7 @@
  {
   "id": "18510:0687",
   "jp": "金で買われて何でもやる奴は",
-  "en": "",
+  "en": "Men who do anything for money are nothing but tools. And the lowest kind, at that.",
   "ctx": "#10",
   "msg": "06da"
  },
@@ -331,7 +331,7 @@
  {
   "id": "18510:06fc",
   "jp": "死にたいらしいな、あんた。",
-  "en": "",
+  "en": "You must wanna die, pal.",
   "ctx": "#10",
   "msg": "0719"
  },
@@ -345,7 +345,7 @@
  {
   "id": "18510:073f",
   "jp": "た、助けてくれぇ！！",
-  "en": "",
+  "en": "H-Help meee!!",
   "ctx": "#10",
   "msg": "0756"
  },
@@ -359,7 +359,7 @@
  {
   "id": "18510:080c",
   "jp": "あっ、じじぃ！！",
-  "en": "",
+  "en": "Hey! Get back here, geezer!!",
   "ctx": "#10",
   "msg": "081f"
  },
@@ -373,7 +373,7 @@
  {
   "id": "18510:0895",
   "jp": "た、助けて下され。",
-  "en": "",
+  "en": "H-Help me, I beg of you.",
   "ctx": "#10",
   "msg": "08aa"
  },
@@ -387,7 +387,7 @@
  {
   "id": "18510:08d0",
   "jp": "早く安全なところへ。",
-  "en": "",
+  "en": "Quickly, get to safety.",
   "ctx": "#10",
   "msg": "08e7"
  },
@@ -401,7 +401,7 @@
  {
   "id": "18510:0997",
   "jp": "あなた達ですね、",
-  "en": "",
+  "en": "So you're the ones who have been ravaging the area around the capital of late.",
   "ctx": "#10",
   "msg": "09e2"
  },
@@ -429,7 +429,7 @@
  {
   "id": "18510:0a04",
   "jp": "ふん、ダーラントの騎士でも",
-  "en": "",
+  "en": "Hmph. Here I thought it was a knight of Daland, and it's just some adventurer. We got no time for you. We'll let ya go, so run on home.",
   "ctx": "#10",
   "msg": "0a90"
  },
@@ -464,7 +464,7 @@
  {
   "id": "18510:0ab2",
   "jp": "こんな貧乏村を救ったところで",
-  "en": "",
+  "en": "Savin' a dirt-poor village like this won't earn ya much. Smart thing to do is go home before ya get hurt and regret it.",
   "ctx": "#10",
   "msg": "0b34"
  },
@@ -499,7 +499,7 @@
  {
   "id": "18510:0b56",
   "jp": "綺麗な顔してるんだ、",
-  "en": "",
+  "en": "Be a shame to put a scratch on that pretty face, wouldn't it?",
   "ctx": "#10",
   "msg": "0b90"
  },
@@ -520,7 +520,7 @@
  {
   "id": "18510:0bb6",
   "jp": "ご心配には及びません。",
-  "en": "",
+  "en": "Your concern is unnecessary. I've been hired by the state to dispose of you. There's quite a handsome price on those heads of yours, you know.",
   "ctx": "#10",
   "msg": "0c55"
  },
@@ -562,7 +562,7 @@
  {
   "id": "18510:0c77",
   "jp": "ほぉ、賞金がついたのか。",
-  "en": "",
+  "en": "Ohh, a bounty, huh? Guess we've gone and got famous.",
   "ctx": "#10",
   "msg": "0cb7"
  },
@@ -583,7 +583,7 @@
  {
   "id": "18510:0cd9",
   "jp": "じゃ、",
-  "en": "",
+  "en": "Then let's push that price up a bit more.",
   "ctx": "#10",
   "msg": "0d05"
  },
@@ -604,7 +604,7 @@
  {
   "id": "18510:0d27",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah, let's.",
   "ctx": "#10",
   "msg": "0d34"
  },
@@ -618,7 +618,7 @@
  {
   "id": "18510:0e7f",
   "jp": "大したものだ。",
-  "en": "",
+  "en": "Impressive. With strength like that, why do you let yourself be used for money?",
   "ctx": "#10",
   "msg": "0eeb"
  },
@@ -653,7 +653,7 @@
  {
   "id": "18510:0f11",
   "jp": "家庭の事情があるんですよ。",
-  "en": "",
+  "en": "I have my family circumstances. Now then, I'll have you prepare yourself as well.",
   "ctx": "#10",
   "msg": "0f66"
  },
@@ -681,7 +681,7 @@
  {
   "id": "18510:0f8a",
   "jp": "そうはいかん。",
-  "en": "",
+  "en": "I think not. I still have work to do. We will settle this another time.",
   "ctx": "#10",
   "msg": "0fe1"
  },
@@ -709,7 +709,7 @@
  {
   "id": "18510:104b",
   "jp": "待てっ！！",
-  "en": "",
+  "en": "Wait!!",
   "ctx": "#10",
   "msg": "1058"
  },
@@ -723,7 +723,7 @@
  {
   "id": "18510:11b8",
   "jp": "邪魔が入っただと？",
-  "en": "",
+  "en": "Someone interfered, you say?",
   "ctx": "#10",
   "msg": "11cd"
  },
@@ -737,7 +737,7 @@
  {
   "id": "18510:11f1",
   "jp": "道具が壊れただけです。",
-  "en": "",
+  "en": "Some tools broke, that is all. They are soon replaced, and it will not hinder the plan.",
   "ctx": "#10",
   "msg": "1252"
  },
@@ -765,7 +765,7 @@
  {
   "id": "18510:1272",
   "jp": "ふん、使えん奴だな。",
-  "en": "",
+  "en": "Hmph. You're useless.",
   "ctx": "#10",
   "msg": "1289"
  },
@@ -793,7 +793,7 @@
  {
   "id": "18510:12d8",
   "jp": "つけられていたことに",
-  "en": "",
+  "en": "Did you not notice that you were being followed?",
   "ctx": "#10",
   "msg": "130c"
  },
@@ -814,7 +814,7 @@
  {
   "id": "18510:1330",
   "jp": "馬鹿な！",
-  "en": "",
+  "en": "Impossible!",
   "ctx": "#10",
   "msg": "133b"
  },
@@ -828,7 +828,7 @@
  {
   "id": "18510:13b8",
   "jp": "この不始末、",
-  "en": "",
+  "en": "How do you intend to answer for this blunder?",
   "ctx": "#10",
   "msg": "13e2"
  },
@@ -863,7 +863,7 @@
  {
   "id": "18510:1435",
   "jp": "なるほど、",
-  "en": "",
+  "en": "I see. So there was still someone behind the scenes. I'll have you give yourself up, too.",
   "ctx": "#10",
   "msg": "1488"
  },
@@ -891,7 +891,7 @@
  {
   "id": "18510:14ac",
   "jp": "ふん、観念するのはお前だ。",
-  "en": "",
+  "en": "Hmph. It is you who will give up.",
   "ctx": "#10",
   "msg": "14c9"
  },
@@ -905,7 +905,7 @@
  {
   "id": "18510:15cc",
   "jp": "首だけはダーラントに",
-  "en": "",
+  "en": "I will send your head, at least, back to Daland. Be grateful for that.",
   "ctx": "#10",
   "msg": "1617"
  },
@@ -933,7 +933,7 @@
  {
   "id": "18510:16d8",
   "jp": "あなたは何者です。",
-  "en": "",
+  "en": "Who are you?",
   "ctx": "#30",
   "msg": "16ed"
  },
@@ -947,7 +947,7 @@
  {
   "id": "18510:170d",
   "jp": "名乗るとでも思ったのか。",
-  "en": "",
+  "en": "Did you think I would give my name?",
   "ctx": "#30",
   "msg": "1728"
  },
@@ -961,7 +961,7 @@
  {
   "id": "18510:174e",
   "jp": "思いませんよ。",
-  "en": "",
+  "en": "No, I didn't. I hear that the people of Despina are tight-lipped.",
   "ctx": "#30",
   "msg": "178c"
  },
@@ -989,7 +989,7 @@
  {
   "id": "18510:17c1",
   "jp": "どこまで知っている。",
-  "en": "",
+  "en": "How much do you know?",
   "ctx": "#30",
   "msg": "17d8"
  },
@@ -1003,7 +1003,7 @@
  {
   "id": "18510:17fe",
   "jp": "言うと思いますか。",
-  "en": "",
+  "en": "Do you think I would say?",
   "ctx": "#30",
   "msg": "1813"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "18510:1833",
   "jp": "ふん、まぁいい。",
-  "en": "",
+  "en": "Hmph. Very well. Even if you know, there is nothing you can do about it.",
   "ctx": "#30",
   "msg": "1871"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "18510:1897",
   "jp": "あなたが何を企んでいるのかは",
-  "en": "",
+  "en": "I don't know what you're plotting, but if you mean to do Daland harm, I cannot allow it.",
   "ctx": "#30",
   "msg": "1916"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "18510:1936",
   "jp": "ふん、騎士のようなことを言う。",
-  "en": "",
+  "en": "Hmph. You talk like a knight.",
   "ctx": "#30",
   "msg": "1957"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "18510:197d",
   "jp": "さぁ、剣を抜いて下さい。",
-  "en": "",
+  "en": "Now, draw your sword.",
   "ctx": "#30",
   "msg": "1998"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "18510:19b8",
   "jp": "勝負はおあずけだ。",
-  "en": "",
+  "en": "Our duel must wait. I should like to cross swords with you, but now is not yet the time.",
   "ctx": "#30",
   "msg": "1a17"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "18510:1b29",
   "jp": "待てっ！",
-  "en": "",
+  "en": "Wait!",
   "ctx": "#10",
   "msg": "1b34"
  },
@@ -1136,14 +1136,14 @@
  {
   "id": "18510:1c6e",
   "jp": "逃げられたか…",
-  "en": "",
+  "en": "He got away...",
   "ctx": "#10",
   "msg": "1c7f"
  },
  {
   "id": "18510:1c8b",
   "jp": "あの容姿からしてデスピナの",
-  "en": "",
+  "en": "From his looks, he's a Despinan, there's no mistaking it...",
   "ctx": "#10",
   "msg": "1ccd"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "18510:1cd9",
   "jp": "となると、デスピナが糸を引いて",
-  "en": "",
+  "en": "Which would mean that Despina is pulling the strings and working to sow disorder here.",
   "ctx": "#10",
   "msg": "1d38"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "18510:1d44",
   "jp": "ふぅ、面倒に巻き込まれるのは",
-  "en": "",
+  "en": "Haah... I'd so much rather not be dragged into any trouble...",
   "ctx": "#10",
   "msg": "1d80"
  },

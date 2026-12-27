@@ -9,7 +9,7 @@
  {
   "id": "12360:0068",
   "jp": "な、なんだ？",
-  "en": "",
+  "en": "Wh-what's that?",
   "ctx": "#30",
   "msg": "0077"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12360:009b",
   "jp": "あはははははははははは。",
-  "en": "",
+  "en": "Ahahahahahahahahaha!",
   "ctx": "#30",
   "msg": "00b6"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12360:00da",
   "jp": "あ、あの声は",
-  "en": "",
+  "en": "Th-that voice...",
   "ctx": "#30",
   "msg": "00e9"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12360:0134",
   "jp": "ひゃうーーーーーーーっ。",
-  "en": "",
+  "en": "Hyahooooooooo!",
   "ctx": "#30",
   "msg": "014f"
  },
@@ -65,20 +65,20 @@
  {
   "id": "12360:0173",
   "jp": "な、なにやってるんだ、ベルダの奴…",
-  "en": "",
+  "en": "Wh-what does Velda think she's doing...?",
   "ctx": "#30",
   "msg": "0198"
  },
  {
   "id": "12360:01d2",
   "jp": "!0止めよう",
-  "en": "",
+  "en": "Stop her",
   "ctx": "#E0"
  },
  {
   "id": "12360:01e5",
   "jp": "逃げよう",
-  "en": "",
+  "en": "Run away",
   "ctx": "#E0"
  },
  {
@@ -91,7 +91,7 @@
  {
   "id": "12360:023e",
   "jp": "!2このままじゃ店を破壊しかねんな…",
-  "en": "",
+  "en": "She'll wreck the place at this rate... No choice. I'll have to stop her.",
   "ctx": "#30",
   "msg": "0280"
  },
@@ -105,7 +105,7 @@
  {
   "id": "12360:028c",
   "jp": "しかし、なんでこんなことになったんだ。",
-  "en": "",
+  "en": "But how did it ever come to this?",
   "ctx": "#30",
   "msg": "02b5"
  },
@@ -126,7 +126,7 @@
  {
   "id": "12360:02ed",
   "jp": "うひゃひゃひゃひゃひゃひゃひゃ。",
-  "en": "",
+  "en": "Uhyahyahyahyahyahyahya!",
   "ctx": "#30",
   "msg": "0310"
  },
@@ -140,7 +140,7 @@
  {
   "id": "12360:0334",
   "jp": "銃でも持ってきた方がよかったかな、",
-  "en": "",
+  "en": "Maybe I should have brought a gun, come to think of it.",
   "ctx": "#30",
   "msg": "0370"
  },
@@ -161,7 +161,7 @@
  {
   "id": "12360:0394",
   "jp": "あ～っ、アレフじゃなぁい。",
-  "en": "",
+  "en": "Heyyy, if it isn't Aaalef! What're you doing in a place like thiiis?",
   "ctx": "#30",
   "msg": "03de"
  },
@@ -182,7 +182,7 @@
  {
   "id": "12360:0402",
   "jp": "なにをやってんだか。",
-  "en": "",
+  "en": "What are you playing at? That's enough. We're going home.",
   "ctx": "#30",
   "msg": "0438"
  },
@@ -203,7 +203,7 @@
  {
   "id": "12360:045c",
   "jp": "え～っ、なにいってんのよぉ。",
-  "en": "",
+  "en": "Whaaat? What're you talking abouuut? The fun's just getting staaarted!",
   "ctx": "#30",
   "msg": "04a2"
  },
@@ -224,7 +224,7 @@
  {
   "id": "12360:04c6",
   "jp": "いいから帰るぞ。",
-  "en": "",
+  "en": "Never mind that. We're going home.",
   "ctx": "#30",
   "msg": "04d9"
  },
@@ -238,7 +238,7 @@
  {
   "id": "12360:04fd",
   "jp": "ええっ、ちょ、ちょっとぉ、",
-  "en": "",
+  "en": "Whaaa, h-heyyy! Ah, watch where you're grabbiiing...",
   "ctx": "#30",
   "msg": "0545"
  },
@@ -259,7 +259,7 @@
  {
   "id": "12360:0576",
   "jp": "やかましい、さっさと来いっ！",
-  "en": "",
+  "en": "Shut up and come on!",
   "ctx": "#30",
   "msg": "0595"
  },
@@ -287,7 +287,7 @@
  {
   "id": "12360:05f2",
   "jp": "結局、この日はベルダの介抱に費やされた。",
-  "en": "",
+  "en": "In the end, I spent the whole day looking after Velda. What a way to use a precious day off...",
   "ctx": "#30",
   "msg": "064c"
  },
@@ -315,7 +315,7 @@
  {
   "id": "12360:06c7",
   "jp": "ほっとこう。",
-  "en": "",
+  "en": "I'll leave her be. She seems to be having fun. And who knows what she'd do to me if I tried to stop her.",
   "ctx": "#30",
   "msg": "0728"
  },
@@ -336,7 +336,7 @@
  {
   "id": "12360:0734",
   "jp": "じゃ、ベルダさん、さよならぁ…",
-  "en": "",
+  "en": "Well then, goodbye, Velda-san...",
   "ctx": "#30",
   "msg": "0755"
  }

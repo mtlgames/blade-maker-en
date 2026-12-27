@@ -9,14 +9,14 @@
  {
   "id": "17560:00ae",
   "jp": "俺を呼ぶのは、あれか…",
-  "en": "",
+  "en": "Is that what's calling me...",
   "ctx": "#10",
   "msg": "00c7"
  },
  {
   "id": "17560:00d3",
   "jp": "あの中にいる何かが俺を",
-  "en": "",
+  "en": "Something inside there is calling me. Why...",
   "ctx": "#10",
   "msg": "0112"
  },
@@ -37,7 +37,7 @@
  {
   "id": "17560:011e",
   "jp": "あんなものは知らない、",
-  "en": "",
+  "en": "I don't know that thing. I've never even seen it... I shouldn't have.",
   "ctx": "#10",
   "msg": "0158"
  },
@@ -51,7 +51,7 @@
  {
   "id": "17560:0164",
   "jp": "だが、俺はあそこへ行かねば",
-  "en": "",
+  "en": "But I have to go there. Yes. I must go.",
   "ctx": "#10",
   "msg": "01b9"
  },
@@ -86,7 +86,7 @@
  {
   "id": "17560:0327",
   "jp": "遺跡…か？",
-  "en": "",
+  "en": "Ruins...? What could there be in a place like this?",
   "ctx": "#10",
   "msg": "036e"
  },
@@ -107,14 +107,14 @@
  {
   "id": "17560:037a",
   "jp": "いったい何が俺を呼んでいると？",
-  "en": "",
+  "en": "What is it that's calling me?",
   "ctx": "#10",
   "msg": "039b"
  },
  {
   "id": "17560:03a7",
   "jp": "………",
-  "en": "",
+  "en": "...Farther in. Is it in there, farther in?",
   "ctx": "#10",
   "msg": "03d5"
  },
@@ -135,7 +135,7 @@
  {
   "id": "17560:043d",
   "jp": "間違いないな、",
-  "en": "",
+  "en": "No mistake. There is something farther in, and it is calling me.",
   "ctx": "#10",
   "msg": "048c"
  },
@@ -177,7 +177,7 @@
  {
   "id": "17560:04e9",
   "jp": "行ってみるしかないな。",
-  "en": "",
+  "en": "I'll have to go and see. Then I should understand.",
   "ctx": "#10",
   "msg": "0525"
  },
@@ -191,7 +191,7 @@
  {
   "id": "17560:0531",
   "jp": "俺を呼ぶのは何者か、",
-  "en": "",
+  "en": "Who it is that calls me, and what it is they call me for...",
   "ctx": "#10",
   "msg": "057a"
  },
@@ -219,14 +219,14 @@
  {
   "id": "17560:0630",
   "jp": "長いな…",
-  "en": "",
+  "en": "It's long...",
   "ctx": "#30",
   "msg": "063b"
  },
  {
   "id": "17560:0647",
   "jp": "どこまで続くんだ、この回廊は。",
-  "en": "",
+  "en": "How far does this corridor go on? There's no end to it...",
   "ctx": "#30",
   "msg": "0689"
  },
@@ -247,7 +247,7 @@
  {
   "id": "17560:06ab",
   "jp": "もう少しだ。",
-  "en": "",
+  "en": "A little farther. What you seek is just ahead.",
   "ctx": "#30",
   "msg": "06e9"
  },
@@ -268,7 +268,7 @@
  {
   "id": "17560:0711",
   "jp": "求めるもの？",
-  "en": "",
+  "en": "What I seek? I have no such thing. Not anymore. There is nothing left to me now.",
   "ctx": "#30",
   "msg": "076c"
  },
@@ -296,7 +296,7 @@
  {
   "id": "17560:078e",
   "jp": "嘘だ。",
-  "en": "",
+  "en": "Lies. You are a great liar, Lasting.",
   "ctx": "#30",
   "msg": "07c0"
  },
@@ -317,7 +317,7 @@
  {
   "id": "17560:07e8",
   "jp": "嘘などではない。",
-  "en": "",
+  "en": "It is no lie.",
   "ctx": "#30",
   "msg": "07fb"
  },
@@ -331,7 +331,7 @@
  {
   "id": "17560:081d",
   "jp": "ではなぜここに来た。",
-  "en": "",
+  "en": "Then why did you come here? Why were you drawn to this voice, which answers those who seek power?",
   "ctx": "#30",
   "msg": "0874"
  },
@@ -352,7 +352,7 @@
  {
   "id": "17560:0880",
   "jp": "欲しいのだろう、力が。",
-  "en": "",
+  "en": "You want it, do you not? Power. You resent your own powerlessness.",
   "ctx": "#30",
   "msg": "08c0"
  },
@@ -373,7 +373,7 @@
  {
   "id": "17560:08e8",
   "jp": "違う。",
-  "en": "",
+  "en": "No.",
   "ctx": "#30",
   "msg": "08f1"
  },
@@ -387,7 +387,7 @@
  {
   "id": "17560:0913",
   "jp": "違わないさ。",
-  "en": "",
+  "en": "Yes. That is why you came here.",
   "ctx": "#30",
   "msg": "0947"
  },
@@ -401,7 +401,7 @@
  {
   "id": "17560:0953",
   "jp": "この私の前に。",
-  "en": "",
+  "en": "Here, before me.",
   "ctx": "#30",
   "msg": "0964"
  },
@@ -415,7 +415,7 @@
  {
   "id": "17560:09ad",
   "jp": "無力なる者よ。",
-  "en": "",
+  "en": "Powerless one. Speak your wish.",
   "ctx": "#30",
   "msg": "09d9"
  },
@@ -436,7 +436,7 @@
  {
   "id": "17560:0a01",
   "jp": "これは…",
-  "en": "",
+  "en": "What... is this?",
   "ctx": "#30",
   "msg": "0a1d"
  },
@@ -457,7 +457,7 @@
  {
   "id": "17560:0a3f",
   "jp": "求める者に、我は応じる。",
-  "en": "",
+  "en": "To those who seek, I respond. Those who desire honor. Those who desire power. Those who desire wealth. I answer them all.",
   "ctx": "#30",
   "msg": "0abe"
  },
@@ -492,7 +492,7 @@
  {
   "id": "17560:0aca",
   "jp": "無力なる者よ。",
-  "en": "",
+  "en": "Powerless one. Speak your wish.",
   "ctx": "#30",
   "msg": "0af6"
  },
@@ -513,14 +513,14 @@
  {
   "id": "17560:0b1e",
   "jp": "望みなど…",
-  "en": "",
+  "en": "I have no wish...",
   "ctx": "#30",
   "msg": "0b2b"
  },
  {
   "id": "17560:0b37",
   "jp": "俺の望み？",
-  "en": "",
+  "en": "My wish? What would I wish for now, after all this?",
   "ctx": "#30",
   "msg": "0b5f"
  },
@@ -534,7 +534,7 @@
  {
   "id": "17560:0b6b",
   "jp": "騎士の位か？",
-  "en": "",
+  "en": "My knighthood? I no longer care about that... I have no desire to go back to a place where I am not needed.",
   "ctx": "#30",
   "msg": "0bdf"
  },
@@ -562,7 +562,7 @@
  {
   "id": "17560:0beb",
   "jp": "そうだ、俺はもう必要とはされていない。",
-  "en": "",
+  "en": "That's right. I am no longer needed. And I no longer need the royal house, either.",
   "ctx": "#30",
   "msg": "0c45"
  },
@@ -583,7 +583,7 @@
  {
   "id": "17560:0c67",
   "jp": "汝が望みを述べよ。",
-  "en": "",
+  "en": "Speak your wish.",
   "ctx": "#30",
   "msg": "0c7c"
  },
@@ -597,7 +597,7 @@
  {
   "id": "17560:0ca4",
   "jp": "俺に破壊の力を。",
-  "en": "",
+  "en": "Give me the power of destruction. Daland... No, give me the power to destroy the whole continent.",
   "ctx": "#30",
   "msg": "0cf7"
  },
@@ -625,7 +625,7 @@
  {
   "id": "17560:0d19",
   "jp": "たやすいことだ。",
-  "en": "",
+  "en": "A simple matter.",
   "ctx": "#30",
   "msg": "0d2c"
  },
@@ -639,7 +639,7 @@
  {
   "id": "17560:0e60",
   "jp": "準備は出来ましたか？",
-  "en": "",
+  "en": "Are you ready?",
   "ctx": "#10",
   "msg": "0e77"
  },
@@ -653,7 +653,7 @@
  {
   "id": "17560:0e9b",
   "jp": "ああ、できてる。",
-  "en": "",
+  "en": "Yeah, it's ready.",
   "ctx": "#10",
   "msg": "0eae"
  },
@@ -667,7 +667,7 @@
  {
   "id": "17560:0ed4",
   "jp": "では行きましょう。",
-  "en": "",
+  "en": "Then let us go. If we dawdle, it may be too late.",
   "ctx": "#10",
   "msg": "0f25"
  },
@@ -702,7 +702,7 @@
  {
   "id": "17560:0f5e",
   "jp": "また戻ってこれるのかな…",
-  "en": "",
+  "en": "Will we ever come back here...",
   "ctx": "#10",
   "msg": "0f79"
  },
@@ -716,7 +716,7 @@
  {
   "id": "17560:0f9d",
   "jp": "俺達さえ無事ならなんとかなるさ。",
-  "en": "",
+  "en": "We'll manage, as long as we're alive.",
   "ctx": "#10",
   "msg": "0fc0"
  },
@@ -730,7 +730,7 @@
  {
   "id": "17560:0fe6",
   "jp": "その通りです。",
-  "en": "",
+  "en": "Quite so. If we can escape this calamity, the chance to start again will surely come.",
   "ctx": "#10",
   "msg": "1041"
  },
@@ -758,7 +758,7 @@
  {
   "id": "17560:1065",
   "jp": "急ごう、早くしないと俺達も",
-  "en": "",
+  "en": "Let's hurry. If we don't, we'll be in danger too.",
   "ctx": "#10",
   "msg": "1093"
  },
@@ -779,7 +779,7 @@
  {
   "id": "17560:119f",
   "jp": "脆いものだ。",
-  "en": "",
+  "en": "How fragile. Even a city built up over long ages crumbles in an instant.",
   "ctx": "#30",
   "msg": "11f8"
  },
@@ -800,7 +800,7 @@
  {
   "id": "17560:1204",
   "jp": "燃えるがいい。",
-  "en": "",
+  "en": "Burn. Leave nothing behind. Nothing at all.",
   "ctx": "#30",
   "msg": "1236"
  },
@@ -821,7 +821,7 @@
  {
   "id": "17560:1267",
   "jp": "全て、壊れてしまえ。",
-  "en": "",
+  "en": "Let everything break. Until nothing is left, until all of it is beyond repair.",
   "ctx": "#30",
   "msg": "12a5"
  },
@@ -842,7 +842,7 @@
  {
   "id": "17560:12c7",
   "jp": "満足か？",
-  "en": "",
+  "en": "Are you satisfied?",
   "ctx": "#30",
   "msg": "12d2"
  },
@@ -856,7 +856,7 @@
  {
   "id": "17560:12fa",
   "jp": "ああ、満足だ。",
-  "en": "",
+  "en": "Yes. I am satisfied.",
   "ctx": "#30",
   "msg": "130b"
  },
@@ -870,7 +870,7 @@
  {
   "id": "17560:132d",
   "jp": "全て破壊しろ。",
-  "en": "",
+  "en": "Destroy everything. For that is your wish.",
   "ctx": "#30",
   "msg": "1363"
  },
@@ -884,7 +884,7 @@
  {
   "id": "17560:136f",
   "jp": "自分を必要としない世界など、",
-  "en": "",
+  "en": "A world that does not need you is of no use to you.",
   "ctx": "#30",
   "msg": "13b1"
  },
@@ -898,7 +898,7 @@
  {
   "id": "17560:13bd",
   "jp": "全て燃やせ、破壊しろ。",
-  "en": "",
+  "en": "Burn it all. Destroy it.",
   "ctx": "#30",
   "msg": "13d6"
  },
@@ -912,7 +912,7 @@
  {
   "id": "17560:13fe",
   "jp": "ああ、こんな世界など全て塵に変えてやる。",
-  "en": "",
+  "en": "Yes. I'll turn this whole world to dust. Completely, with nothing left.",
   "ctx": "#30",
   "msg": "144a"
  },

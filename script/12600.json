@@ -9,7 +9,7 @@
  {
   "id": "12600:0098",
   "jp": "!2これから先は長いけど、",
-  "en": "",
+  "en": "There's a long road ahead, so let's give it our best, okay?",
   "ctx": "#10",
   "msg": "00d4"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12600:00e0",
   "jp": "ちゃんと店を開けてればお得意",
-  "en": "",
+  "en": "Keep the shop open and the regulars will come back, so if we make good things and sell them at a fair price, we'll pay off that debt in no time.",
   "ctx": "#10",
   "msg": "0189"
  },
@@ -65,7 +65,7 @@
  {
   "id": "12600:01b7",
   "jp": "!2冒険者にアイテムを売るときは、",
-  "en": "",
+  "en": "When you sell to adventurers, push the items you want to turn into best-sellers.",
   "ctx": "#10",
   "msg": "0214"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12600:0220",
   "jp": "冒険者に使って貰って、アイテム",
-  "en": "",
+  "en": "If adventurers use an item and it makes a name for itself, loads of customers will come in looking for it.",
   "ctx": "#10",
   "msg": "02a2"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12600:02d0",
   "jp": "!2売れなくなった商品は、交易商の",
-  "en": "",
+  "en": "If something stops selling, Grad-san, the trader, will give you cash for it.",
   "ctx": "#10",
   "msg": "0335"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12600:0341",
   "jp": "ただ、あんまりいい金額にはなら",
-  "en": "",
+  "en": "You won't get all that much for it, though.",
   "ctx": "#10",
   "msg": "0377"
  },
@@ -156,7 +156,7 @@
  {
   "id": "12600:0383",
   "jp": "でも、売れない物をいつまでも",
-  "en": "",
+  "en": "Still, it's a whole lot better than being stuck forever with things nobody buys.",
   "ctx": "#10",
   "msg": "03d8"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12600:0406",
   "jp": "!2職人さんが作れるアイテムは",
-  "en": "",
+  "en": "Buy books on weapons and items at the old bookshop, and our craftsmen can make more items.",
   "ctx": "#10",
   "msg": "046b"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12600:0477",
   "jp": "結構な出費になるけど、それを",
-  "en": "",
+  "en": "It's a big expense, but if you're stingy about it we can't make new items, so make sure you buy them!",
   "ctx": "#10",
   "msg": "04ff"
  },
@@ -240,7 +240,7 @@
  {
   "id": "12600:052d",
   "jp": "!2忙しくなってくると職人さんの",
-  "en": "",
+  "en": "When we get busy we'll be short of craftsmen, so if you get a chance to hire one, you've got to take it!",
   "ctx": "#10",
   "msg": "05bd"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12600:05c9",
   "jp": "ひょっとしたら、ものすごい人が",
-  "en": "",
+  "en": "There might be somebody amazing right here in town.",
   "ctx": "#10",
   "msg": "0611"
  },
@@ -289,7 +289,7 @@
  {
   "id": "12600:064a",
   "jp": "!2冒険者にアイテムを売るときは、",
-  "en": "",
+  "en": "When you sell to adventurers, it's better to knock a little off the price.",
   "ctx": "#10",
   "msg": "06a1"
  },
@@ -310,7 +310,7 @@
  {
   "id": "12600:06ad",
   "jp": "あの人たちは武器やアイテムを",
-  "en": "",
+  "en": "They use our gear, and that's advertising. As long as they do well, customers will come for the same items, and we'll make back a little loss like that in no time.",
   "ctx": "#10",
   "msg": "0779"
  },
@@ -359,7 +359,7 @@
  {
   "id": "12600:07b2",
   "jp": "!2今月末が借金の返済日だからね。",
-  "en": "",
+  "en": "The debt's due at the end of this month. Make sure you've got the money together!",
   "ctx": "#10",
   "msg": "080f"
  },
@@ -380,7 +380,7 @@
  {
   "id": "12600:081b",
   "jp": "忘れてないよね、アレフ？",
-  "en": "",
+  "en": "You remember, don't you, Alef?",
   "ctx": "#10",
   "msg": "0836"
  },
@@ -394,7 +394,7 @@
  {
   "id": "12600:0864",
   "jp": "!2なんとか借金が返せて良かった",
-  "en": "",
+  "en": "I'm so glad we managed to pay off the debt!",
   "ctx": "#10",
   "msg": "0894"
  },
@@ -408,7 +408,7 @@
  {
   "id": "12600:08a0",
   "jp": "これからは店が繁盛するように",
-  "en": "",
+  "en": "Now let's work hard and make this shop a big success!",
   "ctx": "#10",
   "msg": "08e2"
  },
@@ -429,7 +429,7 @@
  {
   "id": "12600:0910",
   "jp": "冒険者に武器を売るときには、",
-  "en": "",
+  "en": "When you sell weapons to adventurers, offer something better than what they've got.",
   "ctx": "#10",
   "msg": "0975"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12600:0981",
   "jp": "持ってる武器より劣る物を",
-  "en": "",
+  "en": "Nobody's going to buy it if it's worse than the weapon they already have.",
   "ctx": "#10",
   "msg": "09d2"
  },
@@ -478,7 +478,7 @@
  {
   "id": "12600:0a84",
   "jp": "!2冒険者っていうのは、国の騎士に",
-  "en": "",
+  "en": "Adventurers live off jobs you can't rely on knights for, like surveying ruins on the frontier or killing monsters in the settlements.",
   "ctx": "#10",
   "msg": "0b12"
  },
@@ -506,7 +506,7 @@
  {
   "id": "12600:0b1e",
   "jp": "ま、どんな危険なことでもお金に",
-  "en": "",
+  "en": "They'll do any dangerous job if it pays. But with their lives on the line, they're picky about their gear.",
   "ctx": "#10",
   "msg": "0ba2"
  },
@@ -534,7 +534,7 @@
  {
   "id": "12600:0bae",
   "jp": "半端な物を売りつけたら怒られ",
-  "en": "",
+  "en": "Sell them something shoddy and they'll be mad, so watch out.",
   "ctx": "#10",
   "msg": "0bf0"
  },
@@ -555,7 +555,7 @@
  {
   "id": "12600:0c1e",
   "jp": "!2５年くらい前までは、お客さんの",
-  "en": "",
+  "en": "Until five years ago or so, most customers were nobles or knights from the castle, but lately most are adventurers.",
   "ctx": "#10",
   "msg": "0cae"
  },
@@ -583,7 +583,7 @@
  {
   "id": "12600:0cba",
   "jp": "戦争が終わって平和が長いから",
-  "en": "",
+  "en": "The long peace means fewer knights, but the frontier's opening up, so adventurers are in more demand too, it seems.",
   "ctx": "#10",
   "msg": "0d65"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12600:0d93",
   "jp": "!2アイテムは、武器と違って利益が",
-  "en": "",
+  "en": "Items make less profit than weapons, but lots of people want them, so keep some made.",
   "ctx": "#10",
   "msg": "0e04"
  },
@@ -646,7 +646,7 @@
  {
   "id": "12600:0e10",
   "jp": "特に薬はどんな人にとっても",
-  "en": "",
+  "en": "Medicine especially is something everybody needs, so try not to ever run out.",
   "ctx": "#10",
   "msg": "0e77"
  },
@@ -674,7 +674,7 @@
  {
   "id": "12600:0ea5",
   "jp": "!2アレフは一般のお客さんの相手は",
-  "en": "",
+  "en": "You don't deal with ordinary customers, Alef, so you might not know, but ignore them and the shop won't do well.",
   "ctx": "#10",
   "msg": "0f39"
  },
@@ -702,7 +702,7 @@
  {
   "id": "12600:0f45",
   "jp": "お客さんを呼ぶためには、",
-  "en": "",
+  "en": "To bring in customers, first, stock good products. Sell them at fair prices. And make the shop an easy place to walk into.",
   "ctx": "#10",
   "msg": "0fe0"
  },
@@ -737,14 +737,14 @@
  {
   "id": "12600:0fec",
   "jp": "このへんに気をつけておいてね。",
-  "en": "",
+  "en": "Keep those things in mind!",
   "ctx": "#10",
   "msg": "100d"
  },
  {
   "id": "12600:1019",
   "jp": "ま、もう一つ条件として、",
-  "en": "",
+  "en": "Oh, and there's one more condition: a cute girl at the counter. But we've already got that one covered!",
   "ctx": "#10",
   "msg": "1095"
  },
@@ -779,7 +779,7 @@
  {
   "id": "12600:10c3",
   "jp": "!2そーいやアロアってばアレフが",
-  "en": "",
+  "en": "Come to think of it, Aroa's been in a great mood ever since you came home, Alef. She must be really happy.",
   "ctx": "#10",
   "msg": "113d"
  },
@@ -807,7 +807,7 @@
  {
   "id": "12600:1149",
   "jp": "いいよねぇ、妹がいるって。",
-  "en": "",
+  "en": "It must be so nice to have a little sister. I'm an only child, so I'm super jealous!",
   "ctx": "#10",
   "msg": "11ac"
  },
@@ -835,7 +835,7 @@
  {
   "id": "12600:11da",
   "jp": "!2そういえばクリフさんって、",
-  "en": "",
+  "en": "You know, Cliff-san sometimes talked about you, Alef.",
   "ctx": "#10",
   "msg": "1220"
  },
@@ -849,7 +849,7 @@
  {
   "id": "12600:122c",
   "jp": "親に逆らう放蕩者だ、とか",
-  "en": "",
+  "en": "You were a wastrel who defied his father, an idiot son he'd disowned, a hopeless good-for-nothing...",
   "ctx": "#10",
   "msg": "129e"
  },
@@ -877,7 +877,7 @@
  {
   "id": "12600:12aa",
   "jp": "でも決まって最後には",
-  "en": "",
+  "en": "But he always ended by saying that when you came home, he'd punch you for sure.",
   "ctx": "#10",
   "msg": "12f5"
  },
@@ -898,7 +898,7 @@
  {
   "id": "12600:1301",
   "jp": "なんだかんだ言っても、",
-  "en": "",
+  "en": "Whatever he said, I think he always believed you'd come home, Alef.",
   "ctx": "#10",
   "msg": "1354"
  },
@@ -926,7 +926,7 @@
  {
   "id": "12600:13a3",
   "jp": "古書店で売ってる『武器の本』",
-  "en": "",
+  "en": "The Weapon Book at the old bookshop tells how to make weapons we don't carry yet!",
   "ctx": "#10",
   "msg": "140e"
  },
@@ -947,7 +947,7 @@
  {
   "id": "12600:141a",
   "jp": "その本があれば新しい商品を作る",
-  "en": "",
+  "en": "With that book, we might be able to make new products.",
   "ctx": "#10",
   "msg": "1460"
  },
@@ -968,7 +968,7 @@
  {
   "id": "12600:14af",
   "jp": "『調剤の本（上）』っていうのが",
-  "en": "",
+  "en": "The old bookshop's selling Pharmacy I. It tells how to make medicine and items from other countries, I hear.",
   "ctx": "#10",
   "msg": "153d"
  },
@@ -996,7 +996,7 @@
  {
   "id": "12600:1549",
   "jp": "その本があれば、新しい商品を",
-  "en": "",
+  "en": "If we had that book, don't you think we could come up with new products?",
   "ctx": "#10",
   "msg": "159e"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "12600:15ed",
   "jp": "古書店で売ってる",
-  "en": "",
+  "en": "They sell Business I at the old bookshop. I hear it tells you how to make a shop that gets lots of customers.",
   "ctx": "#10",
   "msg": "1682"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "12600:168e",
   "jp": "アレフはそれを呼んで勉強した",
-  "en": "",
+  "en": "Maybe you ought to read it and study up, Alef.",
   "ctx": "#10",
   "msg": "16ce"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "12600:16fc",
   "jp": "古書店に『調剤の本（下）』が",
-  "en": "",
+  "en": "Looks like Pharmacy II is in at the old bookshop.",
   "ctx": "#10",
   "msg": "1736"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "12600:1742",
   "jp": "今度は遺跡から見つかった",
-  "en": "",
+  "en": "This one's even got research on items found in the ruins, they say.",
   "ctx": "#10",
   "msg": "179f"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "12600:17cd",
   "jp": "お店をいかに上手く経営",
-  "en": "",
+  "en": "I hear the old bookshop got in a book on how to run a shop really well.",
   "ctx": "#10",
   "msg": "1822"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "12600:182e",
   "jp": "本の名前は確か",
-  "en": "",
+  "en": "I think it was called Business II, maybe?",
   "ctx": "#10",
   "msg": "1866"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "12600:1872",
   "jp": "それを読んで勉強してみれば？",
-  "en": "",
+  "en": "Why not read it and study up? I bet even more customers would come.",
   "ctx": "#10",
   "msg": "18db"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "12600:1909",
   "jp": "来週当たりに冒険者がくるんじゃ",
-  "en": "",
+  "en": "Maybe some adventurers will come by around next week. It's about time they turned up, I think.",
   "ctx": "#10",
   "msg": "1975"
  },
@@ -1213,7 +1213,7 @@
  {
   "id": "12600:1981",
   "jp": "なにか売りたいものがあるん",
-  "en": "",
+  "en": "If there's anything you want to sell them, you'd better get it made.",
   "ctx": "#10",
   "msg": "19d8"
  },
@@ -1241,7 +1241,7 @@
  {
   "id": "12600:1a76",
   "jp": "!2借金の額は莫大ですが、それほど",
-  "en": "",
+  "en": "The debt is enormous, but you need not worry unduly.",
   "ctx": "#10",
   "msg": "1abc"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "12600:1ac8",
   "jp": "クリフ様についていた顧客の方々",
-  "en": "",
+  "en": "If only Cliff-sama's old clients return to us, I am sure we will be able to repay it before long.",
   "ctx": "#10",
   "msg": "1b46"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "12600:1b52",
   "jp": "ただ、そのためには冒険者に良い",
-  "en": "",
+  "en": "For that, however, we must sell adventurers good weapons and have them spread the word.",
   "ctx": "#10",
   "msg": "1bb9"
  },
@@ -1311,7 +1311,7 @@
  {
   "id": "12600:1be9",
   "jp": "!2お金は大切なものですが、時には",
-  "en": "",
+  "en": "Money is precious, but there are times when one must spend it boldly.",
   "ctx": "#10",
   "msg": "1c46"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "12600:1c52",
   "jp": "置いておくだけではただの死に金",
-  "en": "",
+  "en": "Left lying about, it is nothing but dead money.",
   "ctx": "#10",
   "msg": "1c90"
  },
@@ -1346,7 +1346,7 @@
  {
   "id": "12600:1c9c",
   "jp": "本当に生かす使い方をするのが",
-  "en": "",
+  "en": "What matters is to spend it so that it truly works for you.",
   "ctx": "#10",
   "msg": "1cd0"
  },
@@ -1367,7 +1367,7 @@
  {
   "id": "12600:1d00",
   "jp": "!2作れるアイテムが増えても、",
-  "en": "",
+  "en": "Even as you learn to make more items, you must refrain from making them at random.",
   "ctx": "#10",
   "msg": "1d5f"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "12600:1d6b",
   "jp": "不良在庫を抱えては、店の経営は",
-  "en": "",
+  "en": "No shop can survive if it is saddled with dead stock.",
   "ctx": "#10",
   "msg": "1dab"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "12600:1db7",
   "jp": "どのような商品が人気があるのか",
-  "en": "",
+  "en": "Judge which goods are popular, make them in suitable numbers, and sell at an honest price. That is the key.",
   "ctx": "#10",
   "msg": "1e45"
  },
@@ -1437,7 +1437,7 @@
  {
   "id": "12600:1e75",
   "jp": "!2誰かが欲しがっているものを作る",
-  "en": "",
+  "en": "Making what someone wants is one way to earn money, but making what everyone wants is more important still.",
   "ctx": "#10",
   "msg": "1f09"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "12600:1f15",
   "jp": "人気商品を上手く作り出せれば、",
-  "en": "",
+  "en": "If you succeed in making a popular product, sales will rise above the usual.",
   "ctx": "#10",
   "msg": "1f72"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "12600:1fa2",
   "jp": "!2人気商品を揃えることだけが",
-  "en": "",
+  "en": "Popular goods are not the only way to draw customers.",
   "ctx": "#10",
   "msg": "1fe8"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "12600:1ff4",
   "jp": "交易商で買うことの出来る絵や",
-  "en": "",
+  "en": "A picture or a potted plant from the trader may also draw customers in.",
   "ctx": "#10",
   "msg": "2059"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "12600:2065",
   "jp": "お金に余裕があれば購入する",
-  "en": "",
+  "en": "If you have money to spare, I recommend buying some.",
   "ctx": "#10",
   "msg": "20a1"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "12600:20dc",
   "jp": "!2アイテム製作に使う材料は、",
-  "en": "",
+  "en": "Materials for crafting are sold not only by the trader but at the church as well.",
   "ctx": "#10",
   "msg": "2133"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "12600:213f",
   "jp": "休みの日には交易商だけでなく、",
-  "en": "",
+  "en": "On your days off, you would do well to look in at the church, not only the trader's.",
   "ctx": "#10",
   "msg": "21a0"
  },
@@ -1598,14 +1598,14 @@
  {
   "id": "12600:21db",
   "jp": "!2今月末が借金の返済日です。",
-  "en": "",
+  "en": "The debt falls due at the end of this month.",
   "ctx": "#10",
   "msg": "21fa"
  },
  {
   "id": "12600:2206",
   "jp": "まさかお忘れになってはいないで",
-  "en": "",
+  "en": "I trust you have not forgotten, but you must have 300,000 G ready, in full and in cash.",
   "ctx": "#10",
   "msg": "2286"
  },
@@ -1640,7 +1640,7 @@
  {
   "id": "12600:22b6",
   "jp": "!2借金は無事に返済できましたが",
-  "en": "",
+  "en": "The debt is safely repaid, but we cannot rest easy yet.",
   "ctx": "#10",
   "msg": "22f4"
  },
@@ -1654,7 +1654,7 @@
  {
   "id": "12600:2300",
   "jp": "もっと店を大きくするためには",
-  "en": "",
+  "en": "To make the shop grow, we must go on working hard at our trade.",
   "ctx": "#10",
   "msg": "235d"
  },
@@ -1682,7 +1682,7 @@
  {
   "id": "12600:238d",
   "jp": "!2冒険者に武器を売るときには、",
-  "en": "",
+  "en": "When you sell weapons to adventurers, you must offer them something better than the weapons they already have.",
   "ctx": "#10",
   "msg": "240b"
  },
@@ -1710,7 +1710,7 @@
  {
   "id": "12600:2417",
   "jp": "わざわざ質の劣るものを買って",
-  "en": "",
+  "en": "No adventurer goes out of his way to buy inferior goods.",
   "ctx": "#10",
   "msg": "245d"
  },
@@ -1731,7 +1731,7 @@
  {
   "id": "12600:2506",
   "jp": "!2ごくたまにですが、デスピナの",
-  "en": "",
+  "en": "On rare occasions, a merchant from Despina visits the shop.",
   "ctx": "#10",
   "msg": "254e"
  },
@@ -1745,7 +1745,7 @@
  {
   "id": "12600:255a",
   "jp": "かつての敵国ですが、私たち商人",
-  "en": "",
+  "en": "Theirs was once an enemy nation, but to us merchants that is of no concern.",
   "ctx": "#10",
   "msg": "25b3"
  },
@@ -1766,7 +1766,7 @@
  {
   "id": "12600:25bf",
   "jp": "商談が適正なものであれば、",
-  "en": "",
+  "en": "If the terms are fair, you ought to accept the deal.",
   "ctx": "#10",
   "msg": "2603"
  },
@@ -1787,7 +1787,7 @@
  {
   "id": "12600:2633",
   "jp": "!2戦争が終わって１０年。",
-  "en": "",
+  "en": "Ten years have passed since the war ended. We live in peaceful times, but no one can say when war may come again.",
   "ctx": "#10",
   "msg": "26b3"
  },
@@ -1815,7 +1815,7 @@
  {
   "id": "12600:26bf",
   "jp": "現に国境のあたりではいろいろと",
-  "en": "",
+  "en": "Indeed, there seem to be incidents near the border.",
   "ctx": "#10",
   "msg": "2707"
  },
@@ -1829,7 +1829,7 @@
  {
   "id": "12600:2713",
   "jp": "できればこの平和な状態が",
-  "en": "",
+  "en": "I would be most grateful if this peace could go on forever, if at all possible.",
   "ctx": "#10",
   "msg": "2770"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "12600:27a0",
   "jp": "!2砂漠の方で見つかる遺跡は、",
-  "en": "",
+  "en": "The desert ruins belong, I am told, to a civilization that flourished long ago.",
   "ctx": "#10",
   "msg": "27f5"
  },
@@ -1878,7 +1878,7 @@
  {
   "id": "12600:2801",
   "jp": "多くのアイテム職人は、その遺跡",
-  "en": "",
+  "en": "Many item crafters base their work on items discovered in those ruins, or so I understand.",
   "ctx": "#10",
   "msg": "287d"
  },
@@ -1906,7 +1906,7 @@
  {
   "id": "12600:2889",
   "jp": "それでもなかなかオリジナルを",
-  "en": "",
+  "en": "Even so, they can rarely surpass the originals. The civilization of old must have been remarkably advanced.",
   "ctx": "#10",
   "msg": "2919"
  },
@@ -1941,7 +1941,7 @@
  {
   "id": "12600:2949",
   "jp": "!2クリフ様が遺跡探索に熱心だった",
-  "en": "",
+  "en": "It seems Cliff-sama explored ruins so keenly to prove that the Tower exists.",
   "ctx": "#10",
   "msg": "29b0"
  },
@@ -1962,7 +1962,7 @@
  {
   "id": "12600:29bc",
   "jp": "もし発見できれば莫大な財宝が",
-  "en": "",
+  "en": "Had he found it, immense riches might have been his. Looking back, however, it was a gamble with slim odds...",
   "ctx": "#10",
   "msg": "2a38"
  },
@@ -1997,7 +1997,7 @@
  {
   "id": "12600:2a68",
   "jp": "!2遺跡から見つかるアイテムは、",
-  "en": "",
+  "en": "Items from the ruins often fetch high prices. One, I am told, was bought for a roomful of gold.",
   "ctx": "#10",
   "msg": "2afa"
  },
@@ -2025,7 +2025,7 @@
  {
   "id": "12600:2b06",
   "jp": "ま、盗掘連中が後をたたぬはず",
-  "en": "",
+  "en": "Small wonder there is no end of looters.",
   "ctx": "#10",
   "msg": "2b36"
  },
@@ -2046,7 +2046,7 @@
  {
   "id": "12600:2b66",
   "jp": "!2バースというのは抜け目のない",
-  "en": "",
+  "en": "Barth is a shrewd moneylender. If he saw promise in you, Alef-sama, you must surely have a head for business.",
   "ctx": "#10",
   "msg": "2be8"
  },
@@ -2074,7 +2074,7 @@
  {
   "id": "12600:2bf4",
   "jp": "自信をもっていいのではない",
-  "en": "",
+  "en": "I daresay you may have confidence in yourself.",
   "ctx": "#10",
   "msg": "2c24"
  },
@@ -2095,7 +2095,7 @@
  {
   "id": "12600:2c80",
   "jp": "古書店に防具について書かれた",
-  "en": "",
+  "en": "The old bookshop has received a book about armor, I hear. It may offer a hint for creating new products.",
   "ctx": "#10",
   "msg": "2d02"
  },
@@ -2130,7 +2130,7 @@
  {
   "id": "12600:2d5e",
   "jp": "旧文明の魔術ついて研究された",
-  "en": "",
+  "en": "I hear the old bookshop has a study of the magic of the old civilization. Might it not help us develop new items?",
   "ctx": "#10",
   "msg": "2dea"
  },
@@ -2165,7 +2165,7 @@
  {
   "id": "12600:2e1a",
   "jp": "武器と防具について研究された",
-  "en": "",
+  "en": "The old bookshop appears to have a study of weapons and armor. If you have money to spare, why not buy it?",
   "ctx": "#10",
   "msg": "2e9a"
  },
@@ -2193,7 +2193,7 @@
  {
   "id": "12600:2ea6",
   "jp": "あたらしい武器が開発できる",
-  "en": "",
+  "en": "We may be able to develop new weapons.",
   "ctx": "#10",
   "msg": "2ede"
  },
@@ -2214,7 +2214,7 @@
  {
   "id": "12600:2f0e",
   "jp": "古書店にある『接客の本』には",
-  "en": "",
+  "en": "The Service Book at the old bookshop is said to teach negotiation in simple terms.",
   "ctx": "#10",
   "msg": "2f69"
  },
@@ -2235,7 +2235,7 @@
  {
   "id": "12600:2f75",
   "jp": "お客様との交渉が苦手ならば、",
-  "en": "",
+  "en": "If negotiating with customers is a trial, why not buy it?",
   "ctx": "#10",
   "msg": "2fb7"
  },
@@ -2256,7 +2256,7 @@
  {
   "id": "12600:2fe7",
   "jp": "『経営の本（下）』という本には",
-  "en": "",
+  "en": "The book Business III is said to describe efficient ways of drawing customers.",
   "ctx": "#10",
   "msg": "304c"
  },
@@ -2277,7 +2277,7 @@
  {
   "id": "12600:3058",
   "jp": "今後の経営の参考に購入して",
-  "en": "",
+  "en": "Why not buy it, as a guide to running the shop from now on?",
   "ctx": "#10",
   "msg": "3092"
  },
@@ -2298,7 +2298,7 @@
  {
   "id": "12600:30c2",
   "jp": "来週あたり、冒険者連中が店に",
-  "en": "",
+  "en": "I have a feeling adventurers will visit us next week.",
   "ctx": "#10",
   "msg": "3100"
  },
@@ -2312,7 +2312,7 @@
  {
   "id": "12600:310c",
   "jp": "売り出したい商品があるのなら、",
-  "en": "",
+  "en": "If you have goods you wish to promote, I recommend making them now.",
   "ctx": "#10",
   "msg": "316b"
  },
@@ -2340,7 +2340,7 @@
  {
   "id": "12600:3207",
   "jp": "早くいろいろな魔法を覚えて",
-  "en": "",
+  "en": "I'm going to learn lots of spells quickly, so I can help you even more!",
   "ctx": "#10",
   "msg": "3260"
  },
@@ -2375,7 +2375,7 @@
  {
   "id": "12600:32ae",
   "jp": "わたし、何かお兄ちゃんを",
-  "en": "",
+  "en": "Is there anything I could do to help you, Onii-chan?",
   "ctx": "#10",
   "msg": "32f0"
  },
@@ -2396,7 +2396,7 @@
  {
   "id": "12600:331e",
   "jp": "前みたいに、賑やかなお店になる",
-  "en": "",
+  "en": "Let's keep trying until the shop's as lively as before.",
   "ctx": "#10",
   "msg": "3358"
  },
@@ -2410,7 +2410,7 @@
  {
   "id": "12600:3364",
   "jp": "お兄ちゃんならきっとできるよ。",
-  "en": "",
+  "en": "I know you can, Onii-chan.",
   "ctx": "#10",
   "msg": "3385"
  },
@@ -2424,7 +2424,7 @@
  {
   "id": "12600:33b3",
   "jp": "借金ができてから、お父さん無茶",
-  "en": "",
+  "en": "Father worked much too hard after we got into debt. And then he ruined his health...",
   "ctx": "#10",
   "msg": "3414"
  },
@@ -2445,7 +2445,7 @@
  {
   "id": "12600:3420",
   "jp": "ごめんね、その時すぐにお兄",
-  "en": "",
+  "en": "I'm sorry, Onii-chan. I should have let you know right away back then.",
   "ctx": "#10",
   "msg": "3473"
  },
@@ -2473,7 +2473,7 @@
  {
   "id": "12600:34a8",
   "jp": "アルテアさんのお師匠さまは、",
-  "en": "",
+  "en": "Althea-san's teacher is a very famous mage, you know.",
   "ctx": "#10",
   "msg": "34ec"
  },
@@ -2487,7 +2487,7 @@
  {
   "id": "12600:34f8",
   "jp": "今度わたしもアルテアさんから",
-  "en": "",
+  "en": "Maybe I'll ask Althea-san to teach me magic sometime...",
   "ctx": "#10",
   "msg": "353c"
  },
@@ -2508,7 +2508,7 @@
  {
   "id": "12600:3575",
   "jp": "お父さんはね、遺跡の調査が",
-  "en": "",
+  "en": "If the ruins survey went well, Father was going to start making and selling items.",
   "ctx": "#10",
   "msg": "35e0"
  },
@@ -2529,7 +2529,7 @@
  {
   "id": "12600:35ec",
   "jp": "でも、調査が失敗してそれどころ",
-  "en": "",
+  "en": "But the survey failed, and he couldn't even think of it...",
   "ctx": "#10",
   "msg": "3626"
  },
@@ -2543,7 +2543,7 @@
  {
   "id": "12600:3632",
   "jp": "でも、せっかくの準備も無駄には",
-  "en": "",
+  "en": "But all that work getting ready wasn't wasted. You started it instead, Onii-chan.",
   "ctx": "#10",
   "msg": "3695"
  },
@@ -2571,7 +2571,7 @@
  {
   "id": "12600:36c3",
   "jp": "ちゃんと借金が返せて良かったね",
-  "en": "",
+  "en": "I'm so glad you paid back the debt. I always believed you could do it, Onii-chan.",
   "ctx": "#10",
   "msg": "3720"
  },
@@ -2599,7 +2599,7 @@
  {
   "id": "12600:374e",
   "jp": "職人さんのフィアさんって、",
-  "en": "",
+  "en": "Fia-san, our crafter, knows lots and lots of spells. So I asked her to teach me ones I don't know.",
   "ctx": "#10",
   "msg": "37d8"
  },
@@ -2627,7 +2627,7 @@
  {
   "id": "12600:37e4",
   "jp": "新しい魔法を覚えたら、一番に",
-  "en": "",
+  "en": "When I learn a new spell, I'll show you first, okay?",
   "ctx": "#10",
   "msg": "381c"
  },
@@ -2648,7 +2648,7 @@
  {
   "id": "12600:384a",
   "jp": "武器を作る素材の中には魔法の力",
-  "en": "",
+  "en": "Some materials for weapons have magic inside them.",
   "ctx": "#10",
   "msg": "3888"
  },
@@ -2662,7 +2662,7 @@
  {
   "id": "12600:3894",
   "jp": "その素材を使って武器やアイテム",
-  "en": "",
+  "en": "If you make weapons or items with those, they'll have magic power too.",
   "ctx": "#10",
   "msg": "38ff"
  },
@@ -2690,7 +2690,7 @@
  {
   "id": "12600:393d",
   "jp": "んぉ？",
-  "en": "",
+  "en": "Eh? Now there's a face I don't know. Would you be a traveler?",
   "ctx": "#10",
   "msg": "397a"
  },
@@ -2718,20 +2718,20 @@
  {
   "id": "12600:399e",
   "jp": "あ、えーっと……",
-  "en": "",
+  "en": "Uh, well, let's see...",
   "ctx": "#10",
   "msg": "39b1"
  },
  {
   "id": "12600:39f4",
   "jp": "!0違います",
-  "en": "",
+  "en": "No, I'm not",
   "ctx": "#E0"
  },
  {
   "id": "12600:3a07",
   "jp": "その通りです",
-  "en": "",
+  "en": "That's right",
   "ctx": "#E0"
  },
  {
@@ -2744,7 +2744,7 @@
  {
   "id": "12600:3a75",
   "jp": "!2おお、やはりそうじゃったか。",
-  "en": "",
+  "en": "Oho, I thought as much! Where you're bound I couldn't say, but there's many a monster in these parts.",
   "ctx": "#10",
   "msg": "3aef"
  },
@@ -2772,7 +2772,7 @@
  {
   "id": "12600:3afb",
   "jp": "道中、お気をつけなされよ。",
-  "en": "",
+  "en": "Mind how you go on the road.",
   "ctx": "#10",
   "msg": "3b18"
  },
@@ -2786,7 +2786,7 @@
  {
   "id": "12600:3b6d",
   "jp": "おお、やはりそうじゃったか。",
-  "en": "",
+  "en": "Oho, I thought as much! Then you'd be Alef, the lad who took over the weapon shop, eh?",
   "ctx": "#10",
   "msg": "3bda"
  },
@@ -2814,7 +2814,7 @@
  {
   "id": "12600:3bfe",
   "jp": "なんで、俺の名前を……？",
-  "en": "",
+  "en": "How do you know my name...?",
   "ctx": "#10",
   "msg": "3c19"
  },
@@ -2828,7 +2828,7 @@
  {
   "id": "12600:3c3f",
   "jp": "狭い街じゃからな。",
-  "en": "",
+  "en": "It's a small town, my lad! Word gets around in no time.",
   "ctx": "#10",
   "msg": "3c8a"
  },
@@ -2849,7 +2849,7 @@
  {
   "id": "12600:3c96",
   "jp": "わしもこの国には最近越してきた",
-  "en": "",
+  "en": "I've only just moved to this country myself, you know. We're both new here, so let's get along, eh?",
   "ctx": "#10",
   "msg": "3cfc"
  },
@@ -2884,7 +2884,7 @@
  {
   "id": "12600:3d20",
   "jp": "は、はぁ……",
-  "en": "",
+  "en": "Uh, sure...",
   "ctx": "#10",
   "msg": "3d2f"
  },
@@ -2898,7 +2898,7 @@
  {
   "id": "12600:3d55",
   "jp": "浮かぬ顔をしとるようじゃが、",
-  "en": "",
+  "en": "That's a gloomy face you've got on. Something the matter?",
   "ctx": "#10",
   "msg": "3dc2"
  },
@@ -2919,7 +2919,7 @@
  {
   "id": "12600:3dad",
   "jp": "………いえ、別に。",
-  "en": "",
+  "en": "...No, nothing really.",
   "ctx": "#10",
   "msg": "3dc2"
  },
@@ -2933,7 +2933,7 @@
  {
   "id": "12600:3de8",
   "jp": "越してきて間もないと、",
-  "en": "",
+  "en": "When you've just moved in, there's plenty to fret about.",
   "ctx": "#10",
   "msg": "3e26"
  },
@@ -2947,7 +2947,7 @@
  {
   "id": "12600:3e32",
   "jp": "……そういう時は、",
-  "en": "",
+  "en": "...At times like that, what a man needs is a joke brimming with wit, don't you think?",
   "ctx": "#10",
   "msg": "3e87"
  },
@@ -2975,7 +2975,7 @@
  {
   "id": "12600:3eab",
   "jp": "……はぁ？",
-  "en": "",
+  "en": "...Huh?",
   "ctx": "#10",
   "msg": "3eb8"
  },
@@ -2989,7 +2989,7 @@
  {
   "id": "12600:3ede",
   "jp": "こう見えても、",
-  "en": "",
+  "en": "I may not look it, but in my young days I made my name as an explorer...",
   "ctx": "#10",
   "msg": "3f35"
  },
@@ -3010,7 +3010,7 @@
  {
   "id": "12600:3f41",
   "jp": "大砂海の古代アメリカ遺跡を探検",
-  "en": "",
+  "en": "In the ancient America ruins of the Great Sand Sea, I dug up this very tome!",
   "ctx": "#10",
   "msg": "3f9a"
  },
@@ -3031,7 +3031,7 @@
  {
   "id": "12600:3fa6",
   "jp": "それが、",
-  "en": "",
+  "en": "Behold! \"Kent's Introduction to American Jokes\"!",
   "ctx": "#10",
   "msg": "3fe7"
  },
@@ -3059,7 +3059,7 @@
  {
   "id": "12600:400b",
   "jp": "「ケントのアメリカンジョーク",
-  "en": "",
+  "en": "\"Kent's Introduction to American Jokes\"?",
   "ctx": "#10",
   "msg": "403b"
  },
@@ -3080,7 +3080,7 @@
  {
   "id": "12600:4061",
   "jp": "どうじゃ？",
-  "en": "",
+  "en": "Well? Wouldn't you just love to hear some?",
   "ctx": "#10",
   "msg": "4093"
  },
@@ -3108,13 +3108,13 @@
  {
   "id": "12600:4101",
   "jp": "聞いてみたい",
-  "en": "",
+  "en": "I'd like to hear one",
   "ctx": "#E0"
  },
  {
   "id": "12600:4116",
   "jp": "間にあってます",
-  "en": "",
+  "en": "No, thanks",
   "ctx": "#E0"
  },
  {
@@ -3127,7 +3127,7 @@
  {
   "id": "12600:417f",
   "jp": "!2そうか？",
-  "en": "",
+  "en": "No? And it's chock-full of heartwarming gags that'll have you giggling before you know it...",
   "ctx": "#10",
   "msg": "41e7"
  },
@@ -3155,7 +3155,7 @@
  {
   "id": "12600:41f3",
   "jp": "ま、気が向いたらまた声をかけて",
-  "en": "",
+  "en": "Well, call on me again whenever the mood takes you!",
   "ctx": "#10",
   "msg": "4223"
  },
@@ -3176,7 +3176,7 @@
  {
   "id": "12600:4278",
   "jp": "!2お、そうか！",
-  "en": "",
+  "en": "Oho! You want to hear one!! Well, when you beg me like that, I can hardly refuse, now can I...!",
   "ctx": "#10",
   "msg": "42e6"
  },
@@ -3211,7 +3211,7 @@
  {
   "id": "12600:430a",
   "jp": "……あの、別に無理して聞きたい",
-  "en": "",
+  "en": "...Um, it's not like I'm dying to hear one or anything...",
   "ctx": "#10",
   "msg": "4340"
  },
@@ -3232,7 +3232,7 @@
  {
   "id": "12600:4366",
   "jp": "待て待て待て！",
-  "en": "",
+  "en": "Wait, wait, wait! That was a joke too, a joke! You youngsters are always in such a hurry!",
   "ctx": "#10",
   "msg": "43ce"
  },
@@ -3260,7 +3260,7 @@
  {
   "id": "12600:43da",
   "jp": "まぁ、仕方ないかのう！",
-  "en": "",
+  "en": "Ah well, so be it! Speed is the proof of youth! Kah kah kah!!",
   "ctx": "#10",
   "msg": "4429"
  },
@@ -3281,7 +3281,7 @@
  {
   "id": "12600:4435",
   "jp": "さて、",
-  "en": "",
+  "en": "Now then, let the jokes begin!",
   "ctx": "#10",
   "msg": "4461"
  },
@@ -3295,7 +3295,7 @@
  {
   "id": "12600:446d",
   "jp": "くっくっく！",
-  "en": "",
+  "en": "Heh heh heh! Don't you go falling over from sheer hilarity!",
   "ctx": "#10",
   "msg": "44b2"
  },
@@ -3323,7 +3323,7 @@
  {
   "id": "12600:44e1",
   "jp": "どうじゃ！",
-  "en": "",
+  "en": "Well!?",
   "ctx": "#10",
   "msg": "44ee"
  },
@@ -3337,7 +3337,7 @@
  {
   "id": "12600:4512",
   "jp": "…………どうじゃと言われても。",
-  "en": "",
+  "en": "...What do you mean, \"Well\"?",
   "ctx": "#10",
   "msg": "4533"
  },
@@ -3351,7 +3351,7 @@
  {
   "id": "12600:4559",
   "jp": "くぅ、今の時代に古代アメリカ",
-  "en": "",
+  "en": "Drat! So ancient American gags don't suit this day and age.",
   "ctx": "#10",
   "msg": "459b"
  },
@@ -3365,7 +3365,7 @@
  {
   "id": "12600:45a7",
   "jp": "これがホントの",
-  "en": "",
+  "en": "Now those are what you call real \"fossil gags\"! Thank you, you've been a lovely crowd...!",
   "ctx": "#10",
   "msg": "45f6"
  },
@@ -3393,7 +3393,7 @@
  {
   "id": "12600:461a",
   "jp": "絶対何か勘違いしてるぞ、",
-  "en": "",
+  "en": "This old guy's definitely got the wrong idea somewhere...",
   "ctx": "#10",
   "msg": "4650"
  },
@@ -3414,14 +3414,14 @@
  {
   "id": "12600:4676",
   "jp": "くっくっく！",
-  "en": "",
+  "en": "Heh heh heh!",
   "ctx": "#10",
   "msg": "4685"
  },
  {
   "id": "12600:4691",
   "jp": "今回はわしの負けじゃが、",
-  "en": "",
+  "en": "You win this time, but next time I'll make you give up with even better material!",
   "ctx": "#10",
   "msg": "46f4"
  },
@@ -3442,7 +3442,7 @@
  {
   "id": "12600:4700",
   "jp": "楽しみに待つが良い！！",
-  "en": "",
+  "en": "You just wait and see!!",
   "ctx": "#10",
   "msg": "4719"
  },
@@ -3456,7 +3456,7 @@
  {
   "id": "12600:473d",
   "jp": "……じーさん、",
-  "en": "",
+  "en": "...Old man, are you trying to cheer me up or wear me out? I really can't tell...",
   "ctx": "#10",
   "msg": "47a5"
  },
@@ -3491,7 +3491,7 @@
  {
   "id": "12600:47e3",
   "jp": "おや？",
-  "en": "",
+  "en": "Well, now! Our traveler. Haven't you set off yet?",
   "ctx": "#10",
   "msg": "4820"
  },
@@ -3519,7 +3519,7 @@
  {
   "id": "12600:4850",
   "jp": "おおアレフ！",
-  "en": "",
+  "en": "Oho, Alef! Ready to hear my American jokes, are you!?",
   "ctx": "#10",
   "msg": "48a1"
  },
@@ -3554,13 +3554,13 @@
  {
   "id": "12600:490f",
   "jp": "!0聞いてみたい",
-  "en": "",
+  "en": "I'd like to hear one",
   "ctx": "#E0"
  },
  {
   "id": "12600:4926",
   "jp": "間にあってます",
-  "en": "",
+  "en": "No, thanks",
   "ctx": "#E0"
  },
  {
@@ -3573,7 +3573,7 @@
  {
   "id": "12600:498f",
   "jp": "!2そうか？",
-  "en": "",
+  "en": "No? What a pity... Oh, I'm so lonely...",
   "ctx": "#10",
   "msg": "49ce"
  },
@@ -3594,7 +3594,7 @@
  {
   "id": "12600:49da",
   "jp": "ま、気が向いたらまた声をかけて",
-  "en": "",
+  "en": "Well, call on me again whenever the mood takes you!",
   "ctx": "#10",
   "msg": "4a0a"
  },
@@ -3615,80 +3615,80 @@
  {
   "id": "12600:4a59",
   "jp": "おおアレフ！",
-  "en": "",
+  "en": "Oho, Alef!",
   "ctx": "#10",
   "msg": "4a68"
  },
  {
   "id": "12600:4a74",
   "jp": "今日もワシの",
-  "en": "",
+  "en": "Back again today for my",
   "ctx": "#10"
  },
  {
   "id": "12600:4b00",
   "jp": "シニカルでクールな",
-  "en": "",
+  "en": "cynical and cool",
   "ctx": "#10"
  },
  {
   "id": "12600:4b1e",
   "jp": "エレガントでハイソサエティーな",
-  "en": "",
+  "en": "elegant and high-society",
   "ctx": "#10"
  },
  {
   "id": "12600:4b48",
   "jp": "ホットでミルキーな",
-  "en": "",
+  "en": "hot and milky",
   "ctx": "#10"
  },
  {
   "id": "12600:4b66",
   "jp": "ポップでフェイバリッドな",
-  "en": "",
+  "en": "poppy and favoritest",
   "ctx": "#10"
  },
  {
   "id": "12600:4b8a",
   "jp": "テクノでメタルな",
-  "en": "",
+  "en": "techno and metal",
   "ctx": "#10"
  },
  {
   "id": "12600:4ba6",
   "jp": "パワフルでトルクフルな",
-  "en": "",
+  "en": "powerful and torqueful",
   "ctx": "#10"
  },
  {
   "id": "12600:4bc8",
   "jp": "つっこみでドリフトな",
-  "en": "",
+  "en": "hard-charging and drifting",
   "ctx": "#10"
  },
  {
   "id": "12600:4be8",
   "jp": "サラサラでキューティクルな",
-  "en": "",
+  "en": "silky-smooth and cuticled",
   "ctx": "#10"
  },
  {
   "id": "12600:4c0e",
   "jp": "イマジネーションでラブラブな",
-  "en": "",
+  "en": "imaginational and lovey-dovey",
   "ctx": "#10"
  },
  {
   "id": "12600:4c36",
   "jp": "カレーでインディアな",
-  "en": "",
+  "en": "curried and India-ish",
   "ctx": "#10"
  },
  {
   "id": "12600:4c56",
   "jp": "ジョークを聞きたいのか？！",
-  "en": "",
+  "en": "jokes, are you!?",
   "ctx": "#10",
   "msg": "4c73"
  },
@@ -3709,13 +3709,13 @@
  {
   "id": "12600:4ce1",
   "jp": "!0聞いてみたい",
-  "en": "",
+  "en": "I'd like to hear one",
   "ctx": "#E0"
  },
  {
   "id": "12600:4cf8",
   "jp": "間にあってます",
-  "en": "",
+  "en": "No, thanks",
   "ctx": "#E0"
  },
  {
@@ -3728,7 +3728,7 @@
  {
   "id": "12600:4d64",
   "jp": "おおう！",
-  "en": "",
+  "en": "Ohoho! You'll listen, will you!? To the burning cry of my soul!",
   "ctx": "#10",
   "msg": "4da7"
  },
@@ -3749,7 +3749,7 @@
  {
   "id": "12600:4db3",
   "jp": "ではいくぞ！",
-  "en": "",
+  "en": "Here I go! Don't you wet yourself!!",
   "ctx": "#10",
   "msg": "4ddd"
  },
@@ -3770,7 +3770,7 @@
  {
   "id": "12600:4e0c",
   "jp": "どうじゃ！",
-  "en": "",
+  "en": "Well!?",
   "ctx": "#10",
   "msg": "4e19"
  },
@@ -3783,25 +3783,25 @@
  {
   "id": "12600:4eb4",
   "jp": "おもろないぞ。",
-  "en": "",
+  "en": "That ain't funny.",
   "ctx": "#10"
  },
  {
   "id": "12600:4ece",
   "jp": "ツメが甘いな！",
-  "en": "",
+  "en": "You blew the finish!",
   "ctx": "#10"
  },
  {
   "id": "12600:4ee8",
   "jp": "ワキが甘いぜ！",
-  "en": "",
+  "en": "Your guard's wide open!",
   "ctx": "#10"
  },
  {
   "id": "12600:4f02",
   "jp": "うまみが足りない！",
-  "en": "",
+  "en": "It lacks umami! You've grown complacent! Shirou!",
   "ctx": "#10",
   "msg": "4f32"
  },
@@ -3822,7 +3822,7 @@
  {
   "id": "12600:4f58",
   "jp": "シロウってだれじゃ？",
-  "en": "",
+  "en": "Who's Shirou?",
   "ctx": "#10",
   "msg": "4f6f"
  },
@@ -3835,43 +3835,43 @@
  {
   "id": "12600:4f93",
   "jp": "……気にしないでくれ。",
-  "en": "",
+  "en": "...Never mind.",
   "ctx": "#10"
  },
  {
   "id": "12600:4fb5",
   "jp": "……どうもしないなぁ……",
-  "en": "",
+  "en": "...Does nothing for me...",
   "ctx": "#10"
  },
  {
   "id": "12600:4fd9",
   "jp": "イマイチだな。",
-  "en": "",
+  "en": "Not quite there.",
   "ctx": "#10"
  },
  {
   "id": "12600:4ff3",
   "jp": "ありきたりだよ。",
-  "en": "",
+  "en": "That one's old hat.",
   "ctx": "#10"
  },
  {
   "id": "12600:500f",
   "jp": "惜しいな、もう少しだが……",
-  "en": "",
+  "en": "So close. Just a bit more...",
   "ctx": "#10"
  },
  {
   "id": "12600:5035",
   "jp": "まぁ、努力は認めるよ。",
-  "en": "",
+  "en": "Well, points for effort.",
   "ctx": "#10"
  },
  {
   "id": "12600:5057",
   "jp": "ダメダメ！全然ダメダメ！！",
-  "en": "",
+  "en": "No good! Just no good at all!!",
   "ctx": "#10"
  },
  {
@@ -3884,14 +3884,14 @@
  {
   "id": "12600:509d",
   "jp": "……今回もダメじゃったか。",
-  "en": "",
+  "en": "...So I flopped again, eh?",
   "ctx": "#10",
   "msg": "50ba"
  },
  {
   "id": "12600:50c6",
   "jp": "次だ！",
-  "en": "",
+  "en": "Next time! Next time I'll knock you out cold!!",
   "ctx": "#10",
   "msg": "50f4"
  },
@@ -3905,181 +3905,181 @@
  {
   "id": "12600:55d6",
   "jp": "ネコが寝コんだ！",
-  "en": "",
+  "en": "My cat's feline poorly!",
   "ctx": "#10"
  },
  {
   "id": "12600:55f0",
   "jp": "イヌが居ヌ！",
-  "en": "",
+  "en": "My dog's gone, doggone it!",
   "ctx": "#10"
  },
  {
   "id": "12600:5606",
   "jp": "となりの家にカコイが",
-  "en": "",
+  "en": "My neighbor's new fence is up!",
   "ctx": "#10"
  },
  {
   "id": "12600:5623",
   "jp": "出来たってね！",
-  "en": "",
+  "en": "I'd tell you what I think...",
   "ctx": "#10"
  },
  {
   "id": "12600:563a",
   "jp": "ヘー！！",
-  "en": "",
+  "en": "But no of-fence!!",
   "ctx": "#10"
  },
  {
   "id": "12600:564c",
   "jp": "メガネにはメガネーんです！",
-  "en": "",
+  "en": "New glasses? Spec-tacular!",
   "ctx": "#10"
  },
  {
   "id": "12600:5670",
   "jp": "フトンがフっトンだ！",
-  "en": "",
+  "en": "Futon blew off! Bed and gone!",
   "ctx": "#10"
  },
  {
   "id": "12600:568e",
   "jp": "オレん家のオレンジー！",
-  "en": "",
+  "en": "Orange you glad you came over!",
   "ctx": "#10"
  },
  {
   "id": "12600:56ae",
   "jp": "洒落たシャレ！",
-  "en": "",
+  "en": "Now that's a pun-derful pun!",
   "ctx": "#10"
  },
  {
   "id": "12600:56c6",
   "jp": "あんた鳥が嫌いなんだって？",
-  "en": "",
+  "en": "I hear you can't stand birds?",
   "ctx": "#10"
  },
  {
   "id": "12600:56e9",
   "jp": "かなり嫌（かなりや）です",
-  "en": "",
+  "en": "I find them perfectly fowl.",
   "ctx": "#10"
  },
  {
   "id": "12600:570b",
   "jp": "鏡を蚊が見てる",
-  "en": "",
+  "en": "Itch a mosquito in my mirror!",
   "ctx": "#10"
  },
  {
   "id": "12600:5723",
   "jp": "剣とハルバード",
-  "en": "",
+  "en": "A sword AND a Halberd?",
   "ctx": "#10"
  },
  {
   "id": "12600:573b",
   "jp": "ドライセンっちゅーのや",
-  "en": "",
+  "en": "For what Draisen, I ask you!?",
   "ctx": "#10"
  },
  {
   "id": "12600:575b",
   "jp": "日曜は好きな具をはサンデぇ",
-  "en": "",
+  "en": "On Sunday we'll picnic with",
   "ctx": "#10"
  },
  {
   "id": "12600:577e",
   "jp": "ピクニックじゃあ。",
-  "en": "",
+  "en": "a sundae out in the sun, eh!",
   "ctx": "#10"
  },
  {
   "id": "12600:579a",
   "jp": "月曜こそヘマはふマンデぇ。",
-  "en": "",
+  "en": "Monday's blunders? Mon-dane!",
   "ctx": "#10"
  },
  {
   "id": "12600:57be",
   "jp": "もう火曜なのにアイツはまだ",
-  "en": "",
+  "en": "It's Tuesday and he's still",
   "ctx": "#10"
  },
  {
   "id": "12600:57e1",
   "jp": "帰ってこないのカヨ～ウ。",
-  "en": "",
+  "en": "not back. Did he Tues his way?",
   "ctx": "#10"
  },
  {
   "id": "12600:5803",
   "jp": "水曜はメロンがやスイヨウ～。",
-  "en": "",
+  "en": "Melons are cheap on Wednesday, so wed there. You cantaloupe!",
   "ctx": "#10"
  },
  {
   "id": "12600:5829",
   "jp": "木曜はセガレの学校の授業が",
-  "en": "",
+  "en": "My lad has five classes today.",
   "ctx": "#10"
  },
  {
   "id": "12600:584c",
   "jp": "５科モクヨウ。",
-  "en": "",
+  "en": "He's Thursday for knowledge!",
   "ctx": "#10"
  },
  {
   "id": "12600:5864",
   "jp": "金曜の夕飯はフライデございます",
-  "en": "",
+  "en": "Friday supper, sir? Fried, eh!",
   "ctx": "#10"
  },
  {
   "id": "12600:588c",
   "jp": "土曜は一番下の娘にドウヨウを",
-  "en": "",
+  "en": "On Saturday my youngest girl",
   "ctx": "#10"
  },
  {
   "id": "12600:58b1",
   "jp": "聞かせてやるんじゃ～。",
-  "en": "",
+  "en": "sat-a-day for nursery rhymes!",
   "ctx": "#10"
  },
  {
   "id": "12600:58d1",
   "jp": "このお菓子、牛肉が入ってるぞ",
-  "en": "",
+  "en": "Hey, this pastry's got beef!",
   "ctx": "#10"
  },
  {
   "id": "12600:58f6",
   "jp": "ビーフ銘菓（ピースメーカー）",
-  "en": "",
+  "en": "Then send for the Peacemaker!",
   "ctx": "#10"
  },
  {
   "id": "12600:591c",
   "jp": "この奥に多くのオークがいる",
-  "en": "",
+  "en": "Orcs galore! How orc-ward!",
   "ctx": "#10"
  },
  {
   "id": "12600:5940",
   "jp": "この刀おまえのか？",
-  "en": "",
+  "en": "Is this sword yours?",
   "ctx": "#10"
  },
  {
   "id": "12600:595b",
   "jp": "シラヌイ（知らない）",
-  "en": "",
+  "en": "That Shiranui-sance? Not mine!",
   "ctx": "#10"
  }
 ]

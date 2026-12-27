@@ -9,7 +9,7 @@
  {
   "id": "17530:0126",
   "jp": "来たか。",
-  "en": "",
+  "en": "You have come.",
   "ctx": "#10",
   "msg": "0131"
  },
@@ -23,7 +23,7 @@
  {
   "id": "17530:0159",
   "jp": "今日はどのようなご用件です？",
-  "en": "",
+  "en": "What do you require today?",
   "ctx": "#10",
   "msg": "0178"
  },
@@ -37,7 +37,7 @@
  {
   "id": "17530:019c",
   "jp": "前の仕事の続きだ。",
-  "en": "",
+  "en": "A continuation of the last job.",
   "ctx": "#10",
   "msg": "01b1"
  },
@@ -51,7 +51,7 @@
  {
   "id": "17530:01d9",
   "jp": "続き？",
-  "en": "",
+  "en": "A continuation?",
   "ctx": "#10",
   "msg": "01e2"
  },
@@ -65,7 +65,7 @@
  {
   "id": "17530:0206",
   "jp": "我が国に仇なす連中は",
-  "en": "",
+  "en": "There are still a great many who would do our country harm. However long it may take, we must dispose of them.",
   "ctx": "#10",
   "msg": "028f"
  },
@@ -107,7 +107,7 @@
  {
   "id": "17530:02b7",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, my lord.",
   "ctx": "#10",
   "msg": "02c0"
  },
@@ -121,7 +121,7 @@
  {
   "id": "17530:02e4",
   "jp": "今度は帝国からの使者を装い、",
-  "en": "",
+  "en": "This time, I want you to dispose of a man who has entered our country posing as an envoy from the empire.",
   "ctx": "#10",
   "msg": "033b"
  },
@@ -149,7 +149,7 @@
  {
   "id": "17530:0363",
   "jp": "帝国の使者？",
-  "en": "",
+  "en": "An imperial envoy?",
   "ctx": "#10",
   "msg": "0372"
  },
@@ -163,7 +163,7 @@
  {
   "id": "17530:0396",
   "jp": "その正体は陛下の命を狙う、",
-  "en": "",
+  "en": "He's really with the empire's war party. They want His Majesty dead.",
   "ctx": "#10",
   "msg": "03d2"
  },
@@ -177,7 +177,7 @@
  {
   "id": "17530:03de",
   "jp": "やつらはダーラントと",
-  "en": "",
+  "en": "They don't want peace between Daland and Despina. So they plan to pose as envoys, get close to His Majesty, and do away with him.",
   "ctx": "#10",
   "msg": "047b"
  },
@@ -219,7 +219,7 @@
  {
   "id": "17530:049f",
   "jp": "かつて王宮にはあなたのように",
-  "en": "",
+  "en": "Once, the palace had fine knights like you to guard His Majesty, but now, alas...",
   "ctx": "#10",
   "msg": "0502"
  },
@@ -240,7 +240,7 @@
  {
   "id": "17530:050e",
   "jp": "ゆえに、奴らが城に入る前に",
-  "en": "",
+  "en": "And so we have no choice but to strike before they enter the castle.",
   "ctx": "#10",
   "msg": "0546"
  },
@@ -254,7 +254,7 @@
  {
   "id": "17530:0552",
   "jp": "あなたしかいないのだ、",
-  "en": "",
+  "en": "There is only you. No one else can protect His Majesty.",
   "ctx": "#10",
   "msg": "059f"
  },
@@ -282,7 +282,7 @@
  {
   "id": "17530:05c7",
   "jp": "………",
-  "en": "",
+  "en": "...I understand.",
   "ctx": "#10",
   "msg": "05e7"
  },
@@ -303,7 +303,7 @@
  {
   "id": "17530:060b",
   "jp": "では、後はブレンの指示に",
-  "en": "",
+  "en": "Then follow Bren's instructions from here on. I look forward to good news.",
   "ctx": "#10",
   "msg": "0658"
  },
@@ -331,7 +331,7 @@
  {
   "id": "17530:0791",
   "jp": "この森を抜けたところでやるぞ。",
-  "en": "",
+  "en": "We do it just past this forest.",
   "ctx": "#10",
   "msg": "07b2"
  },
@@ -359,7 +359,7 @@
  {
   "id": "17530:0807",
   "jp": "どうした？",
-  "en": "",
+  "en": "What's the matter?",
   "ctx": "#10",
   "msg": "0814"
  },
@@ -373,7 +373,7 @@
  {
   "id": "17530:083c",
   "jp": "いや、ちょっと気になる",
-  "en": "",
+  "en": "Nothing. Something is just bothering me a little...",
   "ctx": "#10",
   "msg": "0868"
  },
@@ -394,7 +394,7 @@
  {
   "id": "17530:088c",
   "jp": "どうしたんだ、いったい？",
-  "en": "",
+  "en": "What is it, for heaven's sake?",
   "ctx": "#10",
   "msg": "08a7"
  },
@@ -415,7 +415,7 @@
  {
   "id": "17530:08e4",
   "jp": "いや、いい、些細なことだ。",
-  "en": "",
+  "en": "No, never mind. It's trivial.",
   "ctx": "#10",
   "msg": "0901"
  },
@@ -429,7 +429,7 @@
  {
   "id": "17530:0925",
   "jp": "ひょっとして疑ってんのか？",
-  "en": "",
+  "en": "Don't tell me you're having doubts? About this job?",
   "ctx": "#10",
   "msg": "095d"
  },
@@ -464,7 +464,7 @@
  {
   "id": "17530:09b2",
   "jp": "やっぱりそうか。",
-  "en": "",
+  "en": "Thought so. But look, you've already waded in too deep to pull yourself out.",
   "ctx": "#10",
   "msg": "0a22"
  },
@@ -492,7 +492,7 @@
  {
   "id": "17530:0a2e",
   "jp": "もう後戻りはできやしねえ。",
-  "en": "",
+  "en": "There's no turning back now. All you can do is keep going, as far as it takes you.",
   "ctx": "#10",
   "msg": "0a81"
  },
@@ -534,7 +534,7 @@
  {
   "id": "17530:0ad6",
   "jp": "心配するなって、",
-  "en": "",
+  "en": "Don't you worry. It'll go just fine.",
   "ctx": "#10",
   "msg": "0b00"
  },
@@ -548,7 +548,7 @@
  {
   "id": "17530:0b0c",
   "jp": "バスク様も今回の仕事が",
-  "en": "",
+  "en": "And if this job goes well, Bask-sama says he'll keep that promise he made you.",
   "ctx": "#10",
   "msg": "0b6d"
  },
@@ -576,7 +576,7 @@
  {
   "id": "17530:0b95",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "ctx": "#10",
   "msg": "0ba0"
  },
@@ -590,7 +590,7 @@
  {
   "id": "17530:0bc4",
   "jp": "今はバスク様を信じることだ。",
-  "en": "",
+  "en": "For now, just trust in Bask-sama. Needless questions only get in the way of the work. Forget about them.",
   "ctx": "#10",
   "msg": "0c34"
  },
@@ -625,7 +625,7 @@
  {
   "id": "17530:0c5c",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yes.",
   "ctx": "#10",
   "msg": "0c65"
  },
@@ -639,7 +639,7 @@
  {
   "id": "17530:0cac",
   "jp": "来たみたいだな。",
-  "en": "",
+  "en": "Looks like they're here. Well, it's all yours.",
   "ctx": "#10",
   "msg": "0cd6"
  },
@@ -660,7 +660,7 @@
  {
   "id": "17530:0ef2",
   "jp": "ダーラントに着くのは",
-  "en": "",
+  "en": "It looks as though we'll reach Daland tomorrow, sir.",
   "ctx": "#10",
   "msg": "0f28"
  },
@@ -681,14 +681,14 @@
  {
   "id": "17530:0f48",
   "jp": "ようやく国境を越えたか…",
-  "en": "",
+  "en": "Across the border at last...",
   "ctx": "#10",
   "msg": "0f63"
  },
  {
   "id": "17530:0f6f",
   "jp": "まさかこんな形でダーラントに",
-  "en": "",
+  "en": "I never thought I would be going to Daland like this.",
   "ctx": "#10",
   "msg": "0fad"
  },
@@ -709,7 +709,7 @@
  {
   "id": "17530:0fcd",
   "jp": "戦争で来るより",
-  "en": "",
+  "en": "Surely it's better than coming to make war, sir.",
   "ctx": "#10",
   "msg": "0ffb"
  },
@@ -730,7 +730,7 @@
  {
   "id": "17530:101b",
   "jp": "そうだな。",
-  "en": "",
+  "en": "True. Far better than coming to kill people.",
   "ctx": "#10",
   "msg": "104d"
  },
@@ -751,7 +751,7 @@
  {
   "id": "17530:106d",
   "jp": "もう少しで我々の",
-  "en": "",
+  "en": "Just a little longer, and our long-held wish will be fulfilled.",
   "ctx": "#10",
   "msg": "109d"
  },
@@ -772,7 +772,7 @@
  {
   "id": "17530:10bd",
   "jp": "そうだな、もう少しだ。",
-  "en": "",
+  "en": "Yes. Just a little longer.",
   "ctx": "#10",
   "msg": "10d6"
  },
@@ -786,7 +786,7 @@
  {
   "id": "17530:1119",
   "jp": "！！",
-  "en": "",
+  "en": "!! Who goes there!",
   "ctx": "#10",
   "msg": "1131"
  },
@@ -807,7 +807,7 @@
  {
   "id": "17530:11a9",
   "jp": "その命、もらい受ける…",
-  "en": "",
+  "en": "I have come for your lives...",
   "ctx": "#10",
   "msg": "11c2"
  },
@@ -821,7 +821,7 @@
  {
   "id": "17530:132a",
   "jp": "き、貴様、ダーラントの者か！",
-  "en": "",
+  "en": "Y-You! Are you from Daland!?",
   "ctx": "#10",
   "msg": "1349"
  },
@@ -849,7 +849,7 @@
  {
   "id": "17530:139a",
   "jp": "どういうことをしたのか",
-  "en": "",
+  "en": "Do you realize what you have done!?",
   "ctx": "#10",
   "msg": "13ce"
  },
@@ -884,7 +884,7 @@
  {
   "id": "17530:141f",
   "jp": "く、くそっ！",
-  "en": "",
+  "en": "D-Damn you!",
   "ctx": "#10",
   "msg": "142e"
  },
@@ -898,7 +898,7 @@
  {
   "id": "17530:14ee",
   "jp": "終わったか？",
-  "en": "",
+  "en": "All done?",
   "ctx": "#10",
   "msg": "14fd"
  },
@@ -912,7 +912,7 @@
  {
   "id": "17530:155c",
   "jp": "ああ…",
-  "en": "",
+  "en": "Yes...",
   "ctx": "#10",
   "msg": "1565"
  },
@@ -926,7 +926,7 @@
  {
   "id": "17530:16c3",
   "jp": "首尾は上々か。",
-  "en": "",
+  "en": "Did all go well?",
   "ctx": "#10",
   "msg": "16d4"
  },
@@ -940,7 +940,7 @@
  {
   "id": "17530:16f8",
   "jp": "はい、今のところは。",
-  "en": "",
+  "en": "Yes, my lord. So far.",
   "ctx": "#10",
   "msg": "170f"
  },
@@ -954,7 +954,7 @@
  {
   "id": "17530:1733",
   "jp": "ラスティンはどうした？",
-  "en": "",
+  "en": "Where is Lasting?",
   "ctx": "#10",
   "msg": "174c"
  },
@@ -968,7 +968,7 @@
  {
   "id": "17530:1770",
   "jp": "ダーラントに戻りました。",
-  "en": "",
+  "en": "He has returned to Daland.",
   "ctx": "#10",
   "msg": "178b"
  },
@@ -982,7 +982,7 @@
  {
   "id": "17530:17af",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "ctx": "#10",
   "msg": "17ba"
  },
@@ -996,7 +996,7 @@
  {
   "id": "17530:17de",
   "jp": "ラスティンについては、",
-  "en": "",
+  "en": "My lord, there is something I feel I must tell you about Lasting.",
   "ctx": "#10",
   "msg": "182b"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "17530:184f",
   "jp": "なんだ？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "185a"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "17530:187e",
   "jp": "あの男をあまり信用されぬ事です",
-  "en": "",
+  "en": "I would not trust that man too far. He is, after all, sworn to absolute loyalty to His Majesty. Come what may, he will never be yours, my lord.",
   "ctx": "#10",
   "msg": "1911"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "17530:191d",
   "jp": "現に、閣下は疑われております。",
-  "en": "",
+  "en": "He already suspects you.",
   "ctx": "#10",
   "msg": "193e"
  },
@@ -1087,7 +1087,7 @@
  {
   "id": "17530:1962",
   "jp": "かまわん、道具としては有能だ。",
-  "en": "",
+  "en": "Let him. He is an able tool. Until I sit upon the throne, I shall get all the use out of him I can.",
   "ctx": "#10",
   "msg": "19c3"
  },
@@ -1115,7 +1115,7 @@
  {
   "id": "17530:19e7",
   "jp": "あの男は見かけより頭が回ります",
-  "en": "",
+  "en": "He is sharper than he looks. If he were to learn of your plan, my lord, he would surely come to kill you.",
   "ctx": "#10",
   "msg": "1a50"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "17530:1a74",
   "jp": "ふむ、ではどうするというのだ？",
-  "en": "",
+  "en": "Hm. What do you propose, then?",
   "ctx": "#10",
   "msg": "1a95"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "17530:1ab9",
   "jp": "私が始末します。",
-  "en": "",
+  "en": "I shall dispose of him.",
   "ctx": "#10",
   "msg": "1acc"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "17530:1af0",
   "jp": "………",
-  "en": "",
+  "en": "...Very well. I leave it to you.",
   "ctx": "#10",
   "msg": "1b1c"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "17530:1b40",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you, my lord.",
   "ctx": "#10",
   "msg": "1b59"
  }

@@ -9,7 +9,7 @@
  {
   "id": "17510:0129",
   "jp": "また殺しか？",
-  "en": "",
+  "en": "Another killing?",
   "ctx": "#10",
   "msg": "0138"
  },
@@ -23,7 +23,7 @@
  {
   "id": "17510:015c",
   "jp": "それ以外の仕事を",
-  "en": "",
+  "en": "Do you think I'd come to you for any other kind of work?",
   "ctx": "#10",
   "msg": "0190"
  },
@@ -44,7 +44,7 @@
  {
   "id": "17510:01b8",
   "jp": "ふん、まあいい。",
-  "en": "",
+  "en": "Hmph. Fine. So, what is the job?",
   "ctx": "#10",
   "msg": "01ec"
  },
@@ -65,7 +65,7 @@
  {
   "id": "17510:0210",
   "jp": "この街の騎士が反乱を起こした",
-  "en": "",
+  "en": "Have you heard about the knights of this town rebelling?",
   "ctx": "#10",
   "msg": "024a"
  },
@@ -86,7 +86,7 @@
  {
   "id": "17510:0272",
   "jp": "山に籠もってる連中のことか？",
-  "en": "",
+  "en": "The ones holed up in the mountains? I heard the low-ranking knights here turned on their lord, about half a year ago.",
   "ctx": "#10",
   "msg": "02f8"
  },
@@ -114,7 +114,7 @@
  {
   "id": "17510:0304",
   "jp": "確か、騎士の半分が爵位を",
-  "en": "",
+  "en": "Half the knights were to lose their rank, and they resisted.",
   "ctx": "#10",
   "msg": "0346"
  },
@@ -135,7 +135,7 @@
  {
   "id": "17510:036a",
   "jp": "それだけ知っていれば十分だ。",
-  "en": "",
+  "en": "That's all you need to know. Your job this time is to crush the head of that bunch.",
   "ctx": "#10",
   "msg": "03c3"
  },
@@ -163,7 +163,7 @@
  {
   "id": "17510:03eb",
   "jp": "妙な話だな。",
-  "en": "",
+  "en": "Strange. Why send an adventurer to put down rebels?",
   "ctx": "#10",
   "msg": "041f"
  },
@@ -177,7 +177,7 @@
  {
   "id": "17510:042b",
   "jp": "反逆者は正面から騎士団が",
-  "en": "",
+  "en": "If the knights don't crush them head-on, it will tarnish the authority of the royal house.",
   "ctx": "#10",
   "msg": "047c"
  },
@@ -205,7 +205,7 @@
  {
   "id": "17510:04a0",
   "jp": "討伐隊は何度か出している。",
-  "en": "",
+  "en": "Punitive forces have been sent, several times. Every one failed.",
   "ctx": "#10",
   "msg": "04da"
  },
@@ -226,7 +226,7 @@
  {
   "id": "17510:0502",
   "jp": "質が落ちたものだな、騎士団も。",
-  "en": "",
+  "en": "So knights have sunk this low.",
   "ctx": "#10",
   "msg": "0523"
  },
@@ -240,14 +240,14 @@
  {
   "id": "17510:0547",
   "jp": "そういうわけじゃない。",
-  "en": "",
+  "en": "Oh, it's not that.",
   "ctx": "#10",
   "msg": "0560"
  },
  {
   "id": "17510:056c",
   "jp": "義賊のリーダーは",
-  "en": "",
+  "en": "The leader of these noble outlaws is a fellow called Jerid. He's very well liked, you see. Most of the knights here were devoted to him.",
   "ctx": "#10",
   "msg": "05fb"
  },
@@ -289,7 +289,7 @@
  {
   "id": "17510:0623",
   "jp": "反逆したとはいえ、",
-  "en": "",
+  "en": "So he may be a rebel, but there are many who can't turn their swords on him.",
   "ctx": "#10",
   "msg": "0678"
  },
@@ -317,7 +317,7 @@
  {
   "id": "17510:069c",
   "jp": "そうだ。",
-  "en": "",
+  "en": "Exactly. And far from fading away, they're gaining strength bit by bit.",
   "ctx": "#10",
   "msg": "06e7"
  },
@@ -338,7 +338,7 @@
  {
   "id": "17510:06f3",
   "jp": "街の連中にも人気があるからな、",
-  "en": "",
+  "en": "They're popular with the townsfolk, too. If this goes on, who knows...",
   "ctx": "#10",
   "msg": "0735"
  },
@@ -359,7 +359,7 @@
  {
   "id": "17510:075d",
   "jp": "ダーラントからの援軍を",
-  "en": "",
+  "en": "Why not request reinforcements from Daland?",
   "ctx": "#10",
   "msg": "0795"
  },
@@ -380,7 +380,7 @@
  {
   "id": "17510:07b9",
   "jp": "ここの領主が誰か知っているか？",
-  "en": "",
+  "en": "Do you know who's lord here?",
   "ctx": "#10",
   "msg": "07da"
  },
@@ -401,7 +401,7 @@
  {
   "id": "17510:0817",
   "jp": "確か王弟の、バスク様か。",
-  "en": "",
+  "en": "The king's brother, Bask-sama, I believe.",
   "ctx": "#10",
   "msg": "0832"
  },
@@ -415,7 +415,7 @@
  {
   "id": "17510:0856",
   "jp": "そうだ。",
-  "en": "",
+  "en": "Right. He's a man with a strong sense of duty, and he wishes to settle this affair by his own hand, somehow or other.",
   "ctx": "#10",
   "msg": "08d2"
  },
@@ -443,7 +443,7 @@
  {
   "id": "17510:08de",
   "jp": "だが、自分の手駒は今回の一件",
-  "en": "",
+  "en": "But his own pieces are no use to him in this particular affair. And so, out of everyone, Bask-sama has singled you out.",
   "ctx": "#10",
   "msg": "0960"
  },
@@ -478,7 +478,7 @@
  {
   "id": "17510:0988",
   "jp": "バスク様が俺のことを",
-  "en": "",
+  "en": "Bask-sama knew of me?",
   "ctx": "#10",
   "msg": "09b8"
  },
@@ -499,7 +499,7 @@
  {
   "id": "17510:09dc",
   "jp": "近衛師団の団将までやった人間を",
-  "en": "",
+  "en": "How could he not know a man who made commander of the Royal Guard?",
   "ctx": "#10",
   "msg": "0a1c"
  },
@@ -520,7 +520,7 @@
  {
   "id": "17510:0a44",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see. That is an honor.",
   "ctx": "#10",
   "msg": "0a6e"
  },
@@ -541,7 +541,7 @@
  {
   "id": "17510:0a92",
   "jp": "バスク様はあんたにかなり",
-  "en": "",
+  "en": "Bask-sama expects great things from you.",
   "ctx": "#10",
   "msg": "0ac4"
  },
@@ -555,7 +555,7 @@
  {
   "id": "17510:0ad0",
   "jp": "元近衛師団の団将ならば",
-  "en": "",
+  "en": "If a former commander of the Royal Guard disposes of the rebels, the royal house's authority won't be tarnished.",
   "ctx": "#10",
   "msg": "0b33"
  },
@@ -583,7 +583,7 @@
  {
   "id": "17510:0b5b",
   "jp": "わかった。",
-  "en": "",
+  "en": "Very well. I'll take the job.",
   "ctx": "#10",
   "msg": "0b85"
  },
@@ -604,7 +604,7 @@
  {
   "id": "17510:0ba9",
   "jp": "そうこなくっちゃな。",
-  "en": "",
+  "en": "Now that's what I like to hear.",
   "ctx": "#10",
   "msg": "0bc0"
  },
@@ -618,7 +618,7 @@
  {
   "id": "17510:0cef",
   "jp": "そろそろ交代の時間か？",
-  "en": "",
+  "en": "Isn't it about time to switch?",
   "ctx": "#10",
   "msg": "0d08"
  },
@@ -632,7 +632,7 @@
  {
   "id": "17510:0d2a",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah. The boredom's finally over.",
   "ctx": "#10",
   "msg": "0d5c"
  },
@@ -646,7 +646,7 @@
  {
   "id": "17510:0d68",
   "jp": "まったく、",
-  "en": "",
+  "en": "Honestly, Jerid-sama's so cautious. Posting lookouts for a punitive force that's never gonna come...",
   "ctx": "#10",
   "msg": "0dd8"
  },
@@ -681,7 +681,7 @@
  {
   "id": "17510:0dfa",
   "jp": "そう言うな。",
-  "en": "",
+  "en": "Don't be like that. It's almost time for us to go on the attack. Can't blame him for being cautious.",
   "ctx": "#10",
   "msg": "0e6a"
  },
@@ -716,7 +716,7 @@
  {
   "id": "17510:0e8c",
   "jp": "討って出るねぇ。",
-  "en": "",
+  "en": "On the attack, huh. You sure we'll be all right?",
   "ctx": "#10",
   "msg": "0ebe"
  },
@@ -737,7 +737,7 @@
  {
   "id": "17510:0ee0",
   "jp": "さあな。",
-  "en": "",
+  "en": "Who knows. But Jerid-sama's plan has to be perfect. It always has been up to now, hasn't it?",
   "ctx": "#10",
   "msg": "0f44"
  },
@@ -772,7 +772,7 @@
  {
   "id": "17510:0f66",
   "jp": "ま、そうだな。",
-  "en": "",
+  "en": "Yeah, I guess so. We've followed him this far, might as well stick with him to the end.",
   "ctx": "#10",
   "msg": "0fb9"
  },
@@ -814,7 +814,7 @@
  {
   "id": "17510:1008",
   "jp": "どうした？",
-  "en": "",
+  "en": "What's wrong?",
   "ctx": "#10",
   "msg": "1015"
  },
@@ -828,7 +828,7 @@
  {
   "id": "17510:1037",
   "jp": "誰かこっちに来るぞ。",
-  "en": "",
+  "en": "Somebody's coming this way.",
   "ctx": "#10",
   "msg": "104e"
  },
@@ -842,7 +842,7 @@
  {
   "id": "17510:1070",
   "jp": "また討伐隊か！",
-  "en": "",
+  "en": "Another punitive force!?",
   "ctx": "#10",
   "msg": "1081"
  },
@@ -856,7 +856,7 @@
  {
   "id": "17510:10a3",
   "jp": "いや、１人だ。",
-  "en": "",
+  "en": "No, it's just one man. Who the heck is he...",
   "ctx": "#10",
   "msg": "10cd"
  },
@@ -877,14 +877,14 @@
  {
   "id": "17510:112f",
   "jp": "止まれ！！",
-  "en": "",
+  "en": "Halt!!",
   "ctx": "#10",
   "msg": "113c"
  },
  {
   "id": "17510:1148",
   "jp": "………",
-  "en": "",
+  "en": "...You're no knight...",
   "ctx": "#10",
   "msg": "116a"
  },
@@ -905,7 +905,7 @@
  {
   "id": "17510:1192",
   "jp": "ジェリドという奴に会いに来た。",
-  "en": "",
+  "en": "I'm here to see a man named Jerid. You will take me to him.",
   "ctx": "#10",
   "msg": "11da"
  },
@@ -926,7 +926,7 @@
  {
   "id": "17510:11fc",
   "jp": "ジェリド様に…",
-  "en": "",
+  "en": "To Jerid-sama...? Who are you?",
   "ctx": "#10",
   "msg": "1226"
  },
@@ -947,7 +947,7 @@
  {
   "id": "17510:124e",
   "jp": "これからの仕事に役に立つものを",
-  "en": "",
+  "en": "I thought he might buy something useful for the work ahead.",
   "ctx": "#10",
   "msg": "1292"
  },
@@ -968,7 +968,7 @@
  {
   "id": "17510:12b4",
   "jp": "傭兵の売り込みか。",
-  "en": "",
+  "en": "A mercenary looking for hire?",
   "ctx": "#10",
   "msg": "12c9"
  },
@@ -982,7 +982,7 @@
  {
   "id": "17510:12f1",
   "jp": "まぁそんなところだ。",
-  "en": "",
+  "en": "Something like that.",
   "ctx": "#10",
   "msg": "1308"
  },
@@ -996,7 +996,7 @@
  {
   "id": "17510:132a",
   "jp": "残念だな、",
-  "en": "",
+  "en": "Too bad. We've got no place left here where an old man could be any use. Run along home before you embarrass yourself.",
   "ctx": "#10",
   "msg": "13ad"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "17510:13d5",
   "jp": "お前の飼い主は、",
-  "en": "",
+  "en": "It seems your owner can't even train his own dogs.",
   "ctx": "#10",
   "msg": "140f"
  },
@@ -1052,7 +1052,7 @@
  {
   "id": "17510:141b",
   "jp": "ちょうどいい、",
-  "en": "",
+  "en": "Good timing. I'll teach you how to behave toward your elders.",
   "ctx": "#10",
   "msg": "146c"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "17510:148e",
   "jp": "ほぉ、それはありがたい。",
-  "en": "",
+  "en": "Oh, how very kind. Shall we hear what you have to say, sir?",
   "ctx": "#10",
   "msg": "14d0"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "17510:14f2",
   "jp": "お手柔らかにお願いしますよ、",
-  "en": "",
+  "en": "Do please go easy on us, venerable sir.",
   "ctx": "#10",
   "msg": "1522"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "17510:166c",
   "jp": "本当に質が落ちたな、",
-  "en": "",
+  "en": "Knights today really have sunk low. Though it did make it easier to hold back.",
   "ctx": "#10",
   "msg": "16d2"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "17510:1725",
   "jp": "さあ、これで分かったろう。",
-  "en": "",
+  "en": "There. Now you understand. You will take me to Jerid.",
   "ctx": "#10",
   "msg": "1778"
  },
@@ -1199,7 +1199,7 @@
  {
   "id": "17510:179a",
   "jp": "わ、分かった。",
-  "en": "",
+  "en": "A-All right. I'll take you.",
   "ctx": "#10",
   "msg": "17c0"
  },
@@ -1220,7 +1220,7 @@
  {
   "id": "17510:1987",
   "jp": "ちょっと待っていてくれ。",
-  "en": "",
+  "en": "Wait here a moment.",
   "ctx": "#10",
   "msg": "19a2"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "17510:1a43",
   "jp": "この方です。",
-  "en": "",
+  "en": "This is the man, sir.",
   "ctx": "#10",
   "msg": "1a52"
  },
@@ -1248,14 +1248,14 @@
  {
   "id": "17510:1a76",
   "jp": "ほぉ、これは…",
-  "en": "",
+  "en": "Well, well. If it isn't...",
   "ctx": "#10",
   "msg": "1a87"
  },
  {
   "id": "17510:1a93",
   "jp": "お前達が歯が立たなかったのは",
-  "en": "",
+  "en": "No wonder you men were no match for him. You should be grateful that you still have your lives.",
   "ctx": "#10",
   "msg": "1afb"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "17510:1b1b",
   "jp": "ご存じなのですか。",
-  "en": "",
+  "en": "You know him, sir?",
   "ctx": "#10",
   "msg": "1b30"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "17510:1b54",
   "jp": "この方はな、",
-  "en": "",
+  "en": "This man was once a commander of the Royal Guard in Daland.",
   "ctx": "#10",
   "msg": "1ba1"
  },
@@ -1325,7 +1325,7 @@
  {
   "id": "17510:1bad",
   "jp": "お前も騎士なら",
-  "en": "",
+  "en": "If you are a knight, you must have heard the name Lasting?",
   "ctx": "#10",
   "msg": "1bfe"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "17510:1c1e",
   "jp": "えっ！",
-  "en": "",
+  "en": "What!? This old ge... This gentleman is him?",
   "ctx": "#10",
   "msg": "1c55"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "17510:1c7d",
   "jp": "覚えている人間がいるとは",
-  "en": "",
+  "en": "I'm honored that anyone remembers. I thought old men were there to be forgotten.",
   "ctx": "#10",
   "msg": "1ce3"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "17510:1d07",
   "jp": "国の英雄を忘れるはずが",
-  "en": "",
+  "en": "How could I forget a hero of this nation? To me, you are the very ideal of a knight.",
   "ctx": "#10",
   "msg": "1d6f"
  },
@@ -1451,7 +1451,7 @@
  {
   "id": "17510:1d97",
   "jp": "ふん、口が巧いな。",
-  "en": "",
+  "en": "Hmph. You've a smooth tongue.",
   "ctx": "#10",
   "msg": "1dac"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "17510:1dd0",
   "jp": "ラスティン殿と二人だけで",
-  "en": "",
+  "en": "I wish to speak with Lasting-dono alone. Would you leave us?",
   "ctx": "#10",
   "msg": "1e1b"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "17510:1e3b",
   "jp": "分かりました。",
-  "en": "",
+  "en": "Yes, sir. Excuse me.",
   "ctx": "#10",
   "msg": "1e61"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "17510:1ebc",
   "jp": "部下の話だと御自分を",
-  "en": "",
+  "en": "My men tell me you came here to offer your services.",
   "ctx": "#10",
   "msg": "1ef4"
  },
@@ -1535,7 +1535,7 @@
  {
   "id": "17510:1f1c",
   "jp": "ああ、そうだ。",
-  "en": "",
+  "en": "Yes. That's right.",
   "ctx": "#10",
   "msg": "1f2d"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "17510:1f51",
   "jp": "それが本当なら嬉しい話です。",
-  "en": "",
+  "en": "If that is true, I am delighted. With your strength added to ours, we shall be more solid than ever.",
   "ctx": "#10",
   "msg": "1fae"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "17510:1fd6",
   "jp": "一つ聞きたい。",
-  "en": "",
+  "en": "One question. What is your true purpose?",
   "ctx": "#10",
   "msg": "200a"
  },
@@ -1598,7 +1598,7 @@
  {
   "id": "17510:202e",
   "jp": "この国を、",
-  "en": "",
+  "en": "To return this country to what it ought to be. To what it once was, when knights, when warriors, stood at the very heart of the nation.",
   "ctx": "#10",
   "msg": "20b7"
  },
@@ -1633,7 +1633,7 @@
  {
   "id": "17510:20c3",
   "jp": "デスピナとの和平から十年。",
-  "en": "",
+  "en": "Ten years since the peace with Despina. In that time, this country has rotted to the core.",
   "ctx": "#10",
   "msg": "2114"
  },
@@ -1654,7 +1654,7 @@
  {
   "id": "17510:2120",
   "jp": "国の柱石たる騎士の数を減らし、",
-  "en": "",
+  "en": "It cut down its knights, the nation's very pillars, and coldly cast out even men of merit like you.",
   "ctx": "#10",
   "msg": "217b"
  },
@@ -1675,7 +1675,7 @@
  {
   "id": "17510:2187",
   "jp": "百年に渡る帝国との戦争で",
-  "en": "",
+  "en": "The blood shed and the lives lost in a hundred years of war with the empire are being trampled and forgotten in this sham of a peace.",
   "ctx": "#10",
   "msg": "220d"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "17510:2219",
   "jp": "我々は立たねばなりません。",
-  "en": "",
+  "en": "We must rise up. If we are to repay the souls of our forefathers, we must purge this country, and we must do it now!",
   "ctx": "#10",
   "msg": "228f"
  },
@@ -1745,7 +1745,7 @@
  {
   "id": "17510:22cc",
   "jp": "立派な演説だな。",
-  "en": "",
+  "en": "A fine speech. But that is all it is.",
   "ctx": "#10",
   "msg": "22fa"
  },
@@ -1759,7 +1759,7 @@
  {
   "id": "17510:2306",
   "jp": "立派な舌だが、",
-  "en": "",
+  "en": "You have a fine tongue. A knight has no need of one.",
   "ctx": "#10",
   "msg": "233c"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "17510:2348",
   "jp": "騎士はただ、主君に忠実な",
-  "en": "",
+  "en": "A knight must be nothing but a tool, loyal to his lord. No matter what kind of lord that may be.",
   "ctx": "#10",
   "msg": "23bc"
  },
@@ -1801,7 +1801,7 @@
  {
   "id": "17510:23c8",
   "jp": "つまらぬ意志をもった以上、",
-  "en": "",
+  "en": "Now that you have a petty will of your own, you are no longer a knight.",
   "ctx": "#10",
   "msg": "2406"
  },
@@ -1815,7 +1815,7 @@
  {
   "id": "17510:2412",
   "jp": "そんなお前に、",
-  "en": "",
+  "en": "You have no right to speak of the forefathers who became this nation's foundation.",
   "ctx": "#10",
   "msg": "245d"
  },
@@ -1843,7 +1843,7 @@
  {
   "id": "17510:2481",
   "jp": "あなたは何を言っている…",
-  "en": "",
+  "en": "What are you saying... Why would a man of your stature...",
   "ctx": "#10",
   "msg": "24bb"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "17510:24c7",
   "jp": "かつての地位を",
-  "en": "",
+  "en": "Don't you want to win back the position you once held!?",
   "ctx": "#10",
   "msg": "250c"
  },
@@ -1885,7 +1885,7 @@
  {
   "id": "17510:2534",
   "jp": "つまらん欲だな。吐き気がする。",
-  "en": "",
+  "en": "What a petty desire. It sickens me. I took you for a more interesting man...",
   "ctx": "#10",
   "msg": "257a"
  },
@@ -1899,7 +1899,7 @@
  {
   "id": "17510:2586",
   "jp": "その首、もらっていくぞ。",
-  "en": "",
+  "en": "I'll be taking your head.",
   "ctx": "#10",
   "msg": "25a1"
  },
@@ -1913,7 +1913,7 @@
  {
   "id": "17510:26c5",
   "jp": "ひどいものだな、",
-  "en": "",
+  "en": "Appalling. To think a man of this caliber could serve as a knight.",
   "ctx": "#10",
   "msg": "2710"
  },
@@ -1934,7 +1934,7 @@
  {
   "id": "17510:271c",
   "jp": "陛下の護りには、",
-  "en": "",
+  "en": "I can only hope that His Majesty has better than this to guard him...",
   "ctx": "#10",
   "msg": "2771"
  },

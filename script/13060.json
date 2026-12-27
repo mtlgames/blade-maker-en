@@ -9,7 +9,7 @@
  {
   "id": "13060:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13060:0221",
   "jp": "よっ、いよいよ出発か。",
-  "en": "",
+  "en": "Hey, so you're finally off?",
   "ctx": "#10",
   "msg": "023a"
  },
@@ -37,7 +37,7 @@
  {
   "id": "13060:025e",
   "jp": "うん。",
-  "en": "",
+  "en": "Yep. Thanks for setting me up with such a sweet job!",
   "ctx": "#10",
   "msg": "02a3"
  },
@@ -65,7 +65,7 @@
  {
   "id": "13060:02c7",
   "jp": "そうかぁ？",
-  "en": "",
+  "en": "You think so? Sure, the pay's good, but you've got to go all that way just to look for some far-fetched Tower.",
   "ctx": "#10",
   "msg": "0352"
  },
@@ -107,7 +107,7 @@
  {
   "id": "13060:0376",
   "jp": "宝探しみたいで楽しいよ。",
-  "en": "",
+  "en": "It's like a treasure hunt. Fun!",
   "ctx": "#10",
   "msg": "0391"
  },
@@ -121,7 +121,7 @@
  {
   "id": "13060:03b5",
   "jp": "そんなもんかなぁ…",
-  "en": "",
+  "en": "If you say so...",
   "ctx": "#10",
   "msg": "03ca"
  },
@@ -135,7 +135,7 @@
  {
   "id": "13060:03ee",
   "jp": "しかも塔を見つけただけで",
-  "en": "",
+  "en": "And just for finding the Tower, I get enough to live it up for a good long while.",
   "ctx": "#10",
   "msg": "044b"
  },
@@ -163,7 +163,7 @@
  {
   "id": "13060:046f",
   "jp": "アニタは塔のこと信じてるのか？",
-  "en": "",
+  "en": "Do you believe in the Tower, Anita?",
   "ctx": "#10",
   "msg": "0490"
  },
@@ -177,7 +177,7 @@
  {
   "id": "13060:04b4",
   "jp": "信じてるよ。",
-  "en": "",
+  "en": "Sure I do. How about you, Alef?",
   "ctx": "#10",
   "msg": "04de"
  },
@@ -198,20 +198,20 @@
  {
   "id": "13060:0502",
   "jp": "俺かぁ…",
-  "en": "",
+  "en": "Me, huh...",
   "ctx": "#10",
   "msg": "050d"
  },
  {
   "id": "13060:0550",
   "jp": "!0信じてる",
-  "en": "",
+  "en": "I believe in it",
   "ctx": "#E0"
  },
  {
   "id": "13060:0563",
   "jp": "無いと思う",
-  "en": "",
+  "en": "I don't think it exists",
   "ctx": "#E0"
  },
  {
@@ -224,7 +224,7 @@
  {
   "id": "13060:05c6",
   "jp": "!2そうだなぁ、おとぎ話通りに",
-  "en": "",
+  "en": "Let's see. Treasure like in the fairy tale is another matter, but there could be some ruins that started the story.",
   "ctx": "#10",
   "msg": "064a"
  },
@@ -259,7 +259,7 @@
  {
   "id": "13060:066e",
   "jp": "うーん、現実的だなぁ。",
-  "en": "",
+  "en": "Hmm, how realistic of you. If you ask me, it's more fun to believe the fairy tale, with heaps and heaps of treasure!",
   "ctx": "#10",
   "msg": "06e2"
  },
@@ -294,7 +294,7 @@
  {
   "id": "13060:0706",
   "jp": "親父ならそうなんだろうけどな。",
-  "en": "",
+  "en": "That's what Dad would've said.",
   "ctx": "#10",
   "msg": "0727"
  },
@@ -308,7 +308,7 @@
  {
   "id": "13060:074b",
   "jp": "あはは、確かに親父さんは",
-  "en": "",
+  "en": "Ahaha, true, your dad was that kind of guy.",
   "ctx": "#10",
   "msg": "0783"
  },
@@ -329,7 +329,7 @@
  {
   "id": "13060:07a7",
   "jp": "ま、お宝が見つかったら、",
-  "en": "",
+  "en": "Well, if you do find treasure, cut me in for a little.",
   "ctx": "#10",
   "msg": "07dd"
  },
@@ -350,7 +350,7 @@
  {
   "id": "13060:0801",
   "jp": "うーん、それは今日の買い物の",
-  "en": "",
+  "en": "Hmm, that depends on how good a deal I get today.",
   "ctx": "#10",
   "msg": "083b"
  },
@@ -371,7 +371,7 @@
  {
   "id": "13060:088b",
   "jp": "!2無いんじゃないか、やっぱり。",
-  "en": "",
+  "en": "I doubt it exists, really.",
   "ctx": "#10",
   "msg": "08ac"
  },
@@ -385,7 +385,7 @@
  {
   "id": "13060:08d0",
   "jp": "あーっ、",
-  "en": "",
+  "en": "Heyyy! I'm just about to go look for it, so don't kill my motivation!",
   "ctx": "#10",
   "msg": "0925"
  },
@@ -413,7 +413,7 @@
  {
   "id": "13060:0949",
   "jp": "あー、ごめん、悪かった。",
-  "en": "",
+  "en": "Ah, sorry, my bad. It's just, with Dad being the way he was, I'm allergic to treasures and legends and all that.",
   "ctx": "#10",
   "msg": "09cd"
  },
@@ -448,7 +448,7 @@
  {
   "id": "13060:09f1",
   "jp": "おやじさんは異常なまでに信じ",
-  "en": "",
+  "en": "Your dad really was crazy about this kind of story, huh.",
   "ctx": "#10",
   "msg": "0a35"
  },
@@ -469,7 +469,7 @@
  {
   "id": "13060:0a59",
   "jp": "おかげでいろいろと迷惑",
-  "en": "",
+  "en": "And thanks to that, I got put through all kinds of trouble.",
   "ctx": "#10",
   "msg": "0a8b"
  },
@@ -490,7 +490,7 @@
  {
   "id": "13060:0aaf",
   "jp": "よしっ、それじゃあたしが見事に",
-  "en": "",
+  "en": "All right! Then I'll go and find that Tower, and prove to you that the story's true!",
   "ctx": "#10",
   "msg": "0b1a"
  },
@@ -518,7 +518,7 @@
  {
   "id": "13060:0b3e",
   "jp": "期待して待ってるよ。",
-  "en": "",
+  "en": "I'll look forward to it.",
   "ctx": "#10",
   "msg": "0b55"
  },
@@ -532,7 +532,7 @@
  {
   "id": "13060:0b79",
   "jp": "じゃ、そのためにもいろいろと",
-  "en": "",
+  "en": "And for that, I'd better do a bunch of shopping first.",
   "ctx": "#10",
   "msg": "0bb9"
  },
@@ -553,7 +553,7 @@
  {
   "id": "13060:0c41",
   "jp": "ありがと、まけてくれて。",
-  "en": "",
+  "en": "Thanks for the discount! Go cheap on me again, yeah?",
   "ctx": "#10",
   "msg": "0c75"
  },
@@ -574,7 +574,7 @@
  {
   "id": "13060:0cae",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "",
+  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
   "ctx": "#10",
   "msg": "0cf2"
  },
@@ -595,7 +595,7 @@
  {
   "id": "13060:0d22",
   "jp": "う～、もうお金がないよぉ。",
-  "en": "",
+  "en": "Ugh, now I'm flat broke! I'm gonna have to squeeze a fat reward out of this job...",
   "ctx": "#10",
   "msg": "0d75"
  },
@@ -630,7 +630,7 @@
  {
   "id": "13060:0dc3",
   "jp": "そういうことするとお客が",
-  "en": "",
+  "en": "Pull stuff like that and you'll stop getting customers, y'know.",
   "ctx": "#10",
   "msg": "0df5"
  },
@@ -651,7 +651,7 @@
  {
   "id": "13060:0e37",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "",
+  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0e77"
  },
@@ -665,7 +665,7 @@
  {
   "id": "13060:0e8f",
   "jp": "じゃ、お宝を期待しててね。",
-  "en": "",
+  "en": "Okay, look forward to treasure!",
   "ctx": "#10",
   "msg": "0eac"
  },
@@ -679,7 +679,7 @@
  {
   "id": "13060:0ed0",
   "jp": "ああ、待ってるよ。",
-  "en": "",
+  "en": "Yeah, I'll be waiting.",
   "ctx": "#10",
   "msg": "0ee5"
  },
@@ -693,7 +693,7 @@
  {
   "id": "13060:0f88",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0fa3"
  }

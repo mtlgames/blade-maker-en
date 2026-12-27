@@ -9,7 +9,7 @@
  {
   "id": "12450:00e0",
   "jp": "あ～あ、どうも先を越された",
-  "en": "",
+  "en": "Awww, looks like somebody beat me to it. The door was open, and there are footprints, too...",
   "ctx": "#10",
   "msg": "0148"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12450:0154",
   "jp": "やっと見つけたと思ったら",
-  "en": "",
+  "en": "I finally find the place, and this is what I get? Just my luck...",
   "ctx": "#10",
   "msg": "019b"
  },
@@ -58,7 +58,7 @@
  {
   "id": "12450:01a7",
   "jp": "ま、仕方がないか。",
-  "en": "",
+  "en": "Oh well, can't be helped. I hear he hired a bunch of other adventurers to look for it.",
   "ctx": "#10",
   "msg": "0200"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12450:020c",
   "jp": "でもまだお宝を見つけたと",
-  "en": "",
+  "en": "But nobody says they've found the treasure yet. If I hurry, I might still get my hands on something!",
   "ctx": "#10",
   "msg": "0282"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12450:028e",
   "jp": "うしっ、それじゃあ気を",
-  "en": "",
+  "en": "All righty, chin up, and let's get going! I'm not about to give up that easy.",
   "ctx": "#10",
   "msg": "0308"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12450:0472",
   "jp": "勘弁してよ～。",
-  "en": "",
+  "en": "Gimme a breaaak. Somebody beats me to it, and on top of that I've gotta deal with monsters...?",
   "ctx": "#10",
   "msg": "04dc"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12450:04e8",
   "jp": "向こうはやる気か…",
-  "en": "",
+  "en": "So they're itching for a fight... Fine, let's do this!!",
   "ctx": "#10",
   "msg": "051a"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12450:063a",
   "jp": "あう～、貴重な時間を無駄に",
-  "en": "",
+  "en": "Uuugh, there goes a bunch of my precious time. Gotta hurry!",
   "ctx": "#10",
   "msg": "068b"
  },
@@ -226,7 +226,7 @@
  {
   "id": "12450:083e",
   "jp": "うーん、いまいちかなぁ…",
-  "en": "",
+  "en": "Hmm, kind of a letdown... I finally find the Tower, and there's nothing here as good as I was hoping for...",
   "ctx": "#10",
   "msg": "08b8"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12450:08c4",
   "jp": "ま、こんなものか、伝説なんて。",
-  "en": "",
+  "en": "Well, that's legends for you. But I did find the Tower, so I get the fee they promised. Not such a bad job, I guess.",
   "ctx": "#10",
   "msg": "0950"
  },
@@ -282,7 +282,7 @@
  {
   "id": "12450:095c",
   "jp": "でも残念だなぁ…",
-  "en": "",
+  "en": "Still, what a shame... I came here expecting a lot.",
   "ctx": "#10",
   "msg": "0994"
  },
@@ -303,7 +303,7 @@
  {
   "id": "12450:09b5",
   "jp": "もう少しだけ探してみるかな。",
-  "en": "",
+  "en": "Maybe I'll look around a bit more. You never know. And I'd hate for one of the others to find it instead.",
   "ctx": "#10",
   "msg": "0a39"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12450:0bbf",
   "jp": "ちぇっ、ついてないなぁ。",
-  "en": "",
+  "en": "Tch, just my luck. And after I saved my bullets all the way here, too.",
   "ctx": "#10",
   "msg": "0c1c"
  },
@@ -359,7 +359,7 @@
  {
   "id": "12450:0c28",
   "jp": "でも待てよ…",
-  "en": "",
+  "en": "But hang on... If things like this turn up, there must be some treasure farther in...",
   "ctx": "#10",
   "msg": "0c7b"
  },
@@ -387,7 +387,7 @@
  {
   "id": "12450:0c9c",
   "jp": "うしっ、やってやるよ！！",
-  "en": "",
+  "en": "Right, I'll take you on!!",
   "ctx": "#10",
   "msg": "0cb7"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12450:0dd9",
   "jp": "ふふっ、ボクの手に掛かれば",
-  "en": "",
+  "en": "Heh heh, a cinch when I'm on the job. Now, what's waiting farther in, I wonder?",
   "ctx": "#10",
   "msg": "0e3f"
  },
@@ -436,7 +436,7 @@
  {
   "id": "12450:0f7e",
   "jp": "頂上…",
-  "en": "",
+  "en": "The top... So this is as far as it goes, huh.",
   "ctx": "#10",
   "msg": "0fae"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12450:0fba",
   "jp": "………",
-  "en": "",
+  "en": "... You're kidding me. The legendary Tower's nothing but this...?",
   "ctx": "#10",
   "msg": "0ffb"
  },
@@ -471,7 +471,7 @@
  {
   "id": "12450:1007",
   "jp": "手応えのある敵もいなけりゃ、",
-  "en": "",
+  "en": "No enemies worth fighting, no treasure worth taking. It's just a stupidly huge tower made of stone, that's all...",
   "ctx": "#10",
   "msg": "108b"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12450:1097",
   "jp": "あ～あ、でもこんなもんなのか、",
-  "en": "",
+  "en": "Aw, man. But I guess that's how it is with the truth. And here I was hoping I'd maybe get to fight a dragon or something...",
   "ctx": "#10",
   "msg": "112e"
  },
@@ -534,7 +534,7 @@
  {
   "id": "12450:113a",
   "jp": "このもって行き場のない気持ちを",
-  "en": "",
+  "en": "What am I s'posed to do with all these feelings now? Sheesh...",
   "ctx": "#10",
   "msg": "1180"
  },
@@ -555,7 +555,7 @@
  {
   "id": "12450:11a4",
   "jp": "我を求めるは汝か。",
-  "en": "",
+  "en": "Is it you who seeks me? Speak your wish.",
   "ctx": "#10",
   "msg": "11d4"
  },
@@ -576,7 +576,7 @@
  {
   "id": "12450:11fa",
   "jp": "へ、なんだ今の声？",
-  "en": "",
+  "en": "Huh? What was that voice?",
   "ctx": "#10",
   "msg": "120f"
  },
@@ -590,14 +590,14 @@
  {
   "id": "12450:12ad",
   "jp": "モンスター…",
-  "en": "",
+  "en": "A monster...",
   "ctx": "#10",
   "msg": "12bc"
  },
  {
   "id": "12450:12c8",
   "jp": "じゃないみたいだな。",
-  "en": "",
+  "en": "...or maybe not. Sounds like it's saying something about a wish...",
   "ctx": "#10",
   "msg": "1315"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12450:139e",
   "jp": "汝が望みを述べよ。",
-  "en": "",
+  "en": "Speak your wish.",
   "ctx": "#10",
   "msg": "13b3"
  },
@@ -639,14 +639,14 @@
  {
   "id": "12450:13d9",
   "jp": "まただ…",
-  "en": "",
+  "en": "There it is again...",
   "ctx": "#10",
   "msg": "13e4"
  },
  {
   "id": "12450:13f0",
   "jp": "なんなんだろうな、いったい？",
-  "en": "",
+  "en": "What the heck is it, anyway? Well, since I'm here, I might as well say something. Uhh...",
   "ctx": "#10",
   "msg": "1456"
  },
@@ -695,7 +695,7 @@
  {
   "id": "12450:14b3",
   "jp": "そうだな、戦いがいのあるのと",
-  "en": "",
+  "en": "Let's see. I wanna go up against somebody worth fighting. I haven't had a decent match lately, and I'm worried I'm getting rusty.",
   "ctx": "#10",
   "msg": "154a"
  },
@@ -730,7 +730,7 @@
  {
   "id": "12450:1556",
   "jp": "ドラゴンでもなんでもいいから、",
-  "en": "",
+  "en": "A dragon, whatever, I don't care. Could ya let me fight something, y'know, big and strong?",
   "ctx": "#10",
   "msg": "15b5"
  },
@@ -758,7 +758,7 @@
  {
   "id": "12450:15d9",
   "jp": "たやすいことだ。",
-  "en": "",
+  "en": "A simple matter.",
   "ctx": "#10",
   "msg": "15ec"
  },
@@ -772,7 +772,7 @@
  {
   "id": "12450:169e",
   "jp": "な、なんだこりゃああ？！",
-  "en": "",
+  "en": "Wh-what the heck is thiiis!?",
   "ctx": "#30",
   "msg": "16b9"
  },
@@ -786,7 +786,7 @@
  {
   "id": "12450:16dd",
   "jp": "汝が望みを叶えたまでだ。",
-  "en": "",
+  "en": "I have merely granted your wish. Let us fight to our hearts' content.",
   "ctx": "#30",
   "msg": "1711"
  },
@@ -807,7 +807,7 @@
  {
   "id": "12450:1737",
   "jp": "へ、へへん。",
-  "en": "",
+  "en": "Heh, heh heh. Now this is getting fun! Ya look kinda gross, but you sure seem like you'll put up a fight.",
   "ctx": "#30",
   "msg": "17a9"
  },
@@ -842,7 +842,7 @@
  {
   "id": "12450:17cd",
   "jp": "長い間、人の望みを叶えてきたが",
-  "en": "",
+  "en": "Long have I granted the wishes of men, but you are the first to wish for such a thing.",
   "ctx": "#30",
   "msg": "181f"
  },
@@ -863,7 +863,7 @@
  {
   "id": "12450:1845",
   "jp": "へぇ、神様みたいなことやってたんだな。",
-  "en": "",
+  "en": "Huh, so you've been doing god stuff.",
   "ctx": "#30",
   "msg": "186e"
  },
@@ -877,7 +877,7 @@
  {
   "id": "12450:1892",
   "jp": "神…",
-  "en": "",
+  "en": "A god... Well, something of the kind.",
   "ctx": "#30",
   "msg": "18b8"
  },
@@ -898,7 +898,7 @@
  {
   "id": "12450:18de",
   "jp": "そうか、神か。",
-  "en": "",
+  "en": "A god, huh? Then you're a way tougher enemy than any dragon!",
   "ctx": "#30",
   "msg": "193b"
  },
@@ -919,7 +919,7 @@
  {
   "id": "12450:1947",
   "jp": "へへっ、感謝するぜ、",
-  "en": "",
+  "en": "Heh heh, thanks! I never thought I'd get to take on something like that.",
   "ctx": "#30",
   "msg": "198b"
  },
@@ -940,7 +940,7 @@
  {
   "id": "12450:19af",
   "jp": "くるがいい。",
-  "en": "",
+  "en": "Come. I shall face you with all my might.",
   "ctx": "#30",
   "msg": "19e9"
  },
@@ -961,7 +961,7 @@
  {
   "id": "12450:1a0f",
   "jp": "行くぜっ！！",
-  "en": "",
+  "en": "Here I come!!",
   "ctx": "#30",
   "msg": "1a1e"
  },
@@ -975,7 +975,7 @@
  {
   "id": "12450:1b21",
   "jp": "な、なかなかのもんだったな。",
-  "en": "",
+  "en": "Th-that was pretty darn good. That's a god for ya.",
   "ctx": "#10",
   "msg": "1b59"
  },
@@ -996,14 +996,14 @@
  {
   "id": "12450:1bd5",
   "jp": "あれ…",
-  "en": "",
+  "en": "Huh...?",
   "ctx": "#10",
   "msg": "1bde"
  },
  {
   "id": "12450:1bea",
   "jp": "おーい、どうしたんだ？",
-  "en": "",
+  "en": "Heyyy, what's wrong?",
   "ctx": "#10",
   "msg": "1c03"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "12450:1c5d",
   "jp": "じ、地震か？",
-  "en": "",
+  "en": "A-an earthquake? Oh, crud, the Tower's gonna come down at this rate!!",
   "ctx": "#10",
   "msg": "1ca0"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "12450:1e27",
   "jp": "なんだ、もう追いつかれ",
-  "en": "",
+  "en": "Oh, great. Somebody's caught up with me already...",
   "ctx": "#10",
   "msg": "1e55"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "12450:1eb0",
   "jp": "あんたは？",
-  "en": "",
+  "en": "Who're you?",
   "ctx": "#10",
   "msg": "1ebd"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "12450:1ee3",
   "jp": "ボクはエイミー。",
-  "en": "",
+  "en": "I'm Eimie. I'm here to survey this Tower, same as you.",
   "ctx": "#10",
   "msg": "1f2e"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "12450:1f3a",
   "jp": "でも残念ながらここにめぼしい",
-  "en": "",
+  "en": "But too bad, there's nothing here worth taking.",
   "ctx": "#10",
   "msg": "1f72"
  },
@@ -1115,7 +1115,7 @@
  {
   "id": "12450:1f7e",
   "jp": "元から大したこと無かったのか、",
-  "en": "",
+  "en": "Maybe there was never much to begin with, maybe it got robbed ages ago. I don't know.",
   "ctx": "#10",
   "msg": "1fdd"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "12450:2001",
   "jp": "そんな～、",
-  "en": "",
+  "en": "Oh, nooo. And I came all this way...",
   "ctx": "#10",
   "msg": "2031"
  },
@@ -1164,7 +1164,7 @@
  {
   "id": "12450:2057",
   "jp": "仕方がないよ、事実なんだし。",
-  "en": "",
+  "en": "Can't change it. That's the facts.",
   "ctx": "#10",
   "msg": "2076"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "12450:209a",
   "jp": "あーあ、無駄骨だったなぁ…",
-  "en": "",
+  "en": "Awww, all that work for nothing...",
   "ctx": "#10",
   "msg": "20b7"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "12450:20dd",
   "jp": "そう落ち込むこともないだろ。",
-  "en": "",
+  "en": "No need to get so down. We found the Tower, so at least we get paid.",
   "ctx": "#10",
   "msg": "213c"
  },
@@ -1220,7 +1220,7 @@
  {
   "id": "12450:2160",
   "jp": "まぁそうなんだけどさ…",
-  "en": "",
+  "en": "Well, yeah, there's that...",
   "ctx": "#10",
   "msg": "2179"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "12450:21d1",
   "jp": "な、なに！？",
-  "en": "",
+  "en": "Wh-what's that!?",
   "ctx": "#10",
   "msg": "21e0"
  },
@@ -1248,7 +1248,7 @@
  {
   "id": "12450:2206",
   "jp": "地震？？",
-  "en": "",
+  "en": "An earthquake??",
   "ctx": "#10",
   "msg": "2211"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "12450:2235",
   "jp": "だとしたら、",
-  "en": "",
+  "en": "If it is, we're in big trouble if we stay in here!",
   "ctx": "#10",
   "msg": "2269"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "12450:242b",
   "jp": "どうやら私たちは先を",
-  "en": "",
+  "en": "It would seem someone got here ahead of us.",
   "ctx": "#10",
   "msg": "245f"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "12450:2487",
   "jp": "そうらしいな。",
-  "en": "",
+  "en": "So it seems.",
   "ctx": "#10",
   "msg": "2498"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "12450:24be",
   "jp": "どうやらあのバースとか言う人は",
-  "en": "",
+  "en": "This Barth person appears to have hired quite a number of adventurers.",
   "ctx": "#10",
   "msg": "2515"
  },
@@ -1339,7 +1339,7 @@
  {
   "id": "12450:2521",
   "jp": "用心深いことだ。",
-  "en": "",
+  "en": "A cautious man.",
   "ctx": "#10",
   "msg": "2534"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "12450:255c",
   "jp": "だが塔さえ見つかれば報酬はでる。",
-  "en": "",
+  "en": "But the fee is paid as long as the Tower is found. We must take back some proof.",
   "ctx": "#10",
   "msg": "25b5"
  },
@@ -1381,14 +1381,14 @@
  {
   "id": "12450:25db",
   "jp": "そうですね。",
-  "en": "",
+  "en": "Yes, indeed.",
   "ctx": "#10",
   "msg": "25ea"
  },
  {
   "id": "12450:2613",
   "jp": "…おや、また一人来たようだ。",
-  "en": "",
+  "en": "...Oh? Here comes another one.",
   "ctx": "#10",
   "msg": "2632"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "12450:2696",
   "jp": "あなたがたも、この塔の探索を？",
-  "en": "",
+  "en": "Are you exploring this Tower, too?",
   "ctx": "#10",
   "msg": "26b7"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "12450:26dd",
   "jp": "ええ、そうです。",
-  "en": "",
+  "en": "Yes, we are. Although I'm afraid someone has already beaten us to it.",
   "ctx": "#10",
   "msg": "2730"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "12450:2754",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#10",
   "msg": "2763"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "12450:27dc",
   "jp": "なんだ？",
-  "en": "",
+  "en": "What is this?",
   "ctx": "#10",
   "msg": "27e7"
  },
@@ -1472,7 +1472,7 @@
  {
   "id": "12450:280d",
   "jp": "地震…",
-  "en": "",
+  "en": "An earthquake... This is bad. The Tower may well collapse...",
   "ctx": "#10",
   "msg": "284e"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "12450:2945",
   "jp": "あーあ、瓦礫の山になっちゃった…",
-  "en": "",
+  "en": "Great. It's a heap of rubble now...",
   "ctx": "#30",
   "msg": "2968"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "12450:298c",
   "jp": "どうなってんのよ、一体？",
-  "en": "",
+  "en": "What the heck is going on here?",
   "ctx": "#30",
   "msg": "29a7"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "12450:29cd",
   "jp": "あっけないものですね、伝説の塔も天災に",
-  "en": "",
+  "en": "How quickly it was over. Even the legendary Tower stands no chance against a natural disaster, I suppose...",
   "ctx": "#30",
   "msg": "2a32"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "12450:2a87",
   "jp": "でもよかったですよ、下敷きにならずに",
-  "en": "",
+  "en": "But I am glad. At least none of us ended up buried underneath it.",
   "ctx": "#30",
   "msg": "2ac9"
  },
@@ -1591,7 +1591,7 @@
  {
   "id": "12450:2aef",
   "jp": "何を呑気なことを…",
-  "en": "",
+  "en": "How can you be so calm...? With the Tower gone, we don't get paid.",
   "ctx": "#30",
   "msg": "2b33"
  },
@@ -1626,7 +1626,7 @@
  {
   "id": "12450:2b86",
   "jp": "ちょっとキミ、なにお気楽な顔してんだよ。",
-  "en": "",
+  "en": "Hey, you. What are you looking so happy about?",
   "ctx": "#30",
   "msg": "2bb1"
  },
@@ -1640,7 +1640,7 @@
  {
   "id": "12450:2be0",
   "jp": "へっ、俺か？",
-  "en": "",
+  "en": "Huh? Me?",
   "ctx": "#30",
   "msg": "2bef"
  },
@@ -1654,7 +1654,7 @@
  {
   "id": "12450:2c15",
   "jp": "こんな時になにニタニタしてるんだよ。",
-  "en": "",
+  "en": "Why are you grinning at a time like this?",
   "ctx": "#30",
   "msg": "2c3c"
  },
@@ -1668,7 +1668,7 @@
  {
   "id": "12450:2c62",
   "jp": "そんなことないだろ。",
-  "en": "",
+  "en": "I'm not grinning.",
   "ctx": "#30",
   "msg": "2c79"
  },
@@ -1682,7 +1682,7 @@
  {
   "id": "12450:2c9f",
   "jp": "たくぅ…",
-  "en": "",
+  "en": "Sheesh... Don't tell me you found the treasure all by yourself.",
   "ctx": "#30",
   "msg": "2cec"
  },
@@ -1710,7 +1710,7 @@
  {
   "id": "12450:2d12",
   "jp": "たから…？",
-  "en": "",
+  "en": "Treasure...? There was some in there?",
   "ctx": "#30",
   "msg": "2d48"
  },
@@ -1731,7 +1731,7 @@
  {
   "id": "12450:2d6c",
   "jp": "………ふぅ。",
-  "en": "",
+  "en": "...Haah. So it really was all for nothing, huh.",
   "ctx": "#30",
   "msg": "2da2"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "12450:2dca",
   "jp": "宝があるとかいうのも所詮は伝説だ。",
-  "en": "",
+  "en": "The treasure, too, was only a legend. Well, such is reality.",
   "ctx": "#30",
   "msg": "2e1e"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "12450:2e44",
   "jp": "そんなものかもしれませんね…",
-  "en": "",
+  "en": "Perhaps that's how it is...",
   "ctx": "#30",
   "msg": "2e63"
  },
@@ -1787,7 +1787,7 @@
  {
   "id": "12450:2e89",
   "jp": "あーあ、でも塔がこんなになっちゃったん",
-  "en": "",
+  "en": "Oh, man. With the Tower like this, we might not even get our fee...",
   "ctx": "#30",
   "msg": "2ed3"
  },
@@ -1808,7 +1808,7 @@
  {
   "id": "12450:2ef9",
   "jp": "そんなに暗い顔すんなよ。",
-  "en": "",
+  "en": "Don't look so gloomy! We all got out okay, and that's good enough, ain't it?",
   "ctx": "#30",
   "msg": "2f41"
  },
@@ -1829,7 +1829,7 @@
  {
   "id": "12450:2f65",
   "jp": "そうですよ。",
-  "en": "",
+  "en": "That's right. We must be thankful for God's protection.",
   "ctx": "#30",
   "msg": "2fa3"
  },
@@ -1850,7 +1850,7 @@
  {
   "id": "12450:2fc9",
   "jp": "ふぅ、お気楽な人はいいよ。",
-  "en": "",
+  "en": "Haah, must be nice to be so carefree. When I think about making a living, I can't feel like that.",
   "ctx": "#30",
   "msg": "302a"
  },
@@ -1878,7 +1878,7 @@
  {
   "id": "12450:3050",
   "jp": "心配すんなって、そのうちまたいいことも",
-  "en": "",
+  "en": "Don't worry about it! Something good'll come along one of these days.",
   "ctx": "#30",
   "msg": "308a"
  },
@@ -1899,7 +1899,7 @@
  {
   "id": "12450:30b0",
   "jp": "そのうち、ねぇ…",
-  "en": "",
+  "en": "One of these days, huh... Well, no more jobs like this one, thanks.",
   "ctx": "#30",
   "msg": "30ea"
  },

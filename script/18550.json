@@ -9,7 +9,7 @@
  {
   "id": "18550:00e1",
   "jp": "陛下の容態は良くなっている。",
-  "en": "",
+  "en": "His Majesty is recovering, and it is thanks to you. Allow me to thank you on his behalf.",
   "ctx": "#10",
   "msg": "0142"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18550:0168",
   "jp": "とんでもありません。",
-  "en": "",
+  "en": "Not at all. I only did what anyone should.",
   "ctx": "#10",
   "msg": "01a2"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18550:01c8",
   "jp": "本来なら、陛下の御前でその功を",
-  "en": "",
+  "en": "By rights, your service should be honored in His Majesty's presence, but as things are, even that is not possible. I am sorry.",
   "ctx": "#10",
   "msg": "024a"
  },
@@ -93,7 +93,7 @@
  {
   "id": "18550:0270",
   "jp": "いえ、デュラン様からそれだけの",
-  "en": "",
+  "en": "Not at all, Duran-sama. Such words from you are more than enough.",
   "ctx": "#10",
   "msg": "02b4"
  },
@@ -114,7 +114,7 @@
  {
   "id": "18550:02da",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "ctx": "#10",
   "msg": "02e5"
  },
@@ -135,7 +135,7 @@
  {
   "id": "18550:0320",
   "jp": "どうされました？",
-  "en": "",
+  "en": "Is something the matter?",
   "ctx": "#10",
   "msg": "0333"
  },
@@ -149,7 +149,7 @@
  {
   "id": "18550:0359",
   "jp": "うむ…",
-  "en": "",
+  "en": "Hmm... The fact is, there is something else I would like you to do.",
   "ctx": "#10",
   "msg": "03a0"
  },
@@ -177,7 +177,7 @@
  {
   "id": "18550:03c6",
   "jp": "なんでしょう。",
-  "en": "",
+  "en": "What might that be?",
   "ctx": "#10",
   "msg": "03d7"
  },
@@ -191,7 +191,7 @@
  {
   "id": "18550:03fd",
   "jp": "デスピナに行って貰いたい。",
-  "en": "",
+  "en": "I want you to go to Despina.",
   "ctx": "#10",
   "msg": "041a"
  },
@@ -205,7 +205,7 @@
  {
   "id": "18550:0440",
   "jp": "デスピナに？",
-  "en": "",
+  "en": "To Despina?",
   "ctx": "#10",
   "msg": "044f"
  },
@@ -219,7 +219,7 @@
  {
   "id": "18550:0475",
   "jp": "いよいよダーラントとデスピナと",
-  "en": "",
+  "en": "A summit between Daland and Despina is to be held at last. There, our two countries will conclude a peace treaty.",
   "ctx": "#10",
   "msg": "04f5"
  },
@@ -247,7 +247,7 @@
  {
   "id": "18550:0501",
   "jp": "その準備のために何度か使者を",
-  "en": "",
+  "en": "We have sent a number of messengers to prepare for it, but of late they have been attacked, one after another.",
   "ctx": "#10",
   "msg": "0573"
  },
@@ -282,7 +282,7 @@
  {
   "id": "18550:0599",
   "jp": "主戦派の連中でしょうか。",
-  "en": "",
+  "en": "The war party, do you think?",
   "ctx": "#10",
   "msg": "05b4"
  },
@@ -296,7 +296,7 @@
  {
   "id": "18550:05da",
   "jp": "かもしれん。",
-  "en": "",
+  "en": "Perhaps. At such a crucial time... no, it must be precisely because it is such a time. But we cannot let the summit be delayed.",
   "ctx": "#10",
   "msg": "0661"
  },
@@ -331,7 +331,7 @@
  {
   "id": "18550:066d",
   "jp": "ようやくここまでこぎつけたのだ",
-  "en": "",
+  "en": "We have finally come this far. Finally.",
   "ctx": "#10",
   "msg": "06a3"
  },
@@ -352,7 +352,7 @@
  {
   "id": "18550:06c9",
   "jp": "私でよければいかようにでも",
-  "en": "",
+  "en": "If I will do, please make use of me however you see fit.",
   "ctx": "#10",
   "msg": "06fd"
  },
@@ -373,7 +373,7 @@
  {
   "id": "18550:0723",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you. It is reassuring to hear you say that.",
   "ctx": "#10",
   "msg": "0759"
  },
@@ -387,7 +387,7 @@
  {
   "id": "18550:0765",
   "jp": "なんとか無事にデスピナへ書状を",
-  "en": "",
+  "en": "Somehow, get this letter safely to Despina. I hate to put it this way, but I want it done even at the cost of your life.",
   "ctx": "#10",
   "msg": "07e1"
  },
@@ -422,7 +422,7 @@
  {
   "id": "18550:0807",
   "jp": "わかりました、必ず。",
-  "en": "",
+  "en": "Understood. Without fail.",
   "ctx": "#10",
   "msg": "081e"
  },
@@ -436,7 +436,7 @@
  {
   "id": "18550:0844",
   "jp": "頼む。",
-  "en": "",
+  "en": "I am counting on you.",
   "ctx": "#10",
   "msg": "084d"
  },
@@ -450,7 +450,7 @@
  {
   "id": "18550:0991",
   "jp": "国境まであと少しか…",
-  "en": "",
+  "en": "Not far to the border now... It looks like I'll make it that far safely, at least.",
   "ctx": "#10",
   "msg": "09e2"
  },
@@ -471,7 +471,7 @@
  {
   "id": "18550:09ee",
   "jp": "なんとか今日中に国境の砦に",
-  "en": "",
+  "en": "I have to reach the border fort before the day is out. I'd rather not sleep out in the open...",
   "ctx": "#10",
   "msg": "0a49"
  },
@@ -499,7 +499,7 @@
  {
   "id": "18550:0a68",
   "jp": "何者だ！",
-  "en": "",
+  "en": "Who's there!",
   "ctx": "#10",
   "msg": "0a73"
  },
@@ -513,7 +513,7 @@
  {
   "id": "18550:0aed",
   "jp": "………",
-  "en": "",
+  "en": "...Are you from Daland?",
   "ctx": "#10",
   "msg": "0b11"
  },
@@ -534,7 +534,7 @@
  {
   "id": "18550:0b37",
   "jp": "そうだ。",
-  "en": "",
+  "en": "I am.",
   "ctx": "#10",
   "msg": "0b42"
  },
@@ -548,7 +548,7 @@
  {
   "id": "18550:0b6a",
   "jp": "その命、もらい受ける。",
-  "en": "",
+  "en": "Then I'll be taking your life.",
   "ctx": "#10",
   "msg": "0b83"
  },
@@ -569,7 +569,7 @@
  {
   "id": "18550:0bbe",
   "jp": "あなたか、ダーラントの使者を",
-  "en": "",
+  "en": "So you're the one who's been attacking Daland's messengers.",
   "ctx": "#10",
   "msg": "0bf6"
  },
@@ -590,7 +590,7 @@
  {
   "id": "18550:0c1e",
   "jp": "王家に関わる人間は、全て殺す。",
-  "en": "",
+  "en": "Everyone tied to the royal house dies. Every last one!!",
   "ctx": "#10",
   "msg": "0c58"
  },
@@ -611,7 +611,7 @@
  {
   "id": "18550:0d7a",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Phew... Who on earth was that? He didn't seem to be one of the war party...",
   "ctx": "#10",
   "msg": "0dd6"
  },
@@ -639,7 +639,7 @@
  {
   "id": "18550:0de2",
   "jp": "まぁいい、先を急ごう。",
-  "en": "",
+  "en": "Never mind. I should hurry on. There may be more of them about.",
   "ctx": "#10",
   "msg": "0e20"
  },

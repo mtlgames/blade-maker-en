@@ -9,7 +9,7 @@
  {
   "id": "12550:0384",
   "jp": "今度また来るときまでに、",
-  "en": "",
+  "en": "By the next time you come, I'll have some books in that you'll like, Alef.",
   "ctx": "#10",
   "msg": "03d5"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12550:03f9",
   "jp": "ありがとう。期待してるよ。",
-  "en": "",
+  "en": "Thanks. I'll look forward to it.",
   "ctx": "#10",
   "msg": "0416"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12550:0444",
   "jp": "本からは様々な知識を得ることが",
-  "en": "",
+  "en": "You can gain all sorts of knowledge from books. Why, you can even find hints in them for making new goods.",
   "ctx": "#10",
   "msg": "04cf"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12550:0509",
   "jp": "アレフ向きの本はないねえ…",
-  "en": "",
+  "en": "Nothing to suit you here, Alef... Do come again.",
   "ctx": "#10",
   "msg": "0545"
  },
@@ -114,7 +114,7 @@
  {
   "id": "12550:0573",
   "jp": "本を見にきたのかい？",
-  "en": "",
+  "en": "Here to look at books?",
   "ctx": "#10",
   "msg": "058a"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12550:05cb",
   "jp": "気に入った本があれば",
-  "en": "",
+  "en": "If you found a book you like, do come again.",
   "ctx": "#10",
   "msg": "05fb"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12550:0629",
   "jp": "また来ておくれ。",
-  "en": "",
+  "en": "Do come again.",
   "ctx": "#10",
   "msg": "063c"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12550:078e",
   "jp": "アレフ向きの本はないねえ…",
-  "en": "",
+  "en": "Nothing to suit you here, Alef... Do come again.",
   "ctx": "#10",
   "msg": "07ca"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12550:07f8",
   "jp": "本を見にきたのかい？",
-  "en": "",
+  "en": "Here to look at books?",
   "ctx": "#10",
   "msg": "080f"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12550:0850",
   "jp": "気に入った本があれば",
-  "en": "",
+  "en": "If you found a book you like, do come again.",
   "ctx": "#10",
   "msg": "0880"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12550:08ae",
   "jp": "また来ておくれ。",
-  "en": "",
+  "en": "Do come again.",
   "ctx": "#10",
   "msg": "08c1"
  },
@@ -233,7 +233,7 @@
  {
   "id": "12550:0a13",
   "jp": "アレフ向きの本はないねえ…",
-  "en": "",
+  "en": "Nothing to suit you here, Alef... Do come again.",
   "ctx": "#10",
   "msg": "0a4f"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12550:0a7d",
   "jp": "本を見にきたのかい？",
-  "en": "",
+  "en": "Here to look at books?",
   "ctx": "#10",
   "msg": "0a94"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12550:0ad5",
   "jp": "気に入った本があれば",
-  "en": "",
+  "en": "If you found a book you like, do come again.",
   "ctx": "#10",
   "msg": "0b05"
  },
@@ -289,7 +289,7 @@
  {
   "id": "12550:0b33",
   "jp": "また来ておくれ。",
-  "en": "",
+  "en": "Do come again.",
   "ctx": "#10",
   "msg": "0b46"
  },
@@ -303,7 +303,7 @@
  {
   "id": "12550:0c98",
   "jp": "アレフ向きの本はないねえ…",
-  "en": "",
+  "en": "Nothing to suit you here, Alef... Do come again.",
   "ctx": "#10",
   "msg": "0cd4"
  },
@@ -324,7 +324,7 @@
  {
   "id": "12550:0d02",
   "jp": "本を見にきたのかい？",
-  "en": "",
+  "en": "Here to look at books?",
   "ctx": "#10",
   "msg": "0d19"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12550:0d5a",
   "jp": "気に入った本があれば",
-  "en": "",
+  "en": "If you found a book you like, do come again.",
   "ctx": "#10",
   "msg": "0d8a"
  },
@@ -359,7 +359,7 @@
  {
   "id": "12550:0db8",
   "jp": "また来ておくれ。",
-  "en": "",
+  "en": "Do come again.",
   "ctx": "#10",
   "msg": "0dcb"
  },
@@ -373,7 +373,7 @@
  {
   "id": "12550:0f1d",
   "jp": "アレフ向きの本はないねえ…",
-  "en": "",
+  "en": "Nothing to suit you here, Alef... Do come again.",
   "ctx": "#10",
   "msg": "0f59"
  },
@@ -394,7 +394,7 @@
  {
   "id": "12550:0f87",
   "jp": "本を見にきたのかい？",
-  "en": "",
+  "en": "Here to look at books?",
   "ctx": "#10",
   "msg": "0f9e"
  },
@@ -408,7 +408,7 @@
  {
   "id": "12550:0fdf",
   "jp": "気に入った本があれば",
-  "en": "",
+  "en": "If you found a book you like, do come again.",
   "ctx": "#10",
   "msg": "100f"
  },
@@ -429,7 +429,7 @@
  {
   "id": "12550:103d",
   "jp": "また来ておくれ。",
-  "en": "",
+  "en": "Do come again.",
   "ctx": "#10",
   "msg": "1050"
  },
@@ -443,7 +443,7 @@
  {
   "id": "12550:11a2",
   "jp": "アレフ向きの本はないねえ…",
-  "en": "",
+  "en": "Nothing to suit you here, Alef... Do come again.",
   "ctx": "#10",
   "msg": "11de"
  },
@@ -464,7 +464,7 @@
  {
   "id": "12550:120c",
   "jp": "本を見にきたのかい？",
-  "en": "",
+  "en": "Here to look at books?",
   "ctx": "#10",
   "msg": "1223"
  },
@@ -478,7 +478,7 @@
  {
   "id": "12550:1264",
   "jp": "気に入った本があれば",
-  "en": "",
+  "en": "If you found a book you like, do come again.",
   "ctx": "#10",
   "msg": "1294"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12550:12c2",
   "jp": "また来ておくれ。",
-  "en": "",
+  "en": "Do come again.",
   "ctx": "#10",
   "msg": "12d5"
  },

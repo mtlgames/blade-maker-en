@@ -9,7 +9,7 @@
  {
   "id": "14550:0143",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome.",
   "ctx": "#10",
   "msg": "0154"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14550:01f6",
   "jp": "あの、お尋ねしたいことが",
-  "en": "",
+  "en": "Excuse me, there is something I'd like to ask you...",
   "ctx": "#10",
   "msg": "0228"
  },
@@ -44,7 +44,7 @@
  {
   "id": "14550:024a",
   "jp": "なんです？",
-  "en": "",
+  "en": "What would that be?",
   "ctx": "#10",
   "msg": "0257"
  },
@@ -58,7 +58,7 @@
  {
   "id": "14550:027b",
   "jp": "『塔』のことについてなにか",
-  "en": "",
+  "en": "Do you happen to know anything about the Tower?",
   "ctx": "#10",
   "msg": "02b5"
  },
@@ -79,7 +79,7 @@
  {
   "id": "14550:02d7",
   "jp": "塔？",
-  "en": "",
+  "en": "The Tower? ... You mean the one in that fairy tale?",
   "ctx": "#10",
   "msg": "0310"
  },
@@ -107,7 +107,7 @@
  {
   "id": "14550:0334",
   "jp": "ええ、そうです。",
-  "en": "",
+  "en": "Yes, that's right.",
   "ctx": "#10",
   "msg": "0347"
  },
@@ -121,7 +121,7 @@
  {
   "id": "14550:0369",
   "jp": "それについて書いてある本なら",
-  "en": "",
+  "en": "If it's books about that, I've got all sorts. Children's stories, heroic epics, romance novels, even serious studies from an archaeological angle...",
   "ctx": "#10",
   "msg": "0408"
  },
@@ -156,7 +156,7 @@
  {
   "id": "14550:0414",
   "jp": "ま、うちは一通り揃えているけど",
-  "en": "",
+  "en": "Well, we stock the whole range here. Which kind would you like, ma'am?",
   "ctx": "#10",
   "msg": "0467"
  },
@@ -184,7 +184,7 @@
  {
   "id": "14550:048b",
   "jp": "塔の所在について書かれた本は",
-  "en": "",
+  "en": "Have you no books about where the Tower stands?",
   "ctx": "#10",
   "msg": "04c1"
  },
@@ -205,14 +205,14 @@
  {
   "id": "14550:04e3",
   "jp": "ふむ、所在ねぇ…",
-  "en": "",
+  "en": "Hmm, where it stands, eh...",
   "ctx": "#10",
   "msg": "04f6"
  },
  {
   "id": "14550:0502",
   "jp": "昔はあったと思うのだが、",
-  "en": "",
+  "en": "I believe I had one once, but sadly it's no longer in the shop.",
   "ctx": "#10",
   "msg": "0544"
  },
@@ -233,14 +233,14 @@
  {
   "id": "14550:0568",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#10",
   "msg": "0577"
  },
  {
   "id": "14550:0583",
   "jp": "あの、",
-  "en": "",
+  "en": "Um, do you remember anything at all that was written in that book? About where the Tower is? Even the smallest detail would help.",
   "ctx": "#10",
   "msg": "0627"
  },
@@ -289,14 +289,14 @@
  {
   "id": "14550:0649",
   "jp": "そうだな、確か…",
-  "en": "",
+  "en": "Let me think. If I'm right...",
   "ctx": "#10",
   "msg": "065c"
  },
  {
   "id": "14550:0668",
   "jp": "エルニア山脈あたりの地図が",
-  "en": "",
+  "en": "I seem to recall it had a map of the area around the Elnia Mountains.",
   "ctx": "#10",
   "msg": "06ac"
  },
@@ -317,7 +317,7 @@
  {
   "id": "14550:06d0",
   "jp": "エルニア山脈…",
-  "en": "",
+  "en": "The Elnia Mountains...",
   "ctx": "#10",
   "msg": "06e1"
  },
@@ -331,7 +331,7 @@
  {
   "id": "14550:0703",
   "jp": "眉唾もんだが、あの辺はまだ全然",
-  "en": "",
+  "en": "It's a dubious tale, but that region's still barely been opened up, so there could certainly be undiscovered ruins out there.",
   "ctx": "#10",
   "msg": "0785"
  },
@@ -359,7 +359,7 @@
  {
   "id": "14550:0791",
   "jp": "でも、塔については怪しいもん",
-  "en": "",
+  "en": "Though when it comes to the Tower, I have my doubts.",
   "ctx": "#10",
   "msg": "07c1"
  },
@@ -394,7 +394,7 @@
  {
   "id": "14550:0810",
   "jp": "今まで数多の冒険者が、",
-  "en": "",
+  "en": "A great many adventurers have believed the fairy tale of the Tower and gone out searching. Every one of them failed.",
   "ctx": "#10",
   "msg": "087e"
  },
@@ -422,7 +422,7 @@
  {
   "id": "14550:088a",
   "jp": "悪いことは言わんから、",
-  "en": "",
+  "en": "Take my advice, and don't you go believing in a story like this either.",
   "ctx": "#10",
   "msg": "08e3"
  },
@@ -450,7 +450,7 @@
  {
   "id": "14550:0907",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much. You have been a great help.",
   "ctx": "#10",
   "msg": "093f"
  },
@@ -471,7 +471,7 @@
  {
   "id": "14550:09b3",
   "jp": "なんだよ、本買いに来たん",
-  "en": "",
+  "en": "What, so you didn't come here to buy a book...?",
   "ctx": "#10",
   "msg": "09e5"
  },
@@ -492,14 +492,14 @@
  {
   "id": "14550:0b27",
   "jp": "ふぅ、熱い…",
-  "en": "",
+  "en": "Haah, it's so hot...",
   "ctx": "#10",
   "msg": "0b36"
  },
  {
   "id": "14550:0b42",
   "jp": "でも、ここを抜ければエルニア",
-  "en": "",
+  "en": "But once I'm through here, I'll come out at the Elnia Mountains. If I can get that far, I'm sure...",
   "ctx": "#10",
   "msg": "0b9d"
  },
@@ -520,7 +520,7 @@
  {
   "id": "14550:0ba9",
   "jp": "待っててね、ベゼル。",
-  "en": "",
+  "en": "Wait for me, Bezel. Your sister is going to find the Tower, I promise...",
   "ctx": "#10",
   "msg": "0bf6"
  },
@@ -555,14 +555,14 @@
  {
   "id": "14550:0c2f",
   "jp": "誰かいる？",
-  "en": "",
+  "en": "Is someone there?",
   "ctx": "#10",
   "msg": "0c3c"
  },
  {
   "id": "14550:0c48",
   "jp": "気のせい…",
-  "en": "",
+  "en": "Did I... just imagine it?",
   "ctx": "#10",
   "msg": "0c64"
  },
@@ -583,7 +583,7 @@
  {
   "id": "14550:0c88",
   "jp": "いいカンしてるね。",
-  "en": "",
+  "en": "Good instincts you've got.",
   "ctx": "#10",
   "msg": "0c9d"
  },
@@ -597,7 +597,7 @@
  {
   "id": "14550:0cc1",
   "jp": "誰なの！",
-  "en": "",
+  "en": "Who's there!?",
   "ctx": "#10",
   "msg": "0ccc"
  },
@@ -611,7 +611,7 @@
  {
   "id": "14550:0d5b",
   "jp": "あなたは…",
-  "en": "",
+  "en": "You are...",
   "ctx": "#10",
   "msg": "0d68"
  },
@@ -625,7 +625,7 @@
  {
   "id": "14550:0d8e",
   "jp": "へぇ、どっかで見たことあると",
-  "en": "",
+  "en": "Huh, thought I'd seen you someplace. You're one of the regulars at Alef's.",
   "ctx": "#10",
   "msg": "0de9"
  },
@@ -653,7 +653,7 @@
  {
   "id": "14550:0e0d",
   "jp": "………",
-  "en": "",
+  "en": "... Who are you?",
   "ctx": "#10",
   "msg": "0e2f"
  },
@@ -674,7 +674,7 @@
  {
   "id": "14550:0e55",
   "jp": "ボクはエイミー。",
-  "en": "",
+  "en": "I'm Eimie. I do the same kind of work as you.",
   "ctx": "#10",
   "msg": "0e8f"
  },
@@ -695,7 +695,7 @@
  {
   "id": "14550:0eb3",
   "jp": "さっきから私のことをつけて",
-  "en": "",
+  "en": "You have been following me for some time now. What exactly do you intend?",
   "ctx": "#10",
   "msg": "0f08"
  },
@@ -723,7 +723,7 @@
  {
   "id": "14550:0f2e",
   "jp": "ボクの邪魔をされちゃ困るから、",
-  "en": "",
+  "en": "Can't have you getting in my way, so I was waiting for a chance to get rid of you. But you never let your guard down, so I figured I'd just do it head-on.",
   "ctx": "#10",
   "msg": "0fd9"
  },
@@ -765,7 +765,7 @@
  {
   "id": "14550:0ffd",
   "jp": "どういうことです。",
-  "en": "",
+  "en": "What do you mean by that?",
   "ctx": "#10",
   "msg": "1012"
  },
@@ -779,7 +779,7 @@
  {
   "id": "14550:1038",
   "jp": "キミ、ここを抜けてエルニア山脈",
-  "en": "",
+  "en": "You're trying to get through here to the Elnia Mountains, right? To the place where the Tower is.",
   "ctx": "#10",
   "msg": "109b"
  },
@@ -821,7 +821,7 @@
  {
   "id": "14550:10ee",
   "jp": "図星みたいだね。",
-  "en": "",
+  "en": "Bull's-eye, looks like.",
   "ctx": "#10",
   "msg": "1101"
  },
@@ -835,7 +835,7 @@
  {
   "id": "14550:1125",
   "jp": "あなたも、塔を？",
-  "en": "",
+  "en": "You're after the Tower too?",
   "ctx": "#10",
   "msg": "1138"
  },
@@ -849,7 +849,7 @@
  {
   "id": "14550:115e",
   "jp": "まあね。",
-  "en": "",
+  "en": "Sort of. But the Tower's not all I'm after. I'm out to find ruins nobody's discovered yet.",
   "ctx": "#10",
   "msg": "11ce"
  },
@@ -877,7 +877,7 @@
  {
   "id": "14550:11da",
   "jp": "エルニア山脈はまだほとんど",
-  "en": "",
+  "en": "The Elnia Mountains are still pretty much untouched, so who knows what treasure's buried there...",
   "ctx": "#10",
   "msg": "123b"
  },
@@ -898,7 +898,7 @@
  {
   "id": "14550:1247",
   "jp": "でも、それはボク一人が",
-  "en": "",
+  "en": "But it's only worth something if I'm the one who finds it. Just me.",
   "ctx": "#10",
   "msg": "1281"
  },
@@ -919,7 +919,7 @@
  {
   "id": "14550:12a5",
   "jp": "私は宝になんか興味はないわ。",
-  "en": "",
+  "en": "I have no interest in treasure. I only want to go to the Tower.",
   "ctx": "#10",
   "msg": "12e5"
  },
@@ -940,14 +940,14 @@
  {
   "id": "14550:130b",
   "jp": "ふん、そんなの信じられないよ。",
-  "en": "",
+  "en": "Hmph. Like I'd believe that.",
   "ctx": "#10",
   "msg": "132c"
  },
  {
   "id": "14550:1338",
   "jp": "お宝はボクだけのものさ。",
-  "en": "",
+  "en": "The treasure's mine and nobody else's. You're gonna die here.",
   "ctx": "#10",
   "msg": "1378"
  },
@@ -975,7 +975,7 @@
  {
   "id": "14550:14ad",
   "jp": "なにがあっても、",
-  "en": "",
+  "en": "No matter what happens, I will find the Tower...",
   "ctx": "#10",
   "msg": "14e1"
  },

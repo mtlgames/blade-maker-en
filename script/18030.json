@@ -9,7 +9,7 @@
  {
   "id": "18030:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18030:0223",
   "jp": "おはようございます。",
-  "en": "",
+  "en": "Good morning.",
   "ctx": "#10",
   "msg": "023a"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18030:025e",
   "jp": "これから仕事か、大変だな。",
-  "en": "",
+  "en": "Off to work? Must be tough. What kind of job is it this time?",
   "ctx": "#10",
   "msg": "029a"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18030:02c0",
   "jp": "人捜しです。",
-  "en": "",
+  "en": "I'm looking for someone.",
   "ctx": "#10",
   "msg": "02cf"
  },
@@ -72,7 +72,7 @@
  {
   "id": "18030:02f3",
   "jp": "人捜しか…",
-  "en": "",
+  "en": "Looking for someone, huh... Sounds like a job that could take a while.",
   "ctx": "#10",
   "msg": "0336"
  },
@@ -100,7 +100,7 @@
  {
   "id": "18030:035c",
   "jp": "そうですね、",
-  "en": "",
+  "en": "It does. But the matter is urgent, I'm afraid, so I can't very well take my time over the search.",
   "ctx": "#10",
   "msg": "03c2"
  },
@@ -135,7 +135,7 @@
  {
   "id": "18030:03e6",
   "jp": "誰を捜してるんだ？",
-  "en": "",
+  "en": "Who are you looking for? You never know, I might be able to help.",
   "ctx": "#10",
   "msg": "0437"
  },
@@ -163,7 +163,7 @@
  {
   "id": "18030:045d",
   "jp": "そうですね。",
-  "en": "",
+  "en": "That's true. Have you ever heard of a witch by the name of Fia?",
   "ctx": "#10",
   "msg": "04b2"
  },
@@ -191,14 +191,14 @@
  {
   "id": "18030:04d6",
   "jp": "フィア…",
-  "en": "",
+  "en": "Fia...",
   "ctx": "#10",
   "msg": "04e1"
  },
  {
   "id": "18030:04ec",
   "jp": "フィアねぇ、そういえば…",
-  "en": "",
+  "en": "Fia, huh? Come to think of it...",
   "ctx": "#10",
   "msg": "0507"
  },
@@ -212,7 +212,7 @@
  {
   "id": "18030:052d",
   "jp": "知っているんですか？",
-  "en": "",
+  "en": "Do you know her?",
   "ctx": "#10",
   "msg": "0544"
  },
@@ -226,20 +226,20 @@
  {
   "id": "18030:0568",
   "jp": "うーん…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "0573"
  },
  {
   "id": "18030:05b6",
   "jp": "!0知ってる",
-  "en": "",
+  "en": "I know her",
   "ctx": "#E0"
  },
  {
   "id": "18030:05c9",
   "jp": "知らない",
-  "en": "",
+  "en": "I don't know her",
   "ctx": "#E0"
  },
  {
@@ -252,7 +252,7 @@
  {
   "id": "18030:062a",
   "jp": "!2そうだ、思い出した。",
-  "en": "",
+  "en": "I remember now. I heard about her back in Arkham. She's a witch who's lived over a hundred years, and she makes medicines and poisons for a living.",
   "ctx": "#10",
   "msg": "06c5"
  },
@@ -294,7 +294,7 @@
  {
   "id": "18030:06eb",
   "jp": "ええ、その人です。",
-  "en": "",
+  "en": "Yes, that's the one.",
   "ctx": "#10",
   "msg": "0700"
  },
@@ -308,7 +308,7 @@
  {
   "id": "18030:0724",
   "jp": "大陸一の腕を持ってるんだけど、",
-  "en": "",
+  "en": "I heard she's the best on the continent, but a real oddball.",
   "ctx": "#10",
   "msg": "0783"
  },
@@ -336,7 +336,7 @@
  {
   "id": "18030:07a3",
   "jp": "あっ、それからもう一つ。",
-  "en": "",
+  "en": "Oh, and one more thing.",
   "ctx": "#10",
   "msg": "07be"
  },
@@ -350,7 +350,7 @@
  {
   "id": "18030:07e4",
   "jp": "なんです？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "07f1"
  },
@@ -364,7 +364,7 @@
  {
   "id": "18030:0815",
   "jp": "若い男が好きらしい。",
-  "en": "",
+  "en": "Word is she likes young men.",
   "ctx": "#10",
   "msg": "082c"
  },
@@ -378,7 +378,7 @@
  {
   "id": "18030:0852",
   "jp": "若い男、ですか。",
-  "en": "",
+  "en": "Young men, you say.",
   "ctx": "#10",
   "msg": "0865"
  },
@@ -392,7 +392,7 @@
  {
   "id": "18030:0889",
   "jp": "捜し出したら気をつけるこった。",
-  "en": "",
+  "en": "If you find her, be careful.",
   "ctx": "#10",
   "msg": "08aa"
  },
@@ -406,7 +406,7 @@
  {
   "id": "18030:08d0",
   "jp": "どこにいるかとかは分からないん",
-  "en": "",
+  "en": "You wouldn't happen to know where she is, would you?",
   "ctx": "#10",
   "msg": "0902"
  },
@@ -427,14 +427,14 @@
  {
   "id": "18030:0926",
   "jp": "そこまではちょっとなぁ…",
-  "en": "",
+  "en": "That's a bit beyond me...",
   "ctx": "#10",
   "msg": "0941"
  },
  {
   "id": "18030:094d",
   "jp": "あっ、ごめんな、役に立たない",
-  "en": "",
+  "en": "Ah, sorry. That's not much use to you, is it?",
   "ctx": "#10",
   "msg": "0987"
  },
@@ -455,7 +455,7 @@
  {
   "id": "18030:09ad",
   "jp": "いえ、十分に有用な情報ですよ。",
-  "en": "",
+  "en": "Not at all. That's very useful.",
   "ctx": "#10",
   "msg": "09ce"
  },
@@ -469,7 +469,7 @@
  {
   "id": "18030:0a15",
   "jp": "!2ごめん、思い出せないや。",
-  "en": "",
+  "en": "Sorry, I can't place it. I thought it was a name I'd heard back when I was in Arkham, but I might be mixing it up.",
   "ctx": "#10",
   "msg": "0a91"
  },
@@ -497,7 +497,7 @@
  {
   "id": "18030:0a9d",
   "jp": "ごめん、役に立てそうになくて。",
-  "en": "",
+  "en": "Sorry I couldn't be any help.",
   "ctx": "#10",
   "msg": "0abe"
  },
@@ -511,7 +511,7 @@
  {
   "id": "18030:0ae4",
   "jp": "いえ、いいんです、気にしないで",
-  "en": "",
+  "en": "No, that's quite all right. Please don't let it trouble you.",
   "ctx": "#10",
   "msg": "0b16"
  },
@@ -532,7 +532,7 @@
  {
   "id": "18030:0b3a",
   "jp": "フォードさん、",
-  "en": "",
+  "en": "Ford-san, what are you going to buy today?",
   "ctx": "#10",
   "msg": "0b72"
  },
@@ -553,7 +553,7 @@
  {
   "id": "18030:0b9f",
   "jp": "そうですね、こないだ売って",
-  "en": "",
+  "en": "Let me see. What you sold me the other day was quite useful, so I'd like you to sell me something useful again.",
   "ctx": "#10",
   "msg": "0c29"
  },
@@ -588,7 +588,7 @@
  {
   "id": "18030:0cb8",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
   "ctx": "#10",
   "msg": "0d13"
  },
@@ -616,7 +616,7 @@
  {
   "id": "18030:0d53",
   "jp": "今度は少しくらい安くしてくれる",
-  "en": "",
+  "en": "It would be a great help if you made it a little cheaper next time...",
   "ctx": "#10",
   "msg": "0d95"
  },
@@ -644,7 +644,7 @@
  {
   "id": "18030:0de1",
   "jp": "ふぅ、つらいですねぇ、",
-  "en": "",
+  "en": "Haah... Poverty is such a trial.",
   "ctx": "#10",
   "msg": "0e17"
  },
@@ -665,7 +665,7 @@
  {
   "id": "18030:0e57",
   "jp": "そういう商売のやり方は、いらぬ",
-  "en": "",
+  "en": "If you do business that way, I think you'll make needless enemies.",
   "ctx": "#10",
   "msg": "0e9f"
  },
@@ -686,7 +686,7 @@
  {
   "id": "18030:0ee3",
   "jp": "品切れですか…",
-  "en": "",
+  "en": "Sold out...? Ohh, just my luck. What a pity...",
   "ctx": "#10",
   "msg": "0f2c"
  },
@@ -714,7 +714,7 @@
  {
   "id": "18030:0f5c",
   "jp": "ありがとさん。",
-  "en": "",
+  "en": "Thanks a lot.",
   "ctx": "#10",
   "msg": "0f6d"
  },
@@ -728,7 +728,7 @@
  {
   "id": "18030:0f93",
   "jp": "それではまた。",
-  "en": "",
+  "en": "Until next time, then.",
   "ctx": "#10",
   "msg": "0fa4"
  },
@@ -742,7 +742,7 @@
  {
   "id": "18030:1047",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "1062"
  }

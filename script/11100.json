@@ -2,25 +2,25 @@
  {
   "id": "11100:0121",
   "jp": "!0#50ベルダ@!2#10P4いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "msg": "0149"
  },
  {
   "id": "11100:014f",
   "jp": "!0#50アニタ@!2#10P3こんちわー、@今日はいろいろ買いにきたよー。",
-  "en": "",
+  "en": "Hiya! I'm here to buy all sorts of stuff today.",
   "msg": "0190"
  },
  {
   "id": "11100:01ec",
   "jp": "!0#50ベルダ@!2#10P4今日はサービスしとくね。",
-  "en": "",
+  "en": "I'll give you a deal today.",
   "msg": "021a"
  },
  {
   "id": "11100:0220",
   "jp": "!0#50アニタ@!2#10P3えっ、ほんと、ありがとう。",
-  "en": "",
+  "en": "Whoa, really? Thanks! I'll bring you a little something next time.",
   "msg": "0280"
  },
  {
@@ -32,7 +32,7 @@
  {
   "id": "11100:0291",
   "jp": "!0#50ベルダ@!2#10P4はい、ご注文の品です。",
-  "en": "",
+  "en": "Here you are, just what you ordered. Thank you very much!",
   "msg": "02e5"
  },
  {
@@ -44,19 +44,19 @@
  {
   "id": "11100:02eb",
   "jp": "!0#50アニタ@!2#10P3どーも。@またくるね。",
-  "en": "",
+  "en": "Thanks. See ya again.",
   "msg": "0316"
  },
  {
   "id": "11100:0327",
   "jp": "!0#50ベルダ@!2#10P4はい、ご注文の品です。",
-  "en": "",
+  "en": "Here's what you ordered.",
   "msg": "0353"
  },
  {
   "id": "11100:0359",
   "jp": "!0#50アニタ@!2#10P3え～っ、なんでこんなに高いの…",
-  "en": "",
+  "en": "Whaaat? Why's it cost so much... Oh well, guess I've got no choice...",
   "msg": "03b6"
  },
  {
@@ -68,7 +68,7 @@
  {
   "id": "11100:03c7",
   "jp": "!0#50ベルダ@!2#10P4ごめんなさい、",
-  "en": "",
+  "en": "I'm sorry, we're all out of that one.",
   "msg": "040c"
  },
  {
@@ -80,7 +80,7 @@
  {
   "id": "11100:0412",
   "jp": "!0#50アニタ@!2#10P3え～っ、そうなんだ…",
-  "en": "",
+  "en": "Aww, you are? Oh well, I'll come back another time.",
   "msg": "045b"
  },
  {
@@ -92,7 +92,7 @@
  {
   "id": "11100:046c",
   "jp": "!0#50ベルダ@!2#10P4ごめんなさい、",
-  "en": "",
+  "en": "I'm sorry, we've got nothing to sell right now.",
   "msg": "04a9"
  },
  {
@@ -104,7 +104,7 @@
  {
   "id": "11100:04af",
   "jp": "!0#50アニタ@!2#10P3え～っ、そうなんだ…",
-  "en": "",
+  "en": "Aww, you are? Oh well, I'll come back another time.",
   "msg": "04f8"
  },
  {

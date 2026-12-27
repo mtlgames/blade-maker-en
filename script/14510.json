@@ -9,7 +9,7 @@
  {
   "id": "14510:0127",
   "jp": "行方不明ですか。",
-  "en": "",
+  "en": "People have gone missing?",
   "ctx": "#10",
   "msg": "013a"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14510:015a",
   "jp": "もう一ヶ月になるかな。",
-  "en": "",
+  "en": "Must be a month now. We sent out search parties a few times, but that lot went missing too, so in the end the forest was closed off.",
   "ctx": "#10",
   "msg": "01f5"
  },
@@ -65,7 +65,7 @@
  {
   "id": "14510:021b",
   "jp": "冒険者の方にお願いしても",
-  "en": "",
+  "en": "We asked for adventurers, but hardly anyone would come. You're the only one who finally did, dear, but...",
   "ctx": "#10",
   "msg": "0295"
  },
@@ -93,7 +93,7 @@
  {
   "id": "14510:02a1",
   "jp": "でも、もう手遅れです。",
-  "en": "",
+  "en": "But it's too late now.",
   "ctx": "#10",
   "msg": "02ba"
  },
@@ -107,7 +107,7 @@
  {
   "id": "14510:02de",
   "jp": "手遅れ？",
-  "en": "",
+  "en": "Too late?",
   "ctx": "#10",
   "msg": "02e9"
  },
@@ -121,7 +121,7 @@
  {
   "id": "14510:0309",
   "jp": "つい最近、捜索隊の連中が",
-  "en": "",
+  "en": "Just the other day, we found the search party. They'd been turned into zombies.",
   "ctx": "#10",
   "msg": "035a"
  },
@@ -142,7 +142,7 @@
  {
   "id": "14510:0366",
   "jp": "捜す相手があれじゃあ、",
-  "en": "",
+  "en": "If the folks we're looking for are like that, there's no use bringing them back to town.",
   "ctx": "#10",
   "msg": "03b5"
  },
@@ -170,7 +170,7 @@
  {
   "id": "14510:03d9",
   "jp": "それでは…",
-  "en": "",
+  "en": "Then...",
   "ctx": "#10",
   "msg": "03e6"
  },
@@ -184,7 +184,7 @@
  {
   "id": "14510:0406",
   "jp": "折角来てもらって悪いんだけど、",
-  "en": "",
+  "en": "Sorry, after you came all this way, but you'll have to go home.",
   "ctx": "#10",
   "msg": "0446"
  },
@@ -205,7 +205,7 @@
  {
   "id": "14510:046a",
   "jp": "そうですか。",
-  "en": "",
+  "en": "I see. I suppose there is nothing to be done.",
   "ctx": "#10",
   "msg": "0492"
  },
@@ -226,7 +226,7 @@
  {
   "id": "14510:04ef",
   "jp": "た、たいへんじゃ、森に、森に…",
-  "en": "",
+  "en": "T-Trouble! The forest! The...",
   "ctx": "#10",
   "msg": "0510"
  },
@@ -240,7 +240,7 @@
  {
   "id": "14510:0570",
   "jp": "どうしたんだ、そんなに慌てて？",
-  "en": "",
+  "en": "What's got you in such a flap?",
   "ctx": "#10",
   "msg": "0591"
  },
@@ -254,7 +254,7 @@
  {
   "id": "14510:05b7",
   "jp": "森に女の子が",
-  "en": "",
+  "en": "A little girl's gone into the forest, she has! Off to look for that missin' father of hers, I'll wager.",
   "ctx": "#10",
   "msg": "062f"
  },
@@ -289,7 +289,7 @@
  {
   "id": "14510:064f",
   "jp": "なんだって！",
-  "en": "",
+  "en": "What!? Why didn't you stop her!?",
   "ctx": "#10",
   "msg": "0681"
  },
@@ -310,7 +310,7 @@
  {
   "id": "14510:06a7",
   "jp": "止めようとしたんじゃが、",
-  "en": "",
+  "en": "I tried to, I did, but by then it was already too late...",
   "ctx": "#10",
   "msg": "06e1"
  },
@@ -331,7 +331,7 @@
  {
   "id": "14510:0707",
   "jp": "こんな時に森に入るなんて…",
-  "en": "",
+  "en": "Into the forest, now of all times...",
   "ctx": "#10",
   "msg": "0724"
  },
@@ -345,7 +345,7 @@
  {
   "id": "14510:0748",
   "jp": "………",
-  "en": "",
+  "en": "... I will go and look for her.",
   "ctx": "#10",
   "msg": "076c"
  },
@@ -373,7 +373,7 @@
  {
   "id": "14510:07a7",
   "jp": "すいません。",
-  "en": "",
+  "en": "We're sorry to ask it of you. Please, find her.",
   "ctx": "#10",
   "msg": "07d5"
  },
@@ -394,7 +394,7 @@
  {
   "id": "14510:07f9",
   "jp": "まかせて下さい。",
-  "en": "",
+  "en": "Please leave it to me.",
   "ctx": "#10",
   "msg": "080c"
  },
@@ -408,7 +408,7 @@
  {
   "id": "14510:09ef",
   "jp": "誰かここに入ったのを見たような",
-  "en": "",
+  "en": "I thought I saw someone come in here, but...",
   "ctx": "#10",
   "msg": "0a2b"
  },
@@ -422,7 +422,7 @@
  {
   "id": "14510:0a37",
   "jp": "気のせいだったのかしら。",
-  "en": "",
+  "en": "Did I only imagine it?",
   "ctx": "#10",
   "msg": "0a52"
  },
@@ -436,7 +436,7 @@
  {
   "id": "14510:0a76",
   "jp": "きゃーーーーっ！",
-  "en": "",
+  "en": "Eeeeeek!",
   "ctx": "#10",
   "msg": "0a89"
  },
@@ -450,7 +450,7 @@
  {
   "id": "14510:0b18",
   "jp": "下がっていなさい。",
-  "en": "",
+  "en": "Stay back.",
   "ctx": "#10",
   "msg": "0b2d"
  },
@@ -464,7 +464,7 @@
  {
   "id": "14510:0c98",
   "jp": "あのゾンビ、",
-  "en": "",
+  "en": "Those zombies... Could they be the search party...?",
   "ctx": "#10",
   "msg": "0cc6"
  },
@@ -485,7 +485,7 @@
  {
   "id": "14510:0d3e",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you.",
   "ctx": "#10",
   "msg": "0d4d"
  },
@@ -499,7 +499,7 @@
  {
   "id": "14510:0d71",
   "jp": "どういたしまして。",
-  "en": "",
+  "en": "You're very welcome. My name is Ylis. What's yours?",
   "ctx": "#10",
   "msg": "0db6"
  },
@@ -527,7 +527,7 @@
  {
   "id": "14510:0dda",
   "jp": "リュナ。",
-  "en": "",
+  "en": "Ryuna.",
   "ctx": "#10",
   "msg": "0de5"
  },
@@ -541,7 +541,7 @@
  {
   "id": "14510:0e09",
   "jp": "リュナちゃんは",
-  "en": "",
+  "en": "What did you come here for, Ryuna-chan?",
   "ctx": "#10",
   "msg": "0e37"
  },
@@ -562,7 +562,7 @@
  {
   "id": "14510:0e5b",
   "jp": "あのね、パパを捜しに来たの。",
-  "en": "",
+  "en": "Um, I came to look for Papa.",
   "ctx": "#10",
   "msg": "0e7a"
  },
@@ -576,7 +576,7 @@
  {
   "id": "14510:0e9e",
   "jp": "そう。偉いわね。",
-  "en": "",
+  "en": "I see. What a good girl. But it's dangerous here, so let's go back to town together.",
   "ctx": "#10",
   "msg": "0ef5"
  },
@@ -604,7 +604,7 @@
  {
   "id": "14510:0f19",
   "jp": "やだ！",
-  "en": "",
+  "en": "No! I'm gonna look for Papa!",
   "ctx": "#10",
   "msg": "0f39"
  },
@@ -625,7 +625,7 @@
  {
   "id": "14510:0f5d",
   "jp": "でもね、",
-  "en": "",
+  "en": "But you see, it's very, very dangerous here. I'll look for your father for you, Ryuna-chan, so let's go back to town together.",
   "ctx": "#10",
   "msg": "0ff2"
  },
@@ -667,7 +667,7 @@
  {
   "id": "14510:1016",
   "jp": "帰らないもん。",
-  "en": "",
+  "en": "I'm not going home. I'm not going home till I find Papa!!",
   "ctx": "#10",
   "msg": "105d"
  },
@@ -695,7 +695,7 @@
  {
   "id": "14510:10b8",
   "jp": "あっ、待って！",
-  "en": "",
+  "en": "Oh! Wait!",
   "ctx": "#10",
   "msg": "10c9"
  },
@@ -709,7 +709,7 @@
  {
   "id": "14510:12a5",
   "jp": "パパぁ、どこにいるの。",
-  "en": "",
+  "en": "Papaaa, where are you? Say something!",
   "ctx": "#10",
   "msg": "12d1"
  },
@@ -744,7 +744,7 @@
  {
   "id": "14510:1322",
   "jp": "やっぱりいなくなっちゃったの",
-  "en": "",
+  "en": "Maybe Papa really is gone... But he promised. He promised he'd come home, no matter what...",
   "ctx": "#10",
   "msg": "139e"
  },
@@ -779,7 +779,7 @@
  {
   "id": "14510:13f9",
   "jp": "………",
-  "en": "",
+  "en": "... Huh? Something smells funny.",
   "ctx": "#10",
   "msg": "1425"
  },
@@ -800,7 +800,7 @@
  {
   "id": "14510:148f",
   "jp": "きゃあっ、また出たあっ！！",
-  "en": "",
+  "en": "Eeek! There's another one!!",
   "ctx": "#10",
   "msg": "14ac"
  },
@@ -814,7 +814,7 @@
  {
   "id": "14510:1510",
   "jp": "リュナちゃん、逃げてっ。",
-  "en": "",
+  "en": "Ryuna-chan, run!",
   "ctx": "#10",
   "msg": "152b"
  },
@@ -828,7 +828,7 @@
  {
   "id": "14510:1586",
   "jp": "またゾンビ。",
-  "en": "",
+  "en": "More zombies. Could it be that Ryuna-chan's father is also...",
   "ctx": "#10",
   "msg": "15cd"
  },
@@ -856,7 +856,7 @@
  {
   "id": "14510:1739",
   "jp": "リュナね、帰ろうと思うの。",
-  "en": "",
+  "en": "Ryuna thinks she'll go home now. 'Cause, um, I think Mama's prob'ly worried.",
   "ctx": "#10",
   "msg": "1790"
  },
@@ -884,7 +884,7 @@
  {
   "id": "14510:17b4",
   "jp": "そうね、私が送っていってあげる",
-  "en": "",
+  "en": "Yes, let's. I'll take you, so we can go home together.",
   "ctx": "#10",
   "msg": "17f6"
  },
@@ -905,7 +905,7 @@
  {
   "id": "14510:181a",
   "jp": "うん。お姉ちゃんと一緒なら",
-  "en": "",
+  "en": "Okay. I'm not scared if you're with me, Onee-chan.",
   "ctx": "#10",
   "msg": "184a"
  },
@@ -926,7 +926,7 @@
  {
   "id": "14510:186e",
   "jp": "それじゃいきましょう。",
-  "en": "",
+  "en": "Well then, shall we go?",
   "ctx": "#10",
   "msg": "1887"
  },
@@ -940,7 +940,7 @@
  {
   "id": "14510:18ab",
   "jp": "うん！！",
-  "en": "",
+  "en": "Uh-huh!!",
   "ctx": "#10",
   "msg": "18b6"
  },
@@ -954,7 +954,7 @@
  {
   "id": "14510:1934",
   "jp": "どうしてあんなにゾンビが出て",
-  "en": "",
+  "en": "Why did so many zombies appear, I wonder? Those are things born from the power of sorcery...",
   "ctx": "#10",
   "msg": "199e"
  },
@@ -982,7 +982,7 @@
  {
   "id": "14510:19aa",
   "jp": "この事件、ひょっとして魔導士が",
-  "en": "",
+  "en": "Perhaps there is a mage behind all this...",
   "ctx": "#10",
   "msg": "19e8"
  },
@@ -1003,7 +1003,7 @@
  {
   "id": "14510:1a0c",
   "jp": "おねーちゃん、早く行こう。",
-  "en": "",
+  "en": "Onee-chan, come on, let's go!",
   "ctx": "#10",
   "msg": "1a29"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "14510:1a70",
   "jp": "あ、ごめんなさい、今いくわ。",
-  "en": "",
+  "en": "Oh, I'm sorry. I'm coming.",
   "ctx": "#10",
   "msg": "1a8f"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "14510:1b41",
   "jp": "ふむ、やはりゾンビでは肉体の",
-  "en": "",
+  "en": "Hmm. As I thought, with zombies the strength of the body is a problem. I must research this a little further...",
   "ctx": "#10",
   "msg": "1bb1"
  },

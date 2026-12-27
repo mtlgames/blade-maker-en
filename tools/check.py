@@ -14,7 +14,7 @@ def main():
     steps = []
     if any((ROOT / "rom").glob("*.bin")):
         steps.append(["tools/check_rom.py"])
-        steps.append(["tools/batches.py", "check"])  # reads the window layout from the disc
+        steps.append(["tools/batches.py", "lint"])  # reads the window layout from the disc
     else:
         print("no dump in rom/: hash check and script lint skipped")
     steps.append(["-m", "pytest", "-q", "tests"])

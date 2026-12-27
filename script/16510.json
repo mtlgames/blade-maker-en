@@ -9,7 +9,7 @@
  {
   "id": "16510:0159",
   "jp": "なんだ、この臭い…",
-  "en": "",
+  "en": "What's that smell...?",
   "ctx": "#10",
   "msg": "016e"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16510:0194",
   "jp": "死臭か、ひょっとして。",
-  "en": "",
+  "en": "The stench of death, maybe?",
   "ctx": "#10",
   "msg": "01ad"
  },
@@ -37,7 +37,7 @@
  {
   "id": "16510:0219",
   "jp": "ゾンビ！？",
-  "en": "",
+  "en": "Zombies!? But what are they doing in a place like this?",
   "ctx": "#10",
   "msg": "0249"
  },
@@ -58,7 +58,7 @@
  {
   "id": "16510:029a",
   "jp": "まぁいい、",
-  "en": "",
+  "en": "Never mind. First thing I gotta do is clean 'em up!!",
   "ctx": "#10",
   "msg": "02dd"
  },
@@ -86,7 +86,7 @@
  {
   "id": "16510:0425",
   "jp": "うぅ、気分悪い。",
-  "en": "",
+  "en": "Ugh, I feel sick. That stench really is the worst. But if things like that are roaming around, then the townsfolk...",
   "ctx": "#10",
   "msg": "049b"
  },
@@ -121,7 +121,7 @@
  {
   "id": "16510:04bf",
   "jp": "たいしたもんだな、あんた。",
-  "en": "",
+  "en": "You're really something, you.",
   "ctx": "#10",
   "msg": "04dc"
  },
@@ -135,7 +135,7 @@
  {
   "id": "16510:056d",
   "jp": "いやぁ、一時はどうなるかと",
-  "en": "",
+  "en": "Whew, I thought I was done for back there. You really saved me.",
   "ctx": "#10",
   "msg": "05af"
  },
@@ -156,7 +156,7 @@
  {
   "id": "16510:05d5",
   "jp": "いったいどうなっちまってんだ、",
-  "en": "",
+  "en": "What the heck happened to this town?",
   "ctx": "#10",
   "msg": "0609"
  },
@@ -177,7 +177,7 @@
  {
   "id": "16510:062d",
   "jp": "さあ、ワシにもいったい",
-  "en": "",
+  "en": "Beats me. I've got no idea what's what... All I know is, everybody in town, every last one, seems to have turned into those monsters.",
   "ctx": "#10",
   "msg": "06ba"
  },
@@ -219,7 +219,7 @@
  {
   "id": "16510:06e0",
   "jp": "１人残らず…",
-  "en": "",
+  "en": "Every last one... Then how come you're okay?",
   "ctx": "#10",
   "msg": "0716"
  },
@@ -240,7 +240,7 @@
  {
   "id": "16510:073a",
   "jp": "ワシは今朝方",
-  "en": "",
+  "en": "I only got back to town this morning. Next thing I knew, those monsters were chasing me all over...",
   "ctx": "#10",
   "msg": "079e"
  },
@@ -275,7 +275,7 @@
  {
   "id": "16510:07c4",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see. But why the heck would people turn into monsters?",
   "ctx": "#10",
   "msg": "0807"
  },
@@ -303,7 +303,7 @@
  {
   "id": "16510:082b",
   "jp": "………",
-  "en": "",
+  "en": "...Come to think of it...",
   "ctx": "#10",
   "msg": "0849"
  },
@@ -324,7 +324,7 @@
  {
   "id": "16510:086f",
   "jp": "どうした？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "087c"
  },
@@ -338,7 +338,7 @@
  {
   "id": "16510:08a0",
   "jp": "さっき奴らが湖の方へ向かうのを",
-  "en": "",
+  "en": "I saw 'em heading for the lake a little while ago.",
   "ctx": "#10",
   "msg": "08d4"
  },
@@ -359,7 +359,7 @@
  {
   "id": "16510:08fa",
   "jp": "湖？",
-  "en": "",
+  "en": "The lake?",
   "ctx": "#10",
   "msg": "0901"
  },
@@ -373,7 +373,7 @@
  {
   "id": "16510:0925",
   "jp": "この街の北にある湖だ。",
-  "en": "",
+  "en": "The one north of town. Don't ask me why, but those monsters were all shuffling off that way in droves.",
   "ctx": "#10",
   "msg": "09a1"
  },
@@ -408,7 +408,7 @@
  {
   "id": "16510:09c7",
   "jp": "湖か…",
-  "en": "",
+  "en": "The lake, huh... If I go there, I might figure something out.",
   "ctx": "#10",
   "msg": "0a08"
  },
@@ -436,7 +436,7 @@
  {
   "id": "16510:0a2c",
   "jp": "そこに行くって…",
-  "en": "",
+  "en": "Go there? You... Are you out of your mind?",
   "ctx": "#10",
   "msg": "0a56"
  },
@@ -457,7 +457,7 @@
  {
   "id": "16510:0a7c",
   "jp": "目の前で事件が起こってるのに",
-  "en": "",
+  "en": "When there's trouble right in front of me, sitting around doing nothing just ain't my style.",
   "ctx": "#10",
   "msg": "0ad5"
  },
@@ -478,7 +478,7 @@
  {
   "id": "16510:0ae1",
   "jp": "ひょっとしたら、",
-  "en": "",
+  "en": "And who knows, maybe I can save the townsfolk.",
   "ctx": "#10",
   "msg": "0b2c"
  },
@@ -506,7 +506,7 @@
  {
   "id": "16510:0b50",
   "jp": "あんた冒険者だろ。",
-  "en": "",
+  "en": "You're an adventurer, right? Why do a thing like that when there's no money in it?",
   "ctx": "#10",
   "msg": "0b9b"
  },
@@ -534,7 +534,7 @@
  {
   "id": "16510:0bc1",
   "jp": "ゼルフィスは",
-  "en": "",
+  "en": "If it was gonna help people, Zelphis did it, even when there was no money in it.",
   "ctx": "#10",
   "msg": "0c29"
  },
@@ -562,7 +562,7 @@
  {
   "id": "16510:0c35",
   "jp": "だったら俺がやったって",
-  "en": "",
+  "en": "So what's so strange about me doing it, too?",
   "ctx": "#10",
   "msg": "0c69"
  },
@@ -583,7 +583,7 @@
  {
   "id": "16510:0c8d",
   "jp": "ゼルフィスって、あの有名な？",
-  "en": "",
+  "en": "Zelphis? You mean the famous one?",
   "ctx": "#10",
   "msg": "0cac"
  },
@@ -597,7 +597,7 @@
  {
   "id": "16510:0cd2",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. Wouldn't hurt to have one more adventurer like that around, would it?",
   "ctx": "#10",
   "msg": "0d1b"
  },
@@ -625,7 +625,7 @@
  {
   "id": "16510:0d3f",
   "jp": "………",
-  "en": "",
+  "en": "...Don't get in over your head just 'cause you look up to a hero.",
   "ctx": "#10",
   "msg": "0d6f"
  },
@@ -646,7 +646,7 @@
  {
   "id": "16510:0d95",
   "jp": "引き際は心得てるよ。",
-  "en": "",
+  "en": "I know when to back off. You hurry up and run, too, pops.",
   "ctx": "#10",
   "msg": "0dcb"
  },
@@ -660,7 +660,7 @@
  {
   "id": "16510:0dd7",
   "jp": "またゾンビどもが出るかも",
-  "en": "",
+  "en": "More zombies might show up.",
   "ctx": "#10",
   "msg": "0e0b"
  },
@@ -681,7 +681,7 @@
  {
   "id": "16510:0e2f",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "0e38"
  },
@@ -695,7 +695,7 @@
  {
   "id": "16510:0fdc",
   "jp": "くっくっくっ",
-  "en": "",
+  "en": "Heh heh heh... To think it would be this easy.",
   "ctx": "#10",
   "msg": "100c"
  },
@@ -716,7 +716,7 @@
  {
   "id": "16510:1030",
   "jp": "人間どもは水を呑まねば",
-  "en": "",
+  "en": "Humans cannot live without drinking water, sir.",
   "ctx": "#10",
   "msg": "1064"
  },
@@ -730,7 +730,7 @@
  {
   "id": "16510:1070",
   "jp": "あの街の水源であるこの湖に、",
-  "en": "",
+  "en": "This lake is the town's water source. Pour in the corpse fluid this Carrion Crawler secretes, and you get zombies by the score, with no trouble at all.",
   "ctx": "#10",
   "msg": "1113"
  },
@@ -772,7 +772,7 @@
  {
   "id": "16510:1139",
   "jp": "後はゾンビどもを人間の街へ",
-  "en": "",
+  "en": "Then we need only send the zombies to attack the human towns, and the plan is complete. Humans kill each other, and our own forces lose no one.",
   "ctx": "#10",
   "msg": "11ce"
  },
@@ -807,7 +807,7 @@
  {
   "id": "16510:11da",
   "jp": "これこそ正に完璧な計画、",
-  "en": "",
+  "en": "A perfect plan, if ever there was one. The chief is sure to be pleased.",
   "ctx": "#10",
   "msg": "122b"
  },
@@ -835,7 +835,7 @@
  {
   "id": "16510:124f",
   "jp": "遠征のことなのですが、",
-  "en": "",
+  "en": "About the campaign, sir... There is one problem.",
   "ctx": "#10",
   "msg": "1285"
  },
@@ -856,7 +856,7 @@
  {
   "id": "16510:12ab",
   "jp": "なんだ。",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "12b6"
  },
@@ -870,7 +870,7 @@
  {
   "id": "16510:12da",
   "jp": "屍変液の効果は",
-  "en": "",
+  "en": "The effect of corpse fluid lasts only one day.",
   "ctx": "#10",
   "msg": "1308"
  },
@@ -884,7 +884,7 @@
  {
   "id": "16510:1314",
   "jp": "効果を持続させるためには、",
-  "en": "",
+  "en": "To keep it going, they must be made to drink corpse fluid every single day.",
   "ctx": "#10",
   "msg": "1369"
  },
@@ -912,7 +912,7 @@
  {
   "id": "16510:138f",
   "jp": "１日もてば十分だ。",
-  "en": "",
+  "en": "One day is plenty. They're disposable soldiers anyway. We can simply restock wherever we attack.",
   "ctx": "#10",
   "msg": "13ff"
  },
@@ -940,7 +940,7 @@
  {
   "id": "16510:140b",
   "jp": "それよりゾンビ化した連中を",
-  "en": "",
+  "en": "More importantly, hurry and gather the ones who've become zombies. Tomorrow we move to the final stage of the plan.",
   "ctx": "#10",
   "msg": "1477"
  },
@@ -975,7 +975,7 @@
  {
   "id": "16510:149b",
   "jp": "かしこまりました。",
-  "en": "",
+  "en": "Certainly, sir.",
   "ctx": "#10",
   "msg": "14b0"
  },
@@ -989,7 +989,7 @@
  {
   "id": "16510:14d3",
   "jp": "誰だ、そこにいるのは！",
-  "en": "",
+  "en": "Who's that over there!?",
   "ctx": "#10",
   "msg": "14ec"
  },
@@ -1003,7 +1003,7 @@
  {
   "id": "16510:157f",
   "jp": "水を利用して、",
-  "en": "",
+  "en": "Using the water to turn a whole town into your minions, huh? Gotta hand it to ya, that's clever.",
   "ctx": "#10",
   "msg": "15d2"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "16510:15f6",
   "jp": "き、貴様、聞いていたのか！",
-  "en": "",
+  "en": "Y-You! You were listening!?",
   "ctx": "#10",
   "msg": "1613"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "16510:1639",
   "jp": "あれだけでかい声で",
-  "en": "",
+  "en": "Well, with you yakking that loud... I could hear the whole thing whether I wanted to or not.",
   "ctx": "#10",
   "msg": "168c"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "16510:16b0",
   "jp": "聞かれたからには",
-  "en": "",
+  "en": "Now that you've heard, we can't let you live. You're going to die!",
   "ctx": "#10",
   "msg": "16ff"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "16510:1821",
   "jp": "今回の一件といい、",
-  "en": "",
+  "en": "First those kidnapped kids, and now this. Both times there were monsters mixed up in it that speak human language...",
   "ctx": "#10",
   "msg": "1897"
  },
@@ -1129,7 +1129,7 @@
  {
   "id": "16510:18a3",
   "jp": "何が起こっているんだ、",
-  "en": "",
+  "en": "What the heck is going on?",
   "ctx": "#10",
   "msg": "18cf"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "16510:1a2f",
   "jp": "湖でいったい何があったんだ？",
-  "en": "",
+  "en": "What in blazes happened at the lake? A while after we split up, the townsfolk went back to normal. But they don't seem to remember any of it...",
   "ctx": "#10",
   "msg": "1aca"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "16510:1af0",
   "jp": "湖に巣くってたモンスターの",
-  "en": "",
+  "en": "It was poison from some monsters nesting in the lake. But you can quit worrying now. I took care of 'em for good.",
   "ctx": "#10",
   "msg": "1b6a"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "16510:1b8e",
   "jp": "そうか、",
-  "en": "",
+  "en": "I see. So it was you who did it, after all.",
   "ctx": "#10",
   "msg": "1bcd"
  },
@@ -1248,7 +1248,7 @@
  {
   "id": "16510:1bd9",
   "jp": "でもそのこと、街の連中は…",
-  "en": "",
+  "en": "But the townsfolk don't know...",
   "ctx": "#10",
   "msg": "1bf6"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "16510:1c1c",
   "jp": "別にいいさ。",
-  "en": "",
+  "en": "I don't mind. I wasn't doing it as a job.",
   "ctx": "#10",
   "msg": "1c4e"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "16510:1c87",
   "jp": "これを受け取ってくれないか。",
-  "en": "",
+  "en": "Won't you take this?",
   "ctx": "#10",
   "msg": "1ca6"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "16510:1cfb",
   "jp": "これは？",
-  "en": "",
+  "en": "What's this?",
   "ctx": "#10",
   "msg": "1d06"
  },
@@ -1318,14 +1318,14 @@
  {
   "id": "16510:1d2a",
   "jp": "街を救ってくれたお礼だ。",
-  "en": "",
+  "en": "Thanks for saving the town.",
   "ctx": "#10",
   "msg": "1d45"
  },
  {
   "id": "16510:1d51",
   "jp": "みんなは記憶が無いから",
-  "en": "",
+  "en": "The others don't remember, so they've got no idea what you did for 'em. But I know.",
   "ctx": "#10",
   "msg": "1dbb"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "16510:1dc7",
   "jp": "それにはちゃんと",
-  "en": "",
+  "en": "And a thing like that's got to be repaid proper.",
   "ctx": "#10",
   "msg": "1dfb"
  },
@@ -1367,7 +1367,7 @@
  {
   "id": "16510:1e07",
   "jp": "たいしたもんじゃないんだが、",
-  "en": "",
+  "en": "It ain't much, but it ought to come in handy for an adventurer like you.",
   "ctx": "#10",
   "msg": "1e5a"
  },
@@ -1395,7 +1395,7 @@
  {
   "id": "16510:1e80",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you.",
   "ctx": "#10",
   "msg": "1e8f"
  },
@@ -1409,7 +1409,7 @@
  {
   "id": "16510:1eb3",
   "jp": "頑張ってゼルフィスみたいな",
-  "en": "",
+  "en": "Keep at it, and become an adventurer like Zelphis.",
   "ctx": "#10",
   "msg": "1eef"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "16510:1f15",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "1f1e"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "16510:1f42",
   "jp": "と、そうだ。",
-  "en": "",
+  "en": "Oh, that's right. Won't you tell me your name?",
   "ctx": "#10",
   "msg": "1f83"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "16510:1f8f",
   "jp": "有名になったらみんなに",
-  "en": "",
+  "en": "So I can brag to everybody when you get famous.",
   "ctx": "#10",
   "msg": "1fc3"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "16510:1fe9",
   "jp": "クレイブっていうんだ。",
-  "en": "",
+  "en": "The name's Crave.",
   "ctx": "#10",
   "msg": "2002"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "16510:2026",
   "jp": "クレイブか。",
-  "en": "",
+  "en": "Crave, eh? I'll remember that.",
   "ctx": "#10",
   "msg": "204c"
  },
@@ -1521,7 +1521,7 @@
  {
   "id": "16510:2072",
   "jp": "それじゃ。",
-  "en": "",
+  "en": "Well, I'd better get going.",
   "ctx": "#10",
   "msg": "2098"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "16510:20bc",
   "jp": "ああ、気をつけてな。",
-  "en": "",
+  "en": "Yeah, take care of yourself.",
   "ctx": "#10",
   "msg": "20d3"
  }

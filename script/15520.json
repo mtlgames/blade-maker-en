@@ -9,7 +9,7 @@
  {
   "id": "15520:00d3",
   "jp": "ずいぶん久しぶりだな、",
-  "en": "",
+  "en": "Been a long time. You still a scrawny little runt?",
   "ctx": "#10",
   "msg": "010d"
  },
@@ -30,7 +30,7 @@
  {
   "id": "15520:0133",
   "jp": "久しぶりに会う人間に対する",
-  "en": "",
+  "en": "That's no way to greet somebody you haven't seen in ages. And you call yourself a merchant?",
   "ctx": "#10",
   "msg": "0188"
  },
@@ -58,7 +58,7 @@
  {
   "id": "15520:01a6",
   "jp": "ふーむ、すこしは丸くなったかな",
-  "en": "",
+  "en": "Hmm, yep. Still skin and bones. Does anybody ever feed you?",
   "ctx": "#10",
   "msg": "01e2"
  },
@@ -79,7 +79,7 @@
  {
   "id": "15520:0208",
   "jp": "どこ見てんのよ。",
-  "en": "",
+  "en": "What are YOU looking at?",
   "ctx": "#10",
   "msg": "021b"
  },
@@ -93,7 +93,7 @@
  {
   "id": "15520:0239",
   "jp": "身体。",
-  "en": "",
+  "en": "A beanpole.",
   "ctx": "#10",
   "msg": "0242"
  },
@@ -114,7 +114,7 @@
  {
   "id": "15520:027d",
   "jp": "で、どんな仕事なの。",
-  "en": "",
+  "en": "So what's the job?",
   "ctx": "#10",
   "msg": "0294"
  },
@@ -128,7 +128,7 @@
  {
   "id": "15520:02b2",
   "jp": "裏じゃ名高いエイミー様を",
-  "en": "",
+  "en": "I called the underworld's famous Eimie-sama all the way out here. You can guess, can't ya?",
   "ctx": "#10",
   "msg": "0315"
  },
@@ -156,7 +156,7 @@
  {
   "id": "15520:033b",
   "jp": "ま、やることは一つしかないか。",
-  "en": "",
+  "en": "Well, there's only one thing I do. So, what am I getting, and from which ruins?",
   "ctx": "#10",
   "msg": "0392"
  },
@@ -184,7 +184,7 @@
  {
   "id": "15520:03b0",
   "jp": "場所はこれから案内する。",
-  "en": "",
+  "en": "I'll take you there. It's some ruins that got found just lately. There's a chance a metal called Orihalcon is still down in the basement, and I want you to go get it.",
   "ctx": "#10",
   "msg": "047c"
  },
@@ -233,7 +233,7 @@
  {
   "id": "15520:04a2",
   "jp": "ヒイロカネ？",
-  "en": "",
+  "en": "Orihalcon?",
   "ctx": "#10",
   "msg": "04b1"
  },
@@ -247,7 +247,7 @@
  {
   "id": "15520:04cf",
   "jp": "旧文明で使われていた",
-  "en": "",
+  "en": "It's a special alloy they used in the old civilization. Hardly ever turns up, but the ruins we're headed for might have some.",
   "ctx": "#10",
   "msg": "055e"
  },
@@ -289,7 +289,7 @@
  {
   "id": "15520:0584",
   "jp": "どうしてそんなことが分かる？",
-  "en": "",
+  "en": "How do you know that?",
   "ctx": "#10",
   "msg": "05a3"
  },
@@ -303,7 +303,7 @@
  {
   "id": "15520:05c1",
   "jp": "破片をな、見つけたんだ。",
-  "en": "",
+  "en": "I found a piece of it, see.",
   "ctx": "#10",
   "msg": "05dc"
  },
@@ -317,7 +317,7 @@
  {
   "id": "15520:0602",
   "jp": "へぇ、一足先に入ってたんだ。",
-  "en": "",
+  "en": "Huh, so you already went in.",
   "ctx": "#10",
   "msg": "0621"
  },
@@ -331,7 +331,7 @@
  {
   "id": "15520:063f",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. But there's something nasty in there. Grabbing that piece and running was the best we could do.",
   "ctx": "#10",
   "msg": "06a7"
  },
@@ -366,7 +366,7 @@
  {
   "id": "15520:06cd",
   "jp": "なるほどね。",
-  "en": "",
+  "en": "I get it. So, what's it pay?",
   "ctx": "#10",
   "msg": "06f1"
  },
@@ -387,7 +387,7 @@
  {
   "id": "15520:070f",
   "jp": "取ってきたヒイロカネの",
-  "en": "",
+  "en": "Depends how much Orihalcon you bring back.",
   "ctx": "#10",
   "msg": "073d"
  },
@@ -408,7 +408,7 @@
  {
   "id": "15520:0763",
   "jp": "わかった、引き受けるよ。",
-  "en": "",
+  "en": "Okay, I'll take it.",
   "ctx": "#10",
   "msg": "077e"
  },
@@ -422,7 +422,7 @@
  {
   "id": "15520:079c",
   "jp": "よし。",
-  "en": "",
+  "en": "Good. Then I'll show you to the ruins.",
   "ctx": "#10",
   "msg": "07ca"
  },
@@ -443,7 +443,7 @@
  {
   "id": "15520:0926",
   "jp": "ふぅ、やっと片づいた。",
-  "en": "",
+  "en": "Phew, finally done. But if things like that pop out, these ruins are guarded pretty tight. No wonder they called me.",
   "ctx": "#10",
   "msg": "09b0"
  },
@@ -471,7 +471,7 @@
  {
   "id": "15520:09bc",
   "jp": "でも、それだけに面白いものが",
-  "en": "",
+  "en": "But that means there might be something good in here. I'll get my hopes up.",
   "ctx": "#10",
   "msg": "0a0b"
  },
@@ -499,14 +499,14 @@
  {
   "id": "15520:0bcb",
   "jp": "もう結構歩いてるんだけどなぁ…",
-  "en": "",
+  "en": "I've been walking forever...",
   "ctx": "#10",
   "msg": "0bec"
  },
  {
   "id": "15520:0bf8",
   "jp": "一体どこにあるんだろ、",
-  "en": "",
+  "en": "Where the heck is it, this Orihalcon? I'm worn out already.",
   "ctx": "#10",
   "msg": "0c51"
  },
@@ -527,7 +527,7 @@
  {
   "id": "15520:0c5d",
   "jp": "でもこれで戻るわけにも",
-  "en": "",
+  "en": "But I can't just go back like this. Guess I'll look a little longer.",
   "ctx": "#10",
   "msg": "0cae"
  },
@@ -562,7 +562,7 @@
  {
   "id": "15520:0ce7",
   "jp": "………",
-  "en": "",
+  "en": "... What's that sound...?",
   "ctx": "#10",
   "msg": "0d07"
  },
@@ -583,7 +583,7 @@
  {
   "id": "15520:0d2d",
   "jp": "空耳…",
-  "en": "",
+  "en": "Just hearing things... I guess?",
   "ctx": "#10",
   "msg": "0d47"
  },
@@ -611,7 +611,7 @@
  {
   "id": "15520:0d80",
   "jp": "やっぱり聞こえる。",
-  "en": "",
+  "en": "No, I do hear it. But what is that sound??",
   "ctx": "#10",
   "msg": "0db2"
  },
@@ -632,7 +632,7 @@
  {
   "id": "15520:0dd3",
   "jp": "ま、気にしても仕方ないか。",
-  "en": "",
+  "en": "Oh well, no use worrying. In a place like this, you're bound to get a weird noise or two.",
   "ctx": "#10",
   "msg": "0e30"
  },
@@ -660,21 +660,21 @@
  {
   "id": "15520:0e81",
   "jp": "あれって…",
-  "en": "",
+  "en": "Is that...",
   "ctx": "#10",
   "msg": "0e8e"
  },
  {
   "id": "15520:0e9a",
   "jp": "まさかドラゴンの子供？？",
-  "en": "",
+  "en": "No way, a baby dragon??",
   "ctx": "#10",
   "msg": "0eb5"
  },
  {
   "id": "15520:0ec1",
   "jp": "………",
-  "en": "",
+  "en": "... Nah. Something that rare, in a place like this...",
   "ctx": "#10",
   "msg": "0f04"
  },
@@ -695,7 +695,7 @@
  {
   "id": "15520:0f10",
   "jp": "いてもおかしくないか。",
-  "en": "",
+  "en": "...wouldn't be all that strange. Not in a place like this.",
   "ctx": "#10",
   "msg": "0f46"
  },
@@ -716,7 +716,7 @@
  {
   "id": "15520:1004",
   "jp": "ちょ、ちょっとなんなのよ、",
-  "en": "",
+  "en": "H-Hey, what's with you!?",
   "ctx": "#10",
   "msg": "1034"
  },
@@ -737,7 +737,7 @@
  {
   "id": "15520:1112",
   "jp": "ま、まさかあいつらを",
-  "en": "",
+  "en": "D-Don't tell me you're dumping those things on me...",
   "ctx": "#10",
   "msg": "1148"
  },
@@ -758,14 +758,14 @@
  {
   "id": "15520:1224",
   "jp": "ちょ、ちょっと引っ張らないでよ！",
-  "en": "",
+  "en": "H-Hey, quit pulling on me!",
   "ctx": "#30",
   "msg": "1247"
  },
  {
   "id": "15520:1253",
   "jp": "………",
-  "en": "",
+  "en": "... Phew, now I've got some weird little thing all attached to me.",
   "ctx": "#30",
   "msg": "129a"
  },
@@ -786,7 +786,7 @@
  {
   "id": "15520:12a6",
   "jp": "まったく、キミのせいでいい迷惑だよ。",
-  "en": "",
+  "en": "Man, you're nothing but trouble. Bullets aren't free, you know.",
   "ctx": "#30",
   "msg": "12f2"
  },
@@ -800,7 +800,7 @@
  {
   "id": "15520:12fe",
   "jp": "このお礼にヒイロカネでも",
-  "en": "",
+  "en": "It'd be nice if you brought me some Orihalcon as thanks, but things never work out that well.",
   "ctx": "#30",
   "msg": "1369"
  },
@@ -821,7 +821,7 @@
  {
   "id": "15520:1375",
   "jp": "ねえ、ヒイロカネって知ってる？",
-  "en": "",
+  "en": "Hey, do you know what Orihalcon is?",
   "ctx": "#30",
   "msg": "1396"
  },
@@ -835,7 +835,7 @@
  {
   "id": "15520:13d7",
   "jp": "………",
-  "en": "",
+  "en": "... You don't get it, do you? Probably not.",
   "ctx": "#30",
   "msg": "1401"
  },
@@ -849,7 +849,7 @@
  {
   "id": "15520:140d",
   "jp": "ま、いいや、今日のことは貸しにしとくよ。",
-  "en": "",
+  "en": "Oh well, you owe me one for today. When you get big, you'd better come pay me back.",
   "ctx": "#30",
   "msg": "1467"
  },
@@ -870,7 +870,7 @@
  {
   "id": "15520:14a8",
   "jp": "うーん、返事はいいんだけどなぁ。",
-  "en": "",
+  "en": "Hmmm, you do give a nice answer. It's times like this that not speaking the same language is a pain.",
   "ctx": "#30",
   "msg": "150d"
  },
@@ -898,7 +898,7 @@
  {
   "id": "15520:154e",
   "jp": "しかしキミは警戒心がないなぁ。",
-  "en": "",
+  "en": "You've got no sense of danger, though. If I were a bad guy, I'd chop you up on the spot and sell you to a merchant. Then you'd be lined up at some apothecary's with a label saying \"Elixir of Eternal Youth.\"",
   "ctx": "#30",
   "msg": "1619"
  },
@@ -940,7 +940,7 @@
  {
   "id": "15520:1650",
   "jp": "う～ん、やっぱり無駄だよね、",
-  "en": "",
+  "en": "Hmmm, yeah, it's no use telling you this stuff.",
   "ctx": "#30",
   "msg": "168a"
  },
@@ -954,7 +954,7 @@
  {
   "id": "15520:1696",
   "jp": "ま、頑張って生きて行くんだよ、",
-  "en": "",
+  "en": "Well, do your best to stay alive. There won't always be somebody nice around to save you.",
   "ctx": "#30",
   "msg": "16fd"
  },
@@ -982,7 +982,7 @@
  {
   "id": "15520:1871",
   "jp": "もう、ダメだよ、ついてきたら。",
-  "en": "",
+  "en": "Come on, you can't follow me. I'm busy.",
   "ctx": "#10",
   "msg": "18b1"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "15520:1919",
   "jp": "仕方ないなぁ。",
-  "en": "",
+  "en": "Oh, all right. I'll stay with you just a little longer. But in return, you've got to look for Orihalcon with me.",
   "ctx": "#10",
   "msg": "19a2"
  },

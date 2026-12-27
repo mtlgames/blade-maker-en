@@ -9,7 +9,7 @@
  {
   "id": "12310:0118",
   "jp": "払えないとはどういうことだ！！",
-  "en": "",
+  "en": "What d'ya mean, you can't pay!!",
   "ctx": "#10",
   "msg": "0139"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12310:018a",
   "jp": "好き放題飲み食いしておいて金が",
-  "en": "",
+  "en": "You eat and drink all you damn well please, then say you've got no money? Quit screwin' around!",
   "ctx": "#10",
   "msg": "01e5"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12310:0263",
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What's going on?",
   "ctx": "#10",
   "msg": "0274"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12310:02b7",
   "jp": "無銭飲食。",
-  "en": "",
+  "en": "Eating without paying. He put on a fine show of putting it away, but he's hopeless at running away.",
   "ctx": "#10",
   "msg": "0317"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12310:0387",
   "jp": "警邏隊に突き出してやる。",
-  "en": "",
+  "en": "I'm handin' you to the city watch. Go repent in a cell, and shed that extra meat while you're at it!!",
   "ctx": "#10",
   "msg": "03ea"
  },
@@ -156,7 +156,7 @@
  {
   "id": "12310:0410",
   "jp": "そ、それは勘弁してくれ。",
-  "en": "",
+  "en": "N-no, please, anything but that! I never wanna go back to that place again.",
   "ctx": "#10",
   "msg": "0452"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12310:0474",
   "jp": "やかましい。",
-  "en": "",
+  "en": "Shut your trap! If you don't like it, then pay up, damn it!!",
   "ctx": "#10",
   "msg": "04aa"
  },
@@ -212,20 +212,20 @@
  {
   "id": "12310:0528",
   "jp": "ふむ…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "0531"
  },
  {
   "id": "12310:0574",
   "jp": "!0助ける",
-  "en": "",
+  "en": "Help him",
   "ctx": "#E0"
  },
  {
   "id": "12310:0585",
   "jp": "見捨てる",
-  "en": "",
+  "en": "Leave him to it",
   "ctx": "#E0"
  },
  {
@@ -238,7 +238,7 @@
  {
   "id": "12310:0639",
   "jp": "俺が払ってやるよ。",
-  "en": "",
+  "en": "I'll pay for him.",
   "ctx": "#10",
   "msg": "064e"
  },
@@ -252,7 +252,7 @@
  {
   "id": "12310:0693",
   "jp": "なんだ、",
-  "en": "",
+  "en": "What, you a friend of this guy's?",
   "ctx": "#10",
   "msg": "06c1"
  },
@@ -273,7 +273,7 @@
  {
   "id": "12310:06e5",
   "jp": "まぁそんなもんだ。",
-  "en": "",
+  "en": "Yeah, something like that.",
   "ctx": "#10",
   "msg": "06fa"
  },
@@ -287,7 +287,7 @@
  {
   "id": "12310:0720",
   "jp": "おい、あんた…",
-  "en": "",
+  "en": "Hey, pal, you...",
   "ctx": "#10",
   "msg": "0731"
  },
@@ -301,7 +301,7 @@
  {
   "id": "12310:0755",
   "jp": "気にすんなって。",
-  "en": "",
+  "en": "Don't worry about it. I'm only covering it for now.",
   "ctx": "#10",
   "msg": "078d"
  },
@@ -322,7 +322,7 @@
  {
   "id": "12310:07b3",
   "jp": "す、すまねえ。",
-  "en": "",
+  "en": "Th-thanks, pal.",
   "ctx": "#10",
   "msg": "07c4"
  },
@@ -336,7 +336,7 @@
  {
   "id": "12310:07e6",
   "jp": "ま、誰であろうと払ってくれるの",
-  "en": "",
+  "en": "Well, I don't care who it is, long as somebody pays.",
   "ctx": "#10",
   "msg": "0822"
  },
@@ -357,7 +357,7 @@
  {
   "id": "12310:089e",
   "jp": "!2俺には関係ないことだな。",
-  "en": "",
+  "en": "Nothing to do with me.",
   "ctx": "#10",
   "msg": "08bb"
  },
@@ -371,7 +371,7 @@
  {
   "id": "12310:0937",
   "jp": "そ、そうだ、",
-  "en": "",
+  "en": "Th-that's it! He'll pay for me! That guy there was gonna pay for me all along!",
   "ctx": "#10",
   "msg": "099f"
  },
@@ -406,7 +406,7 @@
  {
   "id": "12310:09bf",
   "jp": "えっ？！",
-  "en": "",
+  "en": "Huh!?",
   "ctx": "#10",
   "msg": "09ca"
  },
@@ -434,7 +434,7 @@
  {
   "id": "12310:0a55",
   "jp": "………あれっ。",
-  "en": "",
+  "en": "...Wait, what?",
   "ctx": "#10",
   "msg": "0a66"
  },
@@ -448,7 +448,7 @@
  {
   "id": "12310:0b24",
   "jp": "俺のこと…",
-  "en": "",
+  "en": "Does he mean... me?",
   "ctx": "#10",
   "msg": "0b40"
  },
@@ -469,7 +469,7 @@
  {
   "id": "12310:0bd3",
   "jp": "いやあ、助かったよ、",
-  "en": "",
+  "en": "Man, am I saved! Good of you to come!",
   "ctx": "#10",
   "msg": "0c03"
  },
@@ -490,7 +490,7 @@
  {
   "id": "12310:0c27",
   "jp": "え、ちょっと、なんのことだか…",
-  "en": "",
+  "en": "Huh? Wait, I don't know what you're...",
   "ctx": "#10",
   "msg": "0c48"
  },
@@ -504,7 +504,7 @@
  {
   "id": "12310:0c6e",
   "jp": "いやあ、本当に助かった。",
-  "en": "",
+  "en": "Man, you really saved my skin! That's what friends are for!",
   "ctx": "#10",
   "msg": "0cb0"
  },
@@ -525,7 +525,7 @@
  {
   "id": "12310:0d09",
   "jp": "じゃ、とっとと払ってもらおう。",
-  "en": "",
+  "en": "Right, then hurry it up and pay.",
   "ctx": "#10",
   "msg": "0d2a"
  },
@@ -539,7 +539,7 @@
  {
   "id": "12310:0d4e",
   "jp": "えっ、ち、ちょっとぉ…",
-  "en": "",
+  "en": "Huh? H-hey, hold on...",
   "ctx": "#10",
   "msg": "0d67"
  },
@@ -553,7 +553,7 @@
  {
   "id": "12310:0df0",
   "jp": "で、どうしてこうなるんだ。",
-  "en": "",
+  "en": "So, how did it come to this?",
   "ctx": "#30",
   "msg": "0e0d"
  },
@@ -567,7 +567,7 @@
  {
   "id": "12310:0e33",
   "jp": "まぁまぁ、後で必ず返すから。",
-  "en": "",
+  "en": "Now, now, I'll pay you back later, promise.",
   "ctx": "#30",
   "msg": "0e52"
  },
@@ -581,14 +581,14 @@
  {
   "id": "12310:0e81",
   "jp": "とりあえずお近づきのしるしってことでさ。",
-  "en": "",
+  "en": "For now, let's call it a token of our new friendship, eh?",
   "ctx": "#30",
   "msg": "0eac"
  },
  {
   "id": "12310:0eb8",
   "jp": "俺はマーカス。アイテム職人をやってる。",
-  "en": "",
+  "en": "I'm Marcus. I'm an item crafter. What do they call you, pal?",
   "ctx": "#30",
   "msg": "0f02"
  },
@@ -609,7 +609,7 @@
  {
   "id": "12310:0f26",
   "jp": "アレフ。",
-  "en": "",
+  "en": "Alef. I run a weapon shop called the Peacemaker.",
   "ctx": "#30",
   "msg": "0f62"
  },
@@ -630,7 +630,7 @@
  {
   "id": "12310:0f88",
   "jp": "ピースメーカー…",
-  "en": "",
+  "en": "The Peacemaker... Oh, that shop on the main street!",
   "ctx": "#30",
   "msg": "0fbc"
  },
@@ -644,7 +644,7 @@
  {
   "id": "12310:0fc8",
   "jp": "………",
-  "en": "",
+  "en": "... That's it!! Hey, pal, how about hiring me at that shop of yours?",
   "ctx": "#30",
   "msg": "1015"
  },
@@ -672,7 +672,7 @@
  {
   "id": "12310:1039",
   "jp": "へっ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#30",
   "msg": "1042"
  },
@@ -686,7 +686,7 @@
  {
   "id": "12310:1068",
   "jp": "実はな、金は全然持ってないんだ、俺。",
-  "en": "",
+  "en": "Thing is, I don't have any money. None at all.",
   "ctx": "#30",
   "msg": "108f"
  },
@@ -700,7 +700,7 @@
  {
   "id": "12310:10b3",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#30",
   "msg": "10ba"
  },
@@ -714,7 +714,7 @@
  {
   "id": "12310:10e0",
   "jp": "だが、金は返さなきゃならん。",
-  "en": "",
+  "en": "But I've gotta pay you back. And lucky for us, I've got a crafter's skills, the kind that make money!",
   "ctx": "#30",
   "msg": "1141"
  },
@@ -742,7 +742,7 @@
  {
   "id": "12310:1165",
   "jp": "うちで働いて返そうってことか。",
-  "en": "",
+  "en": "So you want to work it off at my shop.",
   "ctx": "#30",
   "msg": "1186"
  },
@@ -756,7 +756,7 @@
  {
   "id": "12310:11ac",
   "jp": "そういうことだ。",
-  "en": "",
+  "en": "That's the idea!",
   "ctx": "#30",
   "msg": "11bf"
  },
@@ -770,7 +770,7 @@
  {
   "id": "12310:11e3",
   "jp": "雇わないと金も返ってこないんだよな。",
-  "en": "",
+  "en": "And if I don't hire you, I don't get my money back.",
   "ctx": "#30",
   "msg": "120a"
  },
@@ -784,7 +784,7 @@
  {
   "id": "12310:1230",
   "jp": "そういうことになるな。",
-  "en": "",
+  "en": "That's about the size of it.",
   "ctx": "#30",
   "msg": "1249"
  },
@@ -805,7 +805,7 @@
  {
   "id": "12310:1282",
   "jp": "仕方ない、しばらくやってみるか？",
-  "en": "",
+  "en": "Guess I've got no choice. Want to try it for a while?",
   "ctx": "#30",
   "msg": "12a5"
  },
@@ -819,7 +819,7 @@
  {
   "id": "12310:12cb",
   "jp": "ほんとか！",
-  "en": "",
+  "en": "You mean it!? You're a guy who listens to sense, you are!",
   "ctx": "#30",
   "msg": "12fd"
  },
@@ -833,7 +833,7 @@
  {
   "id": "12310:1309",
   "jp": "そうときまれば、さっさとこれを片付けて",
-  "en": "",
+  "en": "If that's settled, I'd better polish this off quick and get over to your shop.",
   "ctx": "#30",
   "msg": "1355"
  },
@@ -854,7 +854,7 @@
  {
   "id": "12310:149f",
   "jp": "あっ、おかえりなさい。",
-  "en": "",
+  "en": "Oh, welcome back!",
   "ctx": "#10",
   "msg": "14b8"
  },
@@ -868,7 +868,7 @@
  {
   "id": "12310:1507",
   "jp": "あれっ、お客さん？",
-  "en": "",
+  "en": "Oh? Is that a customer?",
   "ctx": "#10",
   "msg": "151c"
  },
@@ -882,7 +882,7 @@
  {
   "id": "12310:1540",
   "jp": "いや、今日から働いて貰う…",
-  "en": "",
+  "en": "No, he's starting work here today. This is...",
   "ctx": "#10",
   "msg": "155d"
  },
@@ -896,7 +896,7 @@
  {
   "id": "12310:1583",
   "jp": "マーカスだ、よろしく。",
-  "en": "",
+  "en": "I'm Marcus. Good to meet ya!",
   "ctx": "#10",
   "msg": "159c"
  },
@@ -910,7 +910,7 @@
  {
   "id": "12310:15c0",
   "jp": "あっ、ベルダです。よろしく。",
-  "en": "",
+  "en": "Oh, I'm Velda. Nice to meet you!",
   "ctx": "#10",
   "msg": "15df"
  },
@@ -924,7 +924,7 @@
  {
   "id": "12310:1605",
   "jp": "仕事場の方を見せて貰って",
-  "en": "",
+  "en": "Mind if I have a look at the workroom?",
   "ctx": "#10",
   "msg": "1633"
  },
@@ -945,7 +945,7 @@
  {
   "id": "12310:1657",
   "jp": "ああ、この奥だ。",
-  "en": "",
+  "en": "Sure, it's in the back. Go take a look for yourself.",
   "ctx": "#10",
   "msg": "1687"
  },
@@ -966,7 +966,7 @@
  {
   "id": "12310:16ad",
   "jp": "おう。",
-  "en": "",
+  "en": "You got it!",
   "ctx": "#10",
   "msg": "16b6"
  }

@@ -9,7 +9,7 @@
  {
   "id": "16030:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16030:017c",
   "jp": "うーっす。",
-  "en": "",
+  "en": "Heya.",
   "ctx": "#10",
   "msg": "0189"
  },
@@ -37,7 +37,7 @@
  {
   "id": "16030:0254",
   "jp": "なんだ、お前か…",
-  "en": "",
+  "en": "Oh, it's just you...",
   "ctx": "#10",
   "msg": "0267"
  },
@@ -51,7 +51,7 @@
  {
   "id": "16030:028d",
   "jp": "なんだはないだろ、客に対して。",
-  "en": "",
+  "en": "'Just' me? I'm a customer!",
   "ctx": "#10",
   "msg": "02ae"
  },
@@ -65,21 +65,21 @@
  {
   "id": "16030:02d2",
   "jp": "そうか、そうだったな。",
-  "en": "",
+  "en": "Right. So you are.",
   "ctx": "#10",
   "msg": "02eb"
  },
  {
   "id": "16030:02f7",
   "jp": "いらっしゃいませ。",
-  "en": "",
+  "en": "Welcome.",
   "ctx": "#10",
   "msg": "030c"
  },
  {
   "id": "16030:0318",
   "jp": "これでいいか？",
-  "en": "",
+  "en": "Happy now?",
   "ctx": "#10",
   "msg": "0329"
  },
@@ -93,7 +93,7 @@
  {
   "id": "16030:034f",
   "jp": "…まぁいいよ。",
-  "en": "",
+  "en": "...Eh, good enough.",
   "ctx": "#10",
   "msg": "0360"
  },
@@ -107,7 +107,7 @@
  {
   "id": "16030:0384",
   "jp": "ここんとこ調子はどうだ？",
-  "en": "",
+  "en": "How's it going lately?",
   "ctx": "#10",
   "msg": "039f"
  },
@@ -121,7 +121,7 @@
  {
   "id": "16030:03c5",
   "jp": "絶好調だな。",
-  "en": "",
+  "en": "Couldn't be better!",
   "ctx": "#10",
   "msg": "03d4"
  },
@@ -135,7 +135,7 @@
  {
   "id": "16030:03f8",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh... Come to think of it, what kind of work do you mostly do?",
   "ctx": "#10",
   "msg": "043f"
  },
@@ -163,7 +163,7 @@
  {
   "id": "16030:0465",
   "jp": "主には害獣退治だ。",
-  "en": "",
+  "en": "Pest control, mostly. Settlers clearing land run into monsters a lot, so there's plenty of requests.",
   "ctx": "#10",
   "msg": "04e3"
  },
@@ -198,7 +198,7 @@
  {
   "id": "16030:0507",
   "jp": "力仕事か。",
-  "en": "",
+  "en": "Muscle work. Yeah, that's you, all right.",
   "ctx": "#10",
   "msg": "0533"
  },
@@ -219,7 +219,7 @@
  {
   "id": "16030:0559",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Pretty much. But the best part of the job is how many people it makes happy.",
   "ctx": "#10",
   "msg": "05ae"
  },
@@ -240,7 +240,7 @@
  {
   "id": "16030:05ba",
   "jp": "俺はゼルフィスみたいに",
-  "en": "",
+  "en": "I wanna be like Zelphis, so I'm gonna keep on doing this kind of work.",
   "ctx": "#10",
   "msg": "062e"
  },
@@ -275,7 +275,7 @@
  {
   "id": "16030:0652",
   "jp": "ゼルフィス…",
-  "en": "",
+  "en": "Zelphis...",
   "ctx": "#10",
   "msg": "0661"
  },
@@ -289,7 +289,7 @@
  {
   "id": "16030:0687",
   "jp": "へっ、まさかお前知らないのか？",
-  "en": "",
+  "en": "Huh? Don't tell me you don't know him! Not that I ever met the guy myself.",
   "ctx": "#10",
   "msg": "06ea"
  },
@@ -310,13 +310,13 @@
  {
   "id": "16030:072d",
   "jp": "!0知ってる",
-  "en": "",
+  "en": "I know him",
   "ctx": "#E0"
  },
  {
   "id": "16030:0740",
   "jp": "知らない",
-  "en": "",
+  "en": "I don't know him",
   "ctx": "#E0"
  },
  {
@@ -336,7 +336,7 @@
  {
   "id": "16030:07b7",
   "jp": "ドラゴンを倒したっていう、",
-  "en": "",
+  "en": "The one who killed a dragon, right?",
   "ctx": "#10",
   "msg": "07e5"
  },
@@ -357,7 +357,7 @@
  {
   "id": "16030:080b",
   "jp": "ああ、十五年ほど前に活躍してた",
-  "en": "",
+  "en": "Yeah. An adventurer who was big around 15 years ago.",
   "ctx": "#10",
   "msg": "083f"
  },
@@ -378,7 +378,7 @@
  {
   "id": "16030:0863",
   "jp": "名前だけは何となく覚えてるな。",
-  "en": "",
+  "en": "I sort of remember the name. Is he still an adventurer?",
   "ctx": "#10",
   "msg": "08a7"
  },
@@ -399,7 +399,7 @@
  {
   "id": "16030:08cd",
   "jp": "いや…",
-  "en": "",
+  "en": "Nah... He disappeared after he killed the dragon.",
   "ctx": "#10",
   "msg": "08fd"
  },
@@ -420,7 +420,7 @@
  {
   "id": "16030:0921",
   "jp": "あぁ、思い出した。",
-  "en": "",
+  "en": "Oh, now I remember. When you were little, you were always saying you'd be a hero like Zelphis.",
   "ctx": "#10",
   "msg": "09a4"
  },
@@ -462,7 +462,7 @@
  {
   "id": "16030:09ca",
   "jp": "あぁ、目標だよ。",
-  "en": "",
+  "en": "Yeah, he's my goal. Zelphis wasn't just strong. He only ever drew his sword for people in trouble, and only ever used his power for justice.",
   "ctx": "#10",
   "msg": "0a84"
  },
@@ -504,7 +504,7 @@
  {
   "id": "16030:0a90",
   "jp": "俺もそういうふうになりたいんだ",
-  "en": "",
+  "en": "I wanna be like that, too.",
   "ctx": "#10",
   "msg": "0ab1"
  },
@@ -518,7 +518,7 @@
  {
   "id": "16030:0af8",
   "jp": "!2知らないなぁ…",
-  "en": "",
+  "en": "Never heard of him...",
   "ctx": "#10",
   "msg": "0b0b"
  },
@@ -532,7 +532,7 @@
  {
   "id": "16030:0b31",
   "jp": "ウソだろ、ドラゴン退治の",
-  "en": "",
+  "en": "No way! Not even the story of how he killed the dragon?",
   "ctx": "#10",
   "msg": "0b67"
  },
@@ -553,7 +553,7 @@
  {
   "id": "16030:0b8b",
   "jp": "知らん。",
-  "en": "",
+  "en": "Nope.",
   "ctx": "#10",
   "msg": "0b96"
  },
@@ -567,7 +567,7 @@
  {
   "id": "16030:0bbc",
   "jp": "………",
-  "en": "",
+  "en": "...This was about 15 years ago. Daland and Despina were still at war, fighting day in, day out, right around where the border is now.",
   "ctx": "#10",
   "msg": "0c5f"
  },
@@ -602,7 +602,7 @@
  {
   "id": "16030:0c6b",
   "jp": "そんな所にドラゴンが飛来した。",
-  "en": "",
+  "en": "Then a dragon flew in. I mean, the place was full of corpses and wounded. For a dragon, it was the perfect feeding ground.",
   "ctx": "#10",
   "msg": "0cf1"
  },
@@ -630,7 +630,7 @@
  {
   "id": "16030:0cfd",
   "jp": "ドラゴンの暴れっぷりは",
-  "en": "",
+  "en": "That dragon went on such a wild rampage, it even stopped the war.",
   "ctx": "#10",
   "msg": "0d50"
  },
@@ -651,7 +651,7 @@
  {
   "id": "16030:0d5c",
   "jp": "だがそんな中で、",
-  "en": "",
+  "en": "But in the middle of all that, one warrior took the dragon on.",
   "ctx": "#10",
   "msg": "0da5"
  },
@@ -679,7 +679,7 @@
  {
   "id": "16030:0dc9",
   "jp": "それがゼルフィスか？",
-  "en": "",
+  "en": "And that was Zelphis?",
   "ctx": "#10",
   "msg": "0de0"
  },
@@ -693,7 +693,7 @@
  {
   "id": "16030:0e06",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "0e0f"
  },
@@ -707,7 +707,7 @@
  {
   "id": "16030:0e6b",
   "jp": "凄まじい死闘が一昼夜続いた。",
-  "en": "",
+  "en": "The death match raged for a whole day and night. But the last one standing was Zelphis.",
   "ctx": "#30",
   "msg": "0ec8"
  },
@@ -735,7 +735,7 @@
  {
   "id": "16030:0eec",
   "jp": "生身の人間がドラゴンに勝ったのか？",
-  "en": "",
+  "en": "A flesh-and-blood man beat a dragon? That's pretty hard to believe.",
   "ctx": "#30",
   "msg": "0f34"
  },
@@ -756,7 +756,7 @@
  {
   "id": "16030:0f5a",
   "jp": "でも事実だ。",
-  "en": "",
+  "en": "It's a fact, though. It's even written down in the kingdom's official records.",
   "ctx": "#30",
   "msg": "0fad"
  },
@@ -784,7 +784,7 @@
  {
   "id": "16030:0fd1",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh... For someone who pulled that off, though, you never hear his name at all these days.",
   "ctx": "#30",
   "msg": "102c"
  },
@@ -812,7 +812,7 @@
  {
   "id": "16030:1052",
   "jp": "ドラゴンを倒した後、ゼルフィスは姿を",
-  "en": "",
+  "en": "After he killed the dragon, Zelphis disappeared.",
   "ctx": "#30",
   "msg": "108e"
  },
@@ -826,7 +826,7 @@
  {
   "id": "16030:109a",
   "jp": "戦いの傷が元で死んだとか言われてるけど、",
-  "en": "",
+  "en": "Some say he died of his wounds, but I don't buy it. I just know Zelphis is alive. And he's still out there fighting, even now.",
   "ctx": "#30",
   "msg": "112e"
  },
@@ -861,7 +861,7 @@
  {
   "id": "16030:1152",
   "jp": "ふむ………",
-  "en": "",
+  "en": "Hmm... And this Zelphis is your goal, then.",
   "ctx": "#30",
   "msg": "118e"
  },
@@ -882,7 +882,7 @@
  {
   "id": "16030:11b4",
   "jp": "あぁ、そうさ。",
-  "en": "",
+  "en": "Yeah, that's right. Zelphis wasn't just strong. He only ever drew his sword for people in trouble, and only ever used his power for justice.",
   "ctx": "#30",
   "msg": "1252"
  },
@@ -910,7 +910,7 @@
  {
   "id": "16030:125e",
   "jp": "俺もそういうふうになりたいんだ。",
-  "en": "",
+  "en": "I wanna be like that, too.",
   "ctx": "#30",
   "msg": "1281"
  },
@@ -924,7 +924,7 @@
  {
   "id": "16030:1384",
   "jp": "なるほどな。",
-  "en": "",
+  "en": "I see. But if you want to be like Zelphis, you've still got a lot of polishing to do.",
   "ctx": "#10",
   "msg": "13f2"
  },
@@ -959,7 +959,7 @@
  {
   "id": "16030:1418",
   "jp": "そうだな、まだまだ修行しないと。",
-  "en": "",
+  "en": "Yeah, I gotta keep training.",
   "ctx": "#10",
   "msg": "143b"
  },
@@ -973,7 +973,7 @@
  {
   "id": "16030:145f",
   "jp": "じゃ、腕を上げるためにも装備は",
-  "en": "",
+  "en": "Then you'll need perfect gear, to help you get better.",
   "ctx": "#10",
   "msg": "14a1"
  },
@@ -994,14 +994,14 @@
  {
   "id": "16030:14c7",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah, good point.",
   "ctx": "#10",
   "msg": "14d4"
  },
  {
   "id": "16030:14e7",
   "jp": "そういやこないだ売って貰った",
-  "en": "",
+  "en": "Hey, that gear you sold me the other day came in real handy. Sell me more good stuff today, will ya?",
   "ctx": "#10",
   "msg": "154e"
  },
@@ -1029,7 +1029,7 @@
  {
   "id": "16030:15dd",
   "jp": "悪いな、まけて貰って。",
-  "en": "",
+  "en": "Thanks for the discount. I'll be back, so go easy on me next time, too.",
   "ctx": "#10",
   "msg": "162c"
  },
@@ -1057,7 +1057,7 @@
  {
   "id": "16030:166c",
   "jp": "うしっ、これならどんな奴と",
-  "en": "",
+  "en": "All right! With this, I won't lose to anybody!",
   "ctx": "#10",
   "msg": "16a6"
  },
@@ -1078,7 +1078,7 @@
  {
   "id": "16030:16dd",
   "jp": "おいおい…",
-  "en": "",
+  "en": "Whoa, whoa... You'd gouge your own childhood friend like that...?",
   "ctx": "#10",
   "msg": "1711"
  },
@@ -1099,7 +1099,7 @@
  {
   "id": "16030:1751",
   "jp": "………",
-  "en": "",
+  "en": "...I never thought you'd pull something like that on me.",
   "ctx": "#10",
   "msg": "1794"
  },
@@ -1127,7 +1127,7 @@
  {
   "id": "16030:17d8",
   "jp": "品切れか…",
-  "en": "",
+  "en": "Sold out, huh? Haah... That's too bad.",
   "ctx": "#10",
   "msg": "17fe"
  },
@@ -1148,7 +1148,7 @@
  {
   "id": "16030:182e",
   "jp": "ありがとさん。",
-  "en": "",
+  "en": "Thanks a lot. Well, go and train your heart out.",
   "ctx": "#10",
   "msg": "1864"
  },
@@ -1169,7 +1169,7 @@
  {
   "id": "16030:188a",
   "jp": "おう、じゃあな。",
-  "en": "",
+  "en": "You bet. See ya.",
   "ctx": "#10",
   "msg": "189d"
  },
@@ -1183,7 +1183,7 @@
  {
   "id": "16030:1940",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "195b"
  }

@@ -9,7 +9,7 @@
  {
   "id": "18500:0120",
   "jp": "人間に操られた",
-  "en": "",
+  "en": "Monsters controlled by a human, you say?",
   "ctx": "#10",
   "msg": "014c"
  },
@@ -30,7 +30,7 @@
  {
   "id": "18500:016a",
   "jp": "そうだ。",
-  "en": "",
+  "en": "That's right. The monsters that hit this fort had a human pulling their strings.",
   "ctx": "#10",
   "msg": "01b7"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18500:01dd",
   "jp": "いったい何者です？",
-  "en": "",
+  "en": "Who on earth would do that?",
   "ctx": "#10",
   "msg": "01f2"
  },
@@ -72,7 +72,7 @@
  {
   "id": "18500:0210",
   "jp": "わからん。",
-  "en": "",
+  "en": "No idea. Could be that lot from the empire.",
   "ctx": "#10",
   "msg": "0244"
  },
@@ -93,7 +93,7 @@
  {
   "id": "18500:026a",
   "jp": "まさか…",
-  "en": "",
+  "en": "Surely not...",
   "ctx": "#10",
   "msg": "0275"
  },
@@ -107,7 +107,7 @@
  {
   "id": "18500:0293",
   "jp": "わからんさ。",
-  "en": "",
+  "en": "Who knows? We may have made an alliance, but we've been at each other's throats with the empire for over 100 years.",
   "ctx": "#10",
   "msg": "02ff"
  },
@@ -135,7 +135,7 @@
  {
   "id": "18500:030b",
   "jp": "そう簡単に平和になる方が",
-  "en": "",
+  "en": "It'd be stranger if peace came that easy, wouldn't it?",
   "ctx": "#10",
   "msg": "033d"
  },
@@ -156,7 +156,7 @@
  {
   "id": "18500:0363",
   "jp": "しかし…",
-  "en": "",
+  "en": "Even so...",
   "ctx": "#10",
   "msg": "036e"
  },
@@ -170,7 +170,7 @@
  {
   "id": "18500:038c",
   "jp": "魔導の力を使えば",
-  "en": "",
+  "en": "They say you can even control monsters, if you use the power of magic.",
   "ctx": "#10",
   "msg": "03d9"
  },
@@ -191,7 +191,7 @@
  {
   "id": "18500:03e5",
   "jp": "現に前の戦争で帝国の奴らは",
-  "en": "",
+  "en": "And in the last war, that's just how the empire's lot attacked us. So there's circumstantial evidence, at least.",
   "ctx": "#10",
   "msg": "044e"
  },
@@ -219,7 +219,7 @@
  {
   "id": "18500:0474",
   "jp": "とはいえ決めつけるのも",
-  "en": "",
+  "en": "All the same, I'm not sure we should jump to conclusions...",
   "ctx": "#10",
   "msg": "04aa"
  },
@@ -240,7 +240,7 @@
  {
   "id": "18500:04c8",
   "jp": "その通りだ。",
-  "en": "",
+  "en": "Quite right. We, too, would rather not believe that this incident was the empire's doing.",
   "ctx": "#10",
   "msg": "0519"
  },
@@ -261,7 +261,7 @@
  {
   "id": "18500:0525",
   "jp": "せっかく平和になった関係を",
-  "en": "",
+  "en": "We cannot let this hard-won peace between us be destroyed.",
   "ctx": "#10",
   "msg": "0561"
  },
@@ -282,7 +282,7 @@
  {
   "id": "18500:0587",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "ctx": "#10",
   "msg": "0590"
  },
@@ -296,7 +296,7 @@
  {
   "id": "18500:05ae",
   "jp": "だが、",
-  "en": "",
+  "en": "However, the enemy must be identified. If a human really did use monsters to attack this fort, that is a grave act of treason.",
   "ctx": "#10",
   "msg": "0649"
  },
@@ -331,7 +331,7 @@
  {
   "id": "18500:0655",
   "jp": "そこで君をここに呼んだわけだ。",
-  "en": "",
+  "en": "That is why we called you here.",
   "ctx": "#10",
   "msg": "0676"
  },
@@ -359,7 +359,7 @@
  {
   "id": "18500:06bf",
   "jp": "敵はまだ砦の近くにいる。",
-  "en": "",
+  "en": "The enemy is still near the fort. Of that there is no doubt.",
   "ctx": "#10",
   "msg": "06f5"
  },
@@ -373,7 +373,7 @@
  {
   "id": "18500:0701",
   "jp": "それが分かっているだけに我々は",
-  "en": "",
+  "en": "And because we know that, we cannot set foot outside. We have few soldiers here, you see. If we were attacked while the fort stood empty, it would fall in no time.",
   "ctx": "#10",
   "msg": "07ac"
  },
@@ -415,7 +415,7 @@
  {
   "id": "18500:07d2",
   "jp": "代わりに私が犯人を",
-  "en": "",
+  "en": "So you want me to go and catch the culprit in your place?",
   "ctx": "#10",
   "msg": "0800"
  },
@@ -436,7 +436,7 @@
  {
   "id": "18500:081e",
   "jp": "そういうことだ。",
-  "en": "",
+  "en": "Precisely. We have hired other adventurers as well. If you want the reward, find the culprit before they do.",
   "ctx": "#10",
   "msg": "089e"
  },
@@ -471,7 +471,7 @@
  {
   "id": "18500:08c4",
   "jp": "………分かりました。",
-  "en": "",
+  "en": "...Understood. Leave it to me. I will find the culprit without fail.",
   "ctx": "#10",
   "msg": "0913"
  },
@@ -499,7 +499,7 @@
  {
   "id": "18500:0931",
   "jp": "期待しているぞ。",
-  "en": "",
+  "en": "We are counting on you.",
   "ctx": "#10",
   "msg": "0944"
  },
@@ -513,7 +513,7 @@
  {
   "id": "18500:096a",
   "jp": "では…",
-  "en": "",
+  "en": "If you'll excuse me...",
   "ctx": "#10",
   "msg": "0973"
  },
@@ -527,7 +527,7 @@
  {
   "id": "18500:09c8",
   "jp": "よいのですか、",
-  "en": "",
+  "en": "Is this wise, sir? Giving a job like this to adventurers...",
   "ctx": "#10",
   "msg": "0a00"
  },
@@ -548,7 +548,7 @@
  {
   "id": "18500:0a1e",
   "jp": "砦の人員が減らされてるのは",
-  "en": "",
+  "en": "It is a fact that the fort's numbers have been cut.",
   "ctx": "#10",
   "msg": "0a4c"
  },
@@ -562,7 +562,7 @@
  {
   "id": "18500:0a58",
   "jp": "貴重な人員をこんなことで減らす",
-  "en": "",
+  "en": "I cannot lose precious men over something like this. That lot are expendables, to be bought with money. We shall work them for all they are worth.",
   "ctx": "#10",
   "msg": "0ae9"
  },
@@ -604,7 +604,7 @@
  {
   "id": "18500:0c89",
   "jp": "簡単に片づく仕事だと",
-  "en": "",
+  "en": "I thought this would be a job I could wrap up easily, but it seems it won't go that way. Do I simply have no luck with work...?",
   "ctx": "#10",
   "msg": "0d14"
  },
@@ -639,7 +639,7 @@
  {
   "id": "18500:0d20",
   "jp": "ま、",
-  "en": "",
+  "en": "Well, there's no use brooding over it. I must see that no one else walks off with the reward, or I'll be in the red again...",
   "ctx": "#10",
   "msg": "0da5"
  },
@@ -674,7 +674,7 @@
  {
   "id": "18500:0db1",
   "jp": "いきなり目の前に",
-  "en": "",
+  "en": "It would be such a help if they'd just pop out right in front of me...",
   "ctx": "#10",
   "msg": "0dfc"
  },
@@ -709,7 +709,7 @@
  {
   "id": "18500:0eed",
   "jp": "神よ、感謝します。",
-  "en": "",
+  "en": "O God, I thank you.",
   "ctx": "#10",
   "msg": "0f02"
  },
@@ -723,7 +723,7 @@
  {
   "id": "18500:10b9",
   "jp": "…おかしいですね、",
-  "en": "",
+  "en": "...How odd. I was certain I saw someone...",
   "ctx": "#10",
   "msg": "10f3"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18500:1117",
   "jp": "なぜ邪魔をする…",
-  "en": "",
+  "en": "Why do you interfere...",
   "ctx": "#10",
   "msg": "112a"
  },
@@ -758,7 +758,7 @@
  {
   "id": "18500:11c6",
   "jp": "あの砦が無くなれば、",
-  "en": "",
+  "en": "If that fort were gone, things would turn out very nicely for you adventurers as well. You ought to be able to see that much.",
   "ctx": "#10",
   "msg": "1251"
  },
@@ -800,7 +800,7 @@
  {
   "id": "18500:1277",
   "jp": "戦争、ですか。",
-  "en": "",
+  "en": "War, you mean.",
   "ctx": "#10",
   "msg": "1288"
  },
@@ -814,7 +814,7 @@
  {
   "id": "18500:12ac",
   "jp": "そういうことだ。",
-  "en": "",
+  "en": "Exactly. Your fellow adventurers were quick to see sense. They sheathed their swords the moment they heard. After all, it'll make the finest market there is.",
   "ctx": "#10",
   "msg": "135e"
  },
@@ -863,7 +863,7 @@
  {
   "id": "18500:1384",
   "jp": "申し訳ありませんが、",
-  "en": "",
+  "en": "My apologies, but I'm the type whose heart is moved by cash in front of me, not by money that may turn up who knows when.",
   "ctx": "#10",
   "msg": "1402"
  },
@@ -898,7 +898,7 @@
  {
   "id": "18500:1426",
   "jp": "後悔するぞ。",
-  "en": "",
+  "en": "You'll regret this.",
   "ctx": "#10",
   "msg": "1435"
  },
@@ -912,7 +912,7 @@
  {
   "id": "18500:145b",
   "jp": "心配いりません。",
-  "en": "",
+  "en": "No need to worry. I make a point of never looking back.",
   "ctx": "#10",
   "msg": "14a6"
  },
@@ -940,7 +940,7 @@
  {
   "id": "18500:15a2",
   "jp": "冒険者としては",
-  "en": "",
+  "en": "You're the type of adventurer who doesn't live long.",
   "ctx": "#10",
   "msg": "15d6"
  },
@@ -961,7 +961,7 @@
  {
   "id": "18500:15fc",
   "jp": "戦争を食い物にしてまで",
-  "en": "",
+  "en": "I've no wish to live long if it means feeding off a war.",
   "ctx": "#10",
   "msg": "163c"
  },
@@ -996,7 +996,7 @@
  {
   "id": "18500:16c2",
   "jp": "この辺りにはモンスターが",
-  "en": "",
+  "en": "There are any number of monsters around here. An endless army, you might say. Resist all you like, it's useless.",
   "ctx": "#10",
   "msg": "173e"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "18500:1764",
   "jp": "操っている人間を",
-  "en": "",
+  "en": "Then I need only defeat the human controlling them.",
   "ctx": "#10",
   "msg": "1794"
  },
@@ -1052,7 +1052,7 @@
  {
   "id": "18500:17b8",
   "jp": "若造が…",
-  "en": "",
+  "en": "Impudent whelp...",
   "ctx": "#10",
   "msg": "17c3"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "18500:18e5",
   "jp": "なんだかキナ臭いことに",
-  "en": "",
+  "en": "This is starting to smell of trouble. I would prefer not to be dragged into it, but...",
   "ctx": "#10",
   "msg": "1951"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "18500:1aaa",
   "jp": "よくやってくれた。",
-  "en": "",
+  "en": "Well done. But who was he, in the end?",
   "ctx": "#10",
   "msg": "1ade"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "18500:1b04",
   "jp": "わかりません。",
-  "en": "",
+  "en": "I don't know. I'm only sorry that I couldn't catch him...",
   "ctx": "#10",
   "msg": "1b47"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "18500:1b65",
   "jp": "後ろに何かがあるのは",
-  "en": "",
+  "en": "There's something behind this, sir, no doubt about it.",
   "ctx": "#10",
   "msg": "1b99"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "18500:1bb7",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Indeed. We had better report this to Daland, to be safe.",
   "ctx": "#10",
   "msg": "1bfc"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "18500:1c08",
   "jp": "フォード君、今日はここで身体を",
-  "en": "",
+  "en": "Ford-kun, rest here for today. It is a rough and dingy place, but we can at least offer you a decent meal.",
   "ctx": "#10",
   "msg": "1c86"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "18500:1cac",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "ctx": "#10",
   "msg": "1cc5"
  },
@@ -1241,7 +1241,7 @@
  {
   "id": "18500:1ce3",
   "jp": "賓客室の方に案内してやれ。",
-  "en": "",
+  "en": "Show him to the guest room.",
   "ctx": "#10",
   "msg": "1d00"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "18500:1d1e",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, sir.",
   "ctx": "#10",
   "msg": "1d27"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "18500:1d91",
   "jp": "厄介なことになりそうだな…",
-  "en": "",
+  "en": "This looks to be troublesome...",
   "ctx": "#10",
   "msg": "1dae"
  }

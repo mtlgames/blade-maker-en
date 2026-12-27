@@ -9,7 +9,7 @@
  {
   "id": "12340:0107",
   "jp": "今日も何とか終わったな。",
-  "en": "",
+  "en": "Well, we made it through another day. Good work.",
   "ctx": "#10",
   "msg": "0139"
  },
@@ -30,7 +30,7 @@
  {
   "id": "12340:015d",
   "jp": "ごくろーさまでした。",
-  "en": "",
+  "en": "Good work, everyone!",
   "ctx": "#10",
   "msg": "0174"
  },
@@ -44,7 +44,7 @@
  {
   "id": "12340:0198",
   "jp": "なんとか軌道に乗ってきたかな。",
-  "en": "",
+  "en": "I think we're finding our feet.",
   "ctx": "#10",
   "msg": "01b9"
  },
@@ -58,7 +58,7 @@
  {
   "id": "12340:01dd",
   "jp": "そうだね、結構上向きになって",
-  "en": "",
+  "en": "Yeah, I'd say things are really looking up.",
   "ctx": "#10",
   "msg": "0213"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12340:0237",
   "jp": "このまま上手くいくといいけど。",
-  "en": "",
+  "en": "I just hope it keeps up.",
   "ctx": "#10",
   "msg": "0258"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12340:027c",
   "jp": "そうだね。",
-  "en": "",
+  "en": "Me too.",
   "ctx": "#10",
   "msg": "0289"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12340:02af",
   "jp": "ねーねー、みてくださーい！",
-  "en": "",
+  "en": "Heyyy, look at thiiis!",
   "ctx": "#10",
   "msg": "02cc"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12340:0366",
   "jp": "な、な、な、なんだそれは！",
-  "en": "",
+  "en": "Wh-wh-wh-what is that thing!?",
   "ctx": "#30",
   "msg": "0383"
  },
@@ -135,7 +135,7 @@
  {
   "id": "12340:03a7",
   "jp": "ちょ、ちょっと、こっちに近づけないでよ。",
-  "en": "",
+  "en": "H-hey, keep that away from me!",
   "ctx": "#30",
   "msg": "03d2"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12340:03f8",
   "jp": "もぅ、二人とも失礼ですね。",
-  "en": "",
+  "en": "Ohhh, you're so rude, both of you. And here I am showing you my new invention.",
   "ctx": "#30",
   "msg": "0440"
  },
@@ -170,7 +170,7 @@
  {
   "id": "12340:0464",
   "jp": "新発明？",
-  "en": "",
+  "en": "New invention?",
   "ctx": "#30",
   "msg": "046f"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12340:0495",
   "jp": "そうです。",
-  "en": "",
+  "en": "That's right! Drink this and any injury will heal, and even terrible fatigue will be blown away in one go!",
   "ctx": "#30",
   "msg": "04f6"
  },
@@ -212,7 +212,7 @@
  {
   "id": "12340:051a",
   "jp": "まぁ確かに死んだら痛みも疲れも",
-  "en": "",
+  "en": "Well, true, once you're dead there's no more pain or fatigue...",
   "ctx": "#30",
   "msg": "0552"
  },
@@ -233,7 +233,7 @@
  {
   "id": "12340:0578",
   "jp": "えっ、なにかいいましたか？",
-  "en": "",
+  "en": "Huh? Did you say something?",
   "ctx": "#30",
   "msg": "0595"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12340:05b9",
   "jp": "いや、なんにも。",
-  "en": "",
+  "en": "No, not a thing.",
   "ctx": "#30",
   "msg": "05cc"
  },
@@ -261,7 +261,7 @@
  {
   "id": "12340:05f0",
   "jp": "効果があるかどうかちゃんと試したの？",
-  "en": "",
+  "en": "Did you test whether it really works?",
   "ctx": "#30",
   "msg": "0617"
  },
@@ -275,7 +275,7 @@
  {
   "id": "12340:063d",
   "jp": "いえ、これからです。",
-  "en": "",
+  "en": "No, that comes next. But I made it ever so carefully, so it's absolutely fine! So, Alef-san, if you please.",
   "ctx": "#30",
   "msg": "06b6"
  },
@@ -303,20 +303,20 @@
  {
   "id": "12340:06da",
   "jp": "へ、おれが？",
-  "en": "",
+  "en": "Huh? Me?",
   "ctx": "#30",
   "msg": "06e9"
  },
  {
   "id": "12340:0723",
   "jp": "!0用事を思い出す",
-  "en": "",
+  "en": "Remember an errand",
   "ctx": "#E0"
  },
  {
   "id": "12340:073c",
   "jp": "ベルダに譲る",
-  "en": "",
+  "en": "Let Velda have it",
   "ctx": "#E0"
  },
  {
@@ -329,7 +329,7 @@
  {
   "id": "12340:0799",
   "jp": "!2あ、そうだ、鍛冶場の方に呼ばれてたんだ。",
-  "en": "",
+  "en": "Oh, right, they wanted me over at the smithy. Too bad, but that medicine will have to wait.",
   "ctx": "#30",
   "msg": "07ef"
  },
@@ -350,7 +350,7 @@
  {
   "id": "12340:0815",
   "jp": "え～っ、そうなんですか…",
-  "en": "",
+  "en": "Awww, really...? Then, Velda-san...",
   "ctx": "#30",
   "msg": "084d"
  },
@@ -371,7 +371,7 @@
  {
   "id": "12340:0871",
   "jp": "私、薬って苦手なの、ゴメンね。",
-  "en": "",
+  "en": "I'm no good with medicine. Sorry!",
   "ctx": "#30",
   "msg": "0892"
  },
@@ -392,7 +392,7 @@
  {
   "id": "12340:08cd",
   "jp": "いいですよ、飲んでくれなくっても。",
-  "en": "",
+  "en": "Fine. You don't have to drink it.",
   "ctx": "#30",
   "msg": "08f2"
  },
@@ -406,7 +406,7 @@
  {
   "id": "12340:0931",
   "jp": "!2あ～っ、俺って怪我もしてないし疲れてない",
-  "en": "",
+  "en": "Ohhh, but I'm not hurt, and I'm not tired either. I know, Velda, why don't you try it? You've been so busy lately, you must be worn out.",
   "ctx": "#30",
   "msg": "09c5"
  },
@@ -441,7 +441,7 @@
  {
   "id": "12340:09e9",
   "jp": "ち、ちょっと、なに言い出すのよ。",
-  "en": "",
+  "en": "H-hey, what are you saying!? By rights you're the one who should drink it, Alef!",
   "ctx": "#30",
   "msg": "0a4e"
  },
@@ -469,7 +469,7 @@
  {
   "id": "12340:0a72",
   "jp": "えっ、俺は純粋にベルダの身体のことを",
-  "en": "",
+  "en": "What? I was thinking purely of your health, Velda.",
   "ctx": "#30",
   "msg": "0aae"
  },
@@ -490,7 +490,7 @@
  {
   "id": "12340:0ad2",
   "jp": "だったらなんで私に振るのよ。",
-  "en": "",
+  "en": "Then why pass it to me?",
   "ctx": "#30",
   "msg": "0af1"
  },
@@ -504,7 +504,7 @@
  {
   "id": "12340:0b15",
   "jp": "いや、それはな…",
-  "en": "",
+  "en": "Well, you see...",
   "ctx": "#30",
   "msg": "0b28"
  },
@@ -518,7 +518,7 @@
  {
   "id": "12340:0b4e",
   "jp": "もういいです、お二人には頼みません！！",
-  "en": "",
+  "en": "That's enough! I won't ask either of you!!",
   "ctx": "#30",
   "msg": "0b77"
  },
@@ -532,7 +532,7 @@
  {
   "id": "12340:0ca8",
   "jp": "怒っちゃった…かな？",
-  "en": "",
+  "en": "Think she's mad...?",
   "ctx": "#10",
   "msg": "0cbf"
  },
@@ -546,7 +546,7 @@
  {
   "id": "12340:0ce3",
   "jp": "仕方ないわよ、命は惜しいし。",
-  "en": "",
+  "en": "Can't be helped. I like living.",
   "ctx": "#10",
   "msg": "0d02"
  },
@@ -560,7 +560,7 @@
  {
   "id": "12340:0d26",
   "jp": "でもあの様子だとあきらめそうに",
-  "en": "",
+  "en": "She didn't look like she'd give up, though.",
   "ctx": "#10",
   "msg": "0d58"
  },
@@ -581,7 +581,7 @@
  {
   "id": "12340:0d7c",
   "jp": "そうね。",
-  "en": "",
+  "en": "No. She'll find somebody who does as they're told and make them drink it...",
   "ctx": "#10",
   "msg": "0dbd"
  },
@@ -609,7 +609,7 @@
  {
   "id": "12340:0de1",
   "jp": "………まさか。",
-  "en": "",
+  "en": "...You don't think...",
   "ctx": "#10",
   "msg": "0df2"
  },
@@ -623,7 +623,7 @@
  {
   "id": "12340:0e16",
   "jp": "一人いたわね、飲まされそう",
-  "en": "",
+  "en": "There is one person she could talk into it, isn't there.",
   "ctx": "#10",
   "msg": "0e44"
  },
@@ -644,7 +644,7 @@
  {
   "id": "12340:0e68",
   "jp": "やべっ！",
-  "en": "",
+  "en": "Uh-oh!",
   "ctx": "#10",
   "msg": "0e73"
  },
@@ -658,7 +658,7 @@
  {
   "id": "12340:0f5d",
   "jp": "アロアさん、",
-  "en": "",
+  "en": "Aroa-san! Please, hang in there!",
   "ctx": "#30",
   "msg": "0f8d"
  },
@@ -679,7 +679,7 @@
  {
   "id": "12340:0fb1",
   "jp": "遅かったか！",
-  "en": "",
+  "en": "We're too late!",
   "ctx": "#30",
   "msg": "0fc0"
  },
@@ -693,7 +693,7 @@
  {
   "id": "12340:0fed",
   "jp": "ふにゃ～～～。",
-  "en": "",
+  "en": "Funyaaaaah...",
   "ctx": "#30",
   "msg": "0ffe"
  },
@@ -707,7 +707,7 @@
  {
   "id": "12340:1022",
   "jp": "おい、アロア、しっかりしろ！",
-  "en": "",
+  "en": "Hey, Aroa, snap out of it!",
   "ctx": "#30",
   "msg": "1041"
  },
@@ -721,7 +721,7 @@
  {
   "id": "12340:1065",
   "jp": "大丈夫？",
-  "en": "",
+  "en": "Are you all right? Hang in there!",
   "ctx": "#30",
   "msg": "1087"
  },
@@ -742,7 +742,7 @@
  {
   "id": "12340:10ad",
   "jp": "ごめんなさーい、",
-  "en": "",
+  "en": "I'm sorryyy! I never thought it would turn out like thiiis...",
   "ctx": "#30",
   "msg": "10e3"
  },
@@ -763,7 +763,7 @@
  {
   "id": "12340:1107",
   "jp": "泣いてる場合じゃないだろ、",
-  "en": "",
+  "en": "This is no time for crying! Do something!",
   "ctx": "#30",
   "msg": "113d"
  },
@@ -784,7 +784,7 @@
  {
   "id": "12340:1163",
   "jp": "そんなぁ、分かんないですよぉ。",
-  "en": "",
+  "en": "Oh nooo, I don't know what to dooo!",
   "ctx": "#30",
   "msg": "1184"
  },
@@ -798,7 +798,7 @@
  {
   "id": "12340:11a8",
   "jp": "あははは～。",
-  "en": "",
+  "en": "Ahahahaaa... There are lots and lots of Onii-chaaans...",
   "ctx": "#30",
   "msg": "11f1"
  },
@@ -826,7 +826,7 @@
  {
   "id": "12340:1215",
   "jp": "………",
-  "en": "",
+  "en": "... Hey, Aroa...",
   "ctx": "#30",
   "msg": "1235"
  },
@@ -847,7 +847,7 @@
  {
   "id": "12340:1259",
   "jp": "ふふふふふふふふ～。",
-  "en": "",
+  "en": "Heeheeheeheeheeheeheeee...",
   "ctx": "#30",
   "msg": "1270"
  },
@@ -861,7 +861,7 @@
  {
   "id": "12340:1294",
   "jp": "な、なんかえらいことになって",
-  "en": "",
+  "en": "I-isn't this getting kind of serious?",
   "ctx": "#30",
   "msg": "12c2"
  },
@@ -882,7 +882,7 @@
  {
   "id": "12340:12e6",
   "jp": "あ、ああ…",
-  "en": "",
+  "en": "Y-yeah...",
   "ctx": "#30",
   "msg": "12f3"
  },
@@ -896,7 +896,7 @@
  {
   "id": "12340:1319",
   "jp": "ごめんなさい～。",
-  "en": "",
+  "en": "I'm sorryyy!",
   "ctx": "#30",
   "msg": "132c"
  },
@@ -910,7 +910,7 @@
  {
   "id": "12340:135d",
   "jp": "幸い、一時間ほどで薬の効果は",
-  "en": "",
+  "en": "Luckily, the medicine wore off in about an hour, and Aroa was back to normal.",
   "ctx": "#30",
   "msg": "139f"
  },
@@ -924,7 +924,7 @@
  {
   "id": "12340:13ab",
   "jp": "しばらくの間、アルテアに新薬の",
-  "en": "",
+  "en": "I can't let Althea develop any new medicines for a while...",
   "ctx": "#30",
   "msg": "13eb"
  },

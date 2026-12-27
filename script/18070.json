@@ -9,7 +9,7 @@
  {
   "id": "18070:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18070:0223",
   "jp": "アレフさん、頼みがあるのです。",
-  "en": "",
+  "en": "Alef-san, I have a favor to ask.",
   "ctx": "#10",
   "msg": "0244"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18070:0268",
   "jp": "へ、なんだい？",
-  "en": "",
+  "en": "Huh? What is it?",
   "ctx": "#10",
   "msg": "0279"
  },
@@ -51,7 +51,7 @@
  {
   "id": "18070:029f",
   "jp": "ほんの少しでも良いから安くして",
-  "en": "",
+  "en": "Could you lower the price for me, even if only by a little?",
   "ctx": "#10",
   "msg": "02d7"
  },
@@ -72,7 +72,7 @@
  {
   "id": "18070:02fb",
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What happened?",
   "ctx": "#10",
   "msg": "030c"
  },
@@ -86,7 +86,7 @@
  {
   "id": "18070:0332",
   "jp": "じつは仕事の方でちょっと失敗",
-  "en": "",
+  "en": "The truth is, I made a bit of a blunder on a job, and money is very tight just now.",
   "ctx": "#10",
   "msg": "0395"
  },
@@ -114,7 +114,7 @@
  {
   "id": "18070:03b9",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. Well, depends what you buy, I guess.",
   "ctx": "#10",
   "msg": "03eb"
  },
@@ -135,7 +135,7 @@
  {
   "id": "18070:047a",
   "jp": "助かります。",
-  "en": "",
+  "en": "You've saved me. Thank you very much, Alef-san.",
   "ctx": "#10",
   "msg": "04bd"
  },
@@ -163,7 +163,7 @@
  {
   "id": "18070:04fd",
   "jp": "………",
-  "en": "",
+  "en": "...It's a cold, hard world, isn't it?",
   "ctx": "#10",
   "msg": "0523"
  },
@@ -184,7 +184,7 @@
  {
   "id": "18070:055a",
   "jp": "厳しすぎますよ、アレフさん…",
-  "en": "",
+  "en": "You're too harsh, Alef-san...",
   "ctx": "#10",
   "msg": "0579"
  },
@@ -198,7 +198,7 @@
  {
   "id": "18070:05b9",
   "jp": "最低ですね、そんなことをする",
-  "en": "",
+  "en": "That's the lowest thing I've ever seen anyone do.",
   "ctx": "#10",
   "msg": "05e9"
  },
@@ -219,14 +219,14 @@
  {
   "id": "18070:062d",
   "jp": "品切れですか…",
-  "en": "",
+  "en": "Sold out, is it...",
   "ctx": "#10",
   "msg": "063e"
  },
  {
   "id": "18070:064a",
   "jp": "あぁ…",
-  "en": "",
+  "en": "Ahh... I never imagined my luck could be quite this bad.",
   "ctx": "#10",
   "msg": "068f"
  },
@@ -254,7 +254,7 @@
  {
   "id": "18070:06bf",
   "jp": "ありがとさん。",
-  "en": "",
+  "en": "Thanks a lot. Come again, okay?",
   "ctx": "#10",
   "msg": "06e9"
  },
@@ -275,7 +275,7 @@
  {
   "id": "18070:078f",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "07aa"
  }

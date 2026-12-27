@@ -9,7 +9,7 @@
  {
   "id": "16540:0106",
   "jp": "おや、どうした？",
-  "en": "",
+  "en": "Oh? What's the matter? It's rare for you to come to a place like this.",
   "ctx": "#10",
   "msg": "014d"
  },
@@ -51,7 +51,7 @@
  {
   "id": "16540:01a0",
   "jp": "どうした、暗い顔して。",
-  "en": "",
+  "en": "What is it? You look gloomy.",
   "ctx": "#10",
   "msg": "01b9"
  },
@@ -65,7 +65,7 @@
  {
   "id": "16540:01df",
   "jp": "聞きたいことがある。",
-  "en": "",
+  "en": "There's something I wanna ask ya. It's about Zeda, the guy who used to hold you prisoner.",
   "ctx": "#10",
   "msg": "0234"
  },
@@ -93,7 +93,7 @@
  {
   "id": "16540:0258",
   "jp": "ああ、あいつか。",
-  "en": "",
+  "en": "Ah, him. Did something happen between you two?",
   "ctx": "#10",
   "msg": "028e"
  },
@@ -114,7 +114,7 @@
  {
   "id": "16540:02b4",
   "jp": "………負けた。",
-  "en": "",
+  "en": "...I lost.",
   "ctx": "#10",
   "msg": "02c5"
  },
@@ -128,7 +128,7 @@
  {
   "id": "16540:02e9",
   "jp": "ほぉ、にしてはよく生きて",
-  "en": "",
+  "en": "Oh? Then you did well to make it back alive. That's quite a feat.",
   "ctx": "#10",
   "msg": "0336"
  },
@@ -156,7 +156,7 @@
  {
   "id": "16540:035c",
   "jp": "腕は互角だった…はずだ。",
-  "en": "",
+  "en": "We were even in skill... or we should've been. But every hit from my sword just bounced off his armor.",
   "ctx": "#10",
   "msg": "03ad"
  },
@@ -184,7 +184,7 @@
  {
   "id": "16540:03d1",
   "jp": "当然だ、わしがつくったのだ",
-  "en": "",
+  "en": "Naturally. I'm the one who made his arms and armor, after all.",
   "ctx": "#10",
   "msg": "040f"
  },
@@ -198,7 +198,7 @@
  {
   "id": "16540:041b",
   "jp": "自分で言うのもなんじゃが、",
-  "en": "",
+  "en": "I shouldn't say so myself, but it was the work of a lifetime. No ordinary weapon could so much as scratch it.",
   "ctx": "#10",
   "msg": "0493"
  },
@@ -233,7 +233,7 @@
  {
   "id": "16540:04b9",
   "jp": "あんたが作ったのか！",
-  "en": "",
+  "en": "You made it!?",
   "ctx": "#10",
   "msg": "04d0"
  },
@@ -247,7 +247,7 @@
  {
   "id": "16540:04f4",
   "jp": "なかなかのもんだっただろ。",
-  "en": "",
+  "en": "Impressive, wasn't it? Search the whole world over, and you won't find arms or armor to surpass it.",
   "ctx": "#10",
   "msg": "0568"
  },
@@ -289,7 +289,7 @@
  {
   "id": "16540:05a3",
   "jp": "奴には、勝てないのか？",
-  "en": "",
+  "en": "So I can't beat him?",
   "ctx": "#10",
   "msg": "05bc"
  },
@@ -303,7 +303,7 @@
  {
   "id": "16540:05e0",
   "jp": "そうだな…",
-  "en": "",
+  "en": "Let's see... That depends on you.",
   "ctx": "#10",
   "msg": "060a"
  },
@@ -324,7 +324,7 @@
  {
   "id": "16540:0630",
   "jp": "俺が？",
-  "en": "",
+  "en": "On me?",
   "ctx": "#10",
   "msg": "0639"
  },
@@ -338,7 +338,7 @@
  {
   "id": "16540:065d",
   "jp": "奴に勝つために何でもする",
-  "en": "",
+  "en": "If you're ready to do whatever it takes to beat him, it might just be possible.",
   "ctx": "#10",
   "msg": "06b0"
  },
@@ -366,7 +366,7 @@
  {
   "id": "16540:06d6",
   "jp": "なにか方法があるのか？",
-  "en": "",
+  "en": "You mean there's some way?",
   "ctx": "#10",
   "msg": "06ef"
  },
@@ -380,7 +380,7 @@
  {
   "id": "16540:0713",
   "jp": "おまえさんのために、",
-  "en": "",
+  "en": "I'll make you a set of arms and armor, special. As thanks for getting me out of that dark hole.",
   "ctx": "#10",
   "msg": "0783"
  },
@@ -408,7 +408,7 @@
  {
   "id": "16540:078f",
   "jp": "それがあれば、",
-  "en": "",
+  "en": "With those, at least you won't lose so one-sidedly.",
   "ctx": "#10",
   "msg": "07da"
  },
@@ -436,7 +436,7 @@
  {
   "id": "16540:0800",
   "jp": "本当か！！",
-  "en": "",
+  "en": "You mean it!?",
   "ctx": "#10",
   "msg": "080d"
  },
@@ -450,7 +450,7 @@
  {
   "id": "16540:0831",
   "jp": "だが、すぐに作れるわけじゃない。",
-  "en": "",
+  "en": "I can't make them right away, though. I need all sorts of materials, and one of them is a real headache.",
   "ctx": "#10",
   "msg": "08a2"
  },
@@ -478,7 +478,7 @@
  {
   "id": "16540:08c8",
   "jp": "なんでも言ってくれ、",
-  "en": "",
+  "en": "Just name it. I'll get it for ya, no matter what.",
   "ctx": "#10",
   "msg": "0902"
  },
@@ -499,7 +499,7 @@
  {
   "id": "16540:0926",
   "jp": "金剛石という鉱石が必要だ。",
-  "en": "",
+  "en": "I need an ore called Adamant. You hardly ever come across it, and on top of that, it turns up in a rather special place.",
   "ctx": "#10",
   "msg": "09a0"
  },
@@ -534,7 +534,7 @@
  {
   "id": "16540:09c6",
   "jp": "どんな場所なんだ？",
-  "en": "",
+  "en": "What kinda place?",
   "ctx": "#10",
   "msg": "09db"
  },
@@ -548,7 +548,7 @@
  {
   "id": "16540:09ff",
   "jp": "ヒドラの腹の中。",
-  "en": "",
+  "en": "The belly of a hydra.",
   "ctx": "#10",
   "msg": "0a12"
  },
@@ -569,7 +569,7 @@
  {
   "id": "16540:0a4d",
   "jp": "ヒドラってあの、三つ首の？",
-  "en": "",
+  "en": "A hydra? With the three heads?",
   "ctx": "#10",
   "msg": "0a6a"
  },
@@ -583,7 +583,7 @@
  {
   "id": "16540:0a8e",
   "jp": "そうだ。",
-  "en": "",
+  "en": "That's right. Search around the Prosena Mountains and you'll probably find one.",
   "ctx": "#10",
   "msg": "0add"
  },
@@ -611,7 +611,7 @@
  {
   "id": "16540:0b03",
   "jp": "ヒドラ…",
-  "en": "",
+  "en": "A hydra...",
   "ctx": "#10",
   "msg": "0b0e"
  },
@@ -625,7 +625,7 @@
  {
   "id": "16540:0b32",
   "jp": "ただヘビがでっかくなった奴だ。",
-  "en": "",
+  "en": "It's only a snake that grew too big. Nothing to speak of. If you can't even manage that, you'll never handle my arms and armor.",
   "ctx": "#10",
   "msg": "0bb2"
  },
@@ -660,7 +660,7 @@
  {
   "id": "16540:0bd8",
   "jp": "わ、分かった。",
-  "en": "",
+  "en": "G-Got it. I'll bring it back, no matter what.",
   "ctx": "#10",
   "msg": "0c06"
  },
@@ -681,7 +681,7 @@
  {
   "id": "16540:0c2a",
   "jp": "他に必要なものはわしの方で",
-  "en": "",
+  "en": "I'll have everything else ready on my end.",
   "ctx": "#10",
   "msg": "0c62"
  },
@@ -695,7 +695,7 @@
  {
   "id": "16540:0c6e",
   "jp": "期待して待ってるぞ。",
-  "en": "",
+  "en": "I'll be looking forward to it.",
   "ctx": "#10",
   "msg": "0c85"
  },
@@ -709,7 +709,7 @@
  {
   "id": "16540:0cab",
   "jp": "ああ、任せといてくれ。",
-  "en": "",
+  "en": "Yeah, leave it to me.",
   "ctx": "#10",
   "msg": "0cc4"
  },
@@ -723,7 +723,7 @@
  {
   "id": "16540:0d1f",
   "jp": "面白いことになってきたな。",
-  "en": "",
+  "en": "Things are getting interesting. Can I, as I am today, make something that surpasses that set...?",
   "ctx": "#10",
   "msg": "0d8f"
  },
@@ -758,7 +758,7 @@
  {
   "id": "16540:0eec",
   "jp": "この声…",
-  "en": "",
+  "en": "That cry... Looks like it's farther in.",
   "ctx": "#10",
   "msg": "0f1e"
  },
@@ -793,7 +793,7 @@
  {
   "id": "16540:0f7b",
   "jp": "よし、行くぜっ！！",
-  "en": "",
+  "en": "Right, let's go!!",
   "ctx": "#10",
   "msg": "0f90"
  },
@@ -807,14 +807,14 @@
  {
   "id": "16540:10f4",
   "jp": "へへっ、や、や、やったぜ。",
-  "en": "",
+  "en": "Heheh, I-I-I did it.",
   "ctx": "#10",
   "msg": "1111"
  },
  {
   "id": "16540:111d",
   "jp": "待ってろよ、ゼダ。",
-  "en": "",
+  "en": "Just you wait, Zeda. I'm gonna pay ya back, count on it!!",
   "ctx": "#10",
   "msg": "1155"
  },
@@ -835,7 +835,7 @@
  {
   "id": "16540:12ff",
   "jp": "取ってきたぜ、金剛石。",
-  "en": "",
+  "en": "I got it. Here's the Adamant.",
   "ctx": "#10",
   "msg": "1318"
  },
@@ -849,7 +849,7 @@
  {
   "id": "16540:133c",
   "jp": "ほぉ、以外と早かったな。",
-  "en": "",
+  "en": "Oh? That was sooner than I expected. Very impressive.",
   "ctx": "#10",
   "msg": "136e"
  },
@@ -870,7 +870,7 @@
  {
   "id": "16540:13c3",
   "jp": "で、約束通り",
-  "en": "",
+  "en": "So, you're gonna make it for me like ya promised, right?",
   "ctx": "#10",
   "msg": "13f3"
  },
@@ -891,7 +891,7 @@
  {
   "id": "16540:1417",
   "jp": "当然だ。",
-  "en": "",
+  "en": "Naturally. I'm curious about it myself, you see.",
   "ctx": "#10",
   "msg": "1445"
  },
@@ -905,7 +905,7 @@
  {
   "id": "16540:1451",
   "jp": "若い頃のわしと、今のわしと、",
-  "en": "",
+  "en": "The man I was in my youth, and the man I am now. Which is the better smith, I wonder...",
   "ctx": "#10",
   "msg": "1497"
  },
@@ -926,7 +926,7 @@
  {
   "id": "16540:14bd",
   "jp": "で、いつごろ出来るんだ。",
-  "en": "",
+  "en": "So, when will it be done?",
   "ctx": "#10",
   "msg": "14d8"
  },
@@ -940,7 +940,7 @@
  {
   "id": "16540:14fc",
   "jp": "そんなに待たせはせん。",
-  "en": "",
+  "en": "I won't keep you waiting long. I'll send word when it's finished, so stay in town until then.",
   "ctx": "#10",
   "msg": "155b"
  },
@@ -968,7 +968,7 @@
  {
   "id": "16540:1581",
   "jp": "分かった。",
-  "en": "",
+  "en": "Got it. I'll be looking forward to it.",
   "ctx": "#10",
   "msg": "15ab"
  },
@@ -989,7 +989,7 @@
  {
   "id": "16540:15cf",
   "jp": "ああ、まかせておけ。",
-  "en": "",
+  "en": "Yes, leave it to me. I'll make you something so perfect that nothing could surpass it.",
   "ctx": "#10",
   "msg": "162a"
  },

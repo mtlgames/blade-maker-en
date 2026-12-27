@@ -9,7 +9,7 @@
  {
   "id": "18570:00dd",
   "jp": "ラスティン…",
-  "en": "",
+  "en": "Lasting... I feel I've heard that name before.",
   "ctx": "#10",
   "msg": "0111"
  },
@@ -30,7 +30,7 @@
  {
   "id": "18570:0137",
   "jp": "そうか。かもしれんな。",
-  "en": "",
+  "en": "Have you? Perhaps so. He is a knight who once served at the royal palace.",
   "ctx": "#10",
   "msg": "0182"
  },
@@ -58,7 +58,7 @@
  {
   "id": "18570:01a8",
   "jp": "それほどの人が、",
-  "en": "",
+  "en": "Why would a man of such standing do that to Bask-sama...?",
   "ctx": "#10",
   "msg": "01d6"
  },
@@ -79,7 +79,7 @@
  {
   "id": "18570:01fc",
   "jp": "わからん。",
-  "en": "",
+  "en": "I do not know. But whatever the reason, killing a royal is a grave crime. We cannot let him go free.",
   "ctx": "#10",
   "msg": "0260"
  },
@@ -107,7 +107,7 @@
  {
   "id": "18570:026c",
   "jp": "だが…",
-  "en": "",
+  "en": "However...",
   "ctx": "#10",
   "msg": "0275"
  },
@@ -121,7 +121,7 @@
  {
   "id": "18570:029b",
   "jp": "何かあったのですか？",
-  "en": "",
+  "en": "Has something happened?",
   "ctx": "#10",
   "msg": "02b2"
  },
@@ -135,7 +135,7 @@
  {
   "id": "18570:02d8",
   "jp": "ラスティンと戦えるだけの騎士は",
-  "en": "",
+  "en": "There is not a knight in this castle who can stand up to Lasting. Every knight who went to capture him was cut down in turn. It is a disgrace...",
   "ctx": "#10",
   "msg": "0375"
  },
@@ -170,7 +170,7 @@
  {
   "id": "18570:0381",
   "jp": "だが仕方のないことかもしれん。",
-  "en": "",
+  "en": "But perhaps it is only natural. Lasting is a man who once rose to be commander of the Royal Guard. No ordinary knight is a match for him.",
   "ctx": "#10",
   "msg": "0403"
  },
@@ -205,7 +205,7 @@
  {
   "id": "18570:0429",
   "jp": "しかし、このままでは王家の",
-  "en": "",
+  "en": "But at this rate, the honor of the royal house will be tarnished...",
   "ctx": "#10",
   "msg": "045f"
  },
@@ -226,7 +226,7 @@
  {
   "id": "18570:0485",
   "jp": "そうだ。",
-  "en": "",
+  "en": "Yes. That is why Lasting must be disposed of as soon as possible.",
   "ctx": "#10",
   "msg": "04d0"
  },
@@ -268,7 +268,7 @@
  {
   "id": "18570:0525",
   "jp": "頼むぞ。",
-  "en": "",
+  "en": "I am counting on you.",
   "ctx": "#10",
   "msg": "0530"
  },
@@ -282,7 +282,7 @@
  {
   "id": "18570:0556",
   "jp": "はい…",
-  "en": "",
+  "en": "Yes...",
   "ctx": "#10",
   "msg": "055f"
  },
@@ -296,7 +296,7 @@
  {
   "id": "18570:0585",
   "jp": "君なら多分…",
-  "en": "",
+  "en": "You could perhaps... No, I am certain you can fight him as an equal or better.",
   "ctx": "#10",
   "msg": "05ca"
  },
@@ -317,7 +317,7 @@
  {
   "id": "18570:05d6",
   "jp": "君が最後の頼りなのだ。",
-  "en": "",
+  "en": "You are our last hope.",
   "ctx": "#10",
   "msg": "05ef"
  },
@@ -331,7 +331,7 @@
  {
   "id": "18570:0615",
   "jp": "分かりました、",
-  "en": "",
+  "en": "Understood. I will do everything in my power.",
   "ctx": "#10",
   "msg": "0645"
  },

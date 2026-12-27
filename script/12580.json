@@ -9,7 +9,7 @@
  {
   "id": "12580:18c3",
   "jp": "お兄ちゃん。",
-  "en": "",
+  "en": "Onii-chan. We can see how everyone's doing today.",
   "ctx": "#10",
   "msg": "190c"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12580:1953",
   "jp": "わかった。今行くよ。",
-  "en": "",
+  "en": "All right. I'm coming.",
   "ctx": "#10",
   "msg": "196a"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12580:1a2c",
   "jp": "お兄ちゃん、ちょっと話しが",
-  "en": "",
+  "en": "Onii-chan, I want to talk to you about something.",
   "ctx": "#10",
   "msg": "1a5a"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12580:1aa1",
   "jp": "ん、なんだ？",
-  "en": "",
+  "en": "Hm? What is it?",
   "ctx": "#10",
   "msg": "1ab0"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12580:1ad4",
   "jp": "部屋まで来てくれない。",
-  "en": "",
+  "en": "Could you come to my room? I want to show you something.",
   "ctx": "#10",
   "msg": "1b0a"
  },

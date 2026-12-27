@@ -9,7 +9,7 @@
  {
   "id": "12080:015c",
   "jp": "へぇ、静かなもんだな。",
-  "en": "",
+  "en": "Huh, it's quiet here. It used to be a lot more imposing. I guess that's what peace does.",
   "ctx": "#10",
   "msg": "01c3"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12080:01e3",
   "jp": "貴様ら、",
-  "en": "",
+  "en": "You there! Is that any way to treat a superior officer!?",
   "ctx": "#10",
   "msg": "0215"
  },
@@ -58,7 +58,7 @@
  {
   "id": "12080:0239",
   "jp": "？？",
-  "en": "",
+  "en": "?? Hm, what's going on?",
   "ctx": "#10",
   "msg": "0255"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12080:02a2",
   "jp": "かつては確かに上官でしたが、",
-  "en": "",
+  "en": "You were indeed our superior once, but you are now a mere civilian. We cannot let you into the castle.",
   "ctx": "#10",
   "msg": "030d"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12080:032d",
   "jp": "………どうしても逆らうと",
-  "en": "",
+  "en": "...If you insist on defying me, I have ways of dealing with that.",
   "ctx": "#10",
   "msg": "036f"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12080:0391",
   "jp": "我々は役目を忠実に",
-  "en": "",
+  "en": "We are only carrying out our duty faithfully. As a former knight, you of all people should understand that.",
   "ctx": "#10",
   "msg": "0407"
  },
@@ -163,14 +163,14 @@
  {
   "id": "12080:0427",
   "jp": "ぐっ………",
-  "en": "",
+  "en": "Ngh...",
   "ctx": "#10",
   "msg": "0434"
  },
  {
   "id": "12080:043f",
   "jp": "どうしてもだめか？",
-  "en": "",
+  "en": "There is no way at all?",
   "ctx": "#10",
   "msg": "0454"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12080:0476",
   "jp": "だめです。",
-  "en": "",
+  "en": "None.",
   "ctx": "#10",
   "msg": "0483"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12080:04a3",
   "jp": "どうしてもか？",
-  "en": "",
+  "en": "None whatsoever?",
   "ctx": "#10",
   "msg": "04b4"
  },
@@ -212,7 +212,7 @@
  {
   "id": "12080:04d6",
   "jp": "くどいですよ。",
-  "en": "",
+  "en": "You are being persistent, sir.",
   "ctx": "#10",
   "msg": "04e7"
  },
@@ -226,7 +226,7 @@
  {
   "id": "12080:0507",
   "jp": "オレは陛下に言上申し上げたい",
-  "en": "",
+  "en": "I only wish to say something to His Majesty. One word. Just one word is all I ask!",
   "ctx": "#10",
   "msg": "0575"
  },
@@ -261,7 +261,7 @@
  {
   "id": "12080:0597",
   "jp": "あきらめて下さい。",
-  "en": "",
+  "en": "Please give up. Even if we let you through here, you would be stopped at the next gate. At worst, you would end up in the dungeon.",
   "ctx": "#10",
   "msg": "0613"
  },
@@ -303,7 +303,7 @@
  {
   "id": "12080:0647",
   "jp": "力ずくでも通ると言ったら？",
-  "en": "",
+  "en": "And if I say I'll use force?",
   "ctx": "#10",
   "msg": "0664"
  },
@@ -324,7 +324,7 @@
  {
   "id": "12080:069a",
   "jp": "力ずくで排除するまでです。",
-  "en": "",
+  "en": "Then we will remove you by force.",
   "ctx": "#10",
   "msg": "06b7"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12080:06d7",
   "jp": "言いおったな。",
-  "en": "",
+  "en": "So you've said it. Then I shall do as you wish, and go through by force.",
   "ctx": "#10",
   "msg": "0722"
  },
@@ -380,7 +380,7 @@
  {
   "id": "12080:079c",
   "jp": "なんだろ、喧嘩か…",
-  "en": "",
+  "en": "What's this, a fight...?",
   "ctx": "#10",
   "msg": "07b1"
  },
@@ -394,7 +394,7 @@
  {
   "id": "12080:080e",
   "jp": "おや、アレフ様ではないですか。",
-  "en": "",
+  "en": "Why, if it isn't Alef-sama. Whatever brings you to a place like this?",
   "ctx": "#10",
   "msg": "0865"
  },
@@ -422,7 +422,7 @@
  {
   "id": "12080:08ac",
   "jp": "いや、ちょっとぶらついてた",
-  "en": "",
+  "en": "Nothing, I was just out for a stroll, but...",
   "ctx": "#10",
   "msg": "08e2"
  },
@@ -443,7 +443,7 @@
  {
   "id": "12080:092d",
   "jp": "もう、後には引けんぞ…",
-  "en": "",
+  "en": "There is no turning back now...",
   "ctx": "#10",
   "msg": "0946"
  },
@@ -457,7 +457,7 @@
  {
   "id": "12080:0968",
   "jp": "この場で剣を抜けば反逆者と",
-  "en": "",
+  "en": "If you draw your sword here, you will be deemed a traitor. Are you prepared for that?",
   "ctx": "#10",
   "msg": "09c1"
  },
@@ -485,7 +485,7 @@
  {
   "id": "12080:09e1",
   "jp": "くっ………",
-  "en": "",
+  "en": "Kh...",
   "ctx": "#10",
   "msg": "09ee"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12080:0a14",
   "jp": "おや、あの鎧は…",
-  "en": "",
+  "en": "Oh? That armor is...",
   "ctx": "#10",
   "msg": "0a27"
  },
@@ -513,7 +513,7 @@
  {
   "id": "12080:0a4b",
   "jp": "なんだ、知り合いか？",
-  "en": "",
+  "en": "What, you know him?",
   "ctx": "#10",
   "msg": "0a62"
  },
@@ -527,7 +527,7 @@
  {
   "id": "12080:0a88",
   "jp": "はい。うちの常連さんですよ。",
-  "en": "",
+  "en": "Yes. He is one of our regulars.",
   "ctx": "#10",
   "msg": "0aa7"
  },
@@ -541,7 +541,7 @@
  {
   "id": "12080:0af6",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh... So what's one of our regulars doing causing a scene here?",
   "ctx": "#10",
   "msg": "0b43"
  },
@@ -569,7 +569,7 @@
  {
   "id": "12080:0b69",
   "jp": "この場所にいろいろと",
-  "en": "",
+  "en": "He has a good deal of history with this place. This is a fine opportunity, Alef-sama. Allow me to introduce you.",
   "ctx": "#10",
   "msg": "0bdf"
  },
@@ -604,7 +604,7 @@
  {
   "id": "12080:0c82",
   "jp": "お、おい、ロイター…",
-  "en": "",
+  "en": "H-hey, Reuter...",
   "ctx": "#10",
   "msg": "0c99"
  },
@@ -618,7 +618,7 @@
  {
   "id": "12080:0d24",
   "jp": "おやラスティン様、",
-  "en": "",
+  "en": "Why, Lasting-sama. Imagine meeting you in a place like this...",
   "ctx": "#10",
   "msg": "0d60"
  },
@@ -646,7 +646,7 @@
  {
   "id": "12080:0dbf",
   "jp": "ロイターか、用事なら後にしろ。",
-  "en": "",
+  "en": "Reuter. If it's business, later.",
   "ctx": "#10",
   "msg": "0de0"
  },
@@ -660,7 +660,7 @@
  {
   "id": "12080:0e06",
   "jp": "少しお時間を頂けませんか？",
-  "en": "",
+  "en": "Might I have a little of your time?",
   "ctx": "#10",
   "msg": "0e23"
  },
@@ -674,7 +674,7 @@
  {
   "id": "12080:0e4b",
   "jp": "後にしろと言っている。",
-  "en": "",
+  "en": "I said, later.",
   "ctx": "#10",
   "msg": "0e64"
  },
@@ -688,7 +688,7 @@
  {
   "id": "12080:0e8a",
   "jp": "すぐに済む用事です。",
-  "en": "",
+  "en": "It will not take a moment. Could I not prevail upon you?",
   "ctx": "#10",
   "msg": "0ec6"
  },
@@ -709,7 +709,7 @@
  {
   "id": "12080:0eee",
   "jp": "しつこいぞ、ロイター。",
-  "en": "",
+  "en": "You are persistent, Reuter.",
   "ctx": "#10",
   "msg": "0f07"
  },
@@ -723,7 +723,7 @@
  {
   "id": "12080:0f52",
   "jp": "志を遂げる時は",
-  "en": "",
+  "en": "Surely the time to fulfill your purpose need not be now.",
   "ctx": "#10",
   "msg": "0f8a"
  },
@@ -751,7 +751,7 @@
  {
   "id": "12080:0fc6",
   "jp": "仕方ない、少しだけだぞ。",
-  "en": "",
+  "en": "...Very well. But make it short.",
   "ctx": "#10",
   "msg": "0fe1"
  },
@@ -765,7 +765,7 @@
  {
   "id": "12080:10b5",
   "jp": "いったい何の用なんだ。",
-  "en": "",
+  "en": "What is it you want?",
   "ctx": "#30",
   "msg": "10ce"
  },
@@ -779,7 +779,7 @@
  {
   "id": "12080:10f4",
   "jp": "新しい店の主を紹介したいんですよ。",
-  "en": "",
+  "en": "I wish to introduce the shop's new master.",
   "ctx": "#30",
   "msg": "1119"
  },
@@ -793,7 +793,7 @@
  {
   "id": "12080:1141",
   "jp": "主………？",
-  "en": "",
+  "en": "Master...? You don't mean this boy?",
   "ctx": "#30",
   "msg": "116f"
  },
@@ -814,7 +814,7 @@
  {
   "id": "12080:1193",
   "jp": "………アレフといいます。",
-  "en": "",
+  "en": "...My name's Alef.",
   "ctx": "#30",
   "msg": "11ae"
  },
@@ -828,7 +828,7 @@
  {
   "id": "12080:11d6",
   "jp": "ほぉ、クリフによく似ているな。息子か？",
-  "en": "",
+  "en": "Hm. You look much like Cliff. His son?",
   "ctx": "#30",
   "msg": "11ff"
  },
@@ -842,7 +842,7 @@
  {
   "id": "12080:1223",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, sir.",
   "ctx": "#30",
   "msg": "122c"
  },
@@ -856,7 +856,7 @@
  {
   "id": "12080:1254",
   "jp": "俺はラスティン。",
-  "en": "",
+  "en": "I am Lasting. Your father did a great deal for me.",
   "ctx": "#30",
   "msg": "1296"
  },
@@ -877,7 +877,7 @@
  {
   "id": "12080:12bc",
   "jp": "これからもごひいきにお願いしますよ。",
-  "en": "",
+  "en": "We hope we may count on your continued custom.",
   "ctx": "#30",
   "msg": "12e3"
  },
@@ -891,7 +891,7 @@
  {
   "id": "12080:130b",
   "jp": "それは新しい主人次第だな。",
-  "en": "",
+  "en": "That depends on the new master. Now, was that all you wanted?",
   "ctx": "#30",
   "msg": "1355"
  },
@@ -912,7 +912,7 @@
  {
   "id": "12080:137b",
   "jp": "ええ、そうです。",
-  "en": "",
+  "en": "Yes, that is all.",
   "ctx": "#30",
   "msg": "138e"
  },
@@ -926,7 +926,7 @@
  {
   "id": "12080:13b6",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see. See that you work as hard as your father did.",
   "ctx": "#30",
   "msg": "13ee"
  },
@@ -954,13 +954,13 @@
  {
   "id": "12080:16c3",
   "jp": "!0声をかける",
-  "en": "",
+  "en": "Call out to him",
   "ctx": "#E0"
  },
  {
   "id": "12080:16d8",
   "jp": "そのまま見送る",
-  "en": "",
+  "en": "Just watch him go",
   "ctx": "#E0"
  },
  {
@@ -973,7 +973,7 @@
  {
   "id": "12080:173f",
   "jp": "!2ラスティンさん。",
-  "en": "",
+  "en": "Lasting-san.",
   "ctx": "#10",
   "msg": "1754"
  },
@@ -987,7 +987,7 @@
  {
   "id": "12080:17a1",
   "jp": "なんだ？",
-  "en": "",
+  "en": "What?",
   "ctx": "#10",
   "msg": "17ac"
  },
@@ -1001,7 +1001,7 @@
  {
   "id": "12080:17d0",
   "jp": "城の方に用事があったんじゃ",
-  "en": "",
+  "en": "Didn't you have some business at the castle?",
   "ctx": "#10",
   "msg": "1804"
  },
@@ -1022,7 +1022,7 @@
  {
   "id": "12080:182c",
   "jp": "………",
-  "en": "",
+  "en": "... No. My business is done.",
   "ctx": "#10",
   "msg": "1856"
  },
@@ -1043,7 +1043,7 @@
  {
   "id": "12080:18d4",
   "jp": "!2こんなとこで",
-  "en": "",
+  "en": "What was he making a scene about in a place like this?",
   "ctx": "#10",
   "msg": "1908"
  },
@@ -1064,7 +1064,7 @@
  {
   "id": "12080:192e",
   "jp": "もともと王宮に仕えていた人",
-  "en": "",
+  "en": "He once served at the royal palace, so I expect he has all manner of ties to it still.",
   "ctx": "#10",
   "msg": "198b"
  },
@@ -1092,7 +1092,7 @@
  {
   "id": "12080:19af",
   "jp": "ふ～ん。王宮にねぇ…",
-  "en": "",
+  "en": "Hmm. The palace, huh...",
   "ctx": "#10",
   "msg": "19c6"
  },
@@ -1106,7 +1106,7 @@
  {
   "id": "12080:1a23",
   "jp": "ところでアレフ様、",
-  "en": "",
+  "en": "Incidentally, Alef-sama, I have some good news for you.",
   "ctx": "#10",
   "msg": "1a57"
  },
@@ -1127,7 +1127,7 @@
  {
   "id": "12080:1a9e",
   "jp": "いい報せ？",
-  "en": "",
+  "en": "Good news?",
   "ctx": "#10",
   "msg": "1aab"
  },
@@ -1141,7 +1141,7 @@
  {
   "id": "12080:1ad1",
   "jp": "アレフ様が正式に",
-  "en": "",
+  "en": "You have been formally recognized as the heir, Alef-sama. From tomorrow, we may open the shop for proper business.",
   "ctx": "#10",
   "msg": "1b47"
  },
@@ -1176,14 +1176,14 @@
  {
   "id": "12080:1b6b",
   "jp": "えっ、もう貰えたのか？",
-  "en": "",
+  "en": "What, it came through already?",
   "ctx": "#10",
   "msg": "1b84"
  },
  {
   "id": "12080:1b90",
   "jp": "そういやベルダが明日から開ける",
-  "en": "",
+  "en": "Come to think of it, Velda did say something about opening tomorrow...",
   "ctx": "#10",
   "msg": "1bcc"
  },
@@ -1197,7 +1197,7 @@
  {
   "id": "12080:1bd8",
   "jp": "それにしても早くないか？",
-  "en": "",
+  "en": "Still, isn't that awfully fast?",
   "ctx": "#10",
   "msg": "1bf3"
  },
@@ -1211,7 +1211,7 @@
  {
   "id": "12080:1c19",
   "jp": "あぁ、後はギルドの方に書類を",
-  "en": "",
+  "en": "Ah, all that remained was to submit the papers to the Guild, you see.",
   "ctx": "#10",
   "msg": "1c57"
  },
@@ -1239,7 +1239,7 @@
  {
   "id": "12080:1c8f",
   "jp": "やけに手回しがいいなぁ。",
-  "en": "",
+  "en": "You're always one step ahead. Hey, don't tell me you were at this before I even came back...",
   "ctx": "#10",
   "msg": "1ce2"
  },
@@ -1267,7 +1267,7 @@
  {
   "id": "12080:1d08",
   "jp": "あっ、アレフ様。",
-  "en": "",
+  "en": "Ah, Alef-sama. I still have places to be, so if you will excuse me...",
   "ctx": "#10",
   "msg": "1d42"
  },
@@ -1288,7 +1288,7 @@
  {
   "id": "12080:1ddf",
   "jp": "あっ、おい、ロイター",
-  "en": "",
+  "en": "Ah, hey, Reuter!",
   "ctx": "#10",
   "msg": "1df6"
  },
@@ -1302,7 +1302,7 @@
  {
   "id": "12080:1e4d",
   "jp": "あのじじぃ…",
-  "en": "",
+  "en": "That old codger...",
   "ctx": "#10",
   "msg": "1e5c"
  }

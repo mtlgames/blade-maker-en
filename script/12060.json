@@ -9,7 +9,7 @@
  {
   "id": "12060:013b",
   "jp": "………！！",
-  "en": "",
+  "en": "...!! Alef! Hey, if it ain't Alef!",
   "ctx": "#10",
   "msg": "016b"
  },
@@ -44,7 +44,7 @@
  {
   "id": "12060:01e1",
   "jp": "アレフ、俺だよ、俺。",
-  "en": "",
+  "en": "Alef, it's me, me! Don't ya remember?",
   "ctx": "#10",
   "msg": "0211"
  },
@@ -65,20 +65,20 @@
  {
   "id": "12060:02f1",
   "jp": "俺だよって言われてもなぁ…",
-  "en": "",
+  "en": "'It's me' doesn't tell me much...",
   "ctx": "#30",
   "msg": "030e"
  },
  {
   "id": "12060:0348",
   "jp": "!0誰だっけ？",
-  "en": "",
+  "en": "Who are you again?",
   "ctx": "#E0"
  },
  {
   "id": "12060:035d",
   "jp": "記憶を探ってみる",
-  "en": "",
+  "en": "Search my memory",
   "ctx": "#E0"
  },
  {
@@ -91,7 +91,7 @@
  {
   "id": "12060:03be",
   "jp": "!2誰だっけ？",
-  "en": "",
+  "en": "Who are you again?",
   "ctx": "#30",
   "msg": "03cd"
  },
@@ -105,7 +105,7 @@
  {
   "id": "12060:03ed",
   "jp": "薄情な奴だなぁ。昔よく一緒に遊んだだろ。",
-  "en": "",
+  "en": "Man, that's cold! We used to play together all the time.",
   "ctx": "#30",
   "msg": "0418"
  },
@@ -119,7 +119,7 @@
  {
   "id": "12060:043c",
   "jp": "昔………？",
-  "en": "",
+  "en": "Used to...?",
   "ctx": "#30",
   "msg": "0449"
  },
@@ -133,7 +133,7 @@
  {
   "id": "12060:0469",
   "jp": "ウソだろ、本当に忘れたのか？",
-  "en": "",
+  "en": "No way, did ya really forget?",
   "ctx": "#30",
   "msg": "0488"
  },
@@ -147,7 +147,7 @@
  {
   "id": "12060:04ac",
   "jp": "すまないけど、本当に思い出せないんだ。",
-  "en": "",
+  "en": "Sorry, but I really can't remember.",
   "ctx": "#30",
   "msg": "04d5"
  },
@@ -161,7 +161,7 @@
  {
   "id": "12060:04f5",
   "jp": "おいおい、呆けるにゃまだ早いだろ。",
-  "en": "",
+  "en": "Hey, hey, you're too young to be going senile! It's Crave, Crave! Remember now?",
   "ctx": "#30",
   "msg": "0549"
  },
@@ -182,7 +182,7 @@
  {
   "id": "12060:056d",
   "jp": "（そういえばそういうのがいたな。",
-  "en": "",
+  "en": "(Come to think of it, there was a guy like that. The one who was always sneaking into the shop and making off with our goods...)",
   "ctx": "#30",
   "msg": "05d8"
  },
@@ -203,7 +203,7 @@
  {
   "id": "12060:05e4",
   "jp": "そうか、クレイブか。",
-  "en": "",
+  "en": "Oh, Crave, huh.",
   "ctx": "#30",
   "msg": "05fb"
  },
@@ -224,7 +224,7 @@
  {
   "id": "12060:0650",
   "jp": "（なんとなく見覚えがあるような気が",
-  "en": "",
+  "en": "(He does look sort of familiar, but... I think we used to hang around together when we were little.)",
   "ctx": "#30",
   "msg": "06bd"
  },
@@ -252,7 +252,7 @@
  {
   "id": "12060:06dd",
   "jp": "覚えてないのか。",
-  "en": "",
+  "en": "You don't remember? C'mon, think real hard!",
   "ctx": "#30",
   "msg": "0715"
  },
@@ -273,7 +273,7 @@
  {
   "id": "12060:0739",
   "jp": "（………そういえばいたよなぁ、",
-  "en": "",
+  "en": "(...Come to think of it, there was this idiot who kept sneaking into the shop and running off with our goods to play with. His name was...)",
   "ctx": "#30",
   "msg": "07b4"
  },
@@ -301,7 +301,7 @@
  {
   "id": "12060:07d4",
   "jp": "どうだ、思い出したか？",
-  "en": "",
+  "en": "Well? Remember now?",
   "ctx": "#30",
   "msg": "07ed"
  },
@@ -315,7 +315,7 @@
  {
   "id": "12060:0811",
   "jp": "ひょっとしてお前、クレイブか？",
-  "en": "",
+  "en": "You wouldn't happen to be Crave?",
   "ctx": "#30",
   "msg": "0832"
  },
@@ -329,7 +329,7 @@
  {
   "id": "12060:0858",
   "jp": "やっと思いだしやがったか。",
-  "en": "",
+  "en": "Took ya long enough! That's right, it's Crave!",
   "ctx": "#30",
   "msg": "0896"
  },
@@ -350,7 +350,7 @@
  {
   "id": "12060:08ba",
   "jp": "へ～、ずいぶんでっかくなったんだな。",
-  "en": "",
+  "en": "Wow, you've sure gotten big.",
   "ctx": "#30",
   "msg": "08e1"
  },
@@ -364,7 +364,7 @@
  {
   "id": "12060:0907",
   "jp": "もうチビなんて言わせないぜ。",
-  "en": "",
+  "en": "You can't call me shrimp anymore!",
   "ctx": "#30",
   "msg": "0926"
  },
@@ -378,7 +378,7 @@
  {
   "id": "12060:094a",
   "jp": "俺そんなこと言ってたっけか？",
-  "en": "",
+  "en": "Did I use to call you that?",
   "ctx": "#30",
   "msg": "0969"
  },
@@ -392,7 +392,7 @@
  {
   "id": "12060:098f",
   "jp": "ちぇっ、やっぱ覚えてないよな。",
-  "en": "",
+  "en": "Tch, figures you don't remember. And it was only six years ago!",
   "ctx": "#30",
   "msg": "09cf"
  },
@@ -413,7 +413,7 @@
  {
   "id": "12060:09f3",
   "jp": "そうむくれるなって。",
-  "en": "",
+  "en": "Don't sulk. I got your name right, didn't I?",
   "ctx": "#30",
   "msg": "0a31"
  },
@@ -434,7 +434,7 @@
  {
   "id": "12060:0a57",
   "jp": "名前だけじゃなぁ…",
-  "en": "",
+  "en": "Just my name, though...",
   "ctx": "#30",
   "msg": "0a6c"
  },
@@ -448,14 +448,14 @@
  {
   "id": "12060:0a90",
   "jp": "まだ思い出したことがあるぞ。",
-  "en": "",
+  "en": "I remember some other things, too.",
   "ctx": "#30",
   "msg": "0aaf"
  },
  {
   "id": "12060:0aba",
   "jp": "うちの商品勝手に持ち出して、",
-  "en": "",
+  "en": "Like how you'd run off with our goods and get walloped by my dad.",
   "ctx": "#30",
   "msg": "0b02"
  },
@@ -476,7 +476,7 @@
  {
   "id": "12060:0b28",
   "jp": "そういうしょーも無いことだけ",
-  "en": "",
+  "en": "What good's it do to remember only dumb stuff like that!?",
   "ctx": "#30",
   "msg": "0b6a"
  },
@@ -497,7 +497,7 @@
  {
   "id": "12060:0b8e",
   "jp": "あとアロアを泣かして俺に殴られたり…",
-  "en": "",
+  "en": "And you made Aroa cry, so I walloped you... You ran off with gunpowder to blow up the castle gate... You got bewitched by a cursed sword and nearly died... Uh, and then...",
   "ctx": "#30",
   "msg": "0c32"
  },
@@ -532,7 +532,7 @@
  {
   "id": "12060:0c58",
   "jp": "なんでそういうのしか思い出せないんだよ！",
-  "en": "",
+  "en": "Why's that the only stuff you remember!?",
   "ctx": "#30",
   "msg": "0c83"
  },
@@ -546,7 +546,7 @@
  {
   "id": "12060:0ca7",
   "jp": "そういう記憶しかないからだろ、やっぱり。",
-  "en": "",
+  "en": "Probably because those are the only memories I've got. So what's with the getup? You didn't run off with it from our shop again, did you?",
   "ctx": "#30",
   "msg": "0d32"
  },
@@ -574,7 +574,7 @@
  {
   "id": "12060:0d58",
   "jp": "そんなことしねえよ！",
-  "en": "",
+  "en": "I'd never do that! I bought it, fair and square! Your dad picked it out for me, Alef...",
   "ctx": "#30",
   "msg": "0db9"
  },
@@ -602,7 +602,7 @@
  {
   "id": "12060:0ddd",
   "jp": "そっか。",
-  "en": "",
+  "en": "Oh, right. You did always say so when we were kids. That you'd be an adventurer.",
   "ctx": "#30",
   "msg": "0e2e"
  },
@@ -630,7 +630,7 @@
  {
   "id": "12060:0e54",
   "jp": "なぁ、アレフ…",
-  "en": "",
+  "en": "Hey, Alef...",
   "ctx": "#30",
   "msg": "0e65"
  },
@@ -644,7 +644,7 @@
  {
   "id": "12060:0e89",
   "jp": "どうしたんだ、深刻な顔して？",
-  "en": "",
+  "en": "What's with the serious face?",
   "ctx": "#30",
   "msg": "0ea8"
  },
@@ -658,7 +658,7 @@
  {
   "id": "12060:0ece",
   "jp": "お前のとこの店、どうなるんだ？",
-  "en": "",
+  "en": "What's gonna happen to your shop?",
   "ctx": "#30",
   "msg": "0eef"
  },
@@ -672,7 +672,7 @@
  {
   "id": "12060:0f13",
   "jp": "どうなるって？",
-  "en": "",
+  "en": "What do you mean?",
   "ctx": "#30",
   "msg": "0f24"
  },
@@ -686,7 +686,7 @@
  {
   "id": "12060:0f4a",
   "jp": "だって親父さんは死んじまったんだろ。",
-  "en": "",
+  "en": "I mean, your dad's dead, right? And you're gonna be a doctor, so you won't take over, and Aroa's still little, so...",
   "ctx": "#30",
   "msg": "0fc3"
  },
@@ -714,7 +714,7 @@
  {
   "id": "12060:0fe7",
   "jp": "なんだ、心配してくれてるのか？",
-  "en": "",
+  "en": "What, are you worried about us?",
   "ctx": "#30",
   "msg": "1008"
  },
@@ -728,7 +728,7 @@
  {
   "id": "12060:102e",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Well, yeah. Your dad did a whole lot for me.",
   "ctx": "#30",
   "msg": "1068"
  },
@@ -749,7 +749,7 @@
  {
   "id": "12060:108c",
   "jp": "心配しなくても大丈夫だよ。",
-  "en": "",
+  "en": "No need to worry. I'm taking over.",
   "ctx": "#30",
   "msg": "10c2"
  },
@@ -770,7 +770,7 @@
  {
   "id": "12060:10e8",
   "jp": "え゛っ！？",
-  "en": "",
+  "en": "Gah!? You're taking over?",
   "ctx": "#30",
   "msg": "110e"
  },
@@ -791,7 +791,7 @@
  {
   "id": "12060:1132",
   "jp": "なんだよ、なにか不満があるのか？",
-  "en": "",
+  "en": "What, have you got a problem with that?",
   "ctx": "#30",
   "msg": "1155"
  },
@@ -805,7 +805,7 @@
  {
   "id": "12060:117b",
   "jp": "だって絶対に医者になるって言ってただろ。",
-  "en": "",
+  "en": "But you swore you were gonna be a doctor! Weren't ya gonna fix Aroa's legs?",
   "ctx": "#30",
   "msg": "11d3"
  },
@@ -826,7 +826,7 @@
  {
   "id": "12060:11f7",
   "jp": "ちょっと事情があってな。",
-  "en": "",
+  "en": "Something came up, and I ended up having no choice but to take over. That doesn't mean I've given up on being a doctor, though.",
   "ctx": "#30",
   "msg": "1285"
  },
@@ -861,7 +861,7 @@
  {
   "id": "12060:12ab",
   "jp": "そうか。",
-  "en": "",
+  "en": "Gotcha. So the shop's not going away, then!",
   "ctx": "#30",
   "msg": "12e5"
  },
@@ -882,7 +882,7 @@
  {
   "id": "12060:1309",
   "jp": "嬉しそうだな。",
-  "en": "",
+  "en": "You sound happy.",
   "ctx": "#30",
   "msg": "131a"
  },
@@ -896,7 +896,7 @@
  {
   "id": "12060:1340",
   "jp": "俺にとっては特別な店なんだよ、",
-  "en": "",
+  "en": "That shop of yours is a special place to me. So, when're ya gonna open?",
   "ctx": "#30",
   "msg": "139b"
  },
@@ -924,7 +924,7 @@
  {
   "id": "12060:13bf",
   "jp": "明日から開けるつもりだけど。",
-  "en": "",
+  "en": "I'm planning to open tomorrow.",
   "ctx": "#30",
   "msg": "13de"
  },
@@ -938,7 +938,7 @@
  {
   "id": "12060:1404",
   "jp": "そうか、",
-  "en": "",
+  "en": "All right! Then I'll drop by the day after tomorrow or so.",
   "ctx": "#30",
   "msg": "143a"
  },
@@ -959,7 +959,7 @@
  {
   "id": "12060:145e",
   "jp": "なにしに来るんだ？",
-  "en": "",
+  "en": "What for?",
   "ctx": "#30",
   "msg": "1473"
  },
@@ -980,7 +980,7 @@
  {
   "id": "12060:14ad",
   "jp": "仕事の準備を整えるために決まってるだろ。",
-  "en": "",
+  "en": "To get geared up for work, what else? Well, see ya around!",
   "ctx": "#30",
   "msg": "14f3"
  },
@@ -1001,7 +1001,7 @@
  {
   "id": "12060:17a4",
   "jp": "………けっこう人徳あったんだな",
-  "en": "",
+  "en": "...Guess people really did look up to Dad.",
   "ctx": "#10",
   "msg": "17d8"
  },

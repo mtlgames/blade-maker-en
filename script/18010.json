@@ -9,7 +9,7 @@
  {
   "id": "18010:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18010:0223",
   "jp": "おはようございます。",
-  "en": "",
+  "en": "Good morning.",
   "ctx": "#10",
   "msg": "023a"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18010:025e",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome.",
   "ctx": "#10",
   "msg": "026f"
  },
@@ -51,7 +51,7 @@
  {
   "id": "18010:0295",
   "jp": "お店の方は上手くいっている",
-  "en": "",
+  "en": "The shop seems to be doing well.",
   "ctx": "#10",
   "msg": "02c9"
  },
@@ -72,7 +72,7 @@
  {
   "id": "18010:02ed",
   "jp": "おかげさんでな。",
-  "en": "",
+  "en": "Thanks to you.",
   "ctx": "#10",
   "msg": "0300"
  },
@@ -86,7 +86,7 @@
  {
   "id": "18010:0326",
   "jp": "よかったですよ、本当に。",
-  "en": "",
+  "en": "I'm glad, I truly am. There's no other shop in Daland as honest as this one, you know.",
   "ctx": "#10",
   "msg": "0385"
  },
@@ -114,20 +114,20 @@
  {
   "id": "18010:03a9",
   "jp": "ふーん…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "03b4"
  },
  {
   "id": "18010:03f7",
   "jp": "!0おだてても何も出ないぞ",
-  "en": "",
+  "en": "Flattery won't help you",
   "ctx": "#E0"
  },
  {
   "id": "18010:0418",
   "jp": "そんなに違うのか？",
-  "en": "",
+  "en": "Is it that different?",
   "ctx": "#E0"
  },
  {
@@ -140,7 +140,7 @@
  {
   "id": "18010:0483",
   "jp": "!2おだてても何も出ないぞ。",
-  "en": "",
+  "en": "Flattery won't get you anything.",
   "ctx": "#10",
   "msg": "04a0"
  },
@@ -154,7 +154,7 @@
  {
   "id": "18010:04c6",
   "jp": "本心から言ってるんですよ。",
-  "en": "",
+  "en": "I mean it from the heart. Though if I did get something, I must say I'd be glad of that too.",
   "ctx": "#10",
   "msg": "0527"
  },
@@ -182,7 +182,7 @@
  {
   "id": "18010:054b",
   "jp": "………",
-  "en": "",
+  "en": "...Well, I can't say I mind the praise.",
   "ctx": "#10",
   "msg": "058a"
  },
@@ -203,7 +203,7 @@
  {
   "id": "18010:0596",
   "jp": "そういやこないだも言ってたけど",
-  "en": "",
+  "en": "Come to think of it, you said so the other day too. Are you really that hard up?",
   "ctx": "#10",
   "msg": "05da"
  },
@@ -224,7 +224,7 @@
  {
   "id": "18010:0600",
   "jp": "家の事情ってものがいろいろと",
-  "en": "",
+  "en": "There are, shall we say, various family circumstances. I have to keep my necessary expenses down, even if only by a little.",
   "ctx": "#10",
   "msg": "0676"
  },
@@ -259,7 +259,7 @@
  {
   "id": "18010:069a",
   "jp": "大変みたいだな。",
-  "en": "",
+  "en": "Sounds rough.",
   "ctx": "#10",
   "msg": "06ad"
  },
@@ -273,7 +273,7 @@
  {
   "id": "18010:06d3",
   "jp": "ええ、大変なんです。",
-  "en": "",
+  "en": "Yes, it is rather rough. So if something were to come of it, that would be a great help.",
   "ctx": "#10",
   "msg": "0724"
  },
@@ -315,7 +315,7 @@
  {
   "id": "18010:0798",
   "jp": "!2そんなに違うもんなのか？",
-  "en": "",
+  "en": "Is it really that different?",
   "ctx": "#10",
   "msg": "07b5"
  },
@@ -329,7 +329,7 @@
  {
   "id": "18010:07db",
   "jp": "ほんの少しの差なんですけどね。",
-  "en": "",
+  "en": "Only by the slightest margin. To me, though, it's quite a large one.",
   "ctx": "#10",
   "msg": "0823"
  },
@@ -350,7 +350,7 @@
  {
   "id": "18010:0847",
   "jp": "そんなに倹約しなきゃ",
-  "en": "",
+  "en": "Do you really have to pinch pennies that hard?",
   "ctx": "#10",
   "msg": "0875"
  },
@@ -371,7 +371,7 @@
  {
   "id": "18010:089b",
   "jp": "貧乏症なだけですよ。",
-  "en": "",
+  "en": "I'm just a born penny-pincher.",
   "ctx": "#10",
   "msg": "08b2"
  },
@@ -385,7 +385,7 @@
  {
   "id": "18010:08d6",
   "jp": "そうは見えないんだけどなぁ。",
-  "en": "",
+  "en": "You sure don't look it.",
   "ctx": "#10",
   "msg": "08f5"
  },
@@ -399,7 +399,7 @@
  {
   "id": "18010:091b",
   "jp": "人を見かけで判断しては",
-  "en": "",
+  "en": "You mustn't judge people by their appearance.",
   "ctx": "#10",
   "msg": "094b"
  },
@@ -420,7 +420,7 @@
  {
   "id": "18010:096f",
   "jp": "………",
-  "en": "",
+  "en": "...I'm not sure that's how that saying's meant to be used...",
   "ctx": "#10",
   "msg": "09b0"
  },
@@ -448,7 +448,7 @@
  {
   "id": "18010:09dd",
   "jp": "そういえばこの間売って貰った",
-  "en": "",
+  "en": "By the way, what you sold me the other day proved very useful indeed. Do sell me something just as useful this time.",
   "ctx": "#10",
   "msg": "0a59"
  },
@@ -483,7 +483,7 @@
  {
   "id": "18010:0ae8",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
   "ctx": "#10",
   "msg": "0b43"
  },
@@ -511,7 +511,7 @@
  {
   "id": "18010:0b83",
   "jp": "今度は少しくらい安くしてくれる",
-  "en": "",
+  "en": "It would be a great help if you made it a little cheaper next time...",
   "ctx": "#10",
   "msg": "0bc5"
  },
@@ -539,7 +539,7 @@
  {
   "id": "18010:0c11",
   "jp": "ふぅ、つらいですねぇ、",
-  "en": "",
+  "en": "Haah... Poverty is such a trial.",
   "ctx": "#10",
   "msg": "0c47"
  },
@@ -560,7 +560,7 @@
  {
   "id": "18010:0c87",
   "jp": "そういう商売のやり方は、いらぬ",
-  "en": "",
+  "en": "If you do business that way, I think you'll make needless enemies.",
   "ctx": "#10",
   "msg": "0ccf"
  },
@@ -581,7 +581,7 @@
  {
   "id": "18010:0d13",
   "jp": "品切れですか…",
-  "en": "",
+  "en": "Sold out...? Ohh, just my luck. What a pity...",
   "ctx": "#10",
   "msg": "0d5c"
  },
@@ -609,7 +609,7 @@
  {
   "id": "18010:0d8c",
   "jp": "それじゃ、仕事がんばれよ。",
-  "en": "",
+  "en": "Well, good luck with the job.",
   "ctx": "#10",
   "msg": "0da9"
  },
@@ -623,7 +623,7 @@
  {
   "id": "18010:0dcf",
   "jp": "ではまた。",
-  "en": "",
+  "en": "Until next time, then.",
   "ctx": "#10",
   "msg": "0ddc"
  },
@@ -637,7 +637,7 @@
  {
   "id": "18010:0e7f",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0e9a"
  }

@@ -9,7 +9,7 @@
  {
   "id": "16560:00e9",
   "jp": "「塔」？",
-  "en": "",
+  "en": "The Tower? The one from the fairy tales?",
   "ctx": "#10",
   "msg": "010f"
  },
@@ -30,7 +30,7 @@
  {
   "id": "16560:0133",
   "jp": "そうだ、ゼダはそこに向かった。",
-  "en": "",
+  "en": "That's right. Zeda has gone there. To gain new power.",
   "ctx": "#10",
   "msg": "0175"
  },
@@ -44,7 +44,7 @@
  {
   "id": "16560:0181",
   "jp": "わざわざそのことを手紙に",
-  "en": "",
+  "en": "He went out of his way to send a letter about it. He must want you to come after him very badly.",
   "ctx": "#10",
   "msg": "01f3"
  },
@@ -79,7 +79,7 @@
  {
   "id": "16560:0219",
   "jp": "でも、塔っていうのは",
-  "en": "",
+  "en": "But the Tower's just a fairy tale...",
   "ctx": "#10",
   "msg": "0249"
  },
@@ -100,7 +100,7 @@
  {
   "id": "16560:026d",
   "jp": "いや、実在する。",
-  "en": "",
+  "en": "No, it exists. Zeda found the Tower quite some time ago.",
   "ctx": "#10",
   "msg": "02ba"
  },
@@ -128,7 +128,7 @@
  {
   "id": "16560:02e0",
   "jp": "新しい力って言ったよな。",
-  "en": "",
+  "en": "You said new power, right? What the heck is in the Tower?",
   "ctx": "#10",
   "msg": "0320"
  },
@@ -149,7 +149,7 @@
  {
   "id": "16560:0344",
   "jp": "旧文明の遺産…",
-  "en": "",
+  "en": "A legacy of the old civilization... Let's see. Something you might call a god is there.",
   "ctx": "#10",
   "msg": "0395"
  },
@@ -177,7 +177,7 @@
  {
   "id": "16560:03bb",
   "jp": "かみって、あの神さまのことか？",
-  "en": "",
+  "en": "A god? You mean, a real god?",
   "ctx": "#10",
   "msg": "03dc"
  },
@@ -191,7 +191,7 @@
  {
   "id": "16560:0400",
   "jp": "まぁ、そうだ。",
-  "en": "",
+  "en": "Well, yes. In truth it's nothing so holy. It's a dangerous thing.",
   "ctx": "#10",
   "msg": "0459"
  },
@@ -212,7 +212,7 @@
  {
   "id": "16560:0465",
   "jp": "だが、いかなることでも、",
-  "en": "",
+  "en": "But it will grant any wish at all, no matter what it may be.",
   "ctx": "#10",
   "msg": "04b6"
  },
@@ -233,7 +233,7 @@
  {
   "id": "16560:04c2",
   "jp": "………と、ある遺跡から",
-  "en": "",
+  "en": "...Or so it said on a stone tablet found in some ruins, I'm told.",
   "ctx": "#10",
   "msg": "0511"
  },
@@ -261,7 +261,7 @@
  {
   "id": "16560:0537",
   "jp": "ってことは、",
-  "en": "",
+  "en": "So there might not be anything there at all?",
   "ctx": "#10",
   "msg": "0569"
  },
@@ -282,7 +282,7 @@
  {
   "id": "16560:058d",
   "jp": "いや、何かはあるだろう。",
-  "en": "",
+  "en": "No, there must be something. The Tower is there, without a doubt.",
   "ctx": "#10",
   "msg": "05cf"
  },
@@ -296,7 +296,7 @@
  {
   "id": "16560:05db",
   "jp": "だが、そんなのに",
-  "en": "",
+  "en": "But for him to rely on a thing like that, Zeda must be quite desperate.",
   "ctx": "#10",
   "msg": "0630"
  },
@@ -338,7 +338,7 @@
  {
   "id": "16560:0683",
   "jp": "決着をつけるかどうかはお前さん",
-  "en": "",
+  "en": "Whether you settle this or not is up to you. What will you do?",
   "ctx": "#10",
   "msg": "06ca"
  },
@@ -373,7 +373,7 @@
  {
   "id": "16560:0705",
   "jp": "やるよ。このままで終わらせる",
-  "en": "",
+  "en": "I'll do it. I'm not gonna let it end like this. I'm gonna settle this once and for all.",
   "ctx": "#10",
   "msg": "0766"
  },
@@ -401,7 +401,7 @@
  {
   "id": "16560:078a",
   "jp": "よかろう。",
-  "en": "",
+  "en": "Very well. Then I'll tell you where the Tower is.",
   "ctx": "#10",
   "msg": "07ba"
  },
@@ -422,14 +422,14 @@
  {
   "id": "16560:08b8",
   "jp": "やっと見つけた。あれか…",
-  "en": "",
+  "en": "Finally found it. So that's it...",
   "ctx": "#10",
   "msg": "08d3"
  },
  {
   "id": "16560:08df",
   "jp": "あそこに、ゼダ…",
-  "en": "",
+  "en": "Zeda's in there... No, Zelphis is.",
   "ctx": "#10",
   "msg": "0917"
  },
@@ -443,7 +443,7 @@
  {
   "id": "16560:0923",
   "jp": "今度こそ、今度こそ",
-  "en": "",
+  "en": "This time... This time I'm gonna settle it for good!",
   "ctx": "#10",
   "msg": "0953"
  },
@@ -464,7 +464,7 @@
  {
   "id": "16560:0ad0",
   "jp": "いやな空気だな…",
-  "en": "",
+  "en": "I don't like this air... Guess that means I'm not welcome here.",
   "ctx": "#10",
   "msg": "0b1b"
  },
@@ -485,7 +485,7 @@
  {
   "id": "16560:0b27",
   "jp": "この雰囲気からして、",
-  "en": "",
+  "en": "Going by the feel of the place, this Tower's nothing good, that's for sure.",
   "ctx": "#10",
   "msg": "0b7e"
  },
@@ -506,7 +506,7 @@
  {
   "id": "16560:0b8a",
   "jp": "てことはここにいる神って",
-  "en": "",
+  "en": "Which means the god in here ain't anything decent, either, just like Gaia-san said.",
   "ctx": "#10",
   "msg": "0c00"
  },
@@ -534,7 +534,7 @@
  {
   "id": "16560:0c0c",
   "jp": "………",
-  "en": "",
+  "en": "...But I've gotta do it. I've come this far. I can't turn back now.",
   "ctx": "#10",
   "msg": "0c6a"
  },
@@ -569,7 +569,7 @@
  {
   "id": "16560:0cde",
   "jp": "ここから先には行かせないよ。",
-  "en": "",
+  "en": "You're not getting past here.",
   "ctx": "#10",
   "msg": "0cfd"
  },
@@ -583,7 +583,7 @@
  {
   "id": "16560:0d23",
   "jp": "ゼダの手下か。",
-  "en": "",
+  "en": "Zeda's flunky, huh? So it's not just monsters.",
   "ctx": "#10",
   "msg": "0d68"
  },
@@ -611,7 +611,7 @@
  {
   "id": "16560:0d8c",
   "jp": "ゼダの邪魔はさせない。",
-  "en": "",
+  "en": "I won't let you bother Zeda.",
   "ctx": "#10",
   "msg": "0da5"
  },
@@ -625,7 +625,7 @@
  {
   "id": "16560:0dcb",
   "jp": "邪魔する奴は倒すまでだ！",
-  "en": "",
+  "en": "Get in my way and I'll take you down!",
   "ctx": "#10",
   "msg": "0de6"
  },
@@ -639,7 +639,7 @@
  {
   "id": "16560:0f16",
   "jp": "ゼダはこの奥か…",
-  "en": "",
+  "en": "So Zeda's back in there...",
   "ctx": "#10",
   "msg": "0f29"
  },
@@ -660,7 +660,7 @@
  {
   "id": "16560:1075",
   "jp": "駄目か…",
-  "en": "",
+  "en": "No good... Was it only a legend, after all...?",
   "ctx": "#10",
   "msg": "10a7"
  },
@@ -674,7 +674,7 @@
  {
   "id": "16560:10b3",
   "jp": "ふっ、それとも愛想をつかされて",
-  "en": "",
+  "en": "Heh. Or perhaps it has given up on me.",
   "ctx": "#10",
   "msg": "10f1"
  },
@@ -688,7 +688,7 @@
  {
   "id": "16560:10fd",
   "jp": "この老いた体には、神といえども",
-  "en": "",
+  "en": "Perhaps even a god does not care to lend its power to this old body.",
   "ctx": "#10",
   "msg": "1145"
  },
@@ -702,7 +702,7 @@
  {
   "id": "16560:1151",
   "jp": "だが、このままで終わるわけには",
-  "en": "",
+  "en": "But I cannot let it end like this. Not like this.",
   "ctx": "#10",
   "msg": "1193"
  },
@@ -723,7 +723,7 @@
  {
   "id": "16560:11b9",
   "jp": "見つけたぞ、ゼダ！",
-  "en": "",
+  "en": "Found you, Zeda!",
   "ctx": "#10",
   "msg": "11ce"
  },
@@ -737,7 +737,7 @@
  {
   "id": "16560:125d",
   "jp": "来たか、待っていたぞ。",
-  "en": "",
+  "en": "So you came. I was waiting.",
   "ctx": "#10",
   "msg": "1276"
  },
@@ -751,7 +751,7 @@
  {
   "id": "16560:129c",
   "jp": "決着をつけるぞ。",
-  "en": "",
+  "en": "Let's settle this.",
   "ctx": "#10",
   "msg": "12af"
  },
@@ -765,7 +765,7 @@
  {
   "id": "16560:12d1",
   "jp": "のぞむところだ。",
-  "en": "",
+  "en": "Just what I wanted.",
   "ctx": "#10",
   "msg": "12e4"
  },
@@ -779,7 +779,7 @@
  {
   "id": "16560:139d",
   "jp": "こんな、バカな、ことが…",
-  "en": "",
+  "en": "This... can't... be...",
   "ctx": "#30",
   "msg": "13b8"
  },
@@ -793,7 +793,7 @@
  {
   "id": "16560:13e7",
   "jp": "さよならだ、ゼルフィス。",
-  "en": "",
+  "en": "Goodbye, Zelphis.",
   "ctx": "#30",
   "msg": "1402"
  },
@@ -807,7 +807,7 @@
  {
   "id": "16560:1424",
   "jp": "こんなものなのか、俺は…",
-  "en": "",
+  "en": "Is this all I was...? Is this... how I die...?",
   "ctx": "#30",
   "msg": "145a"
  },
@@ -828,7 +828,7 @@
  {
   "id": "16560:1480",
   "jp": "あの世でこれまでの非道を",
-  "en": "",
+  "en": "Go regret your evil deeds in the next world.",
   "ctx": "#30",
   "msg": "14b2"
  },
@@ -849,7 +849,7 @@
  {
   "id": "16560:14d4",
   "jp": "まだだ、まだ、まだ死ねん。",
-  "en": "",
+  "en": "Not yet. Not yet, I can't die yet. To die like this, from a thing like this...",
   "ctx": "#30",
   "msg": "1518"
  },
@@ -870,7 +870,7 @@
  {
   "id": "16560:153e",
   "jp": "くたばれっ！！",
-  "en": "",
+  "en": "Die!!",
   "ctx": "#30",
   "msg": "154f"
  },
@@ -884,7 +884,7 @@
  {
   "id": "16560:1571",
   "jp": "うああああっ！！！",
-  "en": "",
+  "en": "Uaaaaagh!!!",
   "ctx": "#30",
   "msg": "1586"
  },
@@ -898,7 +898,7 @@
  {
   "id": "16560:16f3",
   "jp": "クレイブの奴は来なかったか。",
-  "en": "",
+  "en": "Did Crave come by?",
   "ctx": "#10",
   "msg": "1712"
  },
@@ -912,7 +912,7 @@
  {
   "id": "16560:1736",
   "jp": "今日は来なかったわよ。",
-  "en": "",
+  "en": "He didn't come today. Haven't seen his face around lately, actually.",
   "ctx": "#10",
   "msg": "1772"
  },
@@ -933,7 +933,7 @@
  {
   "id": "16560:1796",
   "jp": "まぁあいつのことだから元気に",
-  "en": "",
+  "en": "Well, knowing him, I'm sure he's doing just fine.",
   "ctx": "#10",
   "msg": "17cc"
  },
@@ -968,7 +968,7 @@
  {
   "id": "16560:181d",
   "jp": "でもどうしたんです。",
-  "en": "",
+  "en": "But why do you ask? Did something happen with Crave?",
   "ctx": "#10",
   "msg": "186a"
  },
@@ -996,7 +996,7 @@
  {
   "id": "16560:188e",
   "jp": "いや、なんでもない。",
-  "en": "",
+  "en": "No, it's nothing.",
   "ctx": "#10",
   "msg": "18a5"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "16560:1900",
   "jp": "どうしたんだろ。",
-  "en": "",
+  "en": "Wonder what that was about.",
   "ctx": "#10",
   "msg": "1913"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "16560:1937",
   "jp": "さぁ…",
-  "en": "",
+  "en": "Who knows...",
   "ctx": "#10",
   "msg": "1940"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "16560:19cf",
   "jp": "俺はあんたのようにはならない。",
-  "en": "",
+  "en": "I won't become like you.",
   "ctx": "#30",
   "msg": "19f0"
  },
@@ -1052,14 +1052,14 @@
  {
   "id": "16560:1a1f",
   "jp": "どんなことがあろうと、絶対にな",
-  "en": "",
+  "en": "No matter what happens. Never.",
   "ctx": "#30",
   "msg": "1a40"
  },
  {
   "id": "16560:1a4c",
   "jp": "俺は、自分の力だけで、あんたを",
-  "en": "",
+  "en": "With my own strength alone, I'll surpass you. I'll surpass Zelphis.",
   "ctx": "#30",
   "msg": "1a90"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "16560:1aed",
   "jp": "さよならだ、ゼルフィス…",
-  "en": "",
+  "en": "Goodbye, Zelphis...",
   "ctx": "#30",
   "msg": "1b08"
  }

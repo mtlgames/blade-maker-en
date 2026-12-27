@@ -9,14 +9,14 @@
  {
   "id": "12420:00b5",
   "jp": "もう少しだからね、ベゼル。",
-  "en": "",
+  "en": "Just a little longer, Bezel.",
   "ctx": "#10",
   "msg": "00d2"
  },
  {
   "id": "12420:00de",
   "jp": "さみしい思いさせるのもあと少し",
-  "en": "",
+  "en": "You'll only have to be lonely for a little while more. Then we'll be able to live together again.",
   "ctx": "#10",
   "msg": "0148"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12420:01d5",
   "jp": "姉さん、泣かないでよ。",
-  "en": "",
+  "en": "Don't cry, Sis. This is something God decided, too.",
   "ctx": "#30",
   "msg": "0219"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12420:023d",
   "jp": "そんなこと言わないで。",
-  "en": "",
+  "en": "Don't say things like that. Don't leave me all alone!!",
   "ctx": "#30",
   "msg": "0275"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12420:0299",
   "jp": "一人じゃないよ、僕は死んでも",
-  "en": "",
+  "en": "You're not alone. Even when I'm dead, I'll always be beside you, Sis.",
   "ctx": "#30",
   "msg": "02db"
  },
@@ -114,7 +114,7 @@
  {
   "id": "12420:02ff",
   "jp": "お願いだからそんなこと言わないで。",
-  "en": "",
+  "en": "Please, don't say things like that. I'll make you well. I will, I promise you I will.",
   "ctx": "#30",
   "msg": "0355"
  },
@@ -135,7 +135,7 @@
  {
   "id": "12420:0379",
   "jp": "僕の身体のことは僕が一番よくわかってる。",
-  "en": "",
+  "en": "I know my own body better than anyone. My life is about to go out.",
   "ctx": "#30",
   "msg": "03c3"
  },
@@ -170,7 +170,7 @@
  {
   "id": "12420:0414",
   "jp": "姉さん、ありがとう。",
-  "en": "",
+  "en": "Thank you, Sis. For looking after me all this time.",
   "ctx": "#30",
   "msg": "044a"
  },
@@ -191,7 +191,7 @@
  {
   "id": "12420:046e",
   "jp": "お願い、お願いだからもうそれ以上",
-  "en": "",
+  "en": "Please, I'm begging you, don't talk any more.",
   "ctx": "#30",
   "msg": "04a6"
  },
@@ -212,7 +212,7 @@
  {
   "id": "12420:04ca",
   "jp": "だめだよ、姉さん。",
-  "en": "",
+  "en": "That's no good, Sis. You mustn't look like you're about to cry.",
   "ctx": "#30",
   "msg": "0504"
  },
@@ -226,7 +226,7 @@
  {
   "id": "12420:0510",
   "jp": "これでお別れじゃないんだ。",
-  "en": "",
+  "en": "This isn't the end for us. It's only goodbye for a little while. So smile for me, Sis.",
   "ctx": "#30",
   "msg": "057b"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12420:059f",
   "jp": "ベゼル…",
-  "en": "",
+  "en": "Bezel...",
   "ctx": "#30",
   "msg": "05aa"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12420:05ce",
   "jp": "きっとまた、会えるよ。",
-  "en": "",
+  "en": "We'll meet again. I know we will.",
   "ctx": "#30",
   "msg": "05f8"
  },
@@ -282,7 +282,7 @@
  {
   "id": "12420:0604",
   "jp": "だから、笑って…",
-  "en": "",
+  "en": "So, smile...",
   "ctx": "#30",
   "msg": "0617"
  },
@@ -303,14 +303,14 @@
  {
   "id": "12420:065c",
   "jp": "ベゼル？",
-  "en": "",
+  "en": "Bezel?",
   "ctx": "#30",
   "msg": "0667"
  },
  {
   "id": "12420:0673",
   "jp": "ウソでしょ、ねぇ、目を開けて、",
-  "en": "",
+  "en": "You're teasing me, aren't you? Come on, open your eyes. Please, this can't be...",
   "ctx": "#30",
   "msg": "06b7"
  },
@@ -324,7 +324,7 @@
  {
   "id": "12420:06c3",
   "jp": "お願い、",
-  "en": "",
+  "en": "Please, I'm begging you, don't leave me alone. Don't go without your big sister.",
   "ctx": "#30",
   "msg": "0714"
  },
@@ -345,7 +345,7 @@
  {
   "id": "12420:0720",
   "jp": "お願いだから、ベゼル、",
-  "en": "",
+  "en": "I'm begging you, Bezel. Please, open your eyes...",
   "ctx": "#30",
   "msg": "0758"
  },
@@ -366,7 +366,7 @@
  {
   "id": "12420:0818",
   "jp": "もう泣かない。",
-  "en": "",
+  "en": "I won't cry anymore. Not until Bezel comes back to me.",
   "ctx": "#10",
   "msg": "0861"
  },
@@ -387,7 +387,7 @@
  {
   "id": "12420:086d",
   "jp": "絶対に、絶対にあなたの魂を",
-  "en": "",
+  "en": "I'll get your soul back for you. I will, no matter what.",
   "ctx": "#10",
   "msg": "08ab"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12420:08b7",
   "jp": "だから、もう少しだけ待っててね",
-  "en": "",
+  "en": "So wait just a little longer for me, Bezel...",
   "ctx": "#10",
   "msg": "08e9"
  },

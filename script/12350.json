@@ -9,7 +9,7 @@
  {
   "id": "12350:003a",
   "jp": "な、なにやってんですか二人とも…",
-  "en": "",
+  "en": "Wh-what are you two doing...?",
   "ctx": "#30",
   "msg": "005d"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12350:008a",
   "jp": "あら、いいところだったのに。",
-  "en": "",
+  "en": "Aw, we were just getting somewhere.",
   "ctx": "#30",
   "msg": "00a9"
  },
@@ -37,7 +37,7 @@
  {
   "id": "12350:00cd",
   "jp": "いいところって…",
-  "en": "",
+  "en": "Getting somewhere...? What are you doing?",
   "ctx": "#30",
   "msg": "00ff"
  },
@@ -58,7 +58,7 @@
  {
   "id": "12350:0123",
   "jp": "アロアにチャームの使い方を教えてたのよ。",
-  "en": "",
+  "en": "I was teaching Aroa how to use Charm.",
   "ctx": "#30",
   "msg": "014e"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12350:0172",
   "jp": "チャーム？",
-  "en": "",
+  "en": "Charm?",
   "ctx": "#30",
   "msg": "017f"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12350:01a3",
   "jp": "魅了の呪文。",
-  "en": "",
+  "en": "The charm spell. Put simply, it's magic that makes people adore you.",
   "ctx": "#30",
   "msg": "01dd"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12350:0201",
   "jp": "なんでまたそんなものを…",
-  "en": "",
+  "en": "Why would you teach her that...?",
   "ctx": "#30",
   "msg": "021c"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12350:0240",
   "jp": "アロアに頼まれたのよ。",
-  "en": "",
+  "en": "Aroa asked me to. She wanted me to teach her magic.",
   "ctx": "#30",
   "msg": "027a"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12350:029e",
   "jp": "おねえさまぁ…",
-  "en": "",
+  "en": "Onee-samaaa... You mustn't look away. Please watch Aroa properly. Properly!",
   "ctx": "#30",
   "msg": "030c"
  },
@@ -177,7 +177,7 @@
  {
   "id": "12350:0330",
   "jp": "ふふっ、可愛い子ね…",
-  "en": "",
+  "en": "Hee hee, what a sweet girl...",
   "ctx": "#30",
   "msg": "0347"
  },
@@ -191,7 +191,7 @@
  {
   "id": "12350:036b",
   "jp": "おいおいおいおい。",
-  "en": "",
+  "en": "Hey, hey, hey, hey.",
   "ctx": "#30",
   "msg": "0380"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12350:03a4",
   "jp": "おねえさま…",
-  "en": "",
+  "en": "Onee-sama...",
   "ctx": "#30",
   "msg": "03b3"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12350:03d7",
   "jp": "アロア…",
-  "en": "",
+  "en": "Aroa...",
   "ctx": "#30",
   "msg": "03e2"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12350:0433",
   "jp": "ふふっ、お兄さんが心配してるみたいだから",
-  "en": "",
+  "en": "Hee hee. Your brother looks worried, so that's all for today.",
   "ctx": "#30",
   "msg": "0479"
  },
@@ -268,7 +268,7 @@
  {
   "id": "12350:0585",
   "jp": "今日はここまで、ってことは",
-  "en": "",
+  "en": "All for today? You mean you'll be doing this again?",
   "ctx": "#10",
   "msg": "05b9"
  },
@@ -289,7 +289,7 @@
  {
   "id": "12350:05dd",
   "jp": "当然でしょ。",
-  "en": "",
+  "en": "Of course. You won't get any better unless you do it every day.",
   "ctx": "#10",
   "msg": "061b"
  },
@@ -310,7 +310,7 @@
  {
   "id": "12350:063f",
   "jp": "そうだよお兄ちゃん。",
-  "en": "",
+  "en": "That's right, Onii-chan. Fia-san, please teach me again tomorrow.",
   "ctx": "#10",
   "msg": "0687"
  },
@@ -331,7 +331,7 @@
  {
   "id": "12350:06ab",
   "jp": "じゃ、私は工房の方に戻るわね。",
-  "en": "",
+  "en": "Well, I'm off to the workshop.",
   "ctx": "#10",
   "msg": "06cc"
  },

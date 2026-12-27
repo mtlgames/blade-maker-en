@@ -9,7 +9,7 @@
  {
   "id": "16000:0136",
   "jp": "いらっしゃいませ～。",
-  "en": "",
+  "en": "Welcome! Oh, if it isn't Crave.",
   "ctx": "#10",
   "msg": "016e"
  },
@@ -30,7 +30,7 @@
  {
   "id": "16000:01bf",
   "jp": "よっ、約束通り来てやったぜ。",
-  "en": "",
+  "en": "Hey! Here I am, as promised.",
   "ctx": "#10",
   "msg": "01de"
  },
@@ -44,7 +44,7 @@
  {
   "id": "16000:02a9",
   "jp": "なんの用だよ。",
-  "en": "",
+  "en": "What do you want?",
   "ctx": "#10",
   "msg": "02ba"
  },
@@ -58,7 +58,7 @@
  {
   "id": "16000:02e0",
   "jp": "ひっでぇ言い草だな。",
-  "en": "",
+  "en": "Ouch, that's cold. Is that any way to talk to a customer?",
   "ctx": "#10",
   "msg": "030e"
  },
@@ -79,7 +79,7 @@
  {
   "id": "16000:0332",
   "jp": "客って事は何か",
-  "en": "",
+  "en": "A customer? Does that mean you're actually going to buy something?",
   "ctx": "#10",
   "msg": "0366"
  },
@@ -100,7 +100,7 @@
  {
   "id": "16000:038c",
   "jp": "当然だろ。",
-  "en": "",
+  "en": "'Course I am. I came to get ready for a job.",
   "ctx": "#10",
   "msg": "03be"
  },
@@ -121,7 +121,7 @@
  {
   "id": "16000:03e2",
   "jp": "仕事？",
-  "en": "",
+  "en": "A job? What kind of job?",
   "ctx": "#10",
   "msg": "0402"
  },
@@ -142,7 +142,7 @@
  {
   "id": "16000:0428",
   "jp": "まだ聞いてないんだ。",
-  "en": "",
+  "en": "I haven't heard yet. It's a request from a town called Thule, but all they'd tell me was to just come.",
   "ctx": "#10",
   "msg": "04af"
  },
@@ -184,7 +184,7 @@
  {
   "id": "16000:04d3",
   "jp": "トゥーレっていうと",
-  "en": "",
+  "en": "Thule... That's the town out west, isn't it?",
   "ctx": "#10",
   "msg": "0503"
  },
@@ -205,7 +205,7 @@
  {
   "id": "16000:0529",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. I hear business is booming there lately, so they've got some pretty good jobs.",
   "ctx": "#10",
   "msg": "057c"
  },
@@ -233,7 +233,7 @@
  {
   "id": "16000:05a0",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh... So, what are you going to buy?",
   "ctx": "#10",
   "msg": "05cc"
  },
@@ -254,7 +254,7 @@
  {
   "id": "16000:0656",
   "jp": "悪いな、まけて貰って。",
-  "en": "",
+  "en": "Thanks for the discount. I'll be back, so go easy on me next time, too.",
   "ctx": "#10",
   "msg": "06a5"
  },
@@ -282,7 +282,7 @@
  {
   "id": "16000:06e5",
   "jp": "うしっ、これならどんな奴と",
-  "en": "",
+  "en": "All right! With this, I won't lose to anybody!",
   "ctx": "#10",
   "msg": "071f"
  },
@@ -303,7 +303,7 @@
  {
   "id": "16000:0756",
   "jp": "おいおい…",
-  "en": "",
+  "en": "Whoa, whoa... You'd gouge your own childhood friend like that...?",
   "ctx": "#10",
   "msg": "078a"
  },
@@ -324,7 +324,7 @@
  {
   "id": "16000:07ca",
   "jp": "………",
-  "en": "",
+  "en": "...I never thought you'd pull something like that on me.",
   "ctx": "#10",
   "msg": "080d"
  },
@@ -352,7 +352,7 @@
  {
   "id": "16000:0851",
   "jp": "品切れか…",
-  "en": "",
+  "en": "Sold out, huh? Haah... That's too bad.",
   "ctx": "#10",
   "msg": "0877"
  },
@@ -373,7 +373,7 @@
  {
   "id": "16000:08a7",
   "jp": "まいどありがとう御座います。",
-  "en": "",
+  "en": "Thank you, as always! Good luck with your job.",
   "ctx": "#10",
   "msg": "08e1"
  },
@@ -394,7 +394,7 @@
  {
   "id": "16000:0907",
   "jp": "ありがと。",
-  "en": "",
+  "en": "Thanks. Alef, would it kill ya to say something like that?",
   "ctx": "#10",
   "msg": "094e"
  },
@@ -422,26 +422,26 @@
  {
   "id": "16000:0972",
   "jp": "そうだな…",
-  "en": "",
+  "en": "Good point...",
   "ctx": "#10",
   "msg": "097f"
  },
  {
   "id": "16000:09c2",
   "jp": "!0素直に言ってみる",
-  "en": "",
+  "en": "Say it straight",
   "ctx": "#E0"
  },
  {
   "id": "16000:09dd",
   "jp": "ひねって言ってみる",
-  "en": "",
+  "en": "Say it with a twist",
   "ctx": "#E0"
  },
  {
   "id": "16000:09f8",
   "jp": "考えてみる",
-  "en": "",
+  "en": "Think about it",
   "ctx": "#E0"
  },
  {
@@ -454,7 +454,7 @@
  {
   "id": "16000:0a5d",
   "jp": "!2頑張って仕事してこいよ。",
-  "en": "",
+  "en": "Good luck out there.",
   "ctx": "#10",
   "msg": "0a7a"
  },
@@ -482,7 +482,7 @@
  {
   "id": "16000:0acd",
   "jp": "どうした？",
-  "en": "",
+  "en": "What's wrong?",
   "ctx": "#10",
   "msg": "0ada"
  },
@@ -496,7 +496,7 @@
  {
   "id": "16000:0b00",
   "jp": "いや、まさか素直に言われるとは",
-  "en": "",
+  "en": "Nothing, I just never thought you'd come right out and say it.",
   "ctx": "#10",
   "msg": "0b3e"
  },
@@ -517,7 +517,7 @@
  {
   "id": "16000:0b62",
   "jp": "お前なぁ…",
-  "en": "",
+  "en": "Oh, come on...",
   "ctx": "#10",
   "msg": "0b6f"
  },
@@ -531,7 +531,7 @@
  {
   "id": "16000:0bb6",
   "jp": "!2死ぬなよ。",
-  "en": "",
+  "en": "Don't die.",
   "ctx": "#10",
   "msg": "0bc5"
  },
@@ -545,7 +545,7 @@
  {
   "id": "16000:0beb",
   "jp": "縁起でもないこと言うなよ…",
-  "en": "",
+  "en": "Don't go jinxing me...",
   "ctx": "#10",
   "msg": "0c08"
  },
@@ -573,7 +573,7 @@
  {
   "id": "16000:0c80",
   "jp": "どうしたんだよ、黙り込んで。",
-  "en": "",
+  "en": "What's with the silence?",
   "ctx": "#10",
   "msg": "0c9f"
  },
@@ -587,7 +587,7 @@
  {
   "id": "16000:0cc3",
   "jp": "………んー",
-  "en": "",
+  "en": "...Hmm.",
   "ctx": "#10",
   "msg": "0cd0"
  },
@@ -601,7 +601,7 @@
  {
   "id": "16000:0cf6",
   "jp": "わかったよ、もういいよ。",
-  "en": "",
+  "en": "Okay, okay, forget it. My mistake for expecting something clever outta you.",
   "ctx": "#10",
   "msg": "0d4b"
  },
@@ -629,7 +629,7 @@
  {
   "id": "16000:0d71",
   "jp": "さて、それじゃ行ってくるよ。",
-  "en": "",
+  "en": "Well, I'm off, then. Work hard and sell lots, ya hear?",
   "ctx": "#10",
   "msg": "0dad"
  },
@@ -650,7 +650,7 @@
  {
   "id": "16000:0dd1",
   "jp": "おう、お前も頑張ってこいよ。",
-  "en": "",
+  "en": "Yeah, you work hard, too.",
   "ctx": "#10",
   "msg": "0df0"
  },
@@ -664,7 +664,7 @@
  {
   "id": "16000:0e93",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0eae"
  },
@@ -678,7 +678,7 @@
  {
   "id": "16000:100e",
   "jp": "そういえば、",
-  "en": "",
+  "en": "Come to think of it, Althea said she could start working today, didn't she?",
   "ctx": "#10",
   "msg": "105d"
  },
@@ -706,7 +706,7 @@
  {
   "id": "16000:1081",
   "jp": "そうね。",
-  "en": "",
+  "en": "That's right. Why not have her make some healing medicine? We're about to run out.",
   "ctx": "#10",
   "msg": "10d6"
  },
@@ -734,7 +734,7 @@
  {
   "id": "16000:10fa",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Good idea. I want to see how skilled she is, too.",
   "ctx": "#10",
   "msg": "112a"
  },
@@ -755,7 +755,7 @@
  {
   "id": "16000:114e",
   "jp": "ウデの方ならきっと大丈夫よ。",
-  "en": "",
+  "en": "Oh, I'm sure her skills are fine. She's the pupil of a great master, after all!",
   "ctx": "#10",
   "msg": "1194"
  },
@@ -776,7 +776,7 @@
  {
   "id": "16000:11b8",
   "jp": "だといいんだけどね…",
-  "en": "",
+  "en": "I sure hope so...",
   "ctx": "#10",
   "msg": "11cf"
  },
@@ -790,7 +790,7 @@
  {
   "id": "16000:1358",
   "jp": "あっ、アレフさん。",
-  "en": "",
+  "en": "Oh, Alef-san. Um, could it be that you're...",
   "ctx": "#10",
   "msg": "138a"
  },
@@ -811,7 +811,7 @@
  {
   "id": "16000:13ae",
   "jp": "ひょっとして、何？",
-  "en": "",
+  "en": "Could it be that I'm what?",
   "ctx": "#10",
   "msg": "13c3"
  },
@@ -825,7 +825,7 @@
  {
   "id": "16000:13e9",
   "jp": "お仕事を頼みに",
-  "en": "",
+  "en": "Did you come to ask me to do some work?",
   "ctx": "#10",
   "msg": "1417"
  },
@@ -846,7 +846,7 @@
  {
   "id": "16000:143b",
   "jp": "そうだけど。",
-  "en": "",
+  "en": "Yeah, I did.",
   "ctx": "#10",
   "msg": "144a"
  },
@@ -860,7 +860,7 @@
  {
   "id": "16000:1470",
   "jp": "あ、ありがとうございます！",
-  "en": "",
+  "en": "Th-Thank you so much!",
   "ctx": "#10",
   "msg": "148d"
  },
@@ -874,7 +874,7 @@
  {
   "id": "16000:14b1",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#10",
   "msg": "14b8"
  },
@@ -888,7 +888,7 @@
  {
   "id": "16000:14de",
   "jp": "やっと、やっとあたしも",
-  "en": "",
+  "en": "At last... At last I can be useful, too!",
   "ctx": "#10",
   "msg": "1516"
  },
@@ -909,7 +909,7 @@
  {
   "id": "16000:153a",
   "jp": "そんなに大層な",
-  "en": "",
+  "en": "It's really not that big a deal, though.",
   "ctx": "#10",
   "msg": "156a"
  },
@@ -930,7 +930,7 @@
  {
   "id": "16000:1590",
   "jp": "それじゃ、リストを出しますね。",
-  "en": "",
+  "en": "I'll get the list out, then!",
   "ctx": "#10",
   "msg": "15b1"
  },
@@ -944,7 +944,7 @@
  {
   "id": "16000:15d7",
   "jp": "頑張って作りますね！！",
-  "en": "",
+  "en": "I'll do my very best!!",
   "ctx": "#10",
   "msg": "15f0"
  },
@@ -958,7 +958,7 @@
  {
   "id": "16000:1614",
   "jp": "ああ、頼むよ。",
-  "en": "",
+  "en": "Yeah, I'm counting on you.",
   "ctx": "#10",
   "msg": "1625"
  },
@@ -972,7 +972,7 @@
  {
   "id": "16000:177a",
   "jp": "アロアが呼んでたわよ。",
-  "en": "",
+  "en": "Aroa was calling for you.",
   "ctx": "#10",
   "msg": "1793"
  },
@@ -986,7 +986,7 @@
  {
   "id": "16000:17b7",
   "jp": "アロアが？",
-  "en": "",
+  "en": "Aroa was? Wonder what she wants.",
   "ctx": "#10",
   "msg": "17db"
  },
@@ -1007,7 +1007,7 @@
  {
   "id": "16000:17ff",
   "jp": "さぁ？",
-  "en": "",
+  "en": "Who knows? She said something about having something to show you.",
   "ctx": "#10",
   "msg": "1842"
  },
@@ -1035,7 +1035,7 @@
  {
   "id": "16000:1866",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. Wonder what it is...",
   "ctx": "#10",
   "msg": "1884"
  },
@@ -1056,7 +1056,7 @@
  {
   "id": "16000:19c1",
   "jp": "何の用なんだ。",
-  "en": "",
+  "en": "So what did you want?",
   "ctx": "#10",
   "msg": "19d2"
  },
@@ -1070,7 +1070,7 @@
  {
   "id": "16000:19f6",
   "jp": "あのね、お兄ちゃんに",
-  "en": "",
+  "en": "Um, there's something I want to show you, Onii-chan.",
   "ctx": "#10",
   "msg": "1a2c"
  },
@@ -1091,7 +1091,7 @@
  {
   "id": "16000:1a50",
   "jp": "見せたいって何を？",
-  "en": "",
+  "en": "Show me? Show me what?",
   "ctx": "#10",
   "msg": "1a65"
  },
@@ -1105,7 +1105,7 @@
  {
   "id": "16000:1a89",
   "jp": "あのね、わたしね、",
-  "en": "",
+  "en": "You know what? I've been studying magic.",
   "ctx": "#10",
   "msg": "1abd"
  },
@@ -1126,7 +1126,7 @@
  {
   "id": "16000:1ae1",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh... Now that you mention it, you did say you were interested in that.",
   "ctx": "#10",
   "msg": "1b20"
  },
@@ -1154,7 +1154,7 @@
  {
   "id": "16000:1b44",
   "jp": "まだほんの少し",
-  "en": "",
+  "en": "I've only learned a teeny bit so far, but I can finally do a spell called 'Farsight'.",
   "ctx": "#10",
   "msg": "1bbe"
  },
@@ -1182,7 +1182,7 @@
  {
   "id": "16000:1bca",
   "jp": "これはね、",
-  "en": "",
+  "en": "It's magic that lets you see how people are doing when they're way, way far away, and even talk with them.",
   "ctx": "#10",
   "msg": "1c49"
  },
@@ -1224,7 +1224,7 @@
  {
   "id": "16000:1c6d",
   "jp": "へぇ、すごいな。",
-  "en": "",
+  "en": "Wow, that's amazing.",
   "ctx": "#10",
   "msg": "1c80"
  },
@@ -1238,7 +1238,7 @@
  {
   "id": "16000:1ca4",
   "jp": "でもまだ未熟だから、",
-  "en": "",
+  "en": "But I'm still not very good, so I can't see them whenever I want, and I can't send our voices over to them.",
   "ctx": "#10",
   "msg": "1d22"
  },
@@ -1273,7 +1273,7 @@
  {
   "id": "16000:1d46",
   "jp": "それでも大したもんだよ。",
-  "en": "",
+  "en": "That's still pretty impressive.",
   "ctx": "#10",
   "msg": "1d61"
  },
@@ -1287,7 +1287,7 @@
  {
   "id": "16000:1d85",
   "jp": "ほんとう、お兄ちゃん！",
-  "en": "",
+  "en": "Really, Onii-chan!? Then do you think even I could help you out?",
   "ctx": "#10",
   "msg": "1de4"
  },
@@ -1315,7 +1315,7 @@
  {
   "id": "16000:1e08",
   "jp": "手伝い？",
-  "en": "",
+  "en": "Help me out?",
   "ctx": "#10",
   "msg": "1e13"
  },
@@ -1329,7 +1329,7 @@
  {
   "id": "16000:1e37",
   "jp": "あのね、",
-  "en": "",
+  "en": "Um, if we could see how the people using our weapons are doing, I think it'd give us an idea of what we should make next.",
   "ctx": "#10",
   "msg": "1ec6"
  },
@@ -1364,7 +1364,7 @@
  {
   "id": "16000:1ed2",
   "jp": "遠見の法を使えば",
-  "en": "",
+  "en": "And with Farsight, I can do that, so... so...",
   "ctx": "#10",
   "msg": "1f08"
  },
@@ -1385,7 +1385,7 @@
  {
   "id": "16000:1f2c",
   "jp": "ありがとう、助かるよ。",
-  "en": "",
+  "en": "Thanks. That'd be a big help.",
   "ctx": "#10",
   "msg": "1f45"
  },
@@ -1399,7 +1399,7 @@
  {
   "id": "16000:1f69",
   "jp": "お兄ちゃん…",
-  "en": "",
+  "en": "Onii-chan...",
   "ctx": "#10",
   "msg": "1f78"
  },
@@ -1413,7 +1413,7 @@
  {
   "id": "16000:1f9c",
   "jp": "じゃ、見せて貰えるか、",
-  "en": "",
+  "en": "So, can you show me? This Farsight of yours.",
   "ctx": "#10",
   "msg": "1fd6"
  },
@@ -1434,7 +1434,7 @@
  {
   "id": "16000:1ffa",
   "jp": "うん！！",
-  "en": "",
+  "en": "Okay!!",
   "ctx": "#10",
   "msg": "2005"
  },
@@ -1462,7 +1462,7 @@
  {
   "id": "16000:20b1",
   "jp": "大丈夫か？",
-  "en": "",
+  "en": "Are you all right?",
   "ctx": "#10",
   "msg": "20be"
  },
@@ -1476,7 +1476,7 @@
  {
   "id": "16000:20e2",
   "jp": "えっ、だ、大丈夫だよ。",
-  "en": "",
+  "en": "Huh? I-I'm fine. I'm just a little tired. Magic really wears you out.",
   "ctx": "#10",
   "msg": "213f"
  },
@@ -1504,7 +1504,7 @@
  {
   "id": "16000:2163",
   "jp": "あんまり無理するなよ。",
-  "en": "",
+  "en": "Don't push yourself too hard.",
   "ctx": "#10",
   "msg": "217c"
  },
@@ -1518,7 +1518,7 @@
  {
   "id": "16000:21a0",
   "jp": "うん。",
-  "en": "",
+  "en": "Okay.",
   "ctx": "#10",
   "msg": "21a9"
  }

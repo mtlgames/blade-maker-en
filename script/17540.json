@@ -9,7 +9,7 @@
  {
   "id": "17540:00ff",
   "jp": "見事な手際だったらしいな。",
-  "en": "",
+  "en": "I hear it was superbly done.",
   "ctx": "#10",
   "msg": "011c"
  },
@@ -37,7 +37,7 @@
  {
   "id": "17540:0171",
   "jp": "敵が大勢であったにも関わらず、",
-  "en": "",
+  "en": "Bren tells me you did splendid work, even though you were greatly outnumbered.",
   "ctx": "#10",
   "msg": "01ca"
  },
@@ -79,7 +79,7 @@
  {
   "id": "17540:021f",
   "jp": "どうかしたのかね？",
-  "en": "",
+  "en": "Is something the matter?",
   "ctx": "#10",
   "msg": "0234"
  },
@@ -93,7 +93,7 @@
  {
   "id": "17540:025c",
   "jp": "一つ、お聞きしたいことが",
-  "en": "",
+  "en": "There is one thing I would like to ask you.",
   "ctx": "#10",
   "msg": "028a"
  },
@@ -114,7 +114,7 @@
  {
   "id": "17540:02ae",
   "jp": "なんだね。",
-  "en": "",
+  "en": "And what is that?",
   "ctx": "#10",
   "msg": "02bb"
  },
@@ -128,7 +128,7 @@
  {
   "id": "17540:02e3",
   "jp": "いったい何を企んでいるのです？",
-  "en": "",
+  "en": "What exactly are you plotting?",
   "ctx": "#10",
   "msg": "0304"
  },
@@ -142,7 +142,7 @@
  {
   "id": "17540:0328",
   "jp": "企む？",
-  "en": "",
+  "en": "Plotting?",
   "ctx": "#10",
   "msg": "0331"
  },
@@ -156,7 +156,7 @@
  {
   "id": "17540:0359",
   "jp": "バスク様がやっていることは",
-  "en": "",
+  "en": "Is what you are doing, Bask-sama, truly for the sake of the royal house? That is what I ask.",
   "ctx": "#10",
   "msg": "03ae"
  },
@@ -184,7 +184,7 @@
  {
   "id": "17540:03d2",
   "jp": "私を疑うのかね。",
-  "en": "",
+  "en": "Do you doubt me?",
   "ctx": "#10",
   "msg": "03e5"
  },
@@ -205,7 +205,7 @@
  {
   "id": "17540:0422",
   "jp": "いえ、ただ確かめたいだけです。",
-  "en": "",
+  "en": "No. I only wish to be certain. Whether what I am doing truly serves the royal house...",
   "ctx": "#10",
   "msg": "048f"
  },
@@ -233,7 +233,7 @@
  {
   "id": "17540:04b3",
   "jp": "答える必要はないな。",
-  "en": "",
+  "en": "There is no need for me to answer that. You have only to follow my orders.",
   "ctx": "#10",
   "msg": "0506"
  },
@@ -254,7 +254,7 @@
  {
   "id": "17540:0512",
   "jp": "意思を持った道具がどうなるか、",
-  "en": "",
+  "en": "What becomes of a tool with a will of its own? I believe you know that from bitter experience.",
   "ctx": "#10",
   "msg": "0577"
  },
@@ -282,7 +282,7 @@
  {
   "id": "17540:059f",
   "jp": "し、しかし…",
-  "en": "",
+  "en": "B-But...",
   "ctx": "#10",
   "msg": "05ae"
  },
@@ -296,7 +296,7 @@
  {
   "id": "17540:05d2",
   "jp": "納得がいかないかね。",
-  "en": "",
+  "en": "Are you not satisfied?",
   "ctx": "#10",
   "msg": "05e9"
  },
@@ -324,7 +324,7 @@
  {
   "id": "17540:063e",
   "jp": "そうか、仕方がないな。",
-  "en": "",
+  "en": "I see. A pity. Bren, it is just as you said.",
   "ctx": "#10",
   "msg": "067e"
  },
@@ -345,7 +345,7 @@
  {
   "id": "17540:06a2",
   "jp": "残念だよ、ラスティン。",
-  "en": "",
+  "en": "What a shame, Lasting. And here I thought you were a bit smarter than that.",
   "ctx": "#10",
   "msg": "06f1"
  },
@@ -373,7 +373,7 @@
  {
   "id": "17540:0719",
   "jp": "どういう意味だ？",
-  "en": "",
+  "en": "What do you mean?",
   "ctx": "#10",
   "msg": "072c"
  },
@@ -387,7 +387,7 @@
  {
   "id": "17540:0750",
   "jp": "もうあんたは脚をつっこんじ",
-  "en": "",
+  "en": "You've already stuck your foot in, see. And once you've done that, there's nothing left but to sink. So quit your useless struggling.",
   "ctx": "#10",
   "msg": "07dd"
  },
@@ -443,7 +443,7 @@
  {
   "id": "17540:0832",
   "jp": "疑いをもっちまった以上、",
-  "en": "",
+  "en": "The moment you started having doubts, you lost all your value as a tool. Nobody needs you anymore.",
   "ctx": "#10",
   "msg": "08a6"
  },
@@ -485,7 +485,7 @@
  {
   "id": "17540:08e3",
   "jp": "王家のためなどではなかったの",
-  "en": "",
+  "en": "So it was never for the sake of the royal house.",
   "ctx": "#10",
   "msg": "0911"
  },
@@ -506,7 +506,7 @@
  {
   "id": "17540:0935",
   "jp": "馬鹿を言うな。",
-  "en": "",
+  "en": "Do not be absurd. All my plans are made with the royal house in mind.",
   "ctx": "#10",
   "msg": "0984"
  },
@@ -527,7 +527,7 @@
  {
   "id": "17540:0990",
   "jp": "これからのダーラントを支えて",
-  "en": "",
+  "en": "The one fit to uphold Daland from here on is not a weakling like my brother. It is I.",
   "ctx": "#10",
   "msg": "0a0a"
  },
@@ -555,7 +555,7 @@
  {
   "id": "17540:0a16",
   "jp": "私が王になればデスピナを滅ぼし",
-  "en": "",
+  "en": "When I am king, I will destroy Despina and build a single, united nation on this continent.",
   "ctx": "#10",
   "msg": "0a6f"
  },
@@ -576,7 +576,7 @@
  {
   "id": "17540:0a7b",
   "jp": "そうなってこそ、",
-  "en": "",
+  "en": "Only then will the royal house know true prosperity.",
   "ctx": "#10",
   "msg": "0ab3"
  },
@@ -611,7 +611,7 @@
  {
   "id": "17540:0b08",
   "jp": "あんたの働きはバスク様の計画に",
-  "en": "",
+  "en": "The work you did was a very great help to Bask-sama's plan.",
   "ctx": "#10",
   "msg": "0b4c"
  },
@@ -625,7 +625,7 @@
  {
   "id": "17540:0b58",
   "jp": "政敵であったアディル、",
-  "en": "",
+  "en": "Adil, his political rival. The peace mission from Despina...",
   "ctx": "#10",
   "msg": "0b94"
  },
@@ -639,7 +639,7 @@
  {
   "id": "17540:0ba0",
   "jp": "こいつらを殺してくれただけで、",
-  "en": "",
+  "en": "Just by killing them for us, you opened up a huge rift between Daland and Despina.",
   "ctx": "#10",
   "msg": "0c01"
  },
@@ -660,7 +660,7 @@
  {
   "id": "17540:0c0d",
   "jp": "戦争が始まれば和平派の連中は",
-  "en": "",
+  "en": "Once war breaks out, the peace party will fall from power. And that includes our present king. And then...",
   "ctx": "#10",
   "msg": "0c71"
  },
@@ -695,7 +695,7 @@
  {
   "id": "17540:0c95",
   "jp": "喋りすぎだ。",
-  "en": "",
+  "en": "You talk too much. Clean this up, and be quick about it.",
   "ctx": "#10",
   "msg": "0cc1"
  },
@@ -716,7 +716,7 @@
  {
   "id": "17540:0ce5",
   "jp": "承知しました。",
-  "en": "",
+  "en": "As you command.",
   "ctx": "#10",
   "msg": "0cf6"
  },
@@ -730,7 +730,7 @@
  {
   "id": "17540:0ec4",
   "jp": "さよならだ、ラスティン。",
-  "en": "",
+  "en": "Farewell, Lasting.",
   "ctx": "#10",
   "msg": "0edf"
  },
@@ -744,7 +744,7 @@
  {
   "id": "17540:104a",
   "jp": "ば、ばかな…",
-  "en": "",
+  "en": "Im-Impossible...",
   "ctx": "#10",
   "msg": "1059"
  },
@@ -772,7 +772,7 @@
  {
   "id": "17540:10ae",
   "jp": "お、おのれっ…",
-  "en": "",
+  "en": "C-Curse you...",
   "ctx": "#10",
   "msg": "10bf"
  },
@@ -800,7 +800,7 @@
  {
   "id": "17540:11b8",
   "jp": "お、おのれ………",
-  "en": "",
+  "en": "C-Curse you... To end in a place like this...",
   "ctx": "#30",
   "msg": "11e4"
  },
@@ -835,7 +835,7 @@
  {
   "id": "17540:1239",
   "jp": "ぐふっ…",
-  "en": "",
+  "en": "Guhh...",
   "ctx": "#30",
   "msg": "1244"
  },
@@ -849,7 +849,7 @@
  {
   "id": "17540:126c",
   "jp": "………",
-  "en": "",
+  "en": "...Why...?",
   "ctx": "#30",
   "msg": "128a"
  },
@@ -870,7 +870,7 @@
  {
   "id": "17540:13d4",
   "jp": "待てっ！！",
-  "en": "",
+  "en": "Halt!!",
   "ctx": "#10",
   "msg": "13e1"
  },
@@ -884,7 +884,7 @@
  {
   "id": "17540:1462",
   "jp": "おとなしく観念しろっ！",
-  "en": "",
+  "en": "Give yourself up quietly!",
   "ctx": "#10",
   "msg": "147b"
  },
@@ -898,7 +898,7 @@
  {
   "id": "17540:14a3",
   "jp": "城の連中か。",
-  "en": "",
+  "en": "Men from the castle. Have you come to arrest me?",
   "ctx": "#10",
   "msg": "14d1"
  },
@@ -919,7 +919,7 @@
  {
   "id": "17540:14f1",
   "jp": "ふざけたことを…",
-  "en": "",
+  "en": "Don't give us that... Do you have any idea what you've done!",
   "ctx": "#10",
   "msg": "153a"
  },
@@ -940,7 +940,7 @@
  {
   "id": "17540:1546",
   "jp": "王族殺しがどれだけ重罪か",
-  "en": "",
+  "en": "Do you know how grave a crime it is to kill a royal!!",
   "ctx": "#10",
   "msg": "157e"
  },
@@ -968,7 +968,7 @@
  {
   "id": "17540:15bb",
   "jp": "反逆者を始末しただけだ。",
-  "en": "",
+  "en": "I only disposed of a traitor. For His Majesty's sake.",
   "ctx": "#10",
   "msg": "15ef"
  },
@@ -989,7 +989,7 @@
  {
   "id": "17540:160f",
   "jp": "いいたいことは後で聞く。",
-  "en": "",
+  "en": "We'll hear what you have to say later. For now, you're coming with us.",
   "ctx": "#10",
   "msg": "164f"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "17540:1696",
   "jp": "いいだろう、好きにしろ。",
-  "en": "",
+  "en": "Very well. Do as you like.",
   "ctx": "#10",
   "msg": "16b1"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "17540:1853",
   "jp": "断る。",
-  "en": "",
+  "en": "I refuse.",
   "ctx": "#10",
   "msg": "185c"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "17540:187c",
   "jp": "そうか。",
-  "en": "",
+  "en": "I see. Then we'll take you by force.",
   "ctx": "#10",
   "msg": "18ac"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "17540:18d4",
   "jp": "やれるものならやってみろ、",
-  "en": "",
+  "en": "Try it, boy, if you think you can.",
   "ctx": "#10",
   "msg": "1900"
  },

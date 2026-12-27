@@ -2,43 +2,43 @@
  {
   "id": "19010:0058",
   "jp": "!0#70マッシュ@!2#10P1さっそくとりかかるぜ！",
-  "en": "",
+  "en": "I'll get right on it!",
   "msg": "0086"
  },
  {
   "id": "19010:0099",
   "jp": "!0#70@!2#10P1I0の完成はD0日後だ…！",
-  "en": "",
+  "en": "{I0}... Days till it's done: {D0}!",
   "msg": "00bf"
  },
  {
   "id": "19010:00cf",
   "jp": "!0#70マッシュ@!2#10P1…どうしたんだ？",
-  "en": "",
+  "en": "...What's the matter?",
   "msg": "00f7"
  },
  {
   "id": "19010:0115",
   "jp": "!0#70オルテガ@!2#10P2新しい防具をつくるのですね？",
-  "en": "",
+  "en": "Some new armor, is it?",
   "msg": "0149"
  },
  {
   "id": "19010:0176",
   "jp": "!0#70オルテガ@!2#10P2今日中に作業に入りますよ。",
-  "en": "",
+  "en": "I'll get started on it before the day's out.",
   "msg": "01a8"
  },
  {
   "id": "19010:01b9",
   "jp": "!0#70オルテガ@!2#10P1I1ですか？@D1日後にまたきてください。",
-  "en": "",
+  "en": "{I1}, is it? Come back later. Days needed: {D1}.",
   "msg": "01f6"
  },
  {
   "id": "19010:0207",
   "jp": "!0#70オルテガ@!2#10P1欲しいものが決まったらまた来てください。",
-  "en": "",
+  "en": "Come back once you've decided what you want.",
   "msg": "0247"
  },
  {

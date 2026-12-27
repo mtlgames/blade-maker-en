@@ -9,7 +9,7 @@
  {
   "id": "18520:0162",
   "jp": "ここでしばらくお待ち下さい。",
-  "en": "",
+  "en": "Please wait here a moment.",
   "ctx": "#10",
   "msg": "0181"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18520:01fb",
   "jp": "久しぶりだな、フォード君。",
-  "en": "",
+  "en": "It has been a long time, Ford-kun. Though I don't suppose you remember me.",
   "ctx": "#10",
   "msg": "0252"
  },
@@ -44,7 +44,7 @@
  {
   "id": "18520:025e",
   "jp": "最後に会ったのは、",
-  "en": "",
+  "en": "The last time we met, you were still a small child.",
   "ctx": "#10",
   "msg": "0298"
  },
@@ -65,7 +65,7 @@
  {
   "id": "18520:02be",
   "jp": "父と母からデュラン様のことは",
-  "en": "",
+  "en": "Father and Mother often spoke of you, Duran-sama. I understand you did a great deal for my father while he was alive.",
   "ctx": "#10",
   "msg": "0330"
  },
@@ -100,7 +100,7 @@
  {
   "id": "18520:0356",
   "jp": "世話になったのは私の方だ。",
-  "en": "",
+  "en": "It was he who did a great deal for me. I owe your father, Lord Rion, a debt I can never repay.",
   "ctx": "#10",
   "msg": "03b9"
  },
@@ -128,7 +128,7 @@
  {
   "id": "18520:03df",
   "jp": "ありがたいお言葉です、",
-  "en": "",
+  "en": "You're very kind. My father would be glad to hear it.",
   "ctx": "#10",
   "msg": "041b"
  },
@@ -149,7 +149,7 @@
  {
   "id": "18520:0441",
   "jp": "しかし立派な若者になったな。",
-  "en": "",
+  "en": "But what a fine young man you've become. Far more handsome than Rion was in his youth.",
   "ctx": "#10",
   "msg": "0498"
  },
@@ -177,7 +177,7 @@
  {
   "id": "18520:04be",
   "jp": "思い出話をするために",
-  "en": "",
+  "en": "Did you call me here to share old memories?",
   "ctx": "#10",
   "msg": "04f2"
  },
@@ -198,7 +198,7 @@
  {
   "id": "18520:0518",
   "jp": "そうではない。",
-  "en": "",
+  "en": "No, I did not.",
   "ctx": "#10",
   "msg": "0529"
  },
@@ -219,7 +219,7 @@
  {
   "id": "18520:0564",
   "jp": "どうされました？",
-  "en": "",
+  "en": "Is something the matter?",
   "ctx": "#10",
   "msg": "0577"
  },
@@ -233,7 +233,7 @@
  {
   "id": "18520:059d",
   "jp": "これから君に話すことは",
-  "en": "",
+  "en": "What I am about to tell you must not leave this room. It concerns affairs of state.",
   "ctx": "#10",
   "msg": "05f0"
  },
@@ -261,7 +261,7 @@
  {
   "id": "18520:0616",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, sir.",
   "ctx": "#10",
   "msg": "061f"
  },
@@ -275,7 +275,7 @@
  {
   "id": "18520:0645",
   "jp": "昨日の夜のことだ、",
-  "en": "",
+  "en": "Last night, my daughter Lydia was abducted.",
   "ctx": "#10",
   "msg": "067d"
  },
@@ -289,7 +289,7 @@
  {
   "id": "18520:0689",
   "jp": "犯人の目星はついている。",
-  "en": "",
+  "en": "I have a fair idea who did it. The war party, most likely.",
   "ctx": "#10",
   "msg": "06c9"
  },
@@ -310,7 +310,7 @@
  {
   "id": "18520:06ef",
   "jp": "主戦派？",
-  "en": "",
+  "en": "The war party?",
   "ctx": "#10",
   "msg": "06fa"
  },
@@ -324,7 +324,7 @@
  {
   "id": "18520:0720",
   "jp": "デスピナとの和平に",
-  "en": "",
+  "en": "Those who are opposed to peace with Despina.",
   "ctx": "#10",
   "msg": "0752"
  },
@@ -338,7 +338,7 @@
  {
   "id": "18520:075e",
   "jp": "君も知っているとは思うが、",
-  "en": "",
+  "en": "As I'm sure you know, ten years ago our country signed an armistice with Despina, and won the peace and prosperity we have today.",
   "ctx": "#10",
   "msg": "07dc"
  },
@@ -366,7 +366,7 @@
  {
   "id": "18520:07e8",
   "jp": "だが、人というのは時が経つと",
-  "en": "",
+  "en": "But as time goes by, people forget the pain, you see.",
   "ctx": "#10",
   "msg": "0826"
  },
@@ -380,7 +380,7 @@
  {
   "id": "18520:0832",
   "jp": "最近は停戦条約を破棄し、",
-  "en": "",
+  "en": "Of late, some have begun to insist we scrap the armistice and reopen the war with Despina. The knights and other military men above all.",
   "ctx": "#10",
   "msg": "08b6"
  },
@@ -408,7 +408,7 @@
  {
   "id": "18520:08c2",
   "jp": "戦争が無くなり、",
-  "en": "",
+  "en": "With no more war, the military men have no work, so they too are growing desperate.",
   "ctx": "#10",
   "msg": "091b"
  },
@@ -436,7 +436,7 @@
  {
   "id": "18520:0941",
   "jp": "では、デュラン様は和平派で、",
-  "en": "",
+  "en": "Then you're of the peace party, Duran-sama, and to overturn that, the war party took your daughter...",
   "ctx": "#10",
   "msg": "099a"
  },
@@ -464,7 +464,7 @@
  {
   "id": "18520:09c0",
   "jp": "簡単に言ってしまえば",
-  "en": "",
+  "en": "To put it simply, yes.",
   "ctx": "#10",
   "msg": "09f0"
  },
@@ -478,7 +478,7 @@
  {
   "id": "18520:09fc",
   "jp": "無駄なことをするものだ。",
-  "en": "",
+  "en": "It is a futile thing to do. I am not such a fool as to bend the fate of the nation because my daughter has been taken.",
   "ctx": "#10",
   "msg": "0a70"
  },
@@ -506,7 +506,7 @@
  {
   "id": "18520:0a7c",
   "jp": "まもなくデスピナとの会談が",
-  "en": "",
+  "en": "Talks with Despina will soon be held. Talks to conclude a permanent peace treaty.",
   "ctx": "#10",
   "msg": "0ae6"
  },
@@ -541,7 +541,7 @@
  {
   "id": "18520:0b0c",
   "jp": "それが成功すれば両国に真の",
-  "en": "",
+  "en": "And if they succeed, true peace will come to both countries.",
   "ctx": "#10",
   "msg": "0b48"
  },
@@ -562,7 +562,7 @@
  {
   "id": "18520:0b6e",
   "jp": "そうだ。",
-  "en": "",
+  "en": "Yes. If these talks succeed, we can at long last bring lasting peace to the continent.",
   "ctx": "#10",
   "msg": "0bdc"
  },
@@ -590,7 +590,7 @@
  {
   "id": "18520:0be8",
   "jp": "これを無事に成功させるためなら",
-  "en": "",
+  "en": "To see them through safely, some sacrifice is unavoidable. There is no other way. So I tried to convince myself.",
   "ctx": "#10",
   "msg": "0c68"
  },
@@ -618,7 +618,7 @@
  {
   "id": "18520:0c74",
   "jp": "だが、私はこの国の宰相であると",
-  "en": "",
+  "en": "But I am this country's chancellor, and also that girl's father.",
   "ctx": "#10",
   "msg": "0cba"
  },
@@ -632,7 +632,7 @@
  {
   "id": "18520:0cc6",
   "jp": "………",
-  "en": "",
+  "en": "...I want to rescue her, whatever it takes. But there is no one in the castle I can trust.",
   "ctx": "#10",
   "msg": "0d26"
  },
@@ -667,7 +667,7 @@
  {
   "id": "18520:0d4c",
   "jp": "それで私を？",
-  "en": "",
+  "en": "And so you sent for me?",
   "ctx": "#10",
   "msg": "0d5b"
  },
@@ -681,7 +681,7 @@
  {
   "id": "18520:0d81",
   "jp": "そうだ。",
-  "en": "",
+  "en": "Yes. I know full well that it is a selfish request.",
   "ctx": "#10",
   "msg": "0dc2"
  },
@@ -702,7 +702,7 @@
  {
   "id": "18520:0dce",
   "jp": "だが、かつて君の父上の",
-  "en": "",
+  "en": "But would you indulge a man who was once your father's best friend?",
   "ctx": "#10",
   "msg": "0e27"
  },
@@ -730,7 +730,7 @@
  {
   "id": "18520:0e4d",
   "jp": "父がこの場にいたら",
-  "en": "",
+  "en": "If my father were here, I expect he would be angry.",
   "ctx": "#10",
   "msg": "0e7d"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18520:0e89",
   "jp": "親友の苦境を救うのは当たり前だ",
-  "en": "",
+  "en": "\"It's only natural to help a best friend in trouble! A request? Why must you be so distant!?\" That's what he would say.",
   "ctx": "#10",
   "msg": "0efd"
  },
@@ -793,7 +793,7 @@
  {
   "id": "18520:0f52",
   "jp": "娘さんが連れ去られたのは",
-  "en": "",
+  "en": "Do you know roughly where your daughter was taken?",
   "ctx": "#10",
   "msg": "0f92"
  },
@@ -814,7 +814,7 @@
  {
   "id": "18520:0fb8",
   "jp": "やってくれるのか！",
-  "en": "",
+  "en": "You will do it!? I can't tha--",
   "ctx": "#10",
   "msg": "0fdc"
  },
@@ -835,7 +835,7 @@
  {
   "id": "18520:1002",
   "jp": "礼も何もいりません。",
-  "en": "",
+  "en": "I need no thanks, nor anything else. I'm only doing what is right.",
   "ctx": "#10",
   "msg": "103c"
  },
@@ -849,7 +849,7 @@
  {
   "id": "18520:1048",
   "jp": "親友の息子として。",
-  "en": "",
+  "en": "As the son of your best friend.",
   "ctx": "#10",
   "msg": "105d"
  },
@@ -863,7 +863,7 @@
  {
   "id": "18520:1083",
   "jp": "………",
-  "en": "",
+  "en": "...I have a good idea where she is. An old castle deep in the Alkia Mountains.",
   "ctx": "#10",
   "msg": "10eb"
  },
@@ -898,7 +898,7 @@
  {
   "id": "18520:1111",
   "jp": "娘さんは必ず救い出します。",
-  "en": "",
+  "en": "I will rescue your daughter without fail. In return...",
   "ctx": "#10",
   "msg": "1143"
  },
@@ -919,7 +919,7 @@
  {
   "id": "18520:1169",
   "jp": "そのかわり？",
-  "en": "",
+  "en": "In return?",
   "ctx": "#10",
   "msg": "1178"
  },
@@ -933,7 +933,7 @@
  {
   "id": "18520:119e",
   "jp": "会談を必ず成功させて下さい。",
-  "en": "",
+  "en": "Please make the talks succeed, whatever it takes. That would make my father happy too.",
   "ctx": "#10",
   "msg": "11de"
  },
@@ -954,7 +954,7 @@
  {
   "id": "18520:1204",
   "jp": "分かった。",
-  "en": "",
+  "en": "Very well. I will make them succeed, without fail.",
   "ctx": "#10",
   "msg": "122c"
  },
@@ -975,7 +975,7 @@
  {
   "id": "18520:1252",
   "jp": "それでは。",
-  "en": "",
+  "en": "I'll be on my way, then.",
   "ctx": "#10",
   "msg": "125f"
  },
@@ -989,14 +989,14 @@
  {
   "id": "18520:141b",
   "jp": "そろそろ廃城が見えてくる筈だ…",
-  "en": "",
+  "en": "The ruined castle should be coming into view soon...",
   "ctx": "#10",
   "msg": "143c"
  },
  {
   "id": "18520:1448",
   "jp": "人の声？",
-  "en": "",
+  "en": "Voices?",
   "ctx": "#10",
   "msg": "1453"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "18520:14b5",
   "jp": "面倒かけやがって、",
-  "en": "",
+  "en": "Damn nuisance. We went easy on ya 'cause you're a woman, and that was our mistake.",
   "ctx": "#10",
   "msg": "1500"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "18520:1522",
   "jp": "こんなとこまで逃げるとはな。",
-  "en": "",
+  "en": "Can't believe she made it this far. The village is just up ahead. All this grief, thanks to some idiot droolin' over a woman.",
   "ctx": "#10",
   "msg": "15aa"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "18520:15cc",
   "jp": "なんだとてめえ、",
-  "en": "",
+  "en": "What was that, you bastard? Say that again.",
   "ctx": "#10",
   "msg": "15fc"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "18520:161e",
   "jp": "おおかた色仕掛けでもやられて",
-  "en": "",
+  "en": "Bet she used her charms on ya and you let her outta the cell, right? How else does she get out of a locked room?",
   "ctx": "#10",
   "msg": "16a2"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "18520:16c4",
   "jp": "う、うるせえ、",
-  "en": "",
+  "en": "Sh-Shut up! The lock was broken before I knew it, and that's how she got away!",
   "ctx": "#10",
   "msg": "171f"
  },
@@ -1164,7 +1164,7 @@
  {
   "id": "18520:1741",
   "jp": "ガキでももう少し気の利いた",
-  "en": "",
+  "en": "Even a brat could come up with a better excuse. Well, whatever. They'll decide what to do with ya once we're back.",
   "ctx": "#10",
   "msg": "17b9"
  },
@@ -1199,7 +1199,7 @@
  {
   "id": "18520:17db",
   "jp": "く、くそっ、お前のせいだ。",
-  "en": "",
+  "en": "D-Damn it, this is your fault. If you'd just stayed in that cell...",
   "ctx": "#10",
   "msg": "1819"
  },
@@ -1220,7 +1220,7 @@
  {
   "id": "18520:183f",
   "jp": "騎士がご婦人に手を上げては",
-  "en": "",
+  "en": "A knight must never raise his hand to a lady.",
   "ctx": "#10",
   "msg": "1873"
  },
@@ -1241,7 +1241,7 @@
  {
   "id": "18520:18e9",
   "jp": "誰だ！！",
-  "en": "",
+  "en": "Who's there!?",
   "ctx": "#10",
   "msg": "18f4"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "18520:195a",
   "jp": "あなた方にその鎧はふさわしく",
-  "en": "",
+  "en": "That armor does not become you. As you are, you only disgrace the name of the knights of Daland.",
   "ctx": "#10",
   "msg": "19d2"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "18520:19f4",
   "jp": "なんだ、貴様は。",
-  "en": "",
+  "en": "Who the hell are you?",
   "ctx": "#10",
   "msg": "1a07"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "18520:1a2d",
   "jp": "外道に名乗る名などありません。",
-  "en": "",
+  "en": "I have no name to give to fiends.",
   "ctx": "#10",
   "msg": "1a4e"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "18520:1a70",
   "jp": "死にたいらしいな、若造。",
-  "en": "",
+  "en": "You must wanna die, whelp.",
   "ctx": "#10",
   "msg": "1a8b"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "18520:1bcb",
   "jp": "助けていただいて",
-  "en": "",
+  "en": "Thank you so much for saving me. My name is Lydia.",
   "ctx": "#10",
   "msg": "1c1e"
  },
@@ -1360,14 +1360,14 @@
  {
   "id": "18520:1c44",
   "jp": "リディア…",
-  "en": "",
+  "en": "Lydia...",
   "ctx": "#10",
   "msg": "1c51"
  },
  {
   "id": "18520:1c5d",
   "jp": "ひょっとしてデュラン様の？",
-  "en": "",
+  "en": "Might you be Duran-sama's...?",
   "ctx": "#10",
   "msg": "1c7a"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "18520:1c9e",
   "jp": "父のことをご存じなのですか？",
-  "en": "",
+  "en": "Do you know my father?",
   "ctx": "#10",
   "msg": "1cbd"
  },
@@ -1395,7 +1395,7 @@
  {
   "id": "18520:1ce3",
   "jp": "私はフォード。",
-  "en": "",
+  "en": "My name is Ford. Duran-sama asked me to come and rescue you.",
   "ctx": "#10",
   "msg": "1d38"
  },
@@ -1423,7 +1423,7 @@
  {
   "id": "18520:1d5c",
   "jp": "お父様が…",
-  "en": "",
+  "en": "Father did...",
   "ctx": "#10",
   "msg": "1d69"
  },
@@ -1437,7 +1437,7 @@
  {
   "id": "18520:1d8f",
   "jp": "しかし流石はデュラン様のご息女。",
-  "en": "",
+  "en": "But I'd expect no less of Duran-sama's daughter. To think you escaped on your own.",
   "ctx": "#10",
   "msg": "1dd1"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "18520:1df5",
   "jp": "運が良かっただけです。",
-  "en": "",
+  "en": "I was merely lucky. If you had not come, Ford-sama...",
   "ctx": "#10",
   "msg": "1e42"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "18520:1e68",
   "jp": "では早くダーラントへ",
-  "en": "",
+  "en": "Now, let us hurry back to Daland. Duran-sama is worried about you.",
   "ctx": "#10",
   "msg": "1ebb"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "18520:1f02",
   "jp": "待って下さい。",
-  "en": "",
+  "en": "Please wait.",
   "ctx": "#10",
   "msg": "1f13"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "18520:1f5c",
   "jp": "どうしました？",
-  "en": "",
+  "en": "What is it?",
   "ctx": "#10",
   "msg": "1f6d"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "18520:1f91",
   "jp": "反乱した騎士達は、",
-  "en": "",
+  "en": "The knights who rebelled are still inside the ruined castle. If we go now, we may be able to take them by surprise.",
   "ctx": "#10",
   "msg": "2009"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "18520:2015",
   "jp": "城までは私が案内します。",
-  "en": "",
+  "en": "I will guide you to the castle. Could you not find some way to defeat those knights?",
   "ctx": "#10",
   "msg": "2074"
  },
@@ -1612,7 +1612,7 @@
  {
   "id": "18520:20c7",
   "jp": "ここで彼らを逃がしては、",
-  "en": "",
+  "en": "If we let them escape now, they may stand in my father's way again.",
   "ctx": "#10",
   "msg": "2116"
  },
@@ -1640,7 +1640,7 @@
  {
   "id": "18520:213c",
   "jp": "不意をついても",
-  "en": "",
+  "en": "Even if we surprise them, there's no guarantee we'll win.",
   "ctx": "#10",
   "msg": "216e"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "18520:2192",
   "jp": "勝てます。",
-  "en": "",
+  "en": "We can win. Justice is on our side.",
   "ctx": "#10",
   "msg": "21c6"
  },
@@ -1689,7 +1689,7 @@
  {
   "id": "18520:2201",
   "jp": "分かりました、やりましょう。",
-  "en": "",
+  "en": "Very well, let's do it. However, you are to go home, Lydia-sama.",
   "ctx": "#10",
   "msg": "225a"
  },
@@ -1717,7 +1717,7 @@
  {
   "id": "18520:227e",
   "jp": "なぜです？",
-  "en": "",
+  "en": "But why?",
   "ctx": "#10",
   "msg": "228b"
  },
@@ -1731,7 +1731,7 @@
  {
   "id": "18520:22b1",
   "jp": "ご婦人を危険な目にあわせる",
-  "en": "",
+  "en": "I can't put a lady in harm's way.",
   "ctx": "#10",
   "msg": "22e9"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "18520:230d",
   "jp": "でも。",
-  "en": "",
+  "en": "But...",
   "ctx": "#10",
   "msg": "2316"
  },
@@ -1766,7 +1766,7 @@
  {
   "id": "18520:233c",
   "jp": "言うことを",
-  "en": "",
+  "en": "If you won't do as I say, then I will have you return to Daland together with me.",
   "ctx": "#10",
   "msg": "23a6"
  },
@@ -1808,7 +1808,7 @@
  {
   "id": "18520:23df",
   "jp": "分かりました。",
-  "en": "",
+  "en": "I understand.",
   "ctx": "#10",
   "msg": "23f0"
  },
@@ -1822,7 +1822,7 @@
  {
   "id": "18520:2416",
   "jp": "ここをまっすぐにいけば",
-  "en": "",
+  "en": "Go straight on from here and you'll come to a village. Once you're there, you'll be safe.",
   "ctx": "#10",
   "msg": "2467"
  },
@@ -1843,7 +1843,7 @@
  {
   "id": "18520:2473",
   "jp": "早く帰ってデュラン様を",
-  "en": "",
+  "en": "Please hurry home and set Duran-sama's mind at ease.",
   "ctx": "#10",
   "msg": "24ad"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "18520:24d1",
   "jp": "はい…",
-  "en": "",
+  "en": "Yes...",
   "ctx": "#10",
   "msg": "24da"
  },
@@ -1878,7 +1878,7 @@
  {
   "id": "18520:26c9",
   "jp": "女一人まともにあつかえんとはな",
-  "en": "",
+  "en": "You cannot even handle one woman properly. I am appalled.",
   "ctx": "#10",
   "msg": "2703"
  },
@@ -1899,7 +1899,7 @@
  {
   "id": "18520:2723",
   "jp": "女の足だ、",
-  "en": "",
+  "en": "She is on foot, and a woman. She cannot get far. We will have her soon enough.",
   "ctx": "#10",
   "msg": "276a"
  },
@@ -1927,7 +1927,7 @@
  {
   "id": "18520:278c",
   "jp": "そう願いたいな。",
-  "en": "",
+  "en": "I do hope so. We went to great pains to abduct her. I would hate to see them wasted.",
   "ctx": "#10",
   "msg": "27e7"
  },
@@ -1955,7 +1955,7 @@
  {
   "id": "18520:2807",
   "jp": "あの女に逃げられては我らの",
-  "en": "",
+  "en": "If that woman escapes, our plan falls apart as well. We will never let her get away.",
   "ctx": "#10",
   "msg": "285c"
  },
@@ -1983,7 +1983,7 @@
  {
   "id": "18520:287e",
   "jp": "捕まえたら首輪でもして",
-  "en": "",
+  "en": "When you catch her, put a collar on her and cut the tendons in her legs. She is a hostage we won't need once this is over. No call to be gentle.",
   "ctx": "#10",
   "msg": "2906"
  },
@@ -2018,7 +2018,7 @@
  {
   "id": "18520:2926",
   "jp": "そうだな、考えておこう。",
-  "en": "",
+  "en": "True. I'll consider it.",
   "ctx": "#10",
   "msg": "2941"
  },
@@ -2032,7 +2032,7 @@
  {
   "id": "18520:2963",
   "jp": "では我々はダーラントに戻る。",
-  "en": "",
+  "en": "We are returning to Daland, then. There is the next plan to see to.",
   "ctx": "#10",
   "msg": "29a1"
  },
@@ -2053,7 +2053,7 @@
  {
   "id": "18520:29c1",
   "jp": "ああ。",
-  "en": "",
+  "en": "Right.",
   "ctx": "#10",
   "msg": "29ca"
  },
@@ -2067,7 +2067,7 @@
  {
   "id": "18520:2a6e",
   "jp": "狂信者が…",
-  "en": "",
+  "en": "Damned fanatic...",
   "ctx": "#10",
   "msg": "2a7b"
  },
@@ -2081,7 +2081,7 @@
  {
   "id": "18520:2a9b",
   "jp": "大変です！！！",
-  "en": "",
+  "en": "Sir! We've got trouble!!!",
   "ctx": "#10",
   "msg": "2aac"
  },
@@ -2095,7 +2095,7 @@
  {
   "id": "18520:2b29",
   "jp": "どうした、女はみつかったのか。",
-  "en": "",
+  "en": "What is it? Have you found the woman?",
   "ctx": "#10",
   "msg": "2b4a"
  },
@@ -2109,7 +2109,7 @@
  {
   "id": "18520:2b6a",
   "jp": "討伐隊です、ダーラントから、",
-  "en": "",
+  "en": "A punitive force, sir! From Daland! A punitive force is...",
   "ctx": "#10",
   "msg": "2b9c"
  },
@@ -2130,7 +2130,7 @@
  {
   "id": "18520:2bbc",
   "jp": "馬鹿な、奴らが動くはずがない。",
-  "en": "",
+  "en": "Absurd. They would never move.",
   "ctx": "#10",
   "msg": "2bdd"
  },
@@ -2144,7 +2144,7 @@
  {
   "id": "18520:2c75",
   "jp": "あなた方の悪事もこれまでだ。",
-  "en": "",
+  "en": "Your evil deeds end here.",
   "ctx": "#10",
   "msg": "2c94"
  },
@@ -2158,7 +2158,7 @@
  {
   "id": "18520:2cb4",
   "jp": "く、くそっ！",
-  "en": "",
+  "en": "D-Damn it!",
   "ctx": "#10",
   "msg": "2cc3"
  },
@@ -2172,7 +2172,7 @@
  {
   "id": "18520:2ce9",
   "jp": "既にここは完全に包囲しています",
-  "en": "",
+  "en": "We already have this place completely surrounded. Cease your futile struggling.",
   "ctx": "#10",
   "msg": "2d31"
  },
@@ -2193,7 +2193,7 @@
  {
   "id": "18520:2d51",
   "jp": "こんなところで終わるかよ！！",
-  "en": "",
+  "en": "Like hell I'll let it end here!!",
   "ctx": "#10",
   "msg": "2d70"
  },
@@ -2207,7 +2207,7 @@
  {
   "id": "18520:2e97",
   "jp": "簡単にかくらんできましたね。",
-  "en": "",
+  "en": "They were easily thrown into confusion. Just a rabble after all, I suppose...",
   "ctx": "#10",
   "msg": "2edb"
  },
@@ -2221,7 +2221,7 @@
  {
   "id": "18520:2ee7",
   "jp": "さて、嘘がばれないうちに",
-  "en": "",
+  "en": "Now then, I had best withdraw before my lie is found out.",
   "ctx": "#10",
   "msg": "2f23"
  },

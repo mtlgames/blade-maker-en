@@ -9,7 +9,7 @@
  {
   "id": "16570:0153",
   "jp": "ドラゴン？",
-  "en": "",
+  "en": "A dragon?",
   "ctx": "#10",
   "msg": "0160"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16570:0180",
   "jp": "そう、ドラゴン。",
-  "en": "",
+  "en": "Yeah, a dragon. You're an adventurer, too, so you gotta know about dragons, right?",
   "ctx": "#10",
   "msg": "01dd"
  },
@@ -51,7 +51,7 @@
  {
   "id": "16570:0203",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Sure. So what about this dragon?",
   "ctx": "#10",
   "msg": "0233"
  },
@@ -72,7 +72,7 @@
  {
   "id": "16570:0253",
   "jp": "この大陸のどこかにまだ何匹か",
-  "en": "",
+  "en": "Word is there's still a few of 'em alive somewhere on this continent.",
   "ctx": "#10",
   "msg": "0291"
  },
@@ -93,7 +93,7 @@
  {
   "id": "16570:02b7",
   "jp": "ほんとかよ？",
-  "en": "",
+  "en": "For real? Wasn't the one Zelphis killed the very last one?",
   "ctx": "#10",
   "msg": "030c"
  },
@@ -121,7 +121,7 @@
  {
   "id": "16570:032c",
   "jp": "もともと数が少ないもんだから",
-  "en": "",
+  "en": "There weren't many to begin with, so that's what people came to believe. But it looks like there's some left.",
   "ctx": "#10",
   "msg": "03a4"
  },
@@ -156,7 +156,7 @@
  {
   "id": "16570:03ca",
   "jp": "どこに？",
-  "en": "",
+  "en": "Where?",
   "ctx": "#10",
   "msg": "03d5"
  },
@@ -170,7 +170,7 @@
  {
   "id": "16570:03f5",
   "jp": "エルニア山脈。",
-  "en": "",
+  "en": "The Elnia Mountains.",
   "ctx": "#10",
   "msg": "0406"
  },
@@ -184,7 +184,7 @@
  {
   "id": "16570:042c",
   "jp": "あの未開の地か…",
-  "en": "",
+  "en": "That untamed place... Well, I guess any kinda monster could be living out there and it wouldn't be strange.",
   "ctx": "#10",
   "msg": "0498"
  },
@@ -219,7 +219,7 @@
  {
   "id": "16570:04b8",
   "jp": "だろ。",
-  "en": "",
+  "en": "Right? So just imagine finding that dragon and killing it. For us adventurers, there's no greater badge of honor.",
   "ctx": "#10",
   "msg": "053d"
  },
@@ -254,7 +254,7 @@
  {
   "id": "16570:0549",
   "jp": "ダーラントとデスピナの開戦も",
-  "en": "",
+  "en": "And with war between Daland and Despina getting close, what better way to make your name as a mercenary than slaying a dragon, don't you think?",
   "ctx": "#10",
   "msg": "05e4"
  },
@@ -296,7 +296,7 @@
  {
   "id": "16570:060a",
   "jp": "ドラゴンスレイヤーの称号か…",
-  "en": "",
+  "en": "The title of Dragonslayer...",
   "ctx": "#10",
   "msg": "0629"
  },
@@ -310,7 +310,7 @@
  {
   "id": "16570:0649",
   "jp": "そうだよ。",
-  "en": "",
+  "en": "That's it. Get your hands on the title the great Zelphis had, and you'll be a hero.",
   "ctx": "#10",
   "msg": "06b9"
  },
@@ -345,7 +345,7 @@
  {
   "id": "16570:06df",
   "jp": "英雄か…",
-  "en": "",
+  "en": "A hero...",
   "ctx": "#10",
   "msg": "06ea"
  },
@@ -359,7 +359,7 @@
  {
   "id": "16570:070a",
   "jp": "ゼルフィスがいない今、",
-  "en": "",
+  "en": "With Zelphis gone, everybody's looking for a hero. That's exactly why now's the chance to make a name for yourself.",
   "ctx": "#10",
   "msg": "077e"
  },
@@ -387,7 +387,7 @@
  {
   "id": "16570:078a",
   "jp": "ひょっとしたらゼルフィスを",
-  "en": "",
+  "en": "Who knows, you might even become a hero who surpasses Zelphis.",
   "ctx": "#10",
   "msg": "07db"
  },
@@ -415,7 +415,7 @@
  {
   "id": "16570:0801",
   "jp": "ゼルフィスを…",
-  "en": "",
+  "en": "Surpass... Zelphis.",
   "ctx": "#10",
   "msg": "0823"
  },
@@ -436,7 +436,7 @@
  {
   "id": "16570:0843",
   "jp": "でもまぁ、それだけの技量が",
-  "en": "",
+  "en": "'Course, you'd need the skill for it. For guys like us, it's just a dream, when you get down to it...",
   "ctx": "#10",
   "msg": "08a4"
  },
@@ -464,7 +464,7 @@
  {
   "id": "16570:08fb",
   "jp": "おい、どうしたんだよ、",
-  "en": "",
+  "en": "Hey, what's the matter, Crave!?",
   "ctx": "#10",
   "msg": "0927"
  },
@@ -485,7 +485,7 @@
  {
   "id": "16570:094d",
   "jp": "ゼルフィスを、",
-  "en": "",
+  "en": "Then I'll just have to surpass Zelphis.",
   "ctx": "#10",
   "msg": "097f"
  },
@@ -506,7 +506,7 @@
  {
   "id": "16570:09d6",
   "jp": "どうしたんだ、あいつ…",
-  "en": "",
+  "en": "What's gotten into him...?",
   "ctx": "#10",
   "msg": "09ef"
  }

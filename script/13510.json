@@ -9,7 +9,7 @@
  {
   "id": "13510:0127",
   "jp": "古城？",
-  "en": "",
+  "en": "An old castle?",
   "ctx": "#10",
   "msg": "0130"
  },
@@ -23,7 +23,7 @@
  {
   "id": "13510:0152",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. It's on the shore of the lake, and they say that's where they're gathering.",
   "ctx": "#10",
   "msg": "01a3"
  },
@@ -51,7 +51,7 @@
  {
   "id": "13510:01c7",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. So how many people like me have gone there up to now?",
   "ctx": "#10",
   "msg": "021c"
  },
@@ -79,7 +79,7 @@
  {
   "id": "13510:023e",
   "jp": "今月に入って６人かな。",
-  "en": "",
+  "en": "Six this month, I think. But not one of them's come back.",
   "ctx": "#10",
   "msg": "027a"
  },
@@ -100,7 +100,7 @@
  {
   "id": "13510:02a0",
   "jp": "悪いことは言わんから、",
-  "en": "",
+  "en": "Take my advice and stay well away from there. It ain't just the bandits. There's talk of evil spirits livin' in the place, too.",
   "ctx": "#10",
   "msg": "0335"
  },
@@ -142,7 +142,7 @@
  {
   "id": "13510:0359",
   "jp": "悪霊ねぇ。",
-  "en": "",
+  "en": "Evil spirits, huh. If you ask me, bandits are the nastier of the two. But are they really gathering there?",
   "ctx": "#10",
   "msg": "03da"
  },
@@ -184,7 +184,7 @@
  {
   "id": "13510:03fc",
   "jp": "それらしい格好をした連中が",
-  "en": "",
+  "en": "Quite a few people say they've seen men who look the part hanging around the castle. Adventurers like you got wind of that, and a whole bunch of them went there, but...",
   "ctx": "#10",
   "msg": "04bc"
  },
@@ -233,7 +233,7 @@
  {
   "id": "13510:04e0",
   "jp": "誰も戻ってこない、と。",
-  "en": "",
+  "en": "None of them came back, right.",
   "ctx": "#10",
   "msg": "04f9"
  },
@@ -247,7 +247,7 @@
  {
   "id": "13510:051f",
   "jp": "悪霊に喰われちまったんだ。",
-  "en": "",
+  "en": "The evil spirits ate 'em up.",
   "ctx": "#10",
   "msg": "053c"
  },
@@ -261,7 +261,7 @@
  {
   "id": "13510:0560",
   "jp": "まぁそれは無いと思うけど。",
-  "en": "",
+  "en": "Well, I doubt that. Anyway, I'd better go and make sure whether there are bandits or not.",
   "ctx": "#10",
   "msg": "05c1"
  },
@@ -289,7 +289,7 @@
  {
   "id": "13510:05e3",
   "jp": "やっぱりあんたも賞金目当てか？",
-  "en": "",
+  "en": "So you're after the bounty too?",
   "ctx": "#10",
   "msg": "0604"
  },
@@ -303,7 +303,7 @@
  {
   "id": "13510:0628",
   "jp": "まあね。",
-  "en": "",
+  "en": "Pretty much. There's a nice fat price on their chief's head.",
   "ctx": "#10",
   "msg": "0673"
  },
@@ -331,7 +331,7 @@
  {
   "id": "13510:0695",
   "jp": "ま、本当に山賊がいるんなら、",
-  "en": "",
+  "en": "Well, if there really are bandits, it'd be a help to us townsfolk if you got rid of them. The town might even pay you a reward, too.",
   "ctx": "#10",
   "msg": "0736"
  },
@@ -373,7 +373,7 @@
  {
   "id": "13510:075a",
   "jp": "そっちの方はあんまり",
-  "en": "",
+  "en": "I'll try not to get my hopes up too much on that one.",
   "ctx": "#10",
   "msg": "0794"
  },
@@ -394,7 +394,7 @@
  {
   "id": "13510:07b6",
   "jp": "賢明だね。",
-  "en": "",
+  "en": "Smart move.",
   "ctx": "#10",
   "msg": "07c3"
  },
@@ -408,7 +408,7 @@
  {
   "id": "13510:07e7",
   "jp": "ありがと。",
-  "en": "",
+  "en": "Thanks. Well, I'm off to see some evil spirits.",
   "ctx": "#10",
   "msg": "081b"
  },
@@ -429,14 +429,14 @@
  {
   "id": "13510:0973",
   "jp": "やな雰囲気のところだなぁ。",
-  "en": "",
+  "en": "This place gives me the creeps.",
   "ctx": "#10",
   "msg": "0990"
  },
  {
   "id": "13510:099c",
   "jp": "じいさんが言ってた",
-  "en": "",
+  "en": "Maybe that old man wasn't totally making it up about the evil spirits.",
   "ctx": "#10",
   "msg": "09f5"
  },
@@ -457,7 +457,7 @@
  {
   "id": "13510:0a01",
   "jp": "ひょっとしたら本当に",
-  "en": "",
+  "en": "I might really end up having to get rid of evil spirits.",
   "ctx": "#10",
   "msg": "0a39"
  },
@@ -485,7 +485,7 @@
  {
   "id": "13510:0bed",
   "jp": "やーな予感がするんだけど。",
-  "en": "",
+  "en": "I've got a baaad feeling...",
   "ctx": "#10",
   "msg": "0c0a"
  },
@@ -499,7 +499,7 @@
  {
   "id": "13510:0d44",
   "jp": "こういう予感は当たるのね…",
-  "en": "",
+  "en": "Why are these always right...",
   "ctx": "#10",
   "msg": "0d61"
  },
@@ -513,7 +513,7 @@
  {
   "id": "13510:0e8a",
   "jp": "ふぅ、",
-  "en": "",
+  "en": "Phew. That was easier to clean up than I expected.",
   "ctx": "#10",
   "msg": "0ec7"
  },
@@ -541,7 +541,7 @@
  {
   "id": "13510:0eeb",
   "jp": "悪霊とか言われてる割には",
-  "en": "",
+  "en": "Aren't they a bit too weak to be called evil spirits?",
   "ctx": "#10",
   "msg": "0f25"
  },
@@ -562,7 +562,7 @@
  {
   "id": "13510:0f49",
   "jp": "悪かったな",
-  "en": "",
+  "en": "Well, excuse me.",
   "ctx": "#10",
   "msg": "0f56"
  },
@@ -576,7 +576,7 @@
  {
   "id": "13510:0f7a",
   "jp": "え゛っ！！",
-  "en": "",
+  "en": "Gah!! Wh-Who's there!?",
   "ctx": "#10",
   "msg": "0f9c"
  },
@@ -597,7 +597,7 @@
  {
   "id": "13510:1088",
   "jp": "私は争いは好まんのでな。",
-  "en": "",
+  "en": "I am not fond of conflict, you see.",
   "ctx": "#10",
   "msg": "10a3"
  },
@@ -611,7 +611,7 @@
  {
   "id": "13510:10c7",
   "jp": "な、な、なによ、",
-  "en": "",
+  "en": "Wh-Wh-What!? I didn't do anything to get cursed for! Trouble came at me and I swatted it away, that's all!",
   "ctx": "#10",
   "msg": "113b"
  },
@@ -646,7 +646,7 @@
  {
   "id": "13510:115d",
   "jp": "安心しろ。",
-  "en": "",
+  "en": "Be at ease. I have no intention of cursing you. I merely wished to test your skill with the sword.",
   "ctx": "#10",
   "msg": "11c5"
  },
@@ -681,7 +681,7 @@
  {
   "id": "13510:11e9",
   "jp": "試したかった？",
-  "en": "",
+  "en": "Test my skill?",
   "ctx": "#10",
   "msg": "11fa"
  },
@@ -695,7 +695,7 @@
  {
   "id": "13510:121c",
   "jp": "実は君のようなウデの立つ人間に",
-  "en": "",
+  "en": "In fact, I have a small favor to ask of someone as skilled as you.",
   "ctx": "#10",
   "msg": "1262"
  },
@@ -716,7 +716,7 @@
  {
   "id": "13510:1286",
   "jp": "幽霊の頼みねぇ…",
-  "en": "",
+  "en": "A favor for a ghost, huh... So what's the story?",
   "ctx": "#10",
   "msg": "12ba"
  },
@@ -737,7 +737,7 @@
  {
   "id": "13510:12dc",
   "jp": "実は私はこの先にある",
-  "en": "",
+  "en": "The fact is, I dwell in the old castle up ahead, but of late some humans have come barging in.",
   "ctx": "#10",
   "msg": "1346"
  },
@@ -772,7 +772,7 @@
  {
   "id": "13510:136a",
   "jp": "それで。",
-  "en": "",
+  "en": "And?",
   "ctx": "#10",
   "msg": "1375"
  },
@@ -786,7 +786,7 @@
  {
   "id": "13510:1397",
   "jp": "こいつらがたちが悪くてなぁ。",
-  "en": "",
+  "en": "They are a thoroughly bad lot. I should like to drive them out somehow, but...",
   "ctx": "#10",
   "msg": "13db"
  },
@@ -807,7 +807,7 @@
  {
   "id": "13510:13ff",
   "jp": "あんた幽霊でしょ、",
-  "en": "",
+  "en": "You're a ghost, aren't you? Do it yourself.",
   "ctx": "#10",
   "msg": "142b"
  },
@@ -828,7 +828,7 @@
  {
   "id": "13510:144d",
   "jp": "さっきも言ったが",
-  "en": "",
+  "en": "As I said a moment ago, I am not fond of conflict.",
   "ctx": "#10",
   "msg": "1481"
  },
@@ -849,7 +849,7 @@
  {
   "id": "13510:14a5",
   "jp": "ふーん…",
-  "en": "",
+  "en": "Hmm... You didn't try to chase them out and get chased out yourself instead, by any chance?",
   "ctx": "#10",
   "msg": "150d"
  },
@@ -884,7 +884,7 @@
  {
   "id": "13510:152f",
   "jp": "う゛っ！",
-  "en": "",
+  "en": "Urk! Wh-What are you saying? I am simply, that is, when it comes to conflict...",
   "ctx": "#10",
   "msg": "1578"
  },
@@ -912,7 +912,7 @@
  {
   "id": "13510:159c",
   "jp": "図星みたいね…",
-  "en": "",
+  "en": "Looks like I hit the mark...",
   "ctx": "#10",
   "msg": "15ad"
  },
@@ -926,7 +926,7 @@
  {
   "id": "13510:15d1",
   "jp": "で、どんな連中なの。",
-  "en": "",
+  "en": "So what are they like, this bunch in your castle?",
   "ctx": "#10",
   "msg": "1603"
  },
@@ -947,7 +947,7 @@
  {
   "id": "13510:1625",
   "jp": "うーん、",
-  "en": "",
+  "en": "Hmm. That they are not decent folk seems certain... Well, they are most likely bandits or some such.",
   "ctx": "#10",
   "msg": "1691"
  },
@@ -982,7 +982,7 @@
  {
   "id": "13510:16b5",
   "jp": "人数はどれくらい？",
-  "en": "",
+  "en": "About how many are there?",
   "ctx": "#10",
   "msg": "16ca"
  },
@@ -996,7 +996,7 @@
  {
   "id": "13510:16ec",
   "jp": "３０人はいるな。",
-  "en": "",
+  "en": "There must be 30 of them.",
   "ctx": "#10",
   "msg": "16ff"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "13510:1723",
   "jp": "３０ぅ…",
-  "en": "",
+  "en": "Thirtyyy... That's way too many.",
   "ctx": "#10",
   "msg": "174b"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "13510:176d",
   "jp": "全員を相手にする必要はない。",
-  "en": "",
+  "en": "There is no need to fight them all. A fellow by the name of Radil seems to hold them together. Defeat him, and the rest should run away.",
   "ctx": "#10",
   "msg": "1814"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "13510:1838",
   "jp": "ラディル！",
-  "en": "",
+  "en": "Radil! Hey, is Radil really there?",
   "ctx": "#10",
   "msg": "186c"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "13510:188e",
   "jp": "ああ、まちがいない。",
-  "en": "",
+  "en": "Yes, there is no mistake.",
   "ctx": "#10",
   "msg": "18a5"
  },
@@ -1108,7 +1108,7 @@
  {
   "id": "13510:18c9",
   "jp": "やったあ！！",
-  "en": "",
+  "en": "Yesss!! I never dreamed I'd really run into a big shot in a place like this!",
   "ctx": "#10",
   "msg": "192f"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "13510:1951",
   "jp": "やってくれるか？",
-  "en": "",
+  "en": "Will you do it?",
   "ctx": "#10",
   "msg": "1964"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "13510:1988",
   "jp": "もちろんよ。",
-  "en": "",
+  "en": "Of course! But you're gonna have to help me out too, okay?",
   "ctx": "#10",
   "msg": "19cb"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "13510:19ed",
   "jp": "協力？",
-  "en": "",
+  "en": "Help? What would I have to do?",
   "ctx": "#10",
   "msg": "1a15"
  },
@@ -1206,7 +1206,7 @@
  {
   "id": "13510:1a39",
   "jp": "いくらなんでも３０人もまとめて",
-  "en": "",
+  "en": "I can't take on 30 of them at once, no way. So I figure I'll go for Radil when he's alone.",
   "ctx": "#10",
   "msg": "1aa8"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "13510:1ab4",
   "jp": "あんたは城の中のことは",
-  "en": "",
+  "en": "You must know the inside of the castle really well, so you're gonna be my guide.",
   "ctx": "#10",
   "msg": "1b0f"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "13510:1b31",
   "jp": "分かった。",
-  "en": "",
+  "en": "Very well. That much help I can give.",
   "ctx": "#10",
   "msg": "1b61"
  },
@@ -1276,7 +1276,7 @@
  {
   "id": "13510:1b85",
   "jp": "話は決まったね。",
-  "en": "",
+  "en": "Then it's a deal. Okay, take me to the castle.",
   "ctx": "#10",
   "msg": "1bb7"
  },
@@ -1297,7 +1297,7 @@
  {
   "id": "13510:1d43",
   "jp": "準備はできたか？",
-  "en": "",
+  "en": "Everything ready?",
   "ctx": "#10",
   "msg": "1d56"
  },
@@ -1311,7 +1311,7 @@
  {
   "id": "13510:1d7a",
   "jp": "はい、",
-  "en": "",
+  "en": "Yessir. We can move out of here tomorrow morning.",
   "ctx": "#10",
   "msg": "1db5"
  },
@@ -1339,7 +1339,7 @@
  {
   "id": "13510:1dd9",
   "jp": "街に入った連中も手筈は",
-  "en": "",
+  "en": "The boys who slipped into town are all set, too.",
   "ctx": "#10",
   "msg": "1e0b"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "13510:1e31",
   "jp": "よし。",
-  "en": "",
+  "en": "Good. Today's the last day we hole up in here. Tomorrow we do this job in style.",
   "ctx": "#10",
   "msg": "1e8f"
  },
@@ -1395,7 +1395,7 @@
  {
   "id": "13510:1eb3",
   "jp": "久しぶりの仕事ですね。",
-  "en": "",
+  "en": "Been a while since our last job.",
   "ctx": "#10",
   "msg": "1ecc"
  },
@@ -1409,7 +1409,7 @@
  {
   "id": "13510:1ef0",
   "jp": "ああ、血が騒ぐぜ。",
-  "en": "",
+  "en": "Yeah, gets my blood pumpin'.",
   "ctx": "#10",
   "msg": "1f05"
  },
@@ -1423,7 +1423,7 @@
  {
   "id": "13510:1f2b",
   "jp": "武器をよく磨いておくように",
-  "en": "",
+  "en": "Tell everyone to give their weapons a good polish.",
   "ctx": "#10",
   "msg": "1f65"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "13510:1f89",
   "jp": "へい。",
-  "en": "",
+  "en": "Yessir.",
   "ctx": "#10",
   "msg": "1f92"
  },
@@ -1458,14 +1458,14 @@
  {
   "id": "13510:1feb",
   "jp": "まずいわね、手下がいる…",
-  "en": "",
+  "en": "This is bad. He's got men here...",
   "ctx": "#10",
   "msg": "2006"
  },
  {
   "id": "13510:2012",
   "jp": "あ、やった、向こうに行った。",
-  "en": "",
+  "en": "Oh, yes! They went off that way.",
   "ctx": "#10",
   "msg": "2031"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "13510:2053",
   "jp": "やるのなら今しかないな。",
-  "en": "",
+  "en": "If you mean to do it, it is now.",
   "ctx": "#10",
   "msg": "206e"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "13510:2092",
   "jp": "よし、行くよ！",
-  "en": "",
+  "en": "Okay, here goes!",
   "ctx": "#10",
   "msg": "20a3"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "13510:2151",
   "jp": "なんだお前は！！",
-  "en": "",
+  "en": "Who the hell are you!!",
   "ctx": "#10",
   "msg": "2164"
  },
@@ -1521,7 +1521,7 @@
  {
   "id": "13510:2188",
   "jp": "ラディル、賞金になって貰うよ！",
-  "en": "",
+  "en": "Radil, you're my bounty now!",
   "ctx": "#10",
   "msg": "21a9"
  },
@@ -1535,7 +1535,7 @@
  {
   "id": "13510:21cf",
   "jp": "くそっ、追っ手か！",
-  "en": "",
+  "en": "Damn, a bounty hunter!",
   "ctx": "#10",
   "msg": "21e4"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "13510:235d",
   "jp": "よっしゃ、賞金はいただきね。",
-  "en": "",
+  "en": "All right, the bounty's mine! And now that I've beaten a wanted man this famous, my name'll be all over Daland...",
   "ctx": "#10",
   "msg": "23e1"
  },
@@ -1584,7 +1584,7 @@
  {
   "id": "13510:2403",
   "jp": "よくやってくれた、礼を言うぞ。",
-  "en": "",
+  "en": "Well done. You have my thanks.",
   "ctx": "#10",
   "msg": "2424"
  },
@@ -1598,7 +1598,7 @@
  {
   "id": "13510:2448",
   "jp": "それだけ？",
-  "en": "",
+  "en": "That's it?",
   "ctx": "#10",
   "msg": "2455"
  },
@@ -1612,7 +1612,7 @@
  {
   "id": "13510:2477",
   "jp": "へ？",
-  "en": "",
+  "en": "Huh?",
   "ctx": "#10",
   "msg": "247e"
  },
@@ -1626,7 +1626,7 @@
  {
   "id": "13510:24a2",
   "jp": "あのねえ、",
-  "en": "",
+  "en": "Look, when you ask an adventurer to do something and it gets done, it's only normal to pay a reward, you know.",
   "ctx": "#10",
   "msg": "2525"
  },
@@ -1668,14 +1668,14 @@
  {
   "id": "13510:2547",
   "jp": "常識って…",
-  "en": "",
+  "en": "Normal, you say...",
   "ctx": "#10",
   "msg": "2554"
  },
  {
   "id": "13510:2560",
   "jp": "幽霊から報酬取るのは",
-  "en": "",
+  "en": "Charging a ghost is hardly normal, if you ask me.",
   "ctx": "#10",
   "msg": "2592"
  },
@@ -1696,7 +1696,7 @@
  {
   "id": "13510:25b6",
   "jp": "なにをぶつぶつ言ってんの。",
-  "en": "",
+  "en": "What are you mumbling about? You live in a place this huge, so you've gotta have something good.",
   "ctx": "#10",
   "msg": "262e"
  },
@@ -1731,14 +1731,14 @@
  {
   "id": "13510:2650",
   "jp": "う～ん…",
-  "en": "",
+  "en": "Hmmm...",
   "ctx": "#10",
   "msg": "265b"
  },
  {
   "id": "13510:2667",
   "jp": "おぉ、そうだ！",
-  "en": "",
+  "en": "Ah, I have it! You may have this.",
   "ctx": "#10",
   "msg": "268f"
  },
@@ -1759,7 +1759,7 @@
  {
   "id": "13510:26e2",
   "jp": "これだけ？",
-  "en": "",
+  "en": "That's all?",
   "ctx": "#10",
   "msg": "26ef"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "13510:2711",
   "jp": "ぜいたくを言うな。",
-  "en": "",
+  "en": "Do not be greedy. That piece will fetch a tidy sum if you sell it.",
   "ctx": "#10",
   "msg": "2758"
  },
@@ -1801,7 +1801,7 @@
  {
   "id": "13510:277c",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. Well, I'll let you off with this.",
   "ctx": "#10",
   "msg": "27ae"
  },
@@ -1829,7 +1829,7 @@
  {
   "id": "13510:27e5",
   "jp": "早くここを出た方がいい。",
-  "en": "",
+  "en": "You had best leave here soon. It would be bad if the rest of them came, would it not?",
   "ctx": "#10",
   "msg": "2836"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "13510:285a",
   "jp": "そうだね、そうするよ。",
-  "en": "",
+  "en": "Good point. I'll do that.",
   "ctx": "#10",
   "msg": "2873"
  },
@@ -1871,7 +1871,7 @@
  {
   "id": "13510:2895",
   "jp": "では、さらばだ。",
-  "en": "",
+  "en": "Then, farewell. We shall meet again.",
   "ctx": "#10",
   "msg": "28bd"
  },
@@ -1892,7 +1892,7 @@
  {
   "id": "13510:2971",
   "jp": "また会おうって…",
-  "en": "",
+  "en": "Meet again, he says... I'd really rather not, all things considered.",
   "ctx": "#10",
   "msg": "29bc"
  },
@@ -1920,7 +1920,7 @@
  {
   "id": "13510:29e0",
   "jp": "さて、あたしも戻ろうか…",
-  "en": "",
+  "en": "Well, I'd better head back too...",
   "ctx": "#10",
   "msg": "29fb"
  },
@@ -1941,7 +1941,7 @@
  {
   "id": "13510:2a67",
   "jp": "手際が良いわね。",
-  "en": "",
+  "en": "You do neat work.",
   "ctx": "#10",
   "msg": "2a7a"
  },
@@ -1969,7 +1969,7 @@
  {
   "id": "13510:2b30",
   "jp": "とりあえず礼を言わせて貰うわ、",
-  "en": "",
+  "en": "First of all, allow me to thank you for killing that man.",
   "ctx": "#30",
   "msg": "2b70"
  },
@@ -1990,7 +1990,7 @@
  {
   "id": "13510:2b94",
   "jp": "あんた、誰？",
-  "en": "",
+  "en": "Who are you?",
   "ctx": "#30",
   "msg": "2ba3"
  },
@@ -2004,7 +2004,7 @@
  {
   "id": "13510:2bc3",
   "jp": "私はレダ。",
-  "en": "",
+  "en": "I am Leda. The daughter of the man you just killed.",
   "ctx": "#30",
   "msg": "2bf3"
  },
@@ -2039,7 +2039,7 @@
  {
   "id": "13510:2c42",
   "jp": "別に責めるつもりも恨むつもりもないわ。",
-  "en": "",
+  "en": "Oh, I don't mean to blame you, or bear you a grudge. I'm truly grateful.",
   "ctx": "#30",
   "msg": "2c88"
  },
@@ -2060,7 +2060,7 @@
  {
   "id": "13510:2cac",
   "jp": "どういうこと？",
-  "en": "",
+  "en": "What do you mean?",
   "ctx": "#30",
   "msg": "2cbd"
  },
@@ -2074,7 +2074,7 @@
  {
   "id": "13510:2cdf",
   "jp": "あなたがあいつを殺してくれたおかげで、",
-  "en": "",
+  "en": "Thanks to you killing him, the position of chief falls right into my lap. Though I expect taking your head will be the condition.",
   "ctx": "#30",
   "msg": "2d7d"
  },
@@ -2123,7 +2123,7 @@
  {
   "id": "13510:2dca",
   "jp": "安心して、今は戦うつもりはないの。",
-  "en": "",
+  "en": "Don't worry, I have no intention of fighting now. In fact, I need you to get home safely.",
   "ctx": "#30",
   "msg": "2e33"
  },
@@ -2165,7 +2165,7 @@
  {
   "id": "13510:2e7e",
   "jp": "ラディルをあなたが狩ったことを広く",
-  "en": "",
+  "en": "I need the whole land to hear that it was you who hunted down Radil. The more famous you are, the more your head is worth. There's no point in hunting you before that.",
   "ctx": "#30",
   "msg": "2f28"
  },
@@ -2214,7 +2214,7 @@
  {
   "id": "13510:2f77",
   "jp": "さあ、早く行って。",
-  "en": "",
+  "en": "Now, hurry up and go. Dawdle, and his men will be here.",
   "ctx": "#30",
   "msg": "2fbf"
  },

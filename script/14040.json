@@ -9,7 +9,7 @@
  {
   "id": "14040:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14040:0221",
   "jp": "こんにちわ。",
-  "en": "",
+  "en": "Good day.",
   "ctx": "#10",
   "msg": "0230"
  },
@@ -37,7 +37,7 @@
  {
   "id": "14040:0254",
   "jp": "いらっしゃいませ",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0267"
  },
@@ -65,7 +65,7 @@
  {
   "id": "14040:02b8",
   "jp": "イリスさん？",
-  "en": "",
+  "en": "Ylis-san?",
   "ctx": "#10",
   "msg": "02c7"
  },
@@ -93,7 +93,7 @@
  {
   "id": "14040:0318",
   "jp": "イリスさん！",
-  "en": "",
+  "en": "Ylis-san!",
   "ctx": "#10",
   "msg": "0327"
  },
@@ -107,7 +107,7 @@
  {
   "id": "14040:034b",
   "jp": "えっ、あっ、あの何か？",
-  "en": "",
+  "en": "Oh! Um, yes? What is it?",
   "ctx": "#10",
   "msg": "0364"
  },
@@ -121,7 +121,7 @@
  {
   "id": "14040:0388",
   "jp": "………",
-  "en": "",
+  "en": "... What's the matter? You were miles away just now.",
   "ctx": "#10",
   "msg": "03c7"
  },
@@ -149,7 +149,7 @@
  {
   "id": "14040:03eb",
   "jp": "えっ、ぼーっとしてましたか？",
-  "en": "",
+  "en": "Oh... Was I daydreaming?",
   "ctx": "#10",
   "msg": "040a"
  },
@@ -163,7 +163,7 @@
  {
   "id": "14040:042e",
   "jp": "えぇ、それはもう。",
-  "en": "",
+  "en": "You certainly were.",
   "ctx": "#10",
   "msg": "0443"
  },
@@ -177,7 +177,7 @@
  {
   "id": "14040:0467",
   "jp": "ごめんなさい、ちょっと考え事を",
-  "en": "",
+  "en": "I'm sorry. I was just turning something over in my mind.",
   "ctx": "#10",
   "msg": "04a3"
  },
@@ -198,20 +198,20 @@
  {
   "id": "14040:04c7",
   "jp": "それってひょっとして、",
-  "en": "",
+  "en": "Would that happen to be...",
   "ctx": "#10",
   "msg": "04e0"
  },
  {
   "id": "14040:0523",
   "jp": "!0今度の仕事",
-  "en": "",
+  "en": "Your next job",
   "ctx": "#E0"
  },
  {
   "id": "14040:0538",
   "jp": "悩み事",
-  "en": "",
+  "en": "Something troubling you",
   "ctx": "#E0"
  },
  {
@@ -224,7 +224,7 @@
  {
   "id": "14040:0597",
   "jp": "!2今度の仕事のことですか？",
-  "en": "",
+  "en": "Is it about your next job?",
   "ctx": "#10",
   "msg": "05b4"
  },
@@ -238,7 +238,7 @@
  {
   "id": "14040:05d8",
   "jp": "ええ、まぁ…",
-  "en": "",
+  "en": "Yes, well... in a way...",
   "ctx": "#10",
   "msg": "05e7"
  },
@@ -252,7 +252,7 @@
  {
   "id": "14040:060b",
   "jp": "大変な仕事なんですね。",
-  "en": "",
+  "en": "Must be a tough one.",
   "ctx": "#10",
   "msg": "0624"
  },
@@ -266,7 +266,7 @@
  {
   "id": "14040:0648",
   "jp": "そうですね、今までの仕事の",
-  "en": "",
+  "en": "Yes. It looks as though it will be the hardest of all the jobs I've done so far.",
   "ctx": "#10",
   "msg": "069b"
  },
@@ -294,7 +294,7 @@
  {
   "id": "14040:06bf",
   "jp": "前に言ってたイリスさんの目標と",
-  "en": "",
+  "en": "Does it have to do with that goal you mentioned, Ylis-san?",
   "ctx": "#10",
   "msg": "0703"
  },
@@ -315,7 +315,7 @@
  {
   "id": "14040:0727",
   "jp": "ええ…",
-  "en": "",
+  "en": "Yes...",
   "ctx": "#10",
   "msg": "0730"
  },
@@ -329,7 +329,7 @@
  {
   "id": "14040:0754",
   "jp": "それじゃ、頑張らないと",
-  "en": "",
+  "en": "Then you'll have to give it your all. And we'll have to get you some good gear.",
   "ctx": "#10",
   "msg": "07a7"
  },
@@ -357,7 +357,7 @@
  {
   "id": "14040:07cb",
   "jp": "そうですね。",
-  "en": "",
+  "en": "Yes, you're right.",
   "ctx": "#10",
   "msg": "07da"
  },
@@ -371,7 +371,7 @@
  {
   "id": "14040:0821",
   "jp": "!2悩みの相談なら引き受けますよ。",
-  "en": "",
+  "en": "I'm here if you need to talk.",
   "ctx": "#10",
   "msg": "0844"
  },
@@ -385,7 +385,7 @@
  {
   "id": "14040:0868",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much. But it isn't really that sort of thing.",
   "ctx": "#10",
   "msg": "08b5"
  },
@@ -413,7 +413,7 @@
  {
   "id": "14040:08d9",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#10",
   "msg": "08e8"
  },
@@ -427,7 +427,7 @@
  {
   "id": "14040:090c",
   "jp": "本当に困っているときは",
-  "en": "",
+  "en": "When I truly am in trouble, please do let me talk to you.",
   "ctx": "#10",
   "msg": "0944"
  },
@@ -448,7 +448,7 @@
  {
   "id": "14040:0968",
   "jp": "ええ、もちろん。",
-  "en": "",
+  "en": "Yes, of course.",
   "ctx": "#10",
   "msg": "097b"
  },
@@ -462,7 +462,7 @@
  {
   "id": "14040:099f",
   "jp": "ありがとう、アレフさん。",
-  "en": "",
+  "en": "Thank you, Alef-san.",
   "ctx": "#10",
   "msg": "09ba"
  },
@@ -476,7 +476,7 @@
  {
   "id": "14040:09de",
   "jp": "今日はどういうものが",
-  "en": "",
+  "en": "So, what are you looking for today?",
   "ctx": "#10",
   "msg": "0a0e"
  },
@@ -497,7 +497,7 @@
  {
   "id": "14040:0a32",
   "jp": "そうですね…",
-  "en": "",
+  "en": "Let me see...",
   "ctx": "#10",
   "msg": "0a41"
  },
@@ -511,7 +511,7 @@
  {
   "id": "14040:0ac9",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much. Please give me a good price next time, too.",
   "ctx": "#10",
   "msg": "0b01"
  },
@@ -532,7 +532,7 @@
  {
   "id": "14040:0b3a",
   "jp": "これがあれば次の仕事は上手く",
-  "en": "",
+  "en": "With this, I think my next job will go well.",
   "ctx": "#10",
   "msg": "0b70"
  },
@@ -553,7 +553,7 @@
  {
   "id": "14040:0ba0",
   "jp": "高い、ですね…",
-  "en": "",
+  "en": "That is... expensive...",
   "ctx": "#10",
   "msg": "0bb1"
  },
@@ -567,7 +567,7 @@
  {
   "id": "14040:0bea",
   "jp": "そうですか、残念です…",
-  "en": "",
+  "en": "I see. That is a shame...",
   "ctx": "#10",
   "msg": "0c03"
  },
@@ -588,7 +588,7 @@
  {
   "id": "14040:0c5a",
   "jp": "どうやら私の欲しいものはない",
-  "en": "",
+  "en": "It seems you do not have anything I am looking for.",
   "ctx": "#10",
   "msg": "0c90"
  },
@@ -602,7 +602,7 @@
  {
   "id": "14040:0ca8",
   "jp": "それでは失礼します。",
-  "en": "",
+  "en": "I'll be on my way, then.",
   "ctx": "#10",
   "msg": "0cbf"
  },
@@ -616,7 +616,7 @@
  {
   "id": "14040:0d62",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0d7d"
  }

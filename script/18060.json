@@ -9,7 +9,7 @@
  {
   "id": "18060:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "18060:0221",
   "jp": "宝探しに出発か？",
-  "en": "",
+  "en": "Off on your treasure hunt?",
   "ctx": "#10",
   "msg": "0234"
  },
@@ -37,7 +37,7 @@
  {
   "id": "18060:025a",
   "jp": "ええ。",
-  "en": "",
+  "en": "Yes. I'm grateful to you for introducing me to such a good job. Truly, thank you very much.",
   "ctx": "#10",
   "msg": "02c2"
  },
@@ -72,7 +72,7 @@
  {
   "id": "18060:02e6",
   "jp": "その感謝の多くは報酬の部分に",
-  "en": "",
+  "en": "And most of that gratitude is for the pay, I take it?",
   "ctx": "#10",
   "msg": "031e"
  },
@@ -100,7 +100,7 @@
  {
   "id": "18060:0358",
   "jp": "まぁ、そうですね。",
-  "en": "",
+  "en": "Well, yes, I suppose it is.",
   "ctx": "#10",
   "msg": "036d"
  },
@@ -114,7 +114,7 @@
  {
   "id": "18060:0391",
   "jp": "うまいこと見つかるといいな。",
-  "en": "",
+  "en": "Hope you find something good.",
   "ctx": "#10",
   "msg": "03b0"
  },
@@ -128,7 +128,7 @@
  {
   "id": "18060:03d6",
   "jp": "大丈夫ですよ。",
-  "en": "",
+  "en": "Oh, I'm not worried. Even if we don't find it, I'm paid twice what a normal job pays.",
   "ctx": "#10",
   "msg": "042d"
  },
@@ -156,7 +156,7 @@
  {
   "id": "18060:0451",
   "jp": "どう転んでも損は無しってか。",
-  "en": "",
+  "en": "So you can't lose either way.",
   "ctx": "#10",
   "msg": "0470"
  },
@@ -170,7 +170,7 @@
  {
   "id": "18060:0496",
   "jp": "エルニアっていう危険地帯に",
-  "en": "",
+  "en": "It's fair pay, considering that we're going somewhere as dangerous as Elnia, but it is a good job, this one.",
   "ctx": "#10",
   "msg": "050c"
  },
@@ -205,7 +205,7 @@
  {
   "id": "18060:0530",
   "jp": "そこまで喜んでくれるんなら、",
-  "en": "",
+  "en": "If it makes you that happy, you'll be passing a bit of it on to us, right?",
   "ctx": "#10",
   "msg": "0587"
  },
@@ -233,7 +233,7 @@
  {
   "id": "18060:05ad",
   "jp": "ええ、少しだけですけどね。",
-  "en": "",
+  "en": "Yes. Only a little, though.",
   "ctx": "#10",
   "msg": "05ca"
  },
@@ -261,7 +261,7 @@
  {
   "id": "18060:0681",
   "jp": "ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
   "ctx": "#10",
   "msg": "06dc"
  },
@@ -289,7 +289,7 @@
  {
   "id": "18060:0717",
   "jp": "今度は少しくらい安くしてくれる",
-  "en": "",
+  "en": "It would be a great help if you made it a little cheaper next time...",
   "ctx": "#10",
   "msg": "0759"
  },
@@ -317,7 +317,7 @@
  {
   "id": "18060:07a0",
   "jp": "ふぅ、つらいですねぇ、",
-  "en": "",
+  "en": "Haah... Poverty is such a trial.",
   "ctx": "#10",
   "msg": "07d6"
  },
@@ -338,7 +338,7 @@
  {
   "id": "18060:0811",
   "jp": "そういう商売のやり方は、いらぬ",
-  "en": "",
+  "en": "If you do business that way, I think you'll make needless enemies.",
   "ctx": "#10",
   "msg": "0859"
  },
@@ -359,7 +359,7 @@
  {
   "id": "18060:089d",
   "jp": "品切れですか…",
-  "en": "",
+  "en": "Sold out...? Ohh, just my luck. What a pity...",
   "ctx": "#10",
   "msg": "08e6"
  },
@@ -387,7 +387,7 @@
  {
   "id": "18060:0916",
   "jp": "お宝もって帰ってくるのを",
-  "en": "",
+  "en": "I'm counting on you to bring back some treasure.",
   "ctx": "#10",
   "msg": "0948"
  },
@@ -408,7 +408,7 @@
  {
   "id": "18060:096e",
   "jp": "期待しといて下さい。",
-  "en": "",
+  "en": "Please do.",
   "ctx": "#10",
   "msg": "0985"
  },
@@ -422,7 +422,7 @@
  {
   "id": "18060:0a28",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0a43"
  }

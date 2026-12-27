@@ -9,7 +9,7 @@
  {
   "id": "14050:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "14050:0221",
   "jp": "こんにちわ。",
-  "en": "",
+  "en": "Good day.",
   "ctx": "#10",
   "msg": "0230"
  },
@@ -37,7 +37,7 @@
  {
   "id": "14050:0254",
   "jp": "いらっしゃい、イリスさん。",
-  "en": "",
+  "en": "Welcome, Ylis-san.",
   "ctx": "#10",
   "msg": "0271"
  },
@@ -51,7 +51,7 @@
  {
   "id": "14050:0295",
   "jp": "………あの。",
-  "en": "",
+  "en": "... Excuse me.",
   "ctx": "#10",
   "msg": "02a4"
  },
@@ -65,7 +65,7 @@
  {
   "id": "14050:02c8",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes?",
   "ctx": "#10",
   "msg": "02d1"
  },
@@ -79,7 +79,7 @@
  {
   "id": "14050:02f5",
   "jp": "あの、アレフさんにお伺いしたい",
-  "en": "",
+  "en": "Um, there is something I'd like to ask you, Alef-san.",
   "ctx": "#10",
   "msg": "0335"
  },
@@ -100,7 +100,7 @@
  {
   "id": "14050:0359",
   "jp": "俺にですか、何です？",
-  "en": "",
+  "en": "Ask me? What is it?",
   "ctx": "#10",
   "msg": "0370"
  },
@@ -114,7 +114,7 @@
  {
   "id": "14050:0394",
   "jp": "塔のことを知ってますよね。",
-  "en": "",
+  "en": "You know of the Tower, yes?",
   "ctx": "#10",
   "msg": "03b1"
  },
@@ -128,7 +128,7 @@
  {
   "id": "14050:03d5",
   "jp": "塔…ですか。",
-  "en": "",
+  "en": "The Tower... You mean the one in the fairy tale?",
   "ctx": "#10",
   "msg": "0405"
  },
@@ -149,7 +149,7 @@
  {
   "id": "14050:0429",
   "jp": "クリフさんは遺跡とかに詳しい方",
-  "en": "",
+  "en": "Cliff-san knew so much about ruins. I wondered if you might know something too, Alef-san.",
   "ctx": "#10",
   "msg": "048e"
  },
@@ -177,7 +177,7 @@
  {
   "id": "14050:04b2",
   "jp": "まぁ確かに親父はそういうの",
-  "en": "",
+  "en": "Well, Dad did love that sort of thing, and I have heard stories about the Tower, but...",
   "ctx": "#10",
   "msg": "0513"
  },
@@ -205,7 +205,7 @@
  {
   "id": "14050:0537",
   "jp": "どういうことを聞きましたか？",
-  "en": "",
+  "en": "What sort of stories?",
   "ctx": "#10",
   "msg": "0556"
  },
@@ -219,7 +219,7 @@
  {
   "id": "14050:057a",
   "jp": "んー…",
-  "en": "",
+  "en": "Hmm... Just the same ones everybody knows. Something about treasure, something about a god.",
   "ctx": "#10",
   "msg": "05e6"
  },
@@ -254,7 +254,7 @@
  {
   "id": "14050:060a",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#10",
   "msg": "0619"
  },
@@ -268,7 +268,7 @@
  {
   "id": "14050:063d",
   "jp": "塔がどうかしたんですか？",
-  "en": "",
+  "en": "What about the Tower?",
   "ctx": "#10",
   "msg": "0658"
  },
@@ -282,7 +282,7 @@
  {
   "id": "14050:067c",
   "jp": "いえ、ちょっと興味があって。",
-  "en": "",
+  "en": "Oh, I'm just a bit curious.",
   "ctx": "#10",
   "msg": "069b"
  },
@@ -296,7 +296,7 @@
  {
   "id": "14050:06bf",
   "jp": "………",
-  "en": "",
+  "en": "... Why don't you try the old bookshop? As I recall, the old fellow there knows a lot about that kind of thing.",
   "ctx": "#10",
   "msg": "0735"
  },
@@ -331,7 +331,7 @@
  {
   "id": "14050:0759",
   "jp": "古書店ですか。",
-  "en": "",
+  "en": "The old bookshop? I understand. I will go and see.",
   "ctx": "#10",
   "msg": "078f"
  },
@@ -352,7 +352,7 @@
  {
   "id": "14050:07b3",
   "jp": "あ、ひょっとして今日は",
-  "en": "",
+  "en": "Uh, you're not going to tell me you didn't come here to shop today, are you?",
   "ctx": "#10",
   "msg": "080c"
  },
@@ -380,7 +380,7 @@
  {
   "id": "14050:0830",
   "jp": "えっ、いえ、",
-  "en": "",
+  "en": "Oh! No, no. I do mean to buy something.",
   "ctx": "#10",
   "msg": "0862"
  },
@@ -401,7 +401,7 @@
  {
   "id": "14050:08ea",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much. Please give me a good price next time, too.",
   "ctx": "#10",
   "msg": "0922"
  },
@@ -422,7 +422,7 @@
  {
   "id": "14050:095b",
   "jp": "これがあれば次の仕事は上手く",
-  "en": "",
+  "en": "With this, I think my next job will go well.",
   "ctx": "#10",
   "msg": "0991"
  },
@@ -443,7 +443,7 @@
  {
   "id": "14050:09c1",
   "jp": "高い、ですね…",
-  "en": "",
+  "en": "That is... expensive...",
   "ctx": "#10",
   "msg": "09d2"
  },
@@ -457,7 +457,7 @@
  {
   "id": "14050:0a0b",
   "jp": "そうですか、残念です…",
-  "en": "",
+  "en": "I see. That is a shame...",
   "ctx": "#10",
   "msg": "0a24"
  },
@@ -478,7 +478,7 @@
  {
   "id": "14050:0a7b",
   "jp": "どうやら私の欲しいものはない",
-  "en": "",
+  "en": "It seems you do not have anything I am looking for.",
   "ctx": "#10",
   "msg": "0ab1"
  },
@@ -492,7 +492,7 @@
  {
   "id": "14050:0ac9",
   "jp": "それでは…",
-  "en": "",
+  "en": "Well, then...",
   "ctx": "#10",
   "msg": "0ad6"
  },
@@ -506,7 +506,7 @@
  {
   "id": "14050:0b79",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0b94"
  },
@@ -520,7 +520,7 @@
  {
   "id": "14050:0be5",
   "jp": "………",
-  "en": "",
+  "en": "... What on earth's the matter with her?",
   "ctx": "#10",
   "msg": "0c13"
  },
@@ -541,7 +541,7 @@
  {
   "id": "14050:0c37",
   "jp": "さぁ…",
-  "en": "",
+  "en": "Beats me...",
   "ctx": "#10",
   "msg": "0c40"
  }

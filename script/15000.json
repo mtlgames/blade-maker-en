@@ -9,7 +9,7 @@
  {
   "id": "15000:0142",
   "jp": "おはよー。",
-  "en": "",
+  "en": "Morniiing!",
   "ctx": "#10",
   "msg": "014f"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15000:0173",
   "jp": "おはよう。",
-  "en": "",
+  "en": "Morning.",
   "ctx": "#10",
   "msg": "0180"
  },
@@ -37,7 +37,7 @@
  {
   "id": "15000:01a4",
   "jp": "やっと明日はお休みだね。",
-  "en": "",
+  "en": "Tomorrow's finally our day off! So, how was your first week?",
   "ctx": "#10",
   "msg": "01e6"
  },
@@ -58,26 +58,26 @@
  {
   "id": "15000:020a",
   "jp": "そうだな…",
-  "en": "",
+  "en": "Let's see...",
   "ctx": "#10",
   "msg": "0217"
  },
  {
   "id": "15000:025a",
   "jp": "!0大したこと無かった",
-  "en": "",
+  "en": "It was nothing much",
   "ctx": "#E0"
  },
  {
   "id": "15000:0277",
   "jp": "きつかった",
-  "en": "",
+  "en": "It was tough",
   "ctx": "#E0"
  },
  {
   "id": "15000:028a",
   "jp": "まだ分からない",
-  "en": "",
+  "en": "I can't tell yet",
   "ctx": "#E0"
  },
  {
@@ -90,7 +90,7 @@
  {
   "id": "15000:02f3",
   "jp": "!2大したこと無かったな。",
-  "en": "",
+  "en": "It was nothing much.",
   "ctx": "#10",
   "msg": "030e"
  },
@@ -104,7 +104,7 @@
  {
   "id": "15000:0332",
   "jp": "へぇ、すごいじゃない。",
-  "en": "",
+  "en": "Ooh, aren't you something!",
   "ctx": "#10",
   "msg": "034b"
  },
@@ -118,7 +118,7 @@
  {
   "id": "15000:036f",
   "jp": "大して客が来た訳じゃ",
-  "en": "",
+  "en": "Well, it's not like we had much in the way of customers.",
   "ctx": "#10",
   "msg": "039f"
  },
@@ -146,7 +146,7 @@
  {
   "id": "15000:03d7",
   "jp": "だめだよ、それをいっちゃあ…",
-  "en": "",
+  "en": "Hey, you're not s'posed to say that...",
   "ctx": "#10",
   "msg": "03f6"
  },
@@ -160,7 +160,7 @@
  {
   "id": "15000:043d",
   "jp": "!2きつかったな、けっこう。",
-  "en": "",
+  "en": "It was tough. Pretty tough.",
   "ctx": "#10",
   "msg": "045a"
  },
@@ -174,7 +174,7 @@
  {
   "id": "15000:047e",
   "jp": "ふーん、",
-  "en": "",
+  "en": "Hmmm. But we're not even getting that many customers yet, so it's only gonna get tougher from here!",
   "ctx": "#10",
   "msg": "04f0"
  },
@@ -209,7 +209,7 @@
  {
   "id": "15000:0514",
   "jp": "繁盛して",
-  "en": "",
+  "en": "If it gets tough because business is booming, that's fine by me. Right now it's tough because hardly any customers come in...",
   "ctx": "#10",
   "msg": "0584"
  },
@@ -244,7 +244,7 @@
  {
   "id": "15000:05a8",
   "jp": "だ、大丈夫だよ。",
-  "en": "",
+  "en": "I-It'll be fine! We've only just started, and as long as people find out we're really open, the customers will come back for sure!",
   "ctx": "#10",
   "msg": "0641"
  },
@@ -286,7 +286,7 @@
  {
   "id": "15000:0665",
   "jp": "ありがと。",
-  "en": "",
+  "en": "Thanks. It takes a load off to hear you say that.",
   "ctx": "#10",
   "msg": "06a4"
  },
@@ -314,7 +314,7 @@
  {
   "id": "15000:06c8",
   "jp": "ま、気長に行こうよ。",
-  "en": "",
+  "en": "Well, let's take it slow.",
   "ctx": "#10",
   "msg": "06df"
  },
@@ -328,7 +328,7 @@
  {
   "id": "15000:0726",
   "jp": "!2まだ分からないんだ、",
-  "en": "",
+  "en": "I can't really tell yet, to be honest.",
   "ctx": "#10",
   "msg": "0754"
  },
@@ -349,7 +349,7 @@
  {
   "id": "15000:0778",
   "jp": "どういうこと？",
-  "en": "",
+  "en": "What do you mean?",
   "ctx": "#10",
   "msg": "0789"
  },
@@ -363,7 +363,7 @@
  {
   "id": "15000:07ad",
   "jp": "なんかあっと言う間でさ、",
-  "en": "",
+  "en": "It all went by so fast, I haven't really formed any opinion of it.",
   "ctx": "#10",
   "msg": "07fc"
  },
@@ -391,7 +391,7 @@
  {
   "id": "15000:0820",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. Well, no wonder. You've only just started.",
   "ctx": "#10",
   "msg": "0869"
  },
@@ -419,7 +419,7 @@
  {
   "id": "15000:088d",
   "jp": "お客がたくさん来れば",
-  "en": "",
+  "en": "If a lot of customers had come, at least I could say, \"It was busy.\"",
   "ctx": "#10",
   "msg": "08da"
  },
@@ -447,7 +447,7 @@
  {
   "id": "15000:08fe",
   "jp": "じゃ、もっと頑張らなきゃね。",
-  "en": "",
+  "en": "Then we'd better try harder!",
   "ctx": "#10",
   "msg": "091d"
  },
@@ -461,7 +461,7 @@
  {
   "id": "15000:0941",
   "jp": "そういやエイミーの奴が",
-  "en": "",
+  "en": "Come to think of it, Eimie hasn't shown up.",
   "ctx": "#10",
   "msg": "096d"
  },
@@ -482,7 +482,7 @@
  {
   "id": "15000:0991",
   "jp": "あれっ、",
-  "en": "",
+  "en": "Huh? You know Eimie?",
   "ctx": "#10",
   "msg": "09bf"
  },
@@ -503,7 +503,7 @@
  {
   "id": "15000:09e3",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. I met her at the trader's on my day off. She made it sound like she'd be coming by here right away.",
   "ctx": "#10",
   "msg": "0a75"
  },
@@ -552,7 +552,7 @@
  {
   "id": "15000:0a99",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm. She's probably just busy with work.",
   "ctx": "#10",
   "msg": "0acb"
  },
@@ -573,7 +573,7 @@
  {
   "id": "15000:0aef",
   "jp": "仕事って遺跡の？",
-  "en": "",
+  "en": "Work? You mean the ruins?",
   "ctx": "#10",
   "msg": "0b02"
  },
@@ -587,7 +587,7 @@
  {
   "id": "15000:0b26",
   "jp": "うん、発掘の仕事。",
-  "en": "",
+  "en": "Yep, digging. She's amazing, though. So young, and she's a digger all on her own!",
   "ctx": "#10",
   "msg": "0b98"
  },
@@ -622,7 +622,7 @@
  {
   "id": "15000:0bbc",
   "jp": "いくつなんだ、エイミーって。",
-  "en": "",
+  "en": "How old is Eimie, anyway?",
   "ctx": "#10",
   "msg": "0bdb"
  },
@@ -636,7 +636,7 @@
  {
   "id": "15000:0bff",
   "jp": "確か１３才じゃなかったかなぁ。",
-  "en": "",
+  "en": "I'm pretty sure she's 13.",
   "ctx": "#10",
   "msg": "0c20"
  },
@@ -650,7 +650,7 @@
  {
   "id": "15000:0c44",
   "jp": "若いっていうより子供だな、",
-  "en": "",
+  "en": "That's not young, that's a kid. Pretty much.",
   "ctx": "#10",
   "msg": "0c74"
  },
@@ -671,7 +671,7 @@
  {
   "id": "15000:0c98",
   "jp": "ダーラント史上一番若い発掘屋",
-  "en": "",
+  "en": "They say she's the youngest digger in the history of Daland!",
   "ctx": "#10",
   "msg": "0cca"
  },
@@ -692,7 +692,7 @@
  {
   "id": "15000:0cee",
   "jp": "グラードさんは",
-  "en": "",
+  "en": "Grad-san called her a tomb robber, though.",
   "ctx": "#10",
   "msg": "0d24"
  },
@@ -713,7 +713,7 @@
  {
   "id": "15000:0d48",
   "jp": "まぁ厳密に言えばそうなるけど、",
-  "en": "",
+  "en": "Well, strictly speaking, she is. But hardly anybody bothers to get the kingdom's permission to go into ruins. Except merchants doing big digs.",
   "ctx": "#10",
   "msg": "0def"
  },
@@ -755,7 +755,7 @@
  {
   "id": "15000:0e13",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmm.",
   "ctx": "#10",
   "msg": "0e1e"
  },
@@ -769,7 +769,7 @@
  {
   "id": "15000:0e94",
   "jp": "いらっしゃいませ。",
-  "en": "",
+  "en": "Welcome! Oh, Eimie, it's been ages!",
   "ctx": "#10",
   "msg": "0ecc"
  },
@@ -790,7 +790,7 @@
  {
   "id": "15000:0f1d",
   "jp": "おはよー。",
-  "en": "",
+  "en": "Morning.",
   "ctx": "#10",
   "msg": "0f2a"
  },
@@ -804,7 +804,7 @@
  {
   "id": "15000:0f4e",
   "jp": "元気にしてた、エイミー？",
-  "en": "",
+  "en": "Been keeping well, Eimie?",
   "ctx": "#10",
   "msg": "0f69"
  },
@@ -818,7 +818,7 @@
  {
   "id": "15000:0f8f",
   "jp": "病気になりたいくらいさ、",
-  "en": "",
+  "en": "So busy I wish I'd get sick.",
   "ctx": "#10",
   "msg": "0fbd"
  },
@@ -839,7 +839,7 @@
  {
   "id": "15000:0fe1",
   "jp": "商売繁盛なのはいい事じゃない。",
-  "en": "",
+  "en": "But it's great that business is booming! I'm jealous.",
   "ctx": "#10",
   "msg": "101d"
  },
@@ -860,7 +860,7 @@
  {
   "id": "15000:1043",
   "jp": "ってことはお客が",
-  "en": "",
+  "en": "Meaning you're not getting many customers.",
   "ctx": "#10",
   "msg": "1075"
  },
@@ -881,7 +881,7 @@
  {
   "id": "15000:1099",
   "jp": "まぁね。",
-  "en": "",
+  "en": "Well, yeah.",
   "ctx": "#10",
   "msg": "10a4"
  },
@@ -895,7 +895,7 @@
  {
   "id": "15000:1171",
   "jp": "しっかりしなきゃだめだよ、",
-  "en": "",
+  "en": "You've got to get it together, Alef.",
   "ctx": "#10",
   "msg": "119f"
  },
@@ -916,7 +916,7 @@
  {
   "id": "15000:11c3",
   "jp": "まだ始まったばっかりだからな。",
-  "en": "",
+  "en": "We've only just started. It's all still ahead of us.",
   "ctx": "#10",
   "msg": "11f9"
  },
@@ -937,7 +937,7 @@
  {
   "id": "15000:121f",
   "jp": "へぇ、余裕だね。",
-  "en": "",
+  "en": "Huh. Aren't you relaxed.",
   "ctx": "#10",
   "msg": "1232"
  },
@@ -951,7 +951,7 @@
  {
   "id": "15000:1256",
   "jp": "で、今日は何を",
-  "en": "",
+  "en": "So, what are you buying from us today?",
   "ctx": "#10",
   "msg": "1286"
  },
@@ -972,7 +972,7 @@
  {
   "id": "15000:1310",
   "jp": "さんきゅ、助かるよ。",
-  "en": "",
+  "en": "Thanks, that helps. Give me a deal like this next time, too.",
   "ctx": "#10",
   "msg": "135d"
  },
@@ -1000,7 +1000,7 @@
  {
   "id": "15000:139d",
   "jp": "うん、これなら大丈夫そうだね。",
-  "en": "",
+  "en": "Yeah, this should do the job. I'll be back, so knock some off next time.",
   "ctx": "#10",
   "msg": "13e5"
  },
@@ -1028,7 +1028,7 @@
  {
   "id": "15000:1431",
   "jp": "ちょっとぉ、高いんじゃないの？",
-  "en": "",
+  "en": "Heyyy, isn't that kind of steep? You could knock a little off, you know...",
   "ctx": "#10",
   "msg": "148c"
  },
@@ -1063,7 +1063,7 @@
  {
   "id": "15000:14e1",
   "jp": "そういうことをするわけね。",
-  "en": "",
+  "en": "So that's how you do things. This shop's a joke.",
   "ctx": "#10",
   "msg": "1517"
  },
@@ -1084,7 +1084,7 @@
  {
   "id": "15000:155b",
   "jp": "品切れかぁ…",
-  "en": "",
+  "en": "Sold out, huh... Oh well. These things happen.",
   "ctx": "#10",
   "msg": "15a4"
  },
@@ -1112,7 +1112,7 @@
  {
   "id": "15000:15d4",
   "jp": "発掘品の売買って",
-  "en": "",
+  "en": "Is there good money in buying and selling what you dig up?",
   "ctx": "#10",
   "msg": "1602"
  },
@@ -1133,7 +1133,7 @@
  {
   "id": "15000:1628",
   "jp": "なんだよ、いきなり。",
-  "en": "",
+  "en": "Where'd that come from?",
   "ctx": "#10",
   "msg": "163f"
  },
@@ -1147,7 +1147,7 @@
  {
   "id": "15000:1663",
   "jp": "いや、",
-  "en": "",
+  "en": "Nowhere. Just thought I'd ask, for future reference.",
   "ctx": "#10",
   "msg": "1693"
  },
@@ -1168,7 +1168,7 @@
  {
   "id": "15000:16b9",
   "jp": "そうだなぁ、",
-  "en": "",
+  "en": "Let's see... There's a huge gap between a hit and a miss, so I can't call it a very good business.",
   "ctx": "#10",
   "msg": "1725"
  },
@@ -1203,7 +1203,7 @@
  {
   "id": "15000:1749",
   "jp": "大変なんだろ、",
-  "en": "",
+  "en": "It must be rough, too, exploring the ruins.",
   "ctx": "#10",
   "msg": "177b"
  },
@@ -1224,7 +1224,7 @@
  {
   "id": "15000:17a1",
   "jp": "まあね。",
-  "en": "",
+  "en": "Pretty much. They're mazes inside, there are traps from the old civilization, and some ruins have monsters living in them. It's no picnic.",
   "ctx": "#10",
   "msg": "1835"
  },
@@ -1273,7 +1273,7 @@
  {
   "id": "15000:1859",
   "jp": "で、",
-  "en": "",
+  "en": "So which ruins are you off to next?",
   "ctx": "#10",
   "msg": "1885"
  },
@@ -1294,7 +1294,7 @@
  {
   "id": "15000:18ab",
   "jp": "メシの種はそう簡単に",
-  "en": "",
+  "en": "I don't give away my meal ticket that easy.",
   "ctx": "#10",
   "msg": "18db"
  },
@@ -1315,7 +1315,7 @@
  {
   "id": "15000:18ff",
   "jp": "そっか。",
-  "en": "",
+  "en": "Right. Well, fair enough.",
   "ctx": "#10",
   "msg": "1927"
  },
@@ -1336,7 +1336,7 @@
  {
   "id": "15000:194b",
   "jp": "頑張って稼いできてね。",
-  "en": "",
+  "en": "Go make lots of money!",
   "ctx": "#10",
   "msg": "1964"
  },
@@ -1350,7 +1350,7 @@
  {
   "id": "15000:198a",
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah. I'll come by again when I get back.",
   "ctx": "#10",
   "msg": "19c7"
  },
@@ -1378,7 +1378,7 @@
  {
   "id": "15000:1a6f",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "1a8a"
  },
@@ -1392,7 +1392,7 @@
  {
   "id": "15000:1b00",
   "jp": "エイミーに負けないように",
-  "en": "",
+  "en": "We can't let Eimie beat us. We've got to earn some, too!",
   "ctx": "#10",
   "msg": "1b3a"
  },
@@ -1413,7 +1413,7 @@
  {
   "id": "15000:1b5e",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Yeah, we do.",
   "ctx": "#10",
   "msg": "1b6b"
  }

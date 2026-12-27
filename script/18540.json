@@ -9,7 +9,7 @@
  {
   "id": "18540:010e",
   "jp": "こんな時間に待ち合わせるなんて",
-  "en": "",
+  "en": "Meeting up at an hour like this... It feels like a secret tryst. I rather like it.",
   "ctx": "#10",
   "msg": "0163"
  },
@@ -44,7 +44,7 @@
  {
   "id": "18540:019e",
   "jp": "こんな時にそんな",
-  "en": "",
+  "en": "Please don't make jokes like that at a time like this.",
   "ctx": "#10",
   "msg": "01ce"
  },
@@ -65,7 +65,7 @@
  {
   "id": "18540:01f2",
   "jp": "あら、冷たいわね。",
-  "en": "",
+  "en": "My, how cold. And here I am, giving my all for you.",
   "ctx": "#10",
   "msg": "023d"
  },
@@ -93,7 +93,7 @@
  {
   "id": "18540:0263",
   "jp": "誤解を招くようなこと言わないで",
-  "en": "",
+  "en": "Please don't say things that invite misunderstanding. So, do you think we can manage the remaining ingredients?",
   "ctx": "#10",
   "msg": "02d1"
  },
@@ -128,14 +128,14 @@
  {
   "id": "18540:02f5",
   "jp": "つれないなぁ…",
-  "en": "",
+  "en": "You're no fun...",
   "ctx": "#10",
   "msg": "0306"
  },
  {
   "id": "18540:0312",
   "jp": "材料の方はあと一つで揃うわ。",
-  "en": "",
+  "en": "Just one more ingredient and we'll have them all. But it's in an awfully tricky spot, you see...",
   "ctx": "#10",
   "msg": "0371"
  },
@@ -163,7 +163,7 @@
  {
   "id": "18540:0397",
   "jp": "どこなんです？",
-  "en": "",
+  "en": "Where is it?",
   "ctx": "#10",
   "msg": "03a8"
  },
@@ -177,7 +177,7 @@
  {
   "id": "18540:03cc",
   "jp": "エルニア山脈の奥の方にあるの。",
-  "en": "",
+  "en": "Deep in the Elnia Mountains. It's the fruit of a plant called the White Plum, but, well...",
   "ctx": "#10",
   "msg": "0435"
  },
@@ -205,7 +205,7 @@
  {
   "id": "18540:045b",
   "jp": "どうしたんです？",
-  "en": "",
+  "en": "What's the matter?",
   "ctx": "#10",
   "msg": "046e"
  },
@@ -219,7 +219,7 @@
  {
   "id": "18540:0492",
   "jp": "氷漬けになってるのよ。",
-  "en": "",
+  "en": "It's frozen solid in ice.",
   "ctx": "#10",
   "msg": "04ab"
  },
@@ -233,7 +233,7 @@
  {
   "id": "18540:04d1",
   "jp": "氷漬け？",
-  "en": "",
+  "en": "In ice?",
   "ctx": "#10",
   "msg": "04dc"
  },
@@ -247,7 +247,7 @@
  {
   "id": "18540:0500",
   "jp": "もう一万年くらい前に",
-  "en": "",
+  "en": "The species died out some 10,000 years ago.",
   "ctx": "#10",
   "msg": "0530"
  },
@@ -261,7 +261,7 @@
  {
   "id": "18540:053c",
   "jp": "ただ、エルニア山脈の地下に",
-  "en": "",
+  "en": "But there's a spot beneath the Elnia Mountains where a whole forest of White Plum is frozen just as it was. Go there and you can get some...",
   "ctx": "#10",
   "msg": "05cc"
  },
@@ -296,7 +296,7 @@
  {
   "id": "18540:05f2",
   "jp": "…大変そうですね。",
-  "en": "",
+  "en": "...That sounds like hard work.",
   "ctx": "#10",
   "msg": "0607"
  },
@@ -310,7 +310,7 @@
  {
   "id": "18540:062b",
   "jp": "氷の中から取り出すのがかなり",
-  "en": "",
+  "en": "Getting it out of the ice is quite a pain. And there are monsters living there on top of that.",
   "ctx": "#10",
   "msg": "06a3"
  },
@@ -345,7 +345,7 @@
  {
   "id": "18540:06c9",
   "jp": "でも、絶対に必要なんですね。",
-  "en": "",
+  "en": "But it's absolutely necessary, isn't it?",
   "ctx": "#10",
   "msg": "06e8"
  },
@@ -359,7 +359,7 @@
  {
   "id": "18540:070c",
   "jp": "ええ。",
-  "en": "",
+  "en": "Yes. Without it, making the medicine is impossible.",
   "ctx": "#10",
   "msg": "0749"
  },
@@ -387,7 +387,7 @@
  {
   "id": "18540:076f",
   "jp": "わかりました、取ってきます。",
-  "en": "",
+  "en": "Understood. I'll go and get it.",
   "ctx": "#10",
   "msg": "078e"
  },
@@ -401,7 +401,7 @@
  {
   "id": "18540:07b2",
   "jp": "騎士でもないのに、そこまで",
-  "en": "",
+  "en": "You're not even a knight, and you'd go that far?",
   "ctx": "#10",
   "msg": "07e0"
  },
@@ -415,7 +415,7 @@
  {
   "id": "18540:07ec",
   "jp": "報酬はいいかもしれないけど、",
-  "en": "",
+  "en": "The pay might be good, but it isn't worth your life, you know.",
   "ctx": "#10",
   "msg": "082c"
  },
@@ -436,7 +436,7 @@
  {
   "id": "18540:0852",
   "jp": "そうですね。",
-  "en": "",
+  "en": "That's true. But when someone is in trouble, and is asking for help on top of that, I simply can't abandon them.",
   "ctx": "#10",
   "msg": "08db"
  },
@@ -492,7 +492,7 @@
  {
   "id": "18540:092e",
   "jp": "フィアさんも困りますよね、",
-  "en": "",
+  "en": "You'd be in trouble too, Fia-san, if His Majesty stays as he is.",
   "ctx": "#10",
   "msg": "0968"
  },
@@ -513,7 +513,7 @@
  {
   "id": "18540:098c",
   "jp": "まぁね。",
-  "en": "",
+  "en": "I suppose so. However it came about, I did have a hand in this.",
   "ctx": "#10",
   "msg": "09d3"
  },
@@ -541,7 +541,7 @@
  {
   "id": "18540:09f9",
   "jp": "必ず取ってきますよ。",
-  "en": "",
+  "en": "I'll bring it back without fail. So please see to the brewing for me, Fia-san.",
   "ctx": "#10",
   "msg": "0a4e"
  },
@@ -569,7 +569,7 @@
  {
   "id": "18540:0a72",
   "jp": "分かったよ。",
-  "en": "",
+  "en": "All right, all right. But don't push yourself too hard.",
   "ctx": "#10",
   "msg": "0aa0"
  },
@@ -590,14 +590,14 @@
  {
   "id": "18540:0ac6",
   "jp": "ええ、分かってます。",
-  "en": "",
+  "en": "Yes, I know.",
   "ctx": "#10",
   "msg": "0add"
  },
  {
   "id": "18540:0ae9",
   "jp": "じゃ、行って来ますね。",
-  "en": "",
+  "en": "Well then, I'm off.",
   "ctx": "#10",
   "msg": "0b02"
  },
@@ -611,7 +611,7 @@
  {
   "id": "18540:0b5d",
   "jp": "無理するんじゃないよ、本当に。",
-  "en": "",
+  "en": "Don't you go overdoing it. I mean that.",
   "ctx": "#10",
   "msg": "0b7e"
  },
@@ -625,7 +625,7 @@
  {
   "id": "18540:0d05",
   "jp": "旧文明の遺跡か…",
-  "en": "",
+  "en": "Ruins of the old civilization... This is quite a size.",
   "ctx": "#10",
   "msg": "0d37"
  },
@@ -646,7 +646,7 @@
  {
   "id": "18540:0dc2",
   "jp": "空気が冷たくなってきてる。",
-  "en": "",
+  "en": "The air is getting colder. It must be somewhere deeper in.",
   "ctx": "#10",
   "msg": "0e02"
  },
@@ -660,7 +660,7 @@
  {
   "id": "18540:0e0e",
   "jp": "それにしても静かすぎる。",
-  "en": "",
+  "en": "Still, it's too quiet. From what Fia-san said, there should be monsters living here.",
   "ctx": "#10",
   "msg": "0e77"
  },
@@ -681,7 +681,7 @@
  {
   "id": "18540:0efb",
   "jp": "………",
-  "en": "",
+  "en": "...No, they're here.",
   "ctx": "#10",
   "msg": "0f19"
  },
@@ -716,7 +716,7 @@
  {
   "id": "18540:0f76",
   "jp": "３匹。",
-  "en": "",
+  "en": "Three of them. Nothing I can't deal with, it seems.",
   "ctx": "#10",
   "msg": "0fb5"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18540:1177",
   "jp": "ふぅ、なんとか片づきましたね。",
-  "en": "",
+  "en": "Phew, that's them dealt with.",
   "ctx": "#10",
   "msg": "1198"
  },
@@ -758,7 +758,7 @@
  {
   "id": "18540:11b9",
   "jp": "でも、まだ何匹かいますね、",
-  "en": "",
+  "en": "But there are still a few more. I had better be careful.",
   "ctx": "#10",
   "msg": "11ef"
  },
@@ -779,7 +779,7 @@
  {
   "id": "18540:13c3",
   "jp": "ここか…",
-  "en": "",
+  "en": "So this is it... It's certainly an incredible place. Everything is covered in ice.",
   "ctx": "#10",
   "msg": "140c"
  },
@@ -800,7 +800,7 @@
  {
   "id": "18540:1418",
   "jp": "でも、フィアさんの言ってた",
-  "en": "",
+  "en": "But where is that White Plum Fia-san told me about...?",
   "ctx": "#10",
   "msg": "1456"
  },
@@ -821,7 +821,7 @@
  {
   "id": "18540:1477",
   "jp": "どうやらまだ探さなくては",
-  "en": "",
+  "en": "It seems I'll have to search some more. Haah, and I do so hate the cold.",
   "ctx": "#10",
   "msg": "14d8"
  },
@@ -870,7 +870,7 @@
  {
   "id": "18540:15b4",
   "jp": "さっきと同じ連中でしょうか、",
-  "en": "",
+  "en": "The same bunch as before, perhaps? They're following me.",
   "ctx": "#10",
   "msg": "15ee"
  },
@@ -884,7 +884,7 @@
  {
   "id": "18540:15fa",
   "jp": "今度はもっといますね。",
-  "en": "",
+  "en": "There are more of them this time. ...!! Here they come!",
   "ctx": "#10",
   "msg": "162f"
  },
@@ -912,7 +912,7 @@
  {
   "id": "18540:17e5",
   "jp": "ふぅ、どうやら完全に",
-  "en": "",
+  "en": "Phew, it looks as if I've driven them off for good.",
   "ctx": "#10",
   "msg": "181d"
  },
@@ -926,14 +926,14 @@
  {
   "id": "18540:1829",
   "jp": "でも…",
-  "en": "",
+  "en": "But...",
   "ctx": "#10",
   "msg": "1832"
  },
  {
   "id": "18540:183e",
   "jp": "まだこれから探さなくては",
-  "en": "",
+  "en": "I still have to go and search for it, don't I...",
   "ctx": "#10",
   "msg": "1876"
  },
@@ -954,7 +954,7 @@
  {
   "id": "18540:1a27",
   "jp": "おかえりなさい。",
-  "en": "",
+  "en": "Welcome back. I'm just glad you're safe.",
   "ctx": "#10",
   "msg": "1a55"
  },
@@ -975,7 +975,7 @@
  {
   "id": "18540:1a7b",
   "jp": "採ってきましたよ。",
-  "en": "",
+  "en": "I got it for you.",
   "ctx": "#10",
   "msg": "1a90"
  },
@@ -989,7 +989,7 @@
  {
   "id": "18540:1ae3",
   "jp": "うん、間違いない、これよ。",
-  "en": "",
+  "en": "Yep, no doubt about it, this is the one. Now I can make the medicine.",
   "ctx": "#10",
   "msg": "1b25"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "18540:1b4b",
   "jp": "よかった…",
-  "en": "",
+  "en": "Thank goodness...",
   "ctx": "#10",
   "msg": "1b58"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "18540:1b7c",
   "jp": "あとは仕上げだけだから、",
-  "en": "",
+  "en": "Only the finishing touches are left, so it'll be ready by tomorrow morning.",
   "ctx": "#10",
   "msg": "1bbc"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "18540:1be2",
   "jp": "そんなに早く出来るんですか？",
-  "en": "",
+  "en": "You can make it that quickly?",
   "ctx": "#10",
   "msg": "1c01"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "18540:1c25",
   "jp": "キミが頑張ってるんだから、",
-  "en": "",
+  "en": "You've been working so hard, I have to live up to that, don't I? Mind you, it's only this quick because it's me.",
   "ctx": "#10",
   "msg": "1ca1"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "18540:1cc7",
   "jp": "ありがとう、フィアさん。",
-  "en": "",
+  "en": "Thank you, Fia-san.",
   "ctx": "#10",
   "msg": "1ce2"
  },
@@ -1108,7 +1108,7 @@
  {
   "id": "18540:1d06",
   "jp": "それじゃだめね。",
-  "en": "",
+  "en": "That won't do.",
   "ctx": "#10",
   "msg": "1d19"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "18540:1d3f",
   "jp": "え、じゃあどうすれば？",
-  "en": "",
+  "en": "Oh? Then what should I do?",
   "ctx": "#10",
   "msg": "1d58"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "18540:1db3",
   "jp": "時間はたくさんあるから、",
-  "en": "",
+  "en": "We have plenty of time. I'll teach you, nice and slowly...",
   "ctx": "#10",
   "msg": "1df5"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "18540:1e71",
   "jp": "今度は負けませんよ。",
-  "en": "",
+  "en": "I won't lose this time.",
   "ctx": "#10",
   "msg": "1e88"
  }

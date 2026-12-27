@@ -9,14 +9,14 @@
  {
   "id": "14560:00aa",
   "jp": "あそこに見えるのが、塔…",
-  "en": "",
+  "en": "Is that the Tower I see...?",
   "ctx": "#10",
   "msg": "00c5"
  },
  {
   "id": "14560:00d1",
   "jp": "あの中に、あるかもしれない。",
-  "en": "",
+  "en": "It might be there, inside. But is this really right...?",
   "ctx": "#10",
   "msg": "0113"
  },
@@ -51,7 +51,7 @@
  {
   "id": "14560:0170",
   "jp": "ためらっちゃだめよ。",
-  "en": "",
+  "en": "No, I mustn't hesitate. Whatever may happen, I am going to get him back.",
   "ctx": "#10",
   "msg": "01cd"
  },
@@ -72,7 +72,7 @@
  {
   "id": "14560:01d9",
   "jp": "ベゼル…",
-  "en": "",
+  "en": "Bezel... Wait for me.",
   "ctx": "#10",
   "msg": "01f9"
  },
@@ -93,14 +93,14 @@
  {
   "id": "14560:034e",
   "jp": "空気が、重い…",
-  "en": "",
+  "en": "The air is so heavy...",
   "ctx": "#10",
   "msg": "035f"
  },
  {
   "id": "14560:036b",
   "jp": "なんなのかしら、この感触。",
-  "en": "",
+  "en": "What is this feeling? But it isn't as if I'm being refused. If anything, it's drawing me in...",
   "ctx": "#10",
   "msg": "03d6"
  },
@@ -121,7 +121,7 @@
  {
   "id": "14560:03e2",
   "jp": "………",
-  "en": "",
+  "en": "... Is it at the end of this corridor, I wonder?",
   "ctx": "#10",
   "msg": "0412"
  },
@@ -142,7 +142,7 @@
  {
   "id": "14560:046d",
   "jp": "すごい…",
-  "en": "",
+  "en": "Incredible... With every step I take, the force drawing me in grows stronger.",
   "ctx": "#10",
   "msg": "04b8"
  },
@@ -163,7 +163,7 @@
  {
   "id": "14560:04c4",
   "jp": "この奥に、いったい何が…",
-  "en": "",
+  "en": "What could be in there...?",
   "ctx": "#10",
   "msg": "04df"
  },
@@ -177,7 +177,7 @@
  {
   "id": "14560:0642",
   "jp": "何かいる、ここに…",
-  "en": "",
+  "en": "Something is here... The force that has been drawing me in all this time is right here.",
   "ctx": "#10",
   "msg": "0693"
  },
@@ -212,7 +212,7 @@
  {
   "id": "14560:0785",
   "jp": "我が力を必要とするのは汝か。",
-  "en": "",
+  "en": "Is it you who needs my power?",
   "ctx": "#10",
   "msg": "07a4"
  },
@@ -226,7 +226,7 @@
  {
   "id": "14560:07c8",
   "jp": "この声は…",
-  "en": "",
+  "en": "That voice...",
   "ctx": "#10",
   "msg": "07d5"
  },
@@ -240,7 +240,7 @@
  {
   "id": "14560:07f9",
   "jp": "汝が望みを述べよ。",
-  "en": "",
+  "en": "Speak your wish.",
   "ctx": "#10",
   "msg": "080e"
  },
@@ -261,7 +261,7 @@
  {
   "id": "14560:0847",
   "jp": "塔が喋っているの？",
-  "en": "",
+  "en": "Is the Tower speaking? So this is the legacy of the old civilization...",
   "ctx": "#10",
   "msg": "087b"
  },
@@ -282,7 +282,7 @@
  {
   "id": "14560:089f",
   "jp": "望みを述べよ。",
-  "en": "",
+  "en": "Speak your wish.",
   "ctx": "#10",
   "msg": "08b0"
  },
@@ -296,7 +296,7 @@
  {
   "id": "14560:08d4",
   "jp": "私の、望みは…",
-  "en": "",
+  "en": "My wish is...",
   "ctx": "#10",
   "msg": "08e5"
  },
@@ -310,7 +310,7 @@
  {
   "id": "14560:0909",
   "jp": "望みを述べよ。",
-  "en": "",
+  "en": "Speak your wish.",
   "ctx": "#10",
   "msg": "091a"
  },
@@ -324,7 +324,7 @@
  {
   "id": "14560:093e",
   "jp": "弟を、",
-  "en": "",
+  "en": "Please bring my brother, bring Bezel, back to life.",
   "ctx": "#10",
   "msg": "096c"
  },
@@ -345,7 +345,7 @@
  {
   "id": "14560:0990",
   "jp": "………",
-  "en": "",
+  "en": "... Very well.",
   "ctx": "#10",
   "msg": "09ac"
  },
@@ -366,7 +366,7 @@
  {
   "id": "14560:0a5d",
   "jp": "生き返らせるのはこれか。",
-  "en": "",
+  "en": "Is this the one to be revived?",
   "ctx": "#10",
   "msg": "0a78"
  },
@@ -380,7 +380,7 @@
  {
   "id": "14560:0a9c",
   "jp": "そうです！！",
-  "en": "",
+  "en": "Yes, that's him!!",
   "ctx": "#10",
   "msg": "0aab"
  },
@@ -415,7 +415,7 @@
  {
   "id": "14560:0b20",
   "jp": "僅かな間だけなら、この者を蘇生",
-  "en": "",
+  "en": "For a brief while only, the resurrection of this one is possible. But what will become of the body afterward, once it is an empty shell...",
   "ctx": "#10",
   "msg": "0b9c"
  },
@@ -443,7 +443,7 @@
  {
   "id": "14560:0ba8",
   "jp": "汝にとってつらい結果が待って",
-  "en": "",
+  "en": "An outcome that is painful to you will be waiting.",
   "ctx": "#10",
   "msg": "0bdc"
  },
@@ -464,7 +464,7 @@
  {
   "id": "14560:0c00",
   "jp": "構いません、ほんの一瞬でも",
-  "en": "",
+  "en": "I don't mind. Not if I can see him, even for just a moment.",
   "ctx": "#10",
   "msg": "0c3a"
  },
@@ -485,7 +485,7 @@
  {
   "id": "14560:0c5e",
   "jp": "よかろう。",
-  "en": "",
+  "en": "Very well.",
   "ctx": "#10",
   "msg": "0c6b"
  },
@@ -499,7 +499,7 @@
  {
   "id": "14560:0cf0",
   "jp": "ベゼル…",
-  "en": "",
+  "en": "Bezel...",
   "ctx": "#30",
   "msg": "0cfb"
  },
@@ -513,7 +513,7 @@
  {
   "id": "14560:0d1f",
   "jp": "…ねえさ…ん？",
-  "en": "",
+  "en": "...Sis...ter?",
   "ctx": "#30",
   "msg": "0d30"
  },
@@ -527,7 +527,7 @@
  {
   "id": "14560:0d54",
   "jp": "ほんとに、ほんとに生き返ったの？",
-  "en": "",
+  "en": "Are you really, really alive again?",
   "ctx": "#30",
   "msg": "0d77"
  },
@@ -541,7 +541,7 @@
  {
   "id": "14560:0d9b",
   "jp": "だめだよ、こんな…こと…",
-  "en": "",
+  "en": "You mustn't... do... this... You're not... supposed to... do things... like this...",
   "ctx": "#30",
   "msg": "0dec"
  },
@@ -569,7 +569,7 @@
  {
   "id": "14560:0e10",
   "jp": "時間だ。",
-  "en": "",
+  "en": "It is time.",
   "ctx": "#30",
   "msg": "0e1b"
  },
@@ -583,7 +583,7 @@
  {
   "id": "14560:0e3f",
   "jp": "ど、どういうことなの。",
-  "en": "",
+  "en": "Wh-What do you mean?",
   "ctx": "#30",
   "msg": "0e58"
  },
@@ -597,7 +597,7 @@
  {
   "id": "14560:0e7c",
   "jp": "取りつかれたのだよ、悪霊にな。",
-  "en": "",
+  "en": "It has been possessed by an evil spirit. Wandering souls are forever seeking a hollow body. But your wish was granted. You must be satisfied.",
   "ctx": "#30",
   "msg": "0f06"
  },
@@ -632,7 +632,7 @@
  {
   "id": "14560:0f2a",
   "jp": "うそ、でしょ、こんなの…",
-  "en": "",
+  "en": "No... This can't be happening...",
   "ctx": "#30",
   "msg": "0f45"
  },
@@ -646,7 +646,7 @@
  {
   "id": "14560:0fd2",
   "jp": "ねぇ、目を開けて。",
-  "en": "",
+  "en": "Please, open your eyes. Like you did just now. I want to hear you call me \"Sister\" one more time...",
   "ctx": "#30",
   "msg": "102f"
  },
@@ -674,7 +674,7 @@
  {
   "id": "14560:105c",
   "jp": "うそよね、こんなの、ねぇ…",
-  "en": "",
+  "en": "It isn't true, is it? Not this... It wasn't... supposed to be like this...",
   "ctx": "#30",
   "msg": "1094"
  },
@@ -688,7 +688,7 @@
  {
   "id": "14560:10a0",
   "jp": "………",
-  "en": "",
+  "en": "... Why? Why won't you say anything to me? You were talking to me just a moment ago.",
   "ctx": "#30",
   "msg": "1101"
  },
@@ -709,7 +709,7 @@
  {
   "id": "14560:110d",
   "jp": "ねぇ、目を開けて、お願いだから。",
-  "en": "",
+  "en": "Please, open your eyes, I'm begging you. I don't want to be alone anymore. I don't want to go on living all by myself.",
   "ctx": "#30",
   "msg": "1172"
  },
@@ -751,14 +751,14 @@
  {
   "id": "14560:11cf",
   "jp": "もう、いいわ…",
-  "en": "",
+  "en": "That's enough now...",
   "ctx": "#30",
   "msg": "11e0"
  },
  {
   "id": "14560:11ec",
   "jp": "そうよね、どうして気付かなかったんだろ。",
-  "en": "",
+  "en": "Of course. Why didn't I ever notice? It's such a simple thing.",
   "ctx": "#30",
   "msg": "1232"
  },
@@ -772,7 +772,7 @@
  {
   "id": "14560:123e",
   "jp": "あなたが戻ってこなくても、",
-  "en": "",
+  "en": "Even if you don't come back, I can just go to where you are.",
   "ctx": "#30",
   "msg": "1282"
  },
@@ -786,7 +786,7 @@
  {
   "id": "14560:128e",
   "jp": "ごめんね、姉さんバカだよね。",
-  "en": "",
+  "en": "I'm sorry. Your sister's so silly, isn't she? Not noticing such a simple thing.",
   "ctx": "#30",
   "msg": "12da"
  },
@@ -800,7 +800,7 @@
  {
   "id": "14560:12e6",
   "jp": "そっちで一緒に暮らそうね。",
-  "en": "",
+  "en": "Let's live together over there, all right? This time, for always...",
   "ctx": "#30",
   "msg": "1320"
  },
@@ -814,7 +814,7 @@
  {
   "id": "14560:132c",
   "jp": "そっちには父さんも、母さんもいるから",
-  "en": "",
+  "en": "Father and Mother are over there too, so I'm sure it will be lively.",
   "ctx": "#30",
   "msg": "136e"
  },
@@ -828,7 +828,7 @@
  {
   "id": "14560:137a",
   "jp": "もう、",
-  "en": "",
+  "en": "I won't be all alone anymore.",
   "ctx": "#30",
   "msg": "13a8"
  },
@@ -849,7 +849,7 @@
  {
   "id": "14560:152e",
   "jp": "おや、アレフ君どうしました。",
-  "en": "",
+  "en": "Why, Alef-kun, what is it?",
   "ctx": "#10",
   "msg": "154d"
  },
@@ -863,7 +863,7 @@
  {
   "id": "14560:1571",
   "jp": "え、いや、久しぶりにお祈りでも",
-  "en": "",
+  "en": "Oh, uh, I just thought I'd say a prayer. It's been a while.",
   "ctx": "#10",
   "msg": "15ad"
  },
@@ -884,7 +884,7 @@
  {
   "id": "14560:15cf",
   "jp": "………",
-  "en": "",
+  "en": "... Now there's a rare thing. Has something happened?",
   "ctx": "#10",
   "msg": "1610"
  },
@@ -912,7 +912,7 @@
  {
   "id": "14560:1634",
   "jp": "いや、なんか胸騒ぎがしてさ。",
-  "en": "",
+  "en": "No, I've just got a bad feeling.",
   "ctx": "#10",
   "msg": "1653"
  },
@@ -926,14 +926,14 @@
  {
   "id": "14560:1675",
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#10",
   "msg": "1684"
  },
  {
   "id": "14560:1690",
   "jp": "ところでイリスさんは最近",
-  "en": "",
+  "en": "By the way, has Ylis-san been by your shop of late?",
   "ctx": "#10",
   "msg": "16d0"
  },
@@ -954,7 +954,7 @@
  {
   "id": "14560:16f4",
   "jp": "いえ、最近はみかけないですね。",
-  "en": "",
+  "en": "No, I haven't seen her lately.",
   "ctx": "#10",
   "msg": "1715"
  },
@@ -968,7 +968,7 @@
  {
   "id": "14560:1737",
   "jp": "そうですか、心配ですね。",
-  "en": "",
+  "en": "I see. That is a worry.",
   "ctx": "#10",
   "msg": "1752"
  },
@@ -982,7 +982,7 @@
  {
   "id": "14560:1776",
   "jp": "心配？",
-  "en": "",
+  "en": "A worry?",
   "ctx": "#10",
   "msg": "177f"
  },
@@ -996,7 +996,7 @@
  {
   "id": "14560:17a1",
   "jp": "神の教えに背くようなことを",
-  "en": "",
+  "en": "I only hope she does nothing that goes against God's teachings...",
   "ctx": "#10",
   "msg": "17df"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "14560:1803",
   "jp": "まさか、イリスさんが",
-  "en": "",
+  "en": "Oh, come on. There's no way Ylis-san would ever do a thing like that.",
   "ctx": "#10",
   "msg": "1852"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "14560:1906",
   "jp": "もうずっといっしょよ、ずっと…",
-  "en": "",
+  "en": "We'll be together always now, always...",
   "ctx": "#30",
   "msg": "1927"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "14560:1954",
   "jp": "このまま、ずっといっしょにいようね。",
-  "en": "",
+  "en": "Let's stay together like this, always. Don't leave your sister behind anymore, all right...?",
   "ctx": "#30",
   "msg": "19a8"
  },

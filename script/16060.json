@@ -9,7 +9,7 @@
  {
   "id": "16060:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16060:0221",
   "jp": "おとぎの国へ出発か。",
-  "en": "",
+  "en": "Off to fairyland, huh?",
   "ctx": "#10",
   "msg": "0238"
  },
@@ -37,7 +37,7 @@
  {
   "id": "16060:025e",
   "jp": "まぁな。",
-  "en": "",
+  "en": "Yup. Off to hunt for treasure.",
   "ctx": "#10",
   "msg": "0286"
  },
@@ -58,7 +58,7 @@
  {
   "id": "16060:02aa",
   "jp": "ところでお前は塔になにがあると",
-  "en": "",
+  "en": "By the way, what do you think is in the Tower?",
   "ctx": "#10",
   "msg": "02e2"
  },
@@ -79,7 +79,7 @@
  {
   "id": "16060:0308",
   "jp": "塔にか…",
-  "en": "",
+  "en": "In the Tower, huh... Lemme see. Forget treasure, I hope there's a dragon or something.",
   "ctx": "#10",
   "msg": "035f"
  },
@@ -107,7 +107,7 @@
  {
   "id": "16060:0383",
   "jp": "ドラゴン？",
-  "en": "",
+  "en": "A dragon?",
   "ctx": "#10",
   "msg": "0390"
  },
@@ -121,7 +121,7 @@
  {
   "id": "16060:03b6",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. I wanna see one, just once. If I could fight it, even better.",
   "ctx": "#10",
   "msg": "0405"
  },
@@ -149,7 +149,7 @@
  {
   "id": "16060:0429",
   "jp": "なんでわざわざ戦いを",
-  "en": "",
+  "en": "Why you'd go looking for a fight is beyond me...",
   "ctx": "#10",
   "msg": "0457"
  },
@@ -170,7 +170,7 @@
  {
   "id": "16060:047d",
   "jp": "自分の力を試してみたいんだ。",
-  "en": "",
+  "en": "I wanna test my own strength.",
   "ctx": "#10",
   "msg": "049c"
  },
@@ -184,7 +184,7 @@
  {
   "id": "16060:04c0",
   "jp": "ゼルフィスじゃあるまいし…",
-  "en": "",
+  "en": "You're no Zelphis, you know...",
   "ctx": "#10",
   "msg": "04dd"
  },
@@ -198,7 +198,7 @@
  {
   "id": "16060:0503",
   "jp": "ゼルフィスに出来たことは",
-  "en": "",
+  "en": "If Zelphis could do it, then I can do it, too.",
   "ctx": "#10",
   "msg": "053f"
  },
@@ -219,7 +219,7 @@
  {
   "id": "16060:0563",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Haah... Then you'd better get your gear in perfect shape, if you're going to fight a dragon.",
   "ctx": "#10",
   "msg": "05c7"
  },
@@ -254,7 +254,7 @@
  {
   "id": "16060:05ed",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "ctx": "#10",
   "msg": "05f6"
  },
@@ -268,7 +268,7 @@
  {
   "id": "16060:0680",
   "jp": "悪いな、まけて貰って。",
-  "en": "",
+  "en": "Thanks for the discount. I'll be back, so go easy on me next time, too.",
   "ctx": "#10",
   "msg": "06cf"
  },
@@ -296,7 +296,7 @@
  {
   "id": "16060:070a",
   "jp": "うしっ、これならどんな奴と",
-  "en": "",
+  "en": "All right! With this, I won't lose to anybody!",
   "ctx": "#10",
   "msg": "0744"
  },
@@ -317,7 +317,7 @@
  {
   "id": "16060:0776",
   "jp": "おいおい…",
-  "en": "",
+  "en": "Whoa, whoa... You'd gouge your own childhood friend like that...?",
   "ctx": "#10",
   "msg": "07aa"
  },
@@ -338,7 +338,7 @@
  {
   "id": "16060:07e5",
   "jp": "………",
-  "en": "",
+  "en": "...I never thought you'd pull something like that on me.",
   "ctx": "#10",
   "msg": "0828"
  },
@@ -366,7 +366,7 @@
  {
   "id": "16060:086c",
   "jp": "品切れか…",
-  "en": "",
+  "en": "Sold out, huh? Haah... That's too bad.",
   "ctx": "#10",
   "msg": "0892"
  },
@@ -387,7 +387,7 @@
  {
   "id": "16060:08c2",
   "jp": "ドラゴンに会えたら",
-  "en": "",
+  "en": "If you meet a dragon, at least bring me a scale for a souvenir.",
   "ctx": "#10",
   "msg": "08fe"
  },
@@ -408,7 +408,7 @@
  {
   "id": "16060:0924",
   "jp": "首ごと持ってきてやるよ。",
-  "en": "",
+  "en": "I'll bring ya the whole head!",
   "ctx": "#10",
   "msg": "093f"
  },
@@ -422,7 +422,7 @@
  {
   "id": "16060:09e2",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "09fd"
  }

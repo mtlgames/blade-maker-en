@@ -9,7 +9,7 @@
  {
   "id": "10000:00d2",
   "jp": "最後に私が調査したこの店のデータを報告させていただきます。",
-  "en": "",
+  "en": "Lastly, allow me to report the figures I gathered on this shop.",
   "ctx": "#10",
   "msg": "010f"
  },
@@ -23,7 +23,7 @@
  {
   "id": "10000:0135",
   "jp": "一日あたりの来客数はもっとも@多かった時で#70H093人#10でした。",
-  "en": "",
+  "en": "The most customers we had in a single day was {#70}{H093}{#10}.",
   "ctx": "#10",
   "msg": "0175"
  },
@@ -37,7 +37,7 @@
  {
   "id": "10000:019b",
   "jp": "また、最終日までの来客数は@累計で#70H094人#10です。",
-  "en": "",
+  "en": "The total up to the final day came to {#70}{H094}{#10}.",
   "ctx": "#10",
   "msg": "01d1"
  },
@@ -51,7 +51,7 @@
  {
   "id": "10000:01fa",
   "jp": "お疲れ様でした、アレフ様。@ゆっくりとお休みください。",
-  "en": "",
+  "en": "You have worked hard, Alef-sama. Please, take a good long rest.",
   "ctx": "#10",
   "msg": "0232"
  },
@@ -74,7 +74,7 @@
  {
   "id": "10000:0348",
   "jp": "最終的な店の資産は、@#70H1801Ｇ#10でした。",
-  "en": "",
+  "en": "The shop's final assets came to {#70}{H1801} G{#10}.",
   "ctx": "#10"
  },
  {
@@ -86,19 +86,19 @@
  {
   "id": "10000:0398",
   "jp": "最終的な店の資産は、@#70H1800%04H1801Ｇ#10でした。%00",
-  "en": "",
+  "en": "The shop's final assets came to {#70}{H1800}{%04}{H1801} G{#10}.",
   "ctx": "#10"
  },
  {
   "id": "10000:03d6",
   "jp": "そこから、売れ残った商品の@値段を引くと、@#70H28Ｇ#10になります。",
-  "en": "",
+  "en": "Subtract the value of the unsold stock, and that leaves {#70}{H28} G{#10}.",
   "ctx": "#10"
  },
  {
   "id": "10000:0423",
   "jp": "そこから、売れ残った商品の@値段を引くと、@#70H27%04H28Ｇ#10になります。@",
-  "en": "",
+  "en": "Subtract the value of the unsold stock, and that leaves {#70}{H27}{%04}{H28} G{#10}.",
   "ctx": "#10",
   "msg": "046e"
  }

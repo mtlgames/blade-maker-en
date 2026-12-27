@@ -9,7 +9,7 @@
  {
   "id": "12440:0128",
   "jp": "ここを抜ければ塔があるという",
-  "en": "",
+  "en": "Past here lie the Elnia Mountains, where the Tower is said to be...",
   "ctx": "#10",
   "msg": "0160"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12440:016c",
   "jp": "世話になってるアレフさんの頼み",
-  "en": "",
+  "en": "I took this job because Alef-san asked, and I owe him a great deal. But can there really be such a thing as the Tower...?",
   "ctx": "#10",
   "msg": "01e4"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12440:01f0",
   "jp": "………",
-  "en": "",
+  "en": "... It's no use standing here fretting about it. It's only making me hot...",
   "ctx": "#10",
   "msg": "0250"
  },
@@ -79,7 +79,7 @@
  {
   "id": "12440:025c",
   "jp": "ま、とりあえず探すだけは",
-  "en": "",
+  "en": "Well, I may as well look for it, at any rate.",
   "ctx": "#10",
   "msg": "0298"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12440:0330",
   "jp": "そう簡単には通らせてもらえそう",
-  "en": "",
+  "en": "So they won't let me through that easily.",
   "ctx": "#10",
   "msg": "0364"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12440:0486",
   "jp": "なかなか辛い仕事に",
-  "en": "",
+  "en": "This is going to be rather a hard job, it seems.",
   "ctx": "#10",
   "msg": "04bc"
  },
@@ -156,14 +156,14 @@
  {
   "id": "12440:0669",
   "jp": "どこまでいっても同じ景色…",
-  "en": "",
+  "en": "The same view, however far I go...",
   "ctx": "#10",
   "msg": "0686"
  },
  {
   "id": "12440:0692",
   "jp": "ひょっとして迷ったのかしら？",
-  "en": "",
+  "en": "Could I be lost, I wonder? If I am, this could be a little bit of a problem...",
   "ctx": "#10",
   "msg": "06e3"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12440:06ef",
   "jp": "ベゼル、姉さんを護ってね。",
-  "en": "",
+  "en": "Bezel, watch over your big sister.",
   "ctx": "#10",
   "msg": "070c"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12440:0785",
   "jp": "護ってって言ったのにぃ…",
-  "en": "",
+  "en": "And I asked you to protect meee...",
   "ctx": "#10",
   "msg": "07a0"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12440:08c0",
   "jp": "ふぅ、なんとか上手く追い",
-  "en": "",
+  "en": "Phew, I managed to drive them off somehow. Thank you, Bezel. It's because you are protecting me.",
   "ctx": "#10",
   "msg": "0941"
  },
@@ -261,7 +261,7 @@
  {
   "id": "12440:0a98",
   "jp": "あれか、財宝が詰まっている",
-  "en": "",
+  "en": "So that is it. The Tower they say is packed with treasure...",
   "ctx": "#10",
   "msg": "0acc"
  },
@@ -275,7 +275,7 @@
  {
   "id": "12440:0ad8",
   "jp": "まさか宝探しにまで手を",
-  "en": "",
+  "en": "To think I would stoop even to treasure hunting. I have changed...",
   "ctx": "#10",
   "msg": "0b2f"
  },
@@ -296,7 +296,7 @@
  {
   "id": "12440:0b3b",
   "jp": "………",
-  "en": "",
+  "en": "... No matter. This too is work. Perhaps I will find something of worth along the way, and present it to His Majesty...",
   "ctx": "#10",
   "msg": "0bb1"
  },
@@ -331,7 +331,7 @@
  {
   "id": "12440:0c42",
   "jp": "殺しにはいい加減飽きたの",
-  "en": "",
+  "en": "I have had my fill of killing...",
   "ctx": "#10",
   "msg": "0c6e"
  },
@@ -345,7 +345,7 @@
  {
   "id": "12440:0c9d",
   "jp": "それでも振り払う火の粉は",
-  "en": "",
+  "en": "Even so, when sparks fall on me, I must brush them off.",
   "ctx": "#10",
   "msg": "0cd3"
  },
@@ -366,7 +366,7 @@
  {
   "id": "12440:0df7",
   "jp": "さて、先を急ぐか。",
-  "en": "",
+  "en": "Now. I must press on.",
   "ctx": "#10",
   "msg": "0e0c"
  }

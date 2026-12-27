@@ -9,14 +9,14 @@
  {
   "id": "17550:00ca",
   "jp": "俺は、どうすればいい…",
-  "en": "",
+  "en": "What am I to do...",
   "ctx": "#10",
   "msg": "00e3"
  },
  {
   "id": "17550:00ef",
   "jp": "かつて団将まで勤めた男が",
-  "en": "",
+  "en": "Once I was a commander. Now I'm hunted for killing a royal...",
   "ctx": "#10",
   "msg": "012f"
  },
@@ -51,7 +51,7 @@
  {
   "id": "17550:018c",
   "jp": "俺の居場所は、もう無いのか…",
-  "en": "",
+  "en": "Is there no place left for me... In the palace, in the town, anywhere...",
   "ctx": "#10",
   "msg": "01d0"
  },
@@ -65,7 +65,7 @@
  {
   "id": "17550:01dc",
   "jp": "これも人を殺しすぎた報いか。",
-  "en": "",
+  "en": "Is this my reward for killing too many?",
   "ctx": "#10",
   "msg": "01fb"
  },
@@ -79,7 +79,7 @@
  {
   "id": "17550:021c",
   "jp": "もう疲れた、殺すのも、",
-  "en": "",
+  "en": "I'm tired. Of killing, of running...",
   "ctx": "#10",
   "msg": "024a"
  },
@@ -93,7 +93,7 @@
  {
   "id": "17550:0256",
   "jp": "どこへ、行けばいい…",
-  "en": "",
+  "en": "Where... should I go...",
   "ctx": "#10",
   "msg": "026d"
  },
@@ -107,7 +107,7 @@
  {
   "id": "17550:03cf",
   "jp": "俺はいったい、",
-  "en": "",
+  "en": "Where is it... that I'm trying to go...",
   "ctx": "#10",
   "msg": "0401"
  },
@@ -121,7 +121,7 @@
  {
   "id": "17550:040d",
   "jp": "もう行く場所などないはずだ",
-  "en": "",
+  "en": "There should be nowhere left for me to go. Nowhere...",
   "ctx": "#10",
   "msg": "043d"
  },
@@ -135,7 +135,7 @@
  {
   "id": "17550:0449",
   "jp": "迎えてくれる所などあるはずも",
-  "en": "",
+  "en": "There can't be any place that would welcome me. There can't be...",
   "ctx": "#10",
   "msg": "048c"
  },
@@ -156,7 +156,7 @@
  {
   "id": "17550:0498",
   "jp": "なのに俺はどこに、",
-  "en": "",
+  "en": "And yet, where... Where am I trying to go...",
   "ctx": "#10",
   "msg": "04ce"
  },
@@ -184,7 +184,7 @@
  {
   "id": "17550:055b",
   "jp": "ダーラントの追っ手か。",
-  "en": "",
+  "en": "A pursuer from Daland.",
   "ctx": "#10",
   "msg": "0574"
  },
@@ -198,7 +198,7 @@
  {
   "id": "17550:059a",
   "jp": "ラスティン殿ですな。",
-  "en": "",
+  "en": "You are Lasting-dono, I take it. My name is Ford. By royal command, I have been charged with putting you to death.",
   "ctx": "#10",
   "msg": "060e"
  },
@@ -233,7 +233,7 @@
  {
   "id": "17550:0636",
   "jp": "王命か…",
-  "en": "",
+  "en": "By royal command...",
   "ctx": "#10",
   "msg": "0641"
  },
@@ -247,7 +247,7 @@
  {
   "id": "17550:0667",
   "jp": "覚悟！",
-  "en": "",
+  "en": "Prepare yourself!",
   "ctx": "#10",
   "msg": "0670"
  },
@@ -261,7 +261,7 @@
  {
   "id": "17550:0794",
   "jp": "………",
-  "en": "",
+  "en": "...Why am I trying to live?",
   "ctx": "#10",
   "msg": "07d3"
  },
@@ -282,14 +282,14 @@
  {
   "id": "17550:07df",
   "jp": "まだ、未練があるというのか…",
-  "en": "",
+  "en": "Do I still have regrets...",
   "ctx": "#10",
   "msg": "07fe"
  },
  {
   "id": "17550:080a",
   "jp": "それとも、これから向かう場所に",
-  "en": "",
+  "en": "Or is there something waiting in the place I'm headed for...",
   "ctx": "#10",
   "msg": "0846"
  },

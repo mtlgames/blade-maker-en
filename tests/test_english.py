@@ -32,6 +32,9 @@ def test_every_pair():
 
 def test_mixed_directives():
     assert insert.english('Odd{#70}x{@}100%') == letters.encode('Odd') + b'#70' + letters.encode('x') + b'@' + letters.encode('100%')
+    # no doubled space before or after a coloured word, whatever the length of the text before it
+    assert insert.english('are {#04}red{#10}.') == letters.encode('are ') + b'#04' + letters.encode('red.') + b'#10'
+    assert insert.english('make are {#04}red') == letters.encode('make are') + b'#04' + letters.encode(' red')
     with pytest.raises(ValueError):
         insert.english('{#INVALID}')
     slot = bytearray(b'Hello\0\xff')

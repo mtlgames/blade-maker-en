@@ -9,7 +9,7 @@
  {
   "id": "18560:00ac",
   "jp": "ヘルベルグの砦まであと少しか…",
-  "en": "",
+  "en": "Not far to Fort Helberg now... At this rate, it'll be night by the time I get there.",
   "ctx": "#10",
   "msg": "0103"
  },
@@ -30,7 +30,7 @@
  {
   "id": "18560:010f",
   "jp": "でも、なんとか無事に",
-  "en": "",
+  "en": "Still, it looks like I'll make it there safely.",
   "ctx": "#10",
   "msg": "013d"
  },
@@ -51,7 +51,7 @@
  {
   "id": "18560:0163",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Haah... It hardly seems real. To think that I, of all people, would be entrusted with a matter of state.",
   "ctx": "#10",
   "msg": "01cb"
  },
@@ -79,14 +79,14 @@
  {
   "id": "18560:01d7",
   "jp": "これも父上の加護のおかげか…",
-  "en": "",
+  "en": "Is Father watching over me...?",
   "ctx": "#10",
   "msg": "01f6"
  },
  {
   "id": "18560:0202",
   "jp": "なんとかこの役目を果たして、",
-  "en": "",
+  "en": "I have to see this duty through and restore our family's good name.",
   "ctx": "#10",
   "msg": "0248"
  },
@@ -100,7 +100,7 @@
  {
   "id": "18560:0254",
   "jp": "そうすれば、父上の加護に",
-  "en": "",
+  "en": "Then I can repay Father for watching over me, too.",
   "ctx": "#10",
   "msg": "028c"
  },
@@ -121,7 +121,7 @@
  {
   "id": "18560:02ad",
   "jp": "よし、行くか。",
-  "en": "",
+  "en": "Right. Time to go.",
   "ctx": "#10",
   "msg": "02be"
  },
@@ -135,7 +135,7 @@
  {
   "id": "18560:0434",
   "jp": "あれがヘルベルグの砦か…",
-  "en": "",
+  "en": "So that's Fort Helberg... I never thought it would be so big.",
   "ctx": "#10",
   "msg": "0483"
  },
@@ -156,7 +156,7 @@
  {
   "id": "18560:048f",
   "jp": "でもここまでくれば一安心か。",
-  "en": "",
+  "en": "But now that I'm here, I can rest easy. From here on, I should be able to take a coach to Despina.",
   "ctx": "#10",
   "msg": "04e8"
  },
@@ -191,7 +191,7 @@
  {
   "id": "18560:0563",
   "jp": "誰だ！！",
-  "en": "",
+  "en": "Who's there!!",
   "ctx": "#10",
   "msg": "056e"
  },
@@ -205,7 +205,7 @@
  {
   "id": "18560:0646",
   "jp": "あなたは、フィアさんを襲った…",
-  "en": "",
+  "en": "You're the one who attacked Fia-san... Ash.",
   "ctx": "#30",
   "msg": "067a"
  },
@@ -226,7 +226,7 @@
  {
   "id": "18560:06a0",
   "jp": "まさか貴様が来るとはな。",
-  "en": "",
+  "en": "I never imagined that you would be the one to come. I took you for no knight, but it seems someone in Daland has eyes to see after all.",
   "ctx": "#30",
   "msg": "0724"
  },
@@ -261,7 +261,7 @@
  {
   "id": "18560:074a",
   "jp": "こんな所で再会するとは…",
-  "en": "",
+  "en": "To think we'd meet again in a place like this... So you are a knight of Despina after all.",
   "ctx": "#30",
   "msg": "0794"
  },
@@ -282,7 +282,7 @@
  {
   "id": "18560:07ba",
   "jp": "そうだ。",
-  "en": "",
+  "en": "I am. A knight born to fight you people of Daland.",
   "ctx": "#30",
   "msg": "0803"
  },
@@ -310,7 +310,7 @@
  {
   "id": "18560:0829",
   "jp": "どうやら私がなんのためにここにいるのか",
-  "en": "",
+  "en": "It would appear you know exactly what I am here for.",
   "ctx": "#30",
   "msg": "087b"
  },
@@ -331,7 +331,7 @@
  {
   "id": "18560:08a1",
   "jp": "和平など結ばせるわけにはいかん",
-  "en": "",
+  "en": "I cannot allow this peace to be made. Never.",
   "ctx": "#30",
   "msg": "08d5"
  },
@@ -352,7 +352,7 @@
  {
   "id": "18560:08fb",
   "jp": "なるほど、それで今まで戦の火種を蒔く",
-  "en": "",
+  "en": "I see. So that is why you have gone about sowing the seeds of war all this time.",
   "ctx": "#30",
   "msg": "094b"
  },
@@ -373,7 +373,7 @@
  {
   "id": "18560:0971",
   "jp": "やり方は不本意だが、仇敵と結ぶなどという",
-  "en": "",
+  "en": "The methods were not to my liking, but I had no other way to crush this folly of joining hands with our sworn enemy.",
   "ctx": "#30",
   "msg": "09c3"
  },
@@ -394,7 +394,7 @@
  {
   "id": "18560:09e9",
   "jp": "いい加減に観念したらどうです。",
-  "en": "",
+  "en": "Why not give it up? No one can stop the tide of peace any longer. I can't believe it is right to struggle against it.",
   "ctx": "#30",
   "msg": "0a6c"
  },
@@ -415,7 +415,7 @@
  {
   "id": "18560:0a78",
   "jp": "それに、騎士であるならばまず国のことを",
-  "en": "",
+  "en": "Besides, if you are a knight, you should think of your country first. Can't you see that any more war will do no good for either Despina or Daland?",
   "ctx": "#30",
   "msg": "0b29"
  },
@@ -464,7 +464,7 @@
  {
   "id": "18560:0b64",
   "jp": "お前の言っていることは間違ってはいない。",
-  "en": "",
+  "en": "What you say is not wrong. But to those whose comrades and family were taken from them by you people of Daland, this thing called peace is a folly that can never be forgiven.",
   "ctx": "#30",
   "msg": "0c2d"
  },
@@ -520,7 +520,7 @@
  {
   "id": "18560:0c82",
   "jp": "さあ、剣を取れ。",
-  "en": "",
+  "en": "Now, take up your sword. Until you defeat me, you will not set foot on Despinan soil.",
   "ctx": "#30",
   "msg": "0cd5"
  },
@@ -562,7 +562,7 @@
  {
   "id": "18560:0df8",
   "jp": "これで終わりにしたいですね。",
-  "en": "",
+  "en": "I hope this will be the end of it. The people of Daland and Despina fighting each other.",
   "ctx": "#10",
   "msg": "0e4f"
  },
@@ -583,7 +583,7 @@
  {
   "id": "18560:0e5b",
   "jp": "殺し合いをしたところで、",
-  "en": "",
+  "en": "Killing one another earns us nothing but hatred, after all...",
   "ctx": "#10",
   "msg": "0eb4"
  },
@@ -611,7 +611,7 @@
  {
   "id": "18560:104f",
   "jp": "おかえり、城の方はどうだった？",
-  "en": "",
+  "en": "Hey, welcome back. How were things at the castle?",
   "ctx": "#10",
   "msg": "1070"
  },
@@ -625,7 +625,7 @@
  {
   "id": "18560:1094",
   "jp": "なんだかすごい騒ぎだったよ。",
-  "en": "",
+  "en": "It was a total madhouse! Looks like Ford-san went and did something really amazing.",
   "ctx": "#10",
   "msg": "1102"
  },
@@ -660,7 +660,7 @@
  {
   "id": "18560:1126",
   "jp": "そっか。まぁそうだろうな。",
-  "en": "",
+  "en": "I see. Well, I guess it would be. He did a fine job as the envoy for peace, after all.",
   "ctx": "#10",
   "msg": "1185"
  },
@@ -688,7 +688,7 @@
  {
   "id": "18560:11a9",
   "jp": "うちの常連さんに",
-  "en": "",
+  "en": "Who'd have thought one of our regulars was such a big shot?",
   "ctx": "#10",
   "msg": "11df"
  },
@@ -709,7 +709,7 @@
  {
   "id": "18560:1203",
   "jp": "売り上げに少しは",
-  "en": "",
+  "en": "Think he'll do a little something for our sales?",
   "ctx": "#10",
   "msg": "1233"
  },
@@ -730,7 +730,7 @@
  {
   "id": "18560:1257",
   "jp": "そりゃあもうしてくれるでしょ。",
-  "en": "",
+  "en": "Oh, you bet he will!",
   "ctx": "#10",
   "msg": "1278"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18560:129c",
   "jp": "記念セールでもやるか？",
-  "en": "",
+  "en": "Want to hold a memorial sale? We could sell the gear Ford uses as a set, or something.",
   "ctx": "#10",
   "msg": "12f5"
  },
@@ -772,7 +772,7 @@
  {
   "id": "18560:1319",
   "jp": "いいんじゃない。",
-  "en": "",
+  "en": "Ooh, I like it! And if we sell them autographed, they might go even faster...",
   "ctx": "#10",
   "msg": "1362"
  },
@@ -800,7 +800,7 @@
  {
   "id": "18560:1386",
   "jp": "うしっ、じゃ、増産かけるか。",
-  "en": "",
+  "en": "All right! Let's crank them out.",
   "ctx": "#10",
   "msg": "13a5"
  },
@@ -814,7 +814,7 @@
  {
   "id": "18560:13c9",
   "jp": "そうしよう！",
-  "en": "",
+  "en": "Yeah, let's do it!",
   "ctx": "#10",
   "msg": "13d8"
  },
@@ -828,7 +828,7 @@
  {
   "id": "18560:1463",
   "jp": "フォードよ、陛下の御前へ。",
-  "en": "",
+  "en": "Ford, come before His Majesty.",
   "ctx": "#30",
   "msg": "1480"
  },
@@ -842,7 +842,7 @@
  {
   "id": "18560:14a6",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, sir.",
   "ctx": "#30",
   "msg": "14af"
  },
@@ -856,7 +856,7 @@
  {
   "id": "18560:14de",
   "jp": "これより汝は騎士として、",
-  "en": "",
+  "en": "From this day forth, as a knight, you shall swear loyalty to the royal house of Daland, and...",
   "ctx": "#30",
   "msg": "151e"
  },

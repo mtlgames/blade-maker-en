@@ -9,7 +9,7 @@
  {
   "id": "15030:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15030:0223",
   "jp": "儲かってる？",
-  "en": "",
+  "en": "Making money?",
   "ctx": "#10",
   "msg": "0232"
  },
@@ -37,7 +37,7 @@
  {
   "id": "15030:0256",
   "jp": "まぁまぁだな。",
-  "en": "",
+  "en": "So-so. How about you?",
   "ctx": "#10",
   "msg": "0284"
  },
@@ -58,7 +58,7 @@
  {
   "id": "15030:02aa",
   "jp": "調子良いよ。",
-  "en": "",
+  "en": "Doing great. Except for some weirdos getting in my way.",
   "ctx": "#10",
   "msg": "02dc"
  },
@@ -79,7 +79,7 @@
  {
   "id": "15030:0300",
   "jp": "変なの？",
-  "en": "",
+  "en": "Weirdos?",
   "ctx": "#10",
   "msg": "030b"
  },
@@ -93,7 +93,7 @@
  {
   "id": "15030:0331",
   "jp": "ここんとこ遺跡の採掘権を",
-  "en": "",
+  "en": "You know about that cult that's been buying up digging rights to ruins lately?",
   "ctx": "#10",
   "msg": "0380"
  },
@@ -121,20 +121,20 @@
  {
   "id": "15030:03a4",
   "jp": "教団…",
-  "en": "",
+  "en": "A cult...",
   "ctx": "#10",
   "msg": "03ad"
  },
  {
   "id": "15030:03f0",
   "jp": "!0知ってる",
-  "en": "",
+  "en": "I know them",
   "ctx": "#E0"
  },
  {
   "id": "15030:0403",
   "jp": "知らない",
-  "en": "",
+  "en": "I don't know them",
   "ctx": "#E0"
  },
  {
@@ -147,14 +147,14 @@
  {
   "id": "15030:0464",
   "jp": "!2アーカムで何度か見たことあるな",
-  "en": "",
+  "en": "I saw them in Arkham a few times.",
   "ctx": "#10",
   "msg": "0487"
  },
  {
   "id": "15030:0493",
   "jp": "我々は旧文明の神の末裔である",
-  "en": "",
+  "en": "The \"we descend from the gods of the old civilization\" bunch, right?",
   "ctx": "#10",
   "msg": "04d9"
  },
@@ -175,14 +175,14 @@
  {
   "id": "15030:04ff",
   "jp": "それだけ知ってれば十分だよ。",
-  "en": "",
+  "en": "That's all you need to know.",
   "ctx": "#10",
   "msg": "051e"
  },
  {
   "id": "15030:052a",
   "jp": "遺跡なんて誰の物でもないのに、",
-  "en": "",
+  "en": "Ruins don't belong to anybody, but that bunch will even kill people to keep them out. They're a real pain.",
   "ctx": "#10",
   "msg": "05b4"
  },
@@ -217,7 +217,7 @@
  {
   "id": "15030:05d8",
   "jp": "関わらない方がいいぞ。",
-  "en": "",
+  "en": "Better not get involved. There's no telling what people like that will do.",
   "ctx": "#10",
   "msg": "062f"
  },
@@ -245,7 +245,7 @@
  {
   "id": "15030:0655",
   "jp": "そうしたいけど、",
-  "en": "",
+  "en": "I'd rather not, but I've got a living to make... I know it's a bit dangerous. I've just got to do it.",
   "ctx": "#10",
   "msg": "06bb"
  },
@@ -280,7 +280,7 @@
  {
   "id": "15030:0702",
   "jp": "!2いや、知らないな。",
-  "en": "",
+  "en": "No, I don't know them.",
   "ctx": "#10",
   "msg": "0719"
  },
@@ -294,7 +294,7 @@
  {
   "id": "15030:073f",
   "jp": "自分達が旧文明の神の末裔だって",
-  "en": "",
+  "en": "A bunch who believe they're descended from the gods of the old civilization. I hear they've gotten big just lately.",
   "ctx": "#10",
   "msg": "07b7"
  },
@@ -329,7 +329,7 @@
  {
   "id": "15030:07db",
   "jp": "へぇ、そんなのがいるのか…",
-  "en": "",
+  "en": "Huh. So there are people like that...",
   "ctx": "#10",
   "msg": "07f8"
  },
@@ -343,7 +343,7 @@
  {
   "id": "15030:081e",
   "jp": "あいつら容赦ないからね。",
-  "en": "",
+  "en": "They've got no mercy. Set foot in their ruins and they'll even kill you to get rid of you. They've got to be nuts.",
   "ctx": "#10",
   "msg": "08ac"
  },
@@ -378,7 +378,7 @@
  {
   "id": "15030:08d0",
   "jp": "そういうのは下手に刺激しない",
-  "en": "",
+  "en": "Best not to go provoking people like that.",
   "ctx": "#10",
   "msg": "0904"
  },
@@ -399,7 +399,7 @@
  {
   "id": "15030:092a",
   "jp": "そうしたいけど、",
-  "en": "",
+  "en": "I'd rather not, but I kind of already did...",
   "ctx": "#10",
   "msg": "0960"
  },
@@ -420,7 +420,7 @@
  {
   "id": "15030:0984",
   "jp": "それじゃ、万が一に備えて",
-  "en": "",
+  "en": "Then you'd better stock up on extra gear, just in case.",
   "ctx": "#10",
   "msg": "09db"
  },
@@ -448,7 +448,7 @@
  {
   "id": "15030:0a01",
   "jp": "そうだね、実をいうと今回の",
-  "en": "",
+  "en": "Yeah. Truth is, this next job looks to be right on their turf.",
   "ctx": "#10",
   "msg": "0a5e"
  },
@@ -483,7 +483,7 @@
  {
   "id": "15030:0a96",
   "jp": "止めても無駄だろうけど",
-  "en": "",
+  "en": "I know there's no stopping you, but I'll say it anyway.",
   "ctx": "#10",
   "msg": "0ac4"
  },
@@ -497,7 +497,7 @@
  {
   "id": "15030:0ad0",
   "jp": "わざわざ危険なところにいくのは",
-  "en": "",
+  "en": "You shouldn't go walking into danger on purpose.",
   "ctx": "#10",
   "msg": "0b0e"
  },
@@ -518,7 +518,7 @@
  {
   "id": "15030:0b34",
   "jp": "ありがと。",
-  "en": "",
+  "en": "Thanks. But stuff like this just gets me more fired up. It's how I'm built.",
   "ctx": "#10",
   "msg": "0b87"
  },
@@ -539,7 +539,7 @@
  {
   "id": "15030:0b93",
   "jp": "それに、キミんとこの武器が",
-  "en": "",
+  "en": "Besides, with your weapons I can handle most anything.",
   "ctx": "#10",
   "msg": "0bd7"
  },
@@ -553,7 +553,7 @@
  {
   "id": "15030:0bea",
   "jp": "特にこないだ売ってくれたやつは",
-  "en": "",
+  "en": "That thing you sold me last time was especially useful. Sell me something good again.",
   "ctx": "#10",
   "msg": "0c43"
  },
@@ -581,7 +581,7 @@
  {
   "id": "15030:0cd2",
   "jp": "さんきゅ、助かるよ。",
-  "en": "",
+  "en": "Thanks, that helps. Give me a deal like this next time, too.",
   "ctx": "#10",
   "msg": "0d1f"
  },
@@ -609,7 +609,7 @@
  {
   "id": "15030:0d5f",
   "jp": "うん、これなら大丈夫そうだね。",
-  "en": "",
+  "en": "Yeah, this should do the job. I'll be back, so knock some off next time.",
   "ctx": "#10",
   "msg": "0da7"
  },
@@ -637,7 +637,7 @@
  {
   "id": "15030:0df3",
   "jp": "ちょっとぉ、高いんじゃないの？",
-  "en": "",
+  "en": "Heyyy, isn't that kind of steep? You could knock a little off, you know...",
   "ctx": "#10",
   "msg": "0e4e"
  },
@@ -672,7 +672,7 @@
  {
   "id": "15030:0ea3",
   "jp": "そういうことをするわけね。",
-  "en": "",
+  "en": "So that's how you do things. This shop's a joke.",
   "ctx": "#10",
   "msg": "0ed9"
  },
@@ -693,7 +693,7 @@
  {
   "id": "15030:0f1d",
   "jp": "品切れかぁ…",
-  "en": "",
+  "en": "Sold out, huh... Oh well. These things happen.",
   "ctx": "#10",
   "msg": "0f66"
  },
@@ -721,7 +721,7 @@
  {
   "id": "15030:0f96",
   "jp": "気をつけてな。",
-  "en": "",
+  "en": "Be careful.",
   "ctx": "#10",
   "msg": "0fa7"
  },
@@ -735,7 +735,7 @@
  {
   "id": "15030:0fcd",
   "jp": "ありがと。それじゃまた。",
-  "en": "",
+  "en": "Thanks. See you.",
   "ctx": "#10",
   "msg": "0fe8"
  },
@@ -749,7 +749,7 @@
  {
   "id": "15030:108b",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "10a6"
  }

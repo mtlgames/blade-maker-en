@@ -9,7 +9,7 @@
  {
   "id": "15020:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15020:0223",
   "jp": "おはよー、",
-  "en": "",
+  "en": "Morning. Business booming?",
   "ctx": "#10",
   "msg": "0245"
  },
@@ -44,26 +44,26 @@
  {
   "id": "15020:0269",
   "jp": "そうだなぁ…",
-  "en": "",
+  "en": "Let's see...",
   "ctx": "#10",
   "msg": "0278"
  },
  {
   "id": "15020:02bb",
   "jp": "!0繁盛してる",
-  "en": "",
+  "en": "It's booming",
   "ctx": "#E0"
  },
  {
   "id": "15020:02d0",
   "jp": "全然ダメ",
-  "en": "",
+  "en": "It's terrible",
   "ctx": "#E0"
  },
  {
   "id": "15020:02e1",
   "jp": "まぁまぁかな",
-  "en": "",
+  "en": "So-so, I guess",
   "ctx": "#E0"
  },
  {
@@ -76,7 +76,7 @@
  {
   "id": "15020:0348",
   "jp": "!2おかげさまで繁盛してるよ。",
-  "en": "",
+  "en": "It's booming, thanks to you.",
   "ctx": "#10",
   "msg": "0367"
  },
@@ -90,7 +90,7 @@
  {
   "id": "15020:038d",
   "jp": "へぇ、そうなんだ。",
-  "en": "",
+  "en": "Oh yeah? Then you'd better be grateful to me.",
   "ctx": "#10",
   "msg": "03d6"
  },
@@ -111,7 +111,7 @@
  {
   "id": "15020:03e2",
   "jp": "キミんとこの武器を使って",
-  "en": "",
+  "en": "I do great work with your weapons. That's why this place has a name.",
   "ctx": "#10",
   "msg": "043f"
  },
@@ -139,7 +139,7 @@
  {
   "id": "15020:0463",
   "jp": "そういうのはこっちが感謝する",
-  "en": "",
+  "en": "I think you're supposed to keep quiet about that until I thank you.",
   "ctx": "#10",
   "msg": "04a9"
  },
@@ -160,7 +160,7 @@
  {
   "id": "15020:04cf",
   "jp": "こういうことは、",
-  "en": "",
+  "en": "You've got to say this stuff when you think of it.",
   "ctx": "#10",
   "msg": "0518"
  },
@@ -202,7 +202,7 @@
  {
   "id": "15020:058c",
   "jp": "!2全然ダメだな。",
-  "en": "",
+  "en": "It's terrible.",
   "ctx": "#10",
   "msg": "059f"
  },
@@ -216,7 +216,7 @@
  {
   "id": "15020:05c5",
   "jp": "情けないなぁ。",
-  "en": "",
+  "en": "That's pathetic. I'm in trouble if this place goes under, so get it together.",
   "ctx": "#10",
   "msg": "061a"
  },
@@ -244,7 +244,7 @@
  {
   "id": "15020:063e",
   "jp": "そう思うんだったら、",
-  "en": "",
+  "en": "If that's how you feel, it'd help if you'd spread the word about us.",
   "ctx": "#10",
   "msg": "068f"
  },
@@ -272,7 +272,7 @@
  {
   "id": "15020:06b5",
   "jp": "他人を頼っちゃダメだよ、",
-  "en": "",
+  "en": "Don't go relying on other people. You've got to fix it yourself.",
   "ctx": "#10",
   "msg": "06ef"
  },
@@ -293,7 +293,7 @@
  {
   "id": "15020:0713",
   "jp": "そうだよ、店主がそんなことじゃ",
-  "en": "",
+  "en": "That's right! If the owner's like that, I'm in trouble, too!",
   "ctx": "#10",
   "msg": "0755"
  },
@@ -328,7 +328,7 @@
  {
   "id": "15020:07c9",
   "jp": "!2まぁまぁだな。",
-  "en": "",
+  "en": "So-so, I guess.",
   "ctx": "#10",
   "msg": "07dc"
  },
@@ -342,7 +342,7 @@
  {
   "id": "15020:0802",
   "jp": "曖昧な答え方だね。",
-  "en": "",
+  "en": "That's a vague answer.",
   "ctx": "#10",
   "msg": "0817"
  },
@@ -356,7 +356,7 @@
  {
   "id": "15020:083b",
   "jp": "悪いって言うよりいいだろ。",
-  "en": "",
+  "en": "Beats saying it's bad.",
   "ctx": "#10",
   "msg": "0858"
  },
@@ -370,7 +370,7 @@
  {
   "id": "15020:087e",
   "jp": "どうせなら繁盛しすぎてるって",
-  "en": "",
+  "en": "If you're going to say something, say business is too good.",
   "ctx": "#10",
   "msg": "08b8"
  },
@@ -391,7 +391,7 @@
  {
   "id": "15020:08dc",
   "jp": "ウソはつけないんだ。",
-  "en": "",
+  "en": "I can't tell a lie.",
   "ctx": "#10",
   "msg": "08f3"
  },
@@ -405,7 +405,7 @@
  {
   "id": "15020:0919",
   "jp": "ウソがつけないなんて商売人",
-  "en": "",
+  "en": "Can't lie? Then I'd say you're a failure as a merchant.",
   "ctx": "#10",
   "msg": "0951"
  },
@@ -440,7 +440,7 @@
  {
   "id": "15020:09a2",
   "jp": "ところでエイミー、",
-  "en": "",
+  "en": "By the way, Eimie, what are you buying today?",
   "ctx": "#10",
   "msg": "09da"
  },
@@ -461,7 +461,7 @@
  {
   "id": "15020:0a00",
   "jp": "えーっと、そうだね…",
-  "en": "",
+  "en": "Umm, let's see...",
   "ctx": "#10",
   "msg": "0a17"
  },
@@ -475,7 +475,7 @@
  {
   "id": "15020:0aa6",
   "jp": "さんきゅ、助かるよ。",
-  "en": "",
+  "en": "Thanks, that helps. Give me a deal like this next time, too.",
   "ctx": "#10",
   "msg": "0af3"
  },
@@ -503,7 +503,7 @@
  {
   "id": "15020:0b33",
   "jp": "うん、これなら大丈夫そうだね。",
-  "en": "",
+  "en": "Yeah, this should do the job. I'll be back, so knock some off next time.",
   "ctx": "#10",
   "msg": "0b7b"
  },
@@ -531,7 +531,7 @@
  {
   "id": "15020:0bc7",
   "jp": "ちょっとぉ、高いんじゃないの？",
-  "en": "",
+  "en": "Heyyy, isn't that kind of steep? You could knock a little off, you know...",
   "ctx": "#10",
   "msg": "0c22"
  },
@@ -566,7 +566,7 @@
  {
   "id": "15020:0c77",
   "jp": "そういうことをするわけね。",
-  "en": "",
+  "en": "So that's how you do things. This shop's a joke.",
   "ctx": "#10",
   "msg": "0cad"
  },
@@ -587,7 +587,7 @@
  {
   "id": "15020:0cf1",
   "jp": "品切れかぁ…",
-  "en": "",
+  "en": "Sold out, huh... Oh well. These things happen.",
   "ctx": "#10",
   "msg": "0d3a"
  },
@@ -608,7 +608,7 @@
  {
   "id": "15020:0d52",
   "jp": "それじゃ、またくるね。",
-  "en": "",
+  "en": "Okay, I'll be back.",
   "ctx": "#10",
   "msg": "0d6b"
  },
@@ -622,7 +622,7 @@
  {
   "id": "15020:0e0e",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "0e29"
  }

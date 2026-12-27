@@ -9,7 +9,7 @@
  {
   "id": "12090:0126",
   "jp": "それではアレフ様、",
-  "en": "",
+  "en": "Now then, Alef-sama, allow me to mention a few points to bear in mind as you run the shop from here on. May I begin?",
   "ctx": "#10",
   "msg": "01b3"
  },
@@ -44,13 +44,13 @@
  {
   "id": "12090:01f6",
   "jp": "!0素直に聞く",
-  "en": "",
+  "en": "Listen like a good boy",
   "ctx": "#E0"
  },
  {
   "id": "12090:020b",
   "jp": "知ってるから聞かない",
-  "en": "",
+  "en": "Skip it, I know all this",
   "ctx": "#E0"
  },
  {
@@ -63,7 +63,7 @@
  {
   "id": "12090:0278",
   "jp": "!2ああ。",
-  "en": "",
+  "en": "Sure.",
   "ctx": "#10",
   "msg": "0283"
  },
@@ -77,7 +77,7 @@
  {
   "id": "12090:02a9",
   "jp": "分かっているとは思いますが、",
-  "en": "",
+  "en": "As I am sure you are aware, this shop is in debt. The sum is enormous, but it is by no means impossible to repay.",
   "ctx": "#10",
   "msg": "0337"
  },
@@ -105,7 +105,7 @@
  {
   "id": "12090:0343",
   "jp": "返済額は３０万Ｇ。",
-  "en": "",
+  "en": "The amount due is 300,000 G. The deadline is May 28. For the time being, we shall run the shop with the aim of repaying it.",
   "ctx": "#10",
   "msg": "03bf"
  },
@@ -140,7 +140,7 @@
  {
   "id": "12090:03e3",
   "jp": "改めて聞くと気が遠くなるな。",
-  "en": "",
+  "en": "Hearing it again makes my head swim. I could almost hate Dad for it.",
   "ctx": "#10",
   "msg": "0421"
  },
@@ -161,7 +161,7 @@
  {
   "id": "12090:0447",
   "jp": "限りある日数で効率よく",
-  "en": "",
+  "en": "To earn efficiently in the limited days we have, we must win ourselves some big customers.",
   "ctx": "#10",
   "msg": "04ad"
  },
@@ -196,7 +196,7 @@
  {
   "id": "12090:04d1",
   "jp": "そりゃそうだな。",
-  "en": "",
+  "en": "Makes sense. If we just scrape by on small sales to small customers, there'll never be enough time.",
   "ctx": "#10",
   "msg": "053d"
  },
@@ -231,7 +231,7 @@
  {
   "id": "12090:0563",
   "jp": "そこで冒険者が重要になります。",
-  "en": "",
+  "en": "That is where adventurers become important. We sell them quality weapons, and by using them they advertise both the weapons and the shop that made them.",
   "ctx": "#10",
   "msg": "060c"
  },
@@ -273,7 +273,7 @@
  {
   "id": "12090:0630",
   "jp": "なるほど。",
-  "en": "",
+  "en": "I get it. If a weapon's brought down some famous villain or monster, royals, nobles and rich folk will want it.",
   "ctx": "#10",
   "msg": "06a8"
  },
@@ -308,7 +308,7 @@
  {
   "id": "12090:06ce",
   "jp": "そういうことです。",
-  "en": "",
+  "en": "Precisely. They spare no expense, and they buy in quantity. How many such customers we can win will decide the future of this shop.",
   "ctx": "#10",
   "msg": "0773"
  },
@@ -350,7 +350,7 @@
  {
   "id": "12090:0797",
   "jp": "でも、こっちの思惑通りに",
-  "en": "",
+  "en": "But are there really that many adventurers who'll go out and make a name just the way we want?",
   "ctx": "#10",
   "msg": "07f0"
  },
@@ -378,7 +378,7 @@
  {
   "id": "12090:0816",
   "jp": "常連の中から有望そうなのを",
-  "en": "",
+  "en": "I have selected six of our regulars who seem promising. They should do very nicely.",
   "ctx": "#10",
   "msg": "0877"
  },
@@ -406,14 +406,14 @@
  {
   "id": "12090:089b",
   "jp": "手回しがいいな…",
-  "en": "",
+  "en": "Always one step ahead...",
   "ctx": "#10",
   "msg": "08ae"
  },
  {
   "id": "12090:08b9",
   "jp": "どんな連中なんだ、そいつら？",
-  "en": "",
+  "en": "So what are they like?",
   "ctx": "#10",
   "msg": "08d8"
  },
@@ -427,7 +427,7 @@
  {
   "id": "12090:08fe",
   "jp": "ファイルの方に一通りまとめて",
-  "en": "",
+  "en": "I have put everything together in the file. I believe you will find some familiar faces in it.",
   "ctx": "#10",
   "msg": "096a"
  },
@@ -462,7 +462,7 @@
  {
   "id": "12090:098e",
   "jp": "分かった。",
-  "en": "",
+  "en": "Got it. I'll take a look later.",
   "ctx": "#10",
   "msg": "09b4"
  },
@@ -483,7 +483,7 @@
  {
   "id": "12090:09da",
   "jp": "大口のお客や冒険者は特別な",
-  "en": "",
+  "en": "The big customers and the adventurers are special customers.",
   "ctx": "#10",
   "msg": "0a0c"
  },
@@ -497,7 +497,7 @@
  {
   "id": "12090:0a18",
   "jp": "この方達への応対はアレフ様が",
-  "en": "",
+  "en": "Please attend to them yourself, Alef-sama. Velda will attend to all of the other customers.",
   "ctx": "#10",
   "msg": "0a8c"
  },
@@ -532,7 +532,7 @@
  {
   "id": "12090:0ab0",
   "jp": "ああ、分かった。",
-  "en": "",
+  "en": "Yeah, got it.",
   "ctx": "#10",
   "msg": "0ac3"
  },
@@ -546,7 +546,7 @@
  {
   "id": "12090:0ae9",
   "jp": "大口のお客様と商談するときは",
-  "en": "",
+  "en": "When you negotiate with a big customer, please aim to sell in quantity. So long as you are not too greedy, you can close the deal on favorable terms.",
   "ctx": "#10",
   "msg": "0b7b"
  },
@@ -574,7 +574,7 @@
  {
   "id": "12090:0b87",
   "jp": "しかし、冒険者は違います。",
-  "en": "",
+  "en": "Adventurers, however, are different. They have a sure eye for goods their own lives depend on. If you do not sell at a fair price, you will lose their trust. Please take great care on that point.",
   "ctx": "#10",
   "msg": "0c51"
  },
@@ -623,7 +623,7 @@
  {
   "id": "12090:0c75",
   "jp": "よく覚えとくよ。",
-  "en": "",
+  "en": "I'll keep it in mind.",
   "ctx": "#10",
   "msg": "0c88"
  },
@@ -637,7 +637,7 @@
  {
   "id": "12090:0cae",
   "jp": "私の話はこれで終わりです。",
-  "en": "",
+  "en": "That is all I have to say. As for how to attend to customers, please ask Velda. Now, Velda, I leave it to you.",
   "ctx": "#10",
   "msg": "0d2c"
  },
@@ -672,7 +672,7 @@
  {
   "id": "12090:0d73",
   "jp": "!2商売のことならガキの頃に",
-  "en": "",
+  "en": "If it's about business, I heard more than enough of it from Dad when I was a kid. I don't need to hear it all over again now.",
   "ctx": "#10",
   "msg": "0dfa"
  },
@@ -714,7 +714,7 @@
  {
   "id": "12090:0e20",
   "jp": "そういえばそうでしたな。",
-  "en": "",
+  "en": "Now that you mention it, that is so. Then, as for attending to customers, please ask Velda. Now, Velda, I leave it to you.",
   "ctx": "#10",
   "msg": "0ea2"
  },
@@ -749,7 +749,7 @@
  {
   "id": "12090:0ec6",
   "jp": "はい、おじいちゃん。",
-  "en": "",
+  "en": "Okay, Grandpa.",
   "ctx": "#10",
   "msg": "0edd"
  },
@@ -763,7 +763,7 @@
  {
   "id": "12090:0f82",
   "jp": "さて、じゃ始めようか。",
-  "en": "",
+  "en": "Right, let's get started! Then again, there aren't any customers, so what should we do first...",
   "ctx": "#10",
   "msg": "0fe5"
  },
@@ -791,7 +791,7 @@
  {
   "id": "12090:1059",
   "jp": "こんにちわー！",
-  "en": "",
+  "en": "Hellooo! You open?",
   "ctx": "#10",
   "msg": "107d"
  },
@@ -812,7 +812,7 @@
  {
   "id": "12090:10cc",
   "jp": "いらっしゃい、アニタ。",
-  "en": "",
+  "en": "Welcome, Anita! You've come at just the right time.",
   "ctx": "#10",
   "msg": "111b"
  },
@@ -840,7 +840,7 @@
  {
   "id": "12090:113f",
   "jp": "なんだよ、ちょうどいいって？",
-  "en": "",
+  "en": "Right time? What's that mean?",
   "ctx": "#10",
   "msg": "115e"
  },
@@ -854,7 +854,7 @@
  {
   "id": "12090:11d0",
   "jp": "じゃアレフやってみて。",
-  "en": "",
+  "en": "Okay, Alef, you give it a try.",
   "ctx": "#10",
   "msg": "11e9"
  },
@@ -868,7 +868,7 @@
  {
   "id": "12090:120d",
   "jp": "へ？？",
-  "en": "",
+  "en": "Huh??",
   "ctx": "#10",
   "msg": "1216"
  },
@@ -882,7 +882,7 @@
  {
   "id": "12090:123a",
   "jp": "お客さんの相手よ。",
-  "en": "",
+  "en": "Serving a customer, silly. She's come at such a good time, after all. Besides, Anita's one of the six adventurers, so you'll be dealing with her from now on too.",
   "ctx": "#10",
   "msg": "12ec"
  },
@@ -931,7 +931,7 @@
  {
   "id": "12090:1310",
   "jp": "分かったよ、やってみる。",
-  "en": "",
+  "en": "All right, I'll give it a go.",
   "ctx": "#10",
   "msg": "132b"
  },
@@ -945,20 +945,20 @@
  {
   "id": "12090:1437",
   "jp": "あっ、あんたは昨日の…",
-  "en": "",
+  "en": "Hey, you're that guy from yesterday...",
   "ctx": "#10",
   "msg": "1450"
  },
  {
   "id": "12090:1493",
   "jp": "!0彼女のことを覚えてる",
-  "en": "",
+  "en": "I remember her",
   "ctx": "#E0"
  },
  {
   "id": "12090:14b2",
   "jp": "彼女なんか知らない",
-  "en": "",
+  "en": "Never seen her before",
   "ctx": "#E0"
  },
  {
@@ -971,7 +971,7 @@
  {
   "id": "12090:151d",
   "jp": "!2ちゃんと店に来てくれたんだ。",
-  "en": "",
+  "en": "So you really came by the shop. Uhh...",
   "ctx": "#10",
   "msg": "154f"
  },
@@ -985,7 +985,7 @@
  {
   "id": "12090:155a",
   "jp": "アニタだっけ。",
-  "en": "",
+  "en": "Anita, wasn't it?",
   "ctx": "#10",
   "msg": "156b"
  },
@@ -999,7 +999,7 @@
  {
   "id": "12090:158f",
   "jp": "へぇ、覚えててくれたんだ。",
-  "en": "",
+  "en": "Heh, you remembered me!",
   "ctx": "#10",
   "msg": "15ac"
  },
@@ -1013,7 +1013,7 @@
  {
   "id": "12090:15d0",
   "jp": "お得意さんの",
-  "en": "",
+  "en": "Got to remember a good customer's face.",
   "ctx": "#10",
   "msg": "15fe"
  },
@@ -1034,14 +1034,14 @@
  {
   "id": "12090:1645",
   "jp": "!2へっ、えーと………",
-  "en": "",
+  "en": "Huh? Uhh...",
   "ctx": "#10",
   "msg": "165c"
  },
  {
   "id": "12090:1667",
   "jp": "誰だっけ？？",
-  "en": "",
+  "en": "Who were you again??",
   "ctx": "#10",
   "msg": "1676"
  },
@@ -1055,7 +1055,7 @@
  {
   "id": "12090:169a",
   "jp": "あんたねぇ…",
-  "en": "",
+  "en": "Oh, come on... I guess we did only meet for the first time yesterday, but you could at least remember your customers' faces, y'know!",
   "ctx": "#10",
   "msg": "1729"
  },
@@ -1097,14 +1097,14 @@
  {
   "id": "12090:174d",
   "jp": "昨日………",
-  "en": "",
+  "en": "Yesterday...",
   "ctx": "#10",
   "msg": "175a"
  },
  {
   "id": "12090:1765",
   "jp": "あぁ、そういえば！",
-  "en": "",
+  "en": "Oh, that's right!",
   "ctx": "#10",
   "msg": "177a"
  },
@@ -1118,7 +1118,7 @@
  {
   "id": "12090:179e",
   "jp": "思い出すのが遅いって…",
-  "en": "",
+  "en": "Took you long enough...",
   "ctx": "#10",
   "msg": "17b7"
  },
@@ -1132,7 +1132,7 @@
  {
   "id": "12090:17db",
   "jp": "あれっ、",
-  "en": "",
+  "en": "Oh? You two already know each other?",
   "ctx": "#10",
   "msg": "180b"
  },
@@ -1153,7 +1153,7 @@
  {
   "id": "12090:182f",
   "jp": "知り合いって程でもないよ。",
-  "en": "",
+  "en": "I wouldn't go that far. We only just met yesterday.",
   "ctx": "#10",
   "msg": "186f"
  },
@@ -1174,7 +1174,7 @@
  {
   "id": "12090:1893",
   "jp": "ふ～ん。",
-  "en": "",
+  "en": "Hmmm. Well, if you know Anita, that'll make serving her easy. Let's get her to buy lots and lots!",
   "ctx": "#10",
   "msg": "1907"
  },
@@ -1202,13 +1202,13 @@
  {
   "id": "12090:194a",
   "jp": "!0ベルダの説明をうける",
-  "en": "",
+  "en": "Hear Velda explain",
   "ctx": "#E0"
  },
  {
   "id": "12090:1969",
   "jp": "説明はいらない",
-  "en": "",
+  "en": "No explanation needed",
   "ctx": "#E0"
  },
  {
@@ -1221,7 +1221,7 @@
  {
   "id": "12090:1a57",
   "jp": "ありがと、まけてくれて。",
-  "en": "",
+  "en": "Thanks for the discount! Go cheap on me again, yeah?",
   "ctx": "#10",
   "msg": "1a8b"
  },
@@ -1242,7 +1242,7 @@
  {
   "id": "12090:1ad2",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "",
+  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
   "ctx": "#10",
   "msg": "1b16"
  },
@@ -1263,7 +1263,7 @@
  {
   "id": "12090:1b54",
   "jp": "う～、もうお金がないよぉ。",
-  "en": "",
+  "en": "Ugh, now I'm flat broke! I'm gonna have to squeeze a fat reward out of this job...",
   "ctx": "#10",
   "msg": "1ba7"
  },
@@ -1298,7 +1298,7 @@
  {
   "id": "12090:1c03",
   "jp": "そういうことするとお客が",
-  "en": "",
+  "en": "Pull stuff like that and you'll stop getting customers, y'know.",
   "ctx": "#10",
   "msg": "1c35"
  },
@@ -1319,7 +1319,7 @@
  {
   "id": "12090:1c77",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "",
+  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "1cb7"
  },
@@ -1340,7 +1340,7 @@
  {
   "id": "12090:1d15",
   "jp": "まいどあり～。",
-  "en": "",
+  "en": "Thanks, come again! Are you off to a job now?",
   "ctx": "#10",
   "msg": "1d45"
  },
@@ -1361,7 +1361,7 @@
  {
   "id": "12090:1d8e",
   "jp": "うん。",
-  "en": "",
+  "en": "Yep. Seems some bandits have moved into that closed-down mine in Slate. I'll just pop over and clean 'em out, easy as pie.",
   "ctx": "#10",
   "msg": "1e13"
  },
@@ -1403,7 +1403,7 @@
  {
   "id": "12090:1e37",
   "jp": "ふーん。",
-  "en": "",
+  "en": "Hmmm. Be careful you don't get hurt, okay?",
   "ctx": "#10",
   "msg": "1e69"
  },
@@ -1424,7 +1424,7 @@
  {
   "id": "12090:1e8d",
   "jp": "ありがと。それじゃね。",
-  "en": "",
+  "en": "Thanks. Well, see ya!",
   "ctx": "#10",
   "msg": "1ea6"
  },
@@ -1438,7 +1438,7 @@
  {
   "id": "12090:1f2a",
   "jp": "どう？",
-  "en": "",
+  "en": "So? How did it feel, standing at the counter after all this time?",
   "ctx": "#10",
   "msg": "1f69"
  },
@@ -1459,13 +1459,13 @@
  {
   "id": "12090:1fac",
   "jp": "!0緊張した",
-  "en": "",
+  "en": "I was nervous",
   "ctx": "#E0"
  },
  {
   "id": "12090:1fbf",
   "jp": "なんてことない",
-  "en": "",
+  "en": "Nothing to it",
   "ctx": "#E0"
  },
  {
@@ -1478,7 +1478,7 @@
  {
   "id": "12090:2026",
   "jp": "!2ちょっと緊張したかな。",
-  "en": "",
+  "en": "I was a little nervous, I guess. It's been six years, after all.",
   "ctx": "#10",
   "msg": "205e"
  },
@@ -1499,7 +1499,7 @@
  {
   "id": "12090:2082",
   "jp": "でもちゃんと応対出来てたわよ。",
-  "en": "",
+  "en": "But you handled her just fine! It's just like Grandpa said.",
   "ctx": "#10",
   "msg": "20ca"
  },
@@ -1520,7 +1520,7 @@
  {
   "id": "12090:20ee",
   "jp": "ロイターの奴なにか",
-  "en": "",
+  "en": "Why, did Reuter say something?",
   "ctx": "#10",
   "msg": "211a"
  },
@@ -1541,7 +1541,7 @@
  {
   "id": "12090:213e",
   "jp": "アレフ様は生まれながらの商売人",
-  "en": "",
+  "en": "He said Alef-sama is a born merchant, so there's probably no need to worry about a thing.",
   "ctx": "#10",
   "msg": "2197"
  },
@@ -1569,7 +1569,7 @@
  {
   "id": "12090:21bb",
   "jp": "なんだそりゃ？",
-  "en": "",
+  "en": "What's that supposed to mean?",
   "ctx": "#10",
   "msg": "21cc"
  },
@@ -1583,7 +1583,7 @@
  {
   "id": "12090:21f0",
   "jp": "商売人の血がちゃんと",
-  "en": "",
+  "en": "It means you've got a merchant's blood in your veins, all right!",
   "ctx": "#10",
   "msg": "2224"
  },
@@ -1604,7 +1604,7 @@
  {
   "id": "12090:226b",
   "jp": "!2なんてことなかったよ。",
-  "en": "",
+  "en": "There was nothing to it.",
   "ctx": "#10",
   "msg": "2286"
  },
@@ -1618,7 +1618,7 @@
  {
   "id": "12090:22aa",
   "jp": "さすが商売人の息子ってとこね。",
-  "en": "",
+  "en": "That's a merchant's son for you!",
   "ctx": "#10",
   "msg": "22cb"
  },
@@ -1632,7 +1632,7 @@
  {
   "id": "12090:22ef",
   "jp": "まぁな。",
-  "en": "",
+  "en": "I guess so. I've done it since I was a kid, so it sort of comes back to me.",
   "ctx": "#10",
   "msg": "2346"
  },
@@ -1660,7 +1660,7 @@
  {
   "id": "12090:236a",
   "jp": "身体に染みついてるわけね。",
-  "en": "",
+  "en": "So it's in your bones, huh?",
   "ctx": "#10",
   "msg": "2387"
  },
@@ -1674,7 +1674,7 @@
  {
   "id": "12090:23ab",
   "jp": "さて、",
-  "en": "",
+  "en": "Well, we're off to a good start, so let's get fired up and keep it going.",
   "ctx": "#10",
   "msg": "23f6"
  },
@@ -1702,7 +1702,7 @@
  {
   "id": "12090:241a",
   "jp": "そうだね。",
-  "en": "",
+  "en": "Yeah, let's!",
   "ctx": "#10",
   "msg": "2427"
  },
@@ -1744,7 +1744,7 @@
  {
   "id": "12090:25f5",
   "jp": "なかなか来ないんだな、客って。",
-  "en": "",
+  "en": "Customers sure take their time coming, don't they.",
   "ctx": "#10",
   "msg": "2616"
  },
@@ -1758,7 +1758,7 @@
  {
   "id": "12090:263a",
   "jp": "し、仕方ないよ。",
-  "en": "",
+  "en": "W-well, what can you do? Some people don't even know the shop's open again yet.",
   "ctx": "#10",
   "msg": "2689"
  },
@@ -1786,7 +1786,7 @@
  {
   "id": "12090:26ad",
   "jp": "そうだよな…",
-  "en": "",
+  "en": "Yeah, I guess...",
   "ctx": "#10",
   "msg": "26bc"
  },
@@ -1800,7 +1800,7 @@
  {
   "id": "12090:26e0",
   "jp": "あっ、そうだ。",
-  "en": "",
+  "en": "Oh, that's right! I've got a favor to ask you.",
   "ctx": "#10",
   "msg": "2714"
  },
@@ -1821,7 +1821,7 @@
  {
   "id": "12090:2738",
   "jp": "お願い？",
-  "en": "",
+  "en": "A favor?",
   "ctx": "#10",
   "msg": "2743"
  },
@@ -1835,7 +1835,7 @@
  {
   "id": "12090:2767",
   "jp": "あのね、",
-  "en": "",
+  "en": "You see, we're out of Akagi, the katana, so I'd like you to go and ask Mash to make some. I've got cleaning to do, so...",
   "ctx": "#10",
   "msg": "2802"
  },
@@ -1877,7 +1877,7 @@
  {
   "id": "12090:2826",
   "jp": "ああ、分かったよ。",
-  "en": "",
+  "en": "Sure, got it. Akagi, right?",
   "ctx": "#10",
   "msg": "2850"
  },
@@ -1898,7 +1898,7 @@
  {
   "id": "12090:2874",
   "jp": "よろしくね。",
-  "en": "",
+  "en": "Thanks, Alef!",
   "ctx": "#10",
   "msg": "2883"
  },
@@ -1919,7 +1919,7 @@
  {
   "id": "12090:2a4a",
   "jp": "何の用だ？",
-  "en": "",
+  "en": "What d'ya want?",
   "ctx": "#10",
   "msg": "2a57"
  },
@@ -1933,7 +1933,7 @@
  {
   "id": "12090:2a7b",
   "jp": "作って欲しいものがあるんだ。",
-  "en": "",
+  "en": "There's something I need made.",
   "ctx": "#10",
   "msg": "2a9a"
  },
@@ -1947,20 +1947,20 @@
  {
   "id": "12090:2ac0",
   "jp": "あぁ、今リストを出す。",
-  "en": "",
+  "en": "Yeah, I'll get the list out.",
   "ctx": "#10",
   "msg": "2ad9"
  },
  {
   "id": "12090:2b1c",
   "jp": "!0説明を聞く",
-  "en": "",
+  "en": "Hear the explanation",
   "ctx": "#E0"
  },
  {
   "id": "12090:2b31",
   "jp": "説明はいらない",
-  "en": "",
+  "en": "No explanation needed",
   "ctx": "#E0"
  },
  {
@@ -1973,7 +1973,7 @@
  {
   "id": "12090:2c05",
   "jp": "ほとんど客は",
-  "en": "",
+  "en": "Hardly got any customers in, from the looks of it.",
   "ctx": "#10",
   "msg": "2c33"
  },
@@ -2008,7 +2008,7 @@
  {
   "id": "12090:2c86",
   "jp": "潰れる日は近いみてえだな。",
-  "en": "",
+  "en": "Looks like it ain't long till we go bust. I mean, for starters...",
   "ctx": "#10",
   "msg": "2cb6"
  },
@@ -2029,7 +2029,7 @@
  {
   "id": "12090:2d2c",
   "jp": "なんだ？",
-  "en": "",
+  "en": "The hell was that?",
   "ctx": "#10",
   "msg": "2d37"
  },
@@ -2043,7 +2043,7 @@
  {
   "id": "12090:2d5b",
   "jp": "カウンターの方みたいだな。",
-  "en": "",
+  "en": "Sounded like it came from the counter. Did Velda do something?",
   "ctx": "#10",
   "msg": "2d9b"
  },
@@ -2064,7 +2064,7 @@
  {
   "id": "12090:2e56",
   "jp": "ごめんなさ～い。",
-  "en": "",
+  "en": "I'm sorryyy! It just slipped right out of my hands!",
   "ctx": "#30",
   "msg": "2e8a"
  },
@@ -2085,7 +2085,7 @@
  {
   "id": "12090:2eae",
   "jp": "今の音は？",
-  "en": "",
+  "en": "What was that noise?",
   "ctx": "#30",
   "msg": "2ebb"
  },
@@ -2099,7 +2099,7 @@
  {
   "id": "12090:2edf",
   "jp": "あら、",
-  "en": "",
+  "en": "Oh, you could hear it all the way in the smithy? This girl went and spilled her luggage everywhere...",
   "ctx": "#30",
   "msg": "2f36"
  },
@@ -2127,7 +2127,7 @@
  {
   "id": "12090:2f5a",
   "jp": "あ、あ、あ、あ、あのっ、",
-  "en": "",
+  "en": "U-u-u-um, I'll clean it all up right away, so...",
   "ctx": "#30",
   "msg": "2f96"
  },
@@ -2141,7 +2141,7 @@
  {
   "id": "12090:2fa1",
   "jp": "痛っ！！",
-  "en": "",
+  "en": "Owww!!",
   "ctx": "#30",
   "msg": "2fac"
  },
@@ -2155,20 +2155,20 @@
  {
   "id": "12090:2fd0",
   "jp": "だ、大丈夫？",
-  "en": "",
+  "en": "A-are you all right?",
   "ctx": "#30",
   "msg": "2fdf"
  },
  {
   "id": "12090:3019",
   "jp": "!0片づけを手伝う",
-  "en": "",
+  "en": "Help clean up",
   "ctx": "#E0"
  },
  {
   "id": "12090:3032",
   "jp": "ぼーっと見てる",
-  "en": "",
+  "en": "Stand there and stare",
   "ctx": "#E0"
  },
  {
@@ -2181,7 +2181,7 @@
  {
   "id": "12090:3091",
   "jp": "!2手伝うよ。",
-  "en": "",
+  "en": "I'll help.",
   "ctx": "#30",
   "msg": "30a0"
  },
@@ -2195,7 +2195,7 @@
  {
   "id": "12090:30c4",
   "jp": "そ、そんな、いいですよ、",
-  "en": "",
+  "en": "Oh, n-no, you don't have to! I'll clean it up myself...",
   "ctx": "#30",
   "msg": "30fe"
  },
@@ -2209,7 +2209,7 @@
  {
   "id": "12090:3109",
   "jp": "あっ！！",
-  "en": "",
+  "en": "Aaah!!",
   "ctx": "#30",
   "msg": "3114"
  },
@@ -2223,7 +2223,7 @@
  {
   "id": "12090:3153",
   "jp": "みんなでやった方が早いだろ。",
-  "en": "",
+  "en": "It'll go faster if we all do it.",
   "ctx": "#30",
   "msg": "3172"
  },
@@ -2237,7 +2237,7 @@
  {
   "id": "12090:3196",
   "jp": "そうね、さっさと片づけちゃいましょう。",
-  "en": "",
+  "en": "Right, let's get this cleaned up quick!",
   "ctx": "#30",
   "msg": "31bf"
  },
@@ -2251,14 +2251,14 @@
  {
   "id": "12090:31e3",
   "jp": "うぅ………",
-  "en": "",
+  "en": "Uuu...",
   "ctx": "#30",
   "msg": "31f0"
  },
  {
   "id": "12090:31fb",
   "jp": "スミマセン…",
-  "en": "",
+  "en": "I'm sorryyy...",
   "ctx": "#30",
   "msg": "320a"
  },
@@ -2272,7 +2272,7 @@
  {
   "id": "12090:3249",
   "jp": "!2ごめんなさいごめんなさいごめんなさい",
-  "en": "",
+  "en": "I'm sorry, I'm sorry, I'm sorry! I'm such a hopeless klutz...",
   "ctx": "#30",
   "msg": "3295"
  },
@@ -2293,7 +2293,7 @@
  {
   "id": "12090:32d4",
   "jp": "うううううぅぅぅぅ…",
-  "en": "",
+  "en": "Uuuuuuwaaah...",
   "ctx": "#30",
   "msg": "32eb"
  },
@@ -2307,7 +2307,7 @@
  {
   "id": "12090:330f",
   "jp": "ほらほら泣かないで。",
-  "en": "",
+  "en": "There, there, don't cry. I'll help you too, so let's get it all cleaned up in a jiffy.",
   "ctx": "#30",
   "msg": "3353"
  },
@@ -2328,7 +2328,7 @@
  {
   "id": "12090:3377",
   "jp": "う゛ぅぅ…",
-  "en": "",
+  "en": "Uuugh... Thank you so much.",
   "ctx": "#30",
   "msg": "33a3"
  },
@@ -2349,7 +2349,7 @@
  {
   "id": "12090:33c7",
   "jp": "ちょっと、なにぼーっと見てるのよ。",
-  "en": "",
+  "en": "Hey, what are you standing there staring for? You help too, Alef!",
   "ctx": "#30",
   "msg": "340d"
  },
@@ -2370,7 +2370,7 @@
  {
   "id": "12090:3431",
   "jp": "え、ああ、そうだな。",
-  "en": "",
+  "en": "Huh? Oh, yeah, right.",
   "ctx": "#30",
   "msg": "3448"
  },
@@ -2384,7 +2384,7 @@
  {
   "id": "12090:359b",
   "jp": "本当にありがとうございました。",
-  "en": "",
+  "en": "Thank you so, so much!",
   "ctx": "#10",
   "msg": "35bc"
  },
@@ -2398,7 +2398,7 @@
  {
   "id": "12090:35e0",
   "jp": "どういたしまして。",
-  "en": "",
+  "en": "You're welcome! By the way, didn't you come here for something?",
   "ctx": "#10",
   "msg": "362f"
  },
@@ -2426,7 +2426,7 @@
  {
   "id": "12090:3653",
   "jp": "あっ、そうだ、そうでした。",
-  "en": "",
+  "en": "Oh, that's right, I did! Um, my name's Althea, and I'm here to start work todaaay!",
   "ctx": "#10",
   "msg": "36d1"
  },
@@ -2461,7 +2461,7 @@
  {
   "id": "12090:36f5",
   "jp": "働くぅ？",
-  "en": "",
+  "en": "Wooork? What's this about, Velda?",
   "ctx": "#10",
   "msg": "3725"
  },
@@ -2482,7 +2482,7 @@
  {
   "id": "12090:3749",
   "jp": "さぁ、私は何も聞いてないけど…",
-  "en": "",
+  "en": "Beats me, nobody's told me a thing...",
   "ctx": "#10",
   "msg": "376a"
  },
@@ -2496,7 +2496,7 @@
  {
   "id": "12090:3790",
   "jp": "あのですね、",
-  "en": "",
+  "en": "Um, you see, my grandma told me to give this letter to somebody called Reuter-san.",
   "ctx": "#10",
   "msg": "3811"
  },
@@ -2538,7 +2538,7 @@
  {
   "id": "12090:3835",
   "jp": "…手紙？",
-  "en": "",
+  "en": "...A letter?",
   "ctx": "#10",
   "msg": "3840"
  },
@@ -2552,7 +2552,7 @@
  {
   "id": "12090:3864",
   "jp": "おーい、ロイター。",
-  "en": "",
+  "en": "Heyyy, Reuter!",
   "ctx": "#10",
   "msg": "3879"
  },
@@ -2566,7 +2566,7 @@
  {
   "id": "12090:38d6",
   "jp": "何かご用ですかな。",
-  "en": "",
+  "en": "Did you call for me, sir?",
   "ctx": "#10",
   "msg": "38eb"
  },
@@ -2580,7 +2580,7 @@
  {
   "id": "12090:390f",
   "jp": "ロイターあての手紙を",
-  "en": "",
+  "en": "This girl says she's got a letter for you, Reuter.",
   "ctx": "#10",
   "msg": "3949"
  },
@@ -2601,7 +2601,7 @@
  {
   "id": "12090:3992",
   "jp": "これを…",
-  "en": "",
+  "en": "Here it is...",
   "ctx": "#10",
   "msg": "399d"
  },
@@ -2636,7 +2636,7 @@
  {
   "id": "12090:3a31",
   "jp": "なるほど、",
-  "en": "",
+  "en": "I see. So you are Glinda-sama's granddaughter.",
   "ctx": "#10",
   "msg": "3a63"
  },
@@ -2657,7 +2657,7 @@
  {
   "id": "12090:3a87",
   "jp": "誰だ、それ？",
-  "en": "",
+  "en": "Who's that?",
   "ctx": "#10",
   "msg": "3a96"
  },
@@ -2671,7 +2671,7 @@
  {
   "id": "12090:3afc",
   "jp": "名の知れたアイテム職人です。",
-  "en": "",
+  "en": "A renowned item crafter. Some six months ago, when I was searching for an item crafter on Cliff-sama's orders, I made her acquaintance.",
   "ctx": "#10",
   "msg": "3b8c"
  },
@@ -2706,7 +2706,7 @@
  {
   "id": "12090:3bb0",
   "jp": "親父が…",
-  "en": "",
+  "en": "Dad did...? What did he want an item crafter for? We're a weapon shop.",
   "ctx": "#10",
   "msg": "3bf7"
  },
@@ -2734,7 +2734,7 @@
  {
   "id": "12090:3c1d",
   "jp": "事業拡張というやつです。",
-  "en": "",
+  "en": "It is what one calls expanding the business. Most of our regulars are adventurers, you see. A good many of them ask us to stock medicines and magic items as well.",
   "ctx": "#10",
   "msg": "3cc2"
  },
@@ -2776,7 +2776,7 @@
  {
   "id": "12090:3ce6",
   "jp": "それでグリンダっていう人に",
-  "en": "",
+  "en": "So you asked this Glinda to refer a crafter to you, and this is who showed up.",
   "ctx": "#10",
   "msg": "3d3d"
  },
@@ -2804,7 +2804,7 @@
  {
   "id": "12090:3d63",
   "jp": "そういうことです。",
-  "en": "",
+  "en": "Precisely. That said, whether or not to hire her is for you to decide, Alef-sama.",
   "ctx": "#10",
   "msg": "3dbc"
  },
@@ -2832,7 +2832,7 @@
  {
   "id": "12090:3de0",
   "jp": "へっ、俺が？",
-  "en": "",
+  "en": "Huh? Me?",
   "ctx": "#10",
   "msg": "3def"
  },
@@ -2846,7 +2846,7 @@
  {
   "id": "12090:3e15",
   "jp": "今、",
-  "en": "",
+  "en": "You are the master of this shop now, Alef-sama.",
   "ctx": "#10",
   "msg": "3e43"
  },
@@ -2860,13 +2860,13 @@
  {
   "id": "12090:3e86",
   "jp": "!0雇う",
-  "en": "",
+  "en": "Hire her",
   "ctx": "#E0"
  },
  {
   "id": "12090:3e95",
   "jp": "雇わない",
-  "en": "",
+  "en": "Don't hire her",
   "ctx": "#E0"
  },
  {
@@ -2879,14 +2879,14 @@
  {
   "id": "12090:3ef6",
   "jp": "!2んー………",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "3f05"
  },
  {
   "id": "12090:3f10",
   "jp": "ロイターの推薦だったら雇って",
-  "en": "",
+  "en": "If Reuter's recommending her, it should be safe to take her on.",
   "ctx": "#10",
   "msg": "3f4a"
  },
@@ -2907,7 +2907,7 @@
  {
   "id": "12090:3f70",
   "jp": "ほんとですかぁ！！！",
-  "en": "",
+  "en": "Do you really mean it!!!",
   "ctx": "#10",
   "msg": "3f87"
  },
@@ -2921,7 +2921,7 @@
  {
   "id": "12090:3fce",
   "jp": "!2今の店の状況を",
-  "en": "",
+  "en": "Considering the state the shop's in right now, I don't know...",
   "ctx": "#10",
   "msg": "4000"
  },
@@ -2942,7 +2942,7 @@
  {
   "id": "12090:4026",
   "jp": "えーーーーーーっ！！",
-  "en": "",
+  "en": "Whaaaaaaaat!? Oh nooo... I know I'm a klutz, and I've still got so, so much to learn as a crafter, but I'll work as hard as I possibly can, so please hire me!",
   "ctx": "#10",
   "msg": "40cc"
  },
@@ -2991,7 +2991,7 @@
  {
   "id": "12090:40f0",
   "jp": "そうは言ってもなぁ。",
-  "en": "",
+  "en": "Yeah, but still...",
   "ctx": "#10",
   "msg": "4107"
  },
@@ -3005,7 +3005,7 @@
  {
   "id": "12090:412d",
   "jp": "お願いします～。",
-  "en": "",
+  "en": "Pleeease!",
   "ctx": "#10",
   "msg": "4140"
  },
@@ -3019,7 +3019,7 @@
  {
   "id": "12090:4164",
   "jp": "うーん…",
-  "en": "",
+  "en": "Hmm...",
   "ctx": "#10",
   "msg": "416f"
  },
@@ -3033,7 +3033,7 @@
  {
   "id": "12090:4193",
   "jp": "ここまで熱心に言ってるんだから",
-  "en": "",
+  "en": "She's this eager, so why not keep her on for a while and see how she does?",
   "ctx": "#10",
   "msg": "41d9"
  },
@@ -3054,7 +3054,7 @@
  {
   "id": "12090:41ff",
   "jp": "頑張って働きますから",
-  "en": "",
+  "en": "I'll work really, really hard, so pleeease!",
   "ctx": "#10",
   "msg": "422d"
  },
@@ -3082,14 +3082,14 @@
  {
   "id": "12090:4266",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Good point.",
   "ctx": "#10",
   "msg": "4273"
  },
  {
   "id": "12090:427f",
   "jp": "じゃ、",
-  "en": "",
+  "en": "Then would you be okay with us keeping you on for a while to see how it goes?",
   "ctx": "#10",
   "msg": "42c4"
  },
@@ -3117,7 +3117,7 @@
  {
   "id": "12090:42ea",
   "jp": "ほんとうですか！？",
-  "en": "",
+  "en": "Really and truly!? Thank you so much!!",
   "ctx": "#10",
   "msg": "4320"
  },
@@ -3138,7 +3138,7 @@
  {
   "id": "12090:4344",
   "jp": "よかったね。",
-  "en": "",
+  "en": "Good for you!",
   "ctx": "#10",
   "msg": "4353"
  },
@@ -3152,7 +3152,7 @@
  {
   "id": "12090:4379",
   "jp": "はい、",
-  "en": "",
+  "en": "Yes! Thank you so much!",
   "ctx": "#10",
   "msg": "43a1"
  },
@@ -3173,7 +3173,7 @@
  {
   "id": "12090:43c5",
   "jp": "ベルダ、",
-  "en": "",
+  "en": "Velda, show her the workroom or something.",
   "ctx": "#10",
   "msg": "43f5"
  },
@@ -3194,7 +3194,7 @@
  {
   "id": "12090:4419",
   "jp": "うん。",
-  "en": "",
+  "en": "Sure. Okay, shall we go?",
   "ctx": "#10",
   "msg": "443b"
  },
@@ -3215,7 +3215,7 @@
  {
   "id": "12090:4461",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes, ma'am!",
   "ctx": "#10",
   "msg": "446a"
  },
@@ -3229,7 +3229,7 @@
  {
   "id": "12090:4592",
   "jp": "よろしいのですか？",
-  "en": "",
+  "en": "Are you quite sure, sir?",
   "ctx": "#10",
   "msg": "45a7"
  },
@@ -3243,7 +3243,7 @@
  {
   "id": "12090:45cb",
   "jp": "まぁ、なんとかなるさ。",
-  "en": "",
+  "en": "Eh, it'll work out somehow.",
   "ctx": "#10",
   "msg": "45e4"
  },
@@ -3257,7 +3257,7 @@
  {
   "id": "12090:4641",
   "jp": "そういうところは",
-  "en": "",
+  "en": "In that respect, you are the very image of Cliff-sama.",
   "ctx": "#10",
   "msg": "4677"
  },
@@ -3292,7 +3292,7 @@
  {
   "id": "12090:471f",
   "jp": "今日の売り上げは",
-  "en": "",
+  "en": "It would seem that today's sales were not very good.",
   "ctx": "#10",
   "msg": "4753"
  },
@@ -3313,7 +3313,7 @@
  {
   "id": "12090:4777",
   "jp": "まぁな…",
-  "en": "",
+  "en": "Yeah, well...",
   "ctx": "#10",
   "msg": "4782"
  },
@@ -3327,7 +3327,7 @@
  {
   "id": "12090:47a8",
   "jp": "まだ始まったばかりですからね。",
-  "en": "",
+  "en": "We have only just begun, after all. We shall be able to deal in magic items from now on, so I am sure it will all work out.",
   "ctx": "#10",
   "msg": "4834"
  },
@@ -3362,7 +3362,7 @@
  {
   "id": "12090:4858",
   "jp": "でもあのアルテアって娘…",
-  "en": "",
+  "en": "But that Althea girl... Is she going to be okay?",
   "ctx": "#10",
   "msg": "488a"
  },
@@ -3383,7 +3383,7 @@
  {
   "id": "12090:48b0",
   "jp": "店が開いたことが分かれば、",
-  "en": "",
+  "en": "Once people learn that the shop is open, plenty of customers will come to us again, just as in the old days. I am sure of it.",
   "ctx": "#10",
   "msg": "4920"
  },
@@ -3418,7 +3418,7 @@
  {
   "id": "12090:4944",
   "jp": "そう願いたいね。",
-  "en": "",
+  "en": "I sure hope so.",
   "ctx": "#10",
   "msg": "4957"
  },
@@ -3432,7 +3432,7 @@
  {
   "id": "12090:497d",
   "jp": "よぉ、",
-  "en": "",
+  "en": "Yo. Looks like some kinda oddball's turned up.",
   "ctx": "#10",
   "msg": "49ad"
  },
@@ -3453,7 +3453,7 @@
  {
   "id": "12090:49d1",
   "jp": "アルテアのことか？",
-  "en": "",
+  "en": "You mean Althea?",
   "ctx": "#10",
   "msg": "49e6"
  },
@@ -3467,7 +3467,7 @@
  {
   "id": "12090:4a0c",
   "jp": "あぁ。",
-  "en": "",
+  "en": "Yeah. You sure about this, takin' on more people with things how they are?",
   "ctx": "#10",
   "msg": "4a4f"
  },
@@ -3495,7 +3495,7 @@
  {
   "id": "12090:4a73",
   "jp": "なんとかなるさ。",
-  "en": "",
+  "en": "It'll work out somehow.",
   "ctx": "#10",
   "msg": "4a86"
  },
@@ -3509,7 +3509,7 @@
  {
   "id": "12090:4aac",
   "jp": "ま、",
-  "en": "",
+  "en": "Well, whatever happens, it ain't my problem.",
   "ctx": "#10",
   "msg": "4ad8"
  },
@@ -3530,7 +3530,7 @@
  {
   "id": "12090:4afe",
   "jp": "でもどうせなら武器職人を",
-  "en": "",
+  "en": "But if you're gonna hire, I wish you'd got a weaponsmith. Then I could take it easy.",
   "ctx": "#10",
   "msg": "4b51"
  },
@@ -3558,7 +3558,7 @@
  {
   "id": "12090:4b75",
   "jp": "仕事が忙しくなったら",
-  "en": "",
+  "en": "I'll think about it once work gets busy.",
   "ctx": "#10",
   "msg": "4ba1"
  },
@@ -3579,7 +3579,7 @@
  {
   "id": "12090:4bc7",
   "jp": "ちぇっ、",
-  "en": "",
+  "en": "Tch. So I ain't ever gettin' a rest, then.",
   "ctx": "#10",
   "msg": "4c08"
  },
@@ -3607,7 +3607,7 @@
  {
   "id": "12090:4c2c",
   "jp": "マッシュと別の部屋を使うのか。",
-  "en": "",
+  "en": "So she doesn't share a room with Mash.",
   "ctx": "#10",
   "msg": "4c4d"
  },
@@ -3621,7 +3621,7 @@
  {
   "id": "12090:4c71",
   "jp": "作る物がちがうからね。",
-  "en": "",
+  "en": "Well, they make different things. Besides, Cliff-san set this place aside for an item workshop in the first place, so it's finally getting its chance to be used!",
   "ctx": "#10",
   "msg": "4d12"
  },
@@ -3663,7 +3663,7 @@
  {
   "id": "12090:4d36",
   "jp": "へぇ…",
-  "en": "",
+  "en": "Huh...",
   "ctx": "#10",
   "msg": "4d3f"
  },
@@ -3677,7 +3677,7 @@
  {
   "id": "12090:4d63",
   "jp": "機材の方はアルテアが自分で",
-  "en": "",
+  "en": "Althea says she brought all her own equipment with her, so she can start making medicine and things as early as tomorrow.",
   "ctx": "#10",
   "msg": "4dd7"
  },
@@ -3705,7 +3705,7 @@
  {
   "id": "12090:4de3",
   "jp": "薬は冒険者でなくても",
-  "en": "",
+  "en": "Lots of people want medicine, not just adventurers, so we might even win some new customers!",
   "ctx": "#10",
   "msg": "4e57"
  },
@@ -3740,7 +3740,7 @@
  {
   "id": "12090:4e7d",
   "jp": "良い部屋ですね！！",
-  "en": "",
+  "en": "What a lovely room!! The shape and the direction it faces are just perfect, so I'm totally in looove with it! I can really throw myself into my work here!",
   "ctx": "#10",
   "msg": "4f16"
  },
@@ -3782,7 +3782,7 @@
  {
   "id": "12090:4f3a",
   "jp": "あっ、お兄ちゃん、",
-  "en": "",
+  "en": "Oh, Onii-chan, we've got a new crafter, haven't we?",
   "ctx": "#10",
   "msg": "4f74"
  },
@@ -3803,7 +3803,7 @@
  {
   "id": "12090:4f98",
   "jp": "へ、なんで知ってるんだ。",
-  "en": "",
+  "en": "Huh? How do you know that?",
   "ctx": "#10",
   "msg": "4fb3"
  },
@@ -3817,7 +3817,7 @@
  {
   "id": "12090:4fd7",
   "jp": "さっきお姉ちゃんが",
-  "en": "",
+  "en": "Onee-chan introduced us just a little while ago.",
   "ctx": "#10",
   "msg": "500b"
  },
@@ -3838,7 +3838,7 @@
  {
   "id": "12090:502f",
   "jp": "あぁ、それでか。",
-  "en": "",
+  "en": "Oh, so that's how.",
   "ctx": "#10",
   "msg": "5042"
  },
@@ -3852,7 +3852,7 @@
  {
   "id": "12090:5066",
   "jp": "アイテム職人さんなんだよね。",
-  "en": "",
+  "en": "She's an item crafter, right? I wonder if she knows lots about magic and things too.",
   "ctx": "#10",
   "msg": "50c3"
  },
@@ -3880,7 +3880,7 @@
  {
   "id": "12090:50e7",
   "jp": "魔法？",
-  "en": "",
+  "en": "Magic? I didn't know you were into that kind of thing.",
   "ctx": "#10",
   "msg": "5113"
  },
@@ -3901,7 +3901,7 @@
  {
   "id": "12090:5137",
   "jp": "うん。ちょっとね。",
-  "en": "",
+  "en": "Yeah. Just a little.",
   "ctx": "#10",
   "msg": "514c"
  },
@@ -3915,7 +3915,7 @@
  {
   "id": "12090:5170",
   "jp": "魔法ねぇ…",
-  "en": "",
+  "en": "Magic, huh...",
   "ctx": "#10",
   "msg": "517d"
  },
@@ -3929,7 +3929,7 @@
  {
   "id": "12090:51a1",
   "jp": "アルテアさんのお婆さんの",
-  "en": "",
+  "en": "Althea-san's grandmother, Glinda-san, is a famous crafter, but she's a first-rate mage too, you know.",
   "ctx": "#10",
   "msg": "521d"
  },
@@ -3957,7 +3957,7 @@
  {
   "id": "12090:5229",
   "jp": "いいなぁ、",
-  "en": "",
+  "en": "It must be nice... I wish I could go and learn magic from Glinda-san too...",
   "ctx": "#10",
   "msg": "527a"
  },

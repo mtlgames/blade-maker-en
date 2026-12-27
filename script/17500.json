@@ -9,7 +9,7 @@
  {
   "id": "17500:00df",
   "jp": "奴はまだこの街にいるのか？",
-  "en": "",
+  "en": "Is he still in this town?",
   "ctx": "#10",
   "msg": "00fc"
  },
@@ -23,7 +23,7 @@
  {
   "id": "17500:0120",
   "jp": "ああ、間違いない。",
-  "en": "",
+  "en": "Oh, no doubt about it. His woman's here. He won't be leaving town until he can take her along with him.",
   "ctx": "#10",
   "msg": "0192"
  },
@@ -58,7 +58,7 @@
  {
   "id": "17500:01ba",
   "jp": "女か…",
-  "en": "",
+  "en": "A woman...",
   "ctx": "#10",
   "msg": "01c3"
  },
@@ -72,7 +72,7 @@
  {
   "id": "17500:01e7",
   "jp": "ああ。",
-  "en": "",
+  "en": "That's right. The man's a fool. Imagine, quitting the organization over a woman.",
   "ctx": "#10",
   "msg": "022c"
  },
@@ -100,7 +100,7 @@
  {
   "id": "17500:0254",
   "jp": "殺していいんだな。",
-  "en": "",
+  "en": "And I'm free to kill him.",
   "ctx": "#10",
   "msg": "0269"
  },
@@ -114,7 +114,7 @@
  {
   "id": "17500:028d",
   "jp": "かまわん。",
-  "en": "",
+  "en": "Be my guest. It'll show the rest what happens to people who quit the organization.",
   "ctx": "#10",
   "msg": "02dc"
  },
@@ -142,7 +142,7 @@
  {
   "id": "17500:0304",
   "jp": "なんでお前達がやらないんだ。",
-  "en": "",
+  "en": "Why don't you people do it? Murder is your hobby, isn't it?",
   "ctx": "#10",
   "msg": "0342"
  },
@@ -163,7 +163,7 @@
  {
   "id": "17500:0366",
   "jp": "使える駒は全て返り討ちだ。",
-  "en": "",
+  "en": "He's cut down every pawn we could spare. And we can't very well go crying to the guild, now can we?",
   "ctx": "#10",
   "msg": "03c3"
  },
@@ -191,7 +191,7 @@
  {
   "id": "17500:03eb",
   "jp": "俺が最後の駒ってことか。",
-  "en": "",
+  "en": "So I'm the last pawn.",
   "ctx": "#10",
   "msg": "0406"
  },
@@ -205,7 +205,7 @@
  {
   "id": "17500:042a",
   "jp": "駒だったらもっと扱いやすいが。",
-  "en": "",
+  "en": "If only! Pawns do as they're told.",
   "ctx": "#10",
   "msg": "044b"
  },
@@ -219,7 +219,7 @@
  {
   "id": "17500:0473",
   "jp": "ふん、まあいい。",
-  "en": "",
+  "en": "Hmph. Fine. What's his name? What does he look like?",
   "ctx": "#10",
   "msg": "04a5"
  },
@@ -240,7 +240,7 @@
  {
   "id": "17500:04c9",
   "jp": "ここではダグラスって",
-  "en": "",
+  "en": "Seems he goes by the name of Douglas here. No distinguishing features, I'm sorry to say.",
   "ctx": "#10",
   "msg": "0524"
  },
@@ -268,7 +268,7 @@
  {
   "id": "17500:054c",
   "jp": "居場所は？",
-  "en": "",
+  "en": "Where is he?",
   "ctx": "#10",
   "msg": "0559"
  },
@@ -282,7 +282,7 @@
  {
   "id": "17500:057d",
   "jp": "わからん。",
-  "en": "",
+  "en": "No idea. But the old man at the tavern is tied up with him somehow, that's certain. Try squeezing him a little.",
   "ctx": "#10",
   "msg": "05f1"
  },
@@ -317,7 +317,7 @@
  {
   "id": "17500:0619",
   "jp": "今日中にケリをつける。",
-  "en": "",
+  "en": "I'll finish it today. The money is taken care of, I trust?",
   "ctx": "#10",
   "msg": "0657"
  },
@@ -338,7 +338,7 @@
  {
   "id": "17500:067b",
   "jp": "金のことなら心配するな。",
-  "en": "",
+  "en": "Don't you worry about the money. It's not every day we hire a famous knight. I've got your full asking price ready.",
   "ctx": "#10",
   "msg": "06e0"
  },
@@ -373,7 +373,7 @@
  {
   "id": "17500:071d",
   "jp": "前にも言ったと思うが、",
-  "en": "",
+  "en": "I believe I told you before. Stop calling me that.",
   "ctx": "#10",
   "msg": "0753"
  },
@@ -394,7 +394,7 @@
  {
   "id": "17500:0777",
   "jp": "おぉ、すまないな。",
-  "en": "",
+  "en": "Oh, sorry about that. No offense meant. None at all.",
   "ctx": "#10",
   "msg": "07af"
  },
@@ -429,14 +429,14 @@
  {
   "id": "17500:0863",
   "jp": "それじゃ頼みましたよ。",
-  "en": "",
+  "en": "Well then, it's in your hands.",
   "ctx": "#10",
   "msg": "087c"
  },
  {
   "id": "17500:0888",
   "jp": "しかし、かつてのエリートも",
-  "en": "",
+  "en": "Still, once one of the elite, and now just another expendable. Time can be so very cruel...",
   "ctx": "#10",
   "msg": "08e9"
  },
@@ -464,7 +464,7 @@
  {
   "id": "17500:0acc",
   "jp": "まだ開店前なんだ、",
-  "en": "",
+  "en": "We're not open yet. Come back later, would you?",
   "ctx": "#10",
   "msg": "0b02"
  },
@@ -485,7 +485,7 @@
  {
   "id": "17500:0b2a",
   "jp": "人を捜している",
-  "en": "",
+  "en": "I'm looking for someone.",
   "ctx": "#10",
   "msg": "0b3b"
  },
@@ -499,7 +499,7 @@
  {
   "id": "17500:0b5d",
   "jp": "へぇ、",
-  "en": "",
+  "en": "Oh yeah? Looking for someone with a nasty thing like that at your side? What are you, a debt collector?",
   "ctx": "#10",
   "msg": "0bcd"
  },
@@ -534,7 +534,7 @@
  {
   "id": "17500:0bf5",
   "jp": "最近この街に",
-  "en": "",
+  "en": "A man named Douglas came to this town not long ago.",
   "ctx": "#10",
   "msg": "0c29"
  },
@@ -555,7 +555,7 @@
  {
   "id": "17500:0c4b",
   "jp": "ここは人の出入りが激しくてね、",
-  "en": "",
+  "en": "We get a lot of people coming and going here. I don't remember every last name. Sorry, but I don't think I can help you.",
   "ctx": "#10",
   "msg": "0cc9"
  },
@@ -590,7 +590,7 @@
  {
   "id": "17500:0cf1",
   "jp": "あんたは知っている筈だ。",
-  "en": "",
+  "en": "You know him. I'm sure of it.",
   "ctx": "#10",
   "msg": "0d0c"
  },
@@ -604,7 +604,7 @@
  {
   "id": "17500:0d2e",
   "jp": "毎日何百人っていう",
-  "en": "",
+  "en": "I serve hundreds of customers a day, every day!",
   "ctx": "#10",
   "msg": "0d64"
  },
@@ -618,7 +618,7 @@
  {
   "id": "17500:0d70",
   "jp": "ダグラスなんていう名前の",
-  "en": "",
+  "en": "How am I supposed to remember some customer called Douglas!?",
   "ctx": "#10",
   "msg": "0db0"
  },
@@ -646,7 +646,7 @@
  {
   "id": "17500:0ded",
   "jp": "もう一度だけ聞く、",
-  "en": "",
+  "en": "I'll ask you just once more. Where is Douglas?",
   "ctx": "#10",
   "msg": "0e21"
  },
@@ -667,7 +667,7 @@
  {
   "id": "17500:0e43",
   "jp": "しつこいなぁ、あんたも！",
-  "en": "",
+  "en": "You just don't give up, do you!",
   "ctx": "#10",
   "msg": "0e5e"
  },
@@ -681,7 +681,7 @@
  {
   "id": "17500:0e86",
   "jp": "喋るなら今のうちだ。",
-  "en": "",
+  "en": "Talk while you still can. You don't want to be regretting it once you can't move, do you?",
   "ctx": "#10",
   "msg": "0ed5"
  },
@@ -709,7 +709,7 @@
  {
   "id": "17500:0ef7",
   "jp": "な、なんだ、脅す気か。",
-  "en": "",
+  "en": "Wh-What's this, a threat? That won't work on me!",
   "ctx": "#10",
   "msg": "0f2d"
  },
@@ -723,7 +723,7 @@
  {
   "id": "17500:0f39",
   "jp": "み、みんな、",
-  "en": "",
+  "en": "H-Hey, boys! Get out here a minute!",
   "ctx": "#10",
   "msg": "0f63"
  },
@@ -744,7 +744,7 @@
  {
   "id": "17500:0fcb",
   "jp": "どうしたんです？",
-  "en": "",
+  "en": "What's the matter?",
   "ctx": "#10",
   "msg": "0fde"
  },
@@ -758,7 +758,7 @@
  {
   "id": "17500:1000",
   "jp": "こ、こいつを追い出してくれ！！",
-  "en": "",
+  "en": "Th-Throw this man out of here!!",
   "ctx": "#10",
   "msg": "1021"
  },
@@ -772,7 +772,7 @@
  {
   "id": "17500:1043",
   "jp": "おっさん、",
-  "en": "",
+  "en": "Look, pops, we don't wanna get rough with ya. How about you just leave nice and quiet?",
   "ctx": "#10",
   "msg": "109e"
  },
@@ -800,7 +800,7 @@
  {
   "id": "17500:10e9",
   "jp": "うだくだ喋ってる暇があったら",
-  "en": "",
+  "en": "If you have time to babble, come at me. You're good for nothing but violence, and I've no ears for anything you have to say!",
   "ctx": "#10",
   "msg": "1165"
  },
@@ -835,7 +835,7 @@
  {
   "id": "17500:1187",
   "jp": "このじじぃ、後悔するなよ！！",
-  "en": "",
+  "en": "You'll be sorry, ya old geezer!!",
   "ctx": "#10",
   "msg": "11a6"
  },
@@ -849,7 +849,7 @@
  {
   "id": "17500:12f9",
   "jp": "これで少しは喋る気になったか？",
-  "en": "",
+  "en": "Feel more like talking now?",
   "ctx": "#10",
   "msg": "131a"
  },
@@ -877,7 +877,7 @@
  {
   "id": "17500:136d",
   "jp": "なぜあいつを庇うのか知らんが、",
-  "en": "",
+  "en": "I don't know why you're shielding him, but he isn't worth it. Do you even know why he's being hunted?",
   "ctx": "#10",
   "msg": "13e5"
  },
@@ -926,7 +926,7 @@
  {
   "id": "17500:1438",
   "jp": "奴は人殺しさ、",
-  "en": "",
+  "en": "He's a killer. And a professional one, at that.",
   "ctx": "#10",
   "msg": "1462"
  },
@@ -947,7 +947,7 @@
  {
   "id": "17500:1484",
   "jp": "な…",
-  "en": "",
+  "en": "Wha...",
   "ctx": "#10",
   "msg": "148b"
  },
@@ -961,7 +961,7 @@
  {
   "id": "17500:14b3",
   "jp": "ほぉ、知らなかったのか。",
-  "en": "",
+  "en": "Oh? You didn't know. Then you don't know he's being hunted for trying to leave the assassins' guild, either.",
   "ctx": "#10",
   "msg": "152f"
  },
@@ -996,7 +996,7 @@
  {
   "id": "17500:1551",
   "jp": "暗殺ギルド…",
-  "en": "",
+  "en": "The assassins' guild...",
   "ctx": "#10",
   "msg": "1560"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "17500:1588",
   "jp": "馬鹿な奴だ。",
-  "en": "",
+  "en": "The man's a fool. He seems to think he can get away.",
   "ctx": "#10",
   "msg": "15be"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "17500:15e0",
   "jp": "じゃ、あんたもギルドの…",
-  "en": "",
+  "en": "Then you're from the guild too...",
   "ctx": "#10",
   "msg": "15fb"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "17500:1623",
   "jp": "違う。",
-  "en": "",
+  "en": "No. Don't lump me in with those murder-mad lunatics.",
   "ctx": "#10",
   "msg": "1651"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "17500:165d",
   "jp": "俺は連中と契約しただけだ。",
-  "en": "",
+  "en": "I only have a contract with them. A contract to dispose of him.",
   "ctx": "#10",
   "msg": "1699"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "17500:16bb",
   "jp": "………娘は、リタはどうなる。",
-  "en": "",
+  "en": "...My daughter. What happens to Rita?",
   "ctx": "#10",
   "msg": "16da"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "17500:1702",
   "jp": "娘？",
-  "en": "",
+  "en": "Daughter? I see. So the woman he's with is your daughter.",
   "ctx": "#10",
   "msg": "1743"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "17500:1765",
   "jp": "どうなるんだ！！",
-  "en": "",
+  "en": "What's going to happen to her!!",
   "ctx": "#10",
   "msg": "1778"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "17500:17a0",
   "jp": "助けたいか？",
-  "en": "",
+  "en": "Do you want to save her?",
   "ctx": "#10",
   "msg": "17af"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "17500:17d7",
   "jp": "そうか、そりゃそうだろう。",
-  "en": "",
+  "en": "I see. Of course you do. Then tell me where he is. Once he's been disposed of, everything will be settled.",
   "ctx": "#10",
   "msg": "1849"
  },
@@ -1199,7 +1199,7 @@
  {
   "id": "17500:189c",
   "jp": "奴とこのまま一緒にいたら",
-  "en": "",
+  "en": "If she stays with him, sooner or later the guild will kill her. If you want to save her, do it now.",
   "ctx": "#10",
   "msg": "18fd"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "17500:191f",
   "jp": "………会だ。",
-  "en": "",
+  "en": "...urch.",
   "ctx": "#10",
   "msg": "192e"
  },
@@ -1241,7 +1241,7 @@
  {
   "id": "17500:1956",
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "ctx": "#10",
   "msg": "195d"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "17500:197f",
   "jp": "二人は教会にいる！",
-  "en": "",
+  "en": "They're at the church! Please, save Rita! You have to save her!!",
   "ctx": "#10",
   "msg": "19cc"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "17500:19f4",
   "jp": "分かった、教会だな。",
-  "en": "",
+  "en": "The church. Understood.",
   "ctx": "#10",
   "msg": "1a0b"
  },
@@ -1297,7 +1297,7 @@
  {
   "id": "17500:1a89",
   "jp": "リタ…",
-  "en": "",
+  "en": "Rita...",
   "ctx": "#10",
   "msg": "1a92"
  },
@@ -1311,7 +1311,7 @@
  {
   "id": "17500:1bf1",
   "jp": "私たち、",
-  "en": "",
+  "en": "We're going to be happy together, aren't we?",
   "ctx": "#10",
   "msg": "1c1d"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "17500:1c41",
   "jp": "あぁ。",
-  "en": "",
+  "en": "Yeah. I'll make you happy, I swear I will.",
   "ctx": "#10",
   "msg": "1c6d"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "17500:1c8d",
   "jp": "二人だけの",
-  "en": "",
+  "en": "I do wish it hadn't turned into a wedding for just the two of us...",
   "ctx": "#10",
   "msg": "1cd8"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "17500:1cfc",
   "jp": "ごめんな、",
-  "en": "",
+  "en": "I'm sorry. It should have been a grand affair...",
   "ctx": "#10",
   "msg": "1d28"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "17500:1d48",
   "jp": "いいの、気にしないで。",
-  "en": "",
+  "en": "No, don't let it bother you. As long as God accepts this marriage, that's enough for me.",
   "ctx": "#10",
   "msg": "1da5"
  },
@@ -1423,7 +1423,7 @@
  {
   "id": "17500:1db1",
   "jp": "神様さえ認めてくれれば、",
-  "en": "",
+  "en": "As long as we have God's blessing, the two of us can go through life and never be parted, no matter what comes.",
   "ctx": "#10",
   "msg": "1e21"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "17500:1e45",
   "jp": "リタ、俺は………",
-  "en": "",
+  "en": "Rita, I...",
   "ctx": "#10",
   "msg": "1e58"
  },
@@ -1472,7 +1472,7 @@
  {
   "id": "17500:1e80",
   "jp": "人殺しも人並みの幸せが",
-  "en": "",
+  "en": "So even a killer wants his share of happiness?",
   "ctx": "#10",
   "msg": "1eae"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "17500:1ef5",
   "jp": "誰だ！！",
-  "en": "",
+  "en": "Who's there!!",
   "ctx": "#10",
   "msg": "1f00"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "17500:1f64",
   "jp": "誰だ、あんたは。",
-  "en": "",
+  "en": "Who are you?",
   "ctx": "#10",
   "msg": "1f77"
  },
@@ -1521,7 +1521,7 @@
  {
   "id": "17500:1f9f",
   "jp": "不良品を始末するように",
-  "en": "",
+  "en": "Someone who was asked to dispose of defective goods.",
   "ctx": "#10",
   "msg": "1fd5"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "17500:200e",
   "jp": "彼女は、",
-  "en": "",
+  "en": "Let her go. Please, let Rita go.",
   "ctx": "#10",
   "msg": "203c"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "17500:2064",
   "jp": "俺が頼まれたのは、",
-  "en": "",
+  "en": "You are the only one I was asked to dispose of.",
   "ctx": "#10",
   "msg": "209c"
  },
@@ -1591,7 +1591,7 @@
  {
   "id": "17500:20e3",
   "jp": "リタ、ここから離れろ。",
-  "en": "",
+  "en": "Rita, get away from here.",
   "ctx": "#10",
   "msg": "20fc"
  },
@@ -1605,7 +1605,7 @@
  {
   "id": "17500:211c",
   "jp": "待って下さい！",
-  "en": "",
+  "en": "Please, wait!",
   "ctx": "#10",
   "msg": "212d"
  },
@@ -1619,7 +1619,7 @@
  {
   "id": "17500:21a7",
   "jp": "お願いです、見逃して下さい。",
-  "en": "",
+  "en": "I'm begging you, please let us go. If it's money you want, I'll get you as much as you like.",
   "ctx": "#10",
   "msg": "2200"
  },
@@ -1647,7 +1647,7 @@
  {
   "id": "17500:2228",
   "jp": "ほぅ…",
-  "en": "",
+  "en": "Oh...?",
   "ctx": "#10",
   "msg": "2231"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "17500:2251",
   "jp": "彼が何か罪を犯したことは",
-  "en": "",
+  "en": "I know that he's committed some kind of crime. But he's trying to atone for it. So please, just give him the time to...",
   "ctx": "#10",
   "msg": "22dc"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "17500:2304",
   "jp": "勘違いするな。",
-  "en": "",
+  "en": "Don't misunderstand. I'm only here to dispose of a tool that no longer works.",
   "ctx": "#10",
   "msg": "2351"
  },
@@ -1724,7 +1724,7 @@
  {
   "id": "17500:235d",
   "jp": "正義だの、遺恨だののために",
-  "en": "",
+  "en": "I didn't come here for justice, or for some grudge.",
   "ctx": "#10",
   "msg": "2393"
  },
@@ -1745,7 +1745,7 @@
  {
   "id": "17500:23b7",
   "jp": "リタ、ここから離れろ",
-  "en": "",
+  "en": "Rita, get away from here.",
   "ctx": "#10",
   "msg": "23ce"
  },
@@ -1759,7 +1759,7 @@
  {
   "id": "17500:23ee",
   "jp": "でも…",
-  "en": "",
+  "en": "But...",
   "ctx": "#10",
   "msg": "23f7"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "17500:241b",
   "jp": "後から必ず行く。",
-  "en": "",
+  "en": "I'll come after you, I promise. So please...",
   "ctx": "#10",
   "msg": "2445"
  },
@@ -1794,7 +1794,7 @@
  {
   "id": "17500:2465",
   "jp": "………",
-  "en": "",
+  "en": "...All right. I'll go on ahead, then...",
   "ctx": "#10",
   "msg": "249a"
  },
@@ -1822,7 +1822,7 @@
  {
   "id": "17500:2510",
   "jp": "あんたみたいな冒険者まで",
-  "en": "",
+  "en": "I never thought they'd send an adventurer like you after me.",
   "ctx": "#10",
   "msg": "2550"
  },
@@ -1843,7 +1843,7 @@
  {
   "id": "17500:2578",
   "jp": "誰かさんのおかげで",
-  "en": "",
+  "en": "They're short of hands, I hear. Thanks to a certain someone.",
   "ctx": "#10",
   "msg": "25aa"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "17500:25ce",
   "jp": "じゃあ、",
-  "en": "",
+  "en": "So that makes you the last of the assassins.",
   "ctx": "#10",
   "msg": "25fe"
  },
@@ -1885,7 +1885,7 @@
  {
   "id": "17500:2626",
   "jp": "さぁ、どうだかな。",
-  "en": "",
+  "en": "Who can say.",
   "ctx": "#10",
   "msg": "263b"
  },
@@ -1899,7 +1899,7 @@
  {
   "id": "17500:265f",
   "jp": "これで、終わりにする。",
-  "en": "",
+  "en": "I'm ending this, here and now.",
   "ctx": "#10",
   "msg": "2678"
  },
@@ -1913,7 +1913,7 @@
  {
   "id": "17500:2921",
   "jp": "あいかわらず手際がいいな。",
-  "en": "",
+  "en": "Neat work, as always.",
   "ctx": "#10",
   "msg": "293e"
  },
@@ -1927,7 +1927,7 @@
  {
   "id": "17500:29c9",
   "jp": "見張っていたのか？",
-  "en": "",
+  "en": "Were you watching me?",
   "ctx": "#10",
   "msg": "29de"
  },
@@ -1941,7 +1941,7 @@
  {
   "id": "17500:2a02",
   "jp": "あんたに見張りは必要ないさ、",
-  "en": "",
+  "en": "You don't need watching. I just have a little business here.",
   "ctx": "#10",
   "msg": "2a48"
  },
@@ -1962,7 +1962,7 @@
  {
   "id": "17500:2a70",
   "jp": "用事？",
-  "en": "",
+  "en": "Business?",
   "ctx": "#10",
   "msg": "2a79"
  },
@@ -1976,7 +1976,7 @@
  {
   "id": "17500:2aeb",
   "jp": "ダグラス！！",
-  "en": "",
+  "en": "Douglas!!",
   "ctx": "#10",
   "msg": "2afa"
  },
@@ -1990,7 +1990,7 @@
  {
   "id": "17500:2b1a",
   "jp": "ダグラスは、ダグラスは…",
-  "en": "",
+  "en": "Where's Douglas? Is Douglas...",
   "ctx": "#10",
   "msg": "2b35"
  },
@@ -2004,7 +2004,7 @@
  {
   "id": "17500:2b5d",
   "jp": "死んだよ。",
-  "en": "",
+  "en": "He's dead.",
   "ctx": "#10",
   "msg": "2b6a"
  },
@@ -2018,7 +2018,7 @@
  {
   "id": "17500:2b8a",
   "jp": "うそ………",
-  "en": "",
+  "en": "No...",
   "ctx": "#10",
   "msg": "2b97"
  },
@@ -2032,7 +2032,7 @@
  {
   "id": "17500:2bbf",
   "jp": "用事ってのはこれか？",
-  "en": "",
+  "en": "Is this your business?",
   "ctx": "#10",
   "msg": "2bd6"
  },
@@ -2046,7 +2046,7 @@
  {
   "id": "17500:2bfa",
   "jp": "そうだ。",
-  "en": "",
+  "en": "That's right. He might have told her something, you see. Better safe than sorry, as they say.",
   "ctx": "#10",
   "msg": "2c5c"
  },
@@ -2081,7 +2081,7 @@
  {
   "id": "17500:2c84",
   "jp": "契約外の仕事はせんぞ。",
-  "en": "",
+  "en": "I do no work outside the contract.",
   "ctx": "#10",
   "msg": "2c9d"
  },
@@ -2095,7 +2095,7 @@
  {
   "id": "17500:2cc1",
   "jp": "当然だ、そうでないと困る。",
-  "en": "",
+  "en": "Naturally. I'd be in trouble if you did. The young ones are thirsting for blood, and you have to feed them now and then.",
   "ctx": "#10",
   "msg": "2d3f"
  },
@@ -2130,7 +2130,7 @@
  {
   "id": "17500:2d67",
   "jp": "ふん、好きにするがいいさ。",
-  "en": "",
+  "en": "Hmph. Do as you like.",
   "ctx": "#10",
   "msg": "2d84"
  },
@@ -2144,7 +2144,7 @@
  {
   "id": "17500:2dfa",
   "jp": "やれっ！！",
-  "en": "",
+  "en": "Do it!!",
   "ctx": "#10",
   "msg": "2e07"
  }

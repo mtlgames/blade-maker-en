@@ -16,3 +16,13 @@ D1-D8 come from the owner's standing answers for unattended runs.
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking |
 | D7 | 2026-12-28 | Review agent | claude, codex, opencode, antigravity | codex |
 | D8 | 2026-12-28 | Publishing | - | Push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip |
+
+Decided by the agent under D6 (the owner may overrule them):
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D9 | 2026-12-28 | Misspelt English in the game's own art (Siranui, Red Spinnel, Misril, Meteor Robe...) | keep the art's spelling, correct it | Correct it in the text and in the art alike (tools/gfx.py), so the name on a card matches the menu |
+| D10 | 2026-12-28 | Aroa's お兄ちゃん | brother's name, "big brother", Onii-chan | Onii-chan / Onee-chan, following D1 |
+| D11 | 2026-12-28 | Speech of the Tower (汝) | "thou", plain formal English | Plain formal English; "thou" reads as parody in short boxes |
+| D12 | 2026-12-28 | 人 after a number of customers on the balance sheets | "people", nothing | Nothing: the label already says Customers |
+| D13 | 2026-12-28 | One line (12600:2206) gives the debt as 1,000,000 G | keep, correct | 300,000 G, as every other line and the game's own ledger say |

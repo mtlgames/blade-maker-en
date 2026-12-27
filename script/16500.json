@@ -9,7 +9,7 @@
  {
   "id": "16500:0129",
   "jp": "誘拐？",
-  "en": "",
+  "en": "Kidnapping?",
   "ctx": "#10",
   "msg": "0132"
  },
@@ -23,7 +23,7 @@
  {
   "id": "16500:0152",
   "jp": "そうなんです。",
-  "en": "",
+  "en": "That's right. And it's only the children.",
   "ctx": "#10",
   "msg": "0180"
  },
@@ -44,7 +44,7 @@
  {
   "id": "16500:01a6",
   "jp": "わたしの孫も一週間前に",
-  "en": "",
+  "en": "My grandson vanished a week ago, too. Where in the world could he have gone?",
   "ctx": "#10",
   "msg": "0203"
  },
@@ -72,7 +72,7 @@
  {
   "id": "16500:0223",
   "jp": "でも、",
-  "en": "",
+  "en": "But nobody's asking for money. The kids just keep disappearing.",
   "ctx": "#10",
   "msg": "0278"
  },
@@ -93,7 +93,7 @@
  {
   "id": "16500:0284",
   "jp": "この街から捜索隊も",
-  "en": "",
+  "en": "The town sent out search parties, but they didn't find a single clue. We hired some adventurers like you, too, but no luck at all...",
   "ctx": "#10",
   "msg": "0323"
  },
@@ -135,7 +135,7 @@
  {
   "id": "16500:0349",
   "jp": "やはり神隠しなのでしょうか…",
-  "en": "",
+  "en": "So they were spirited away...?",
   "ctx": "#10",
   "msg": "0368"
  },
@@ -149,7 +149,7 @@
  {
   "id": "16500:038e",
   "jp": "子供達が消えたのはいつ頃から？",
-  "en": "",
+  "en": "When did they start vanishing?",
   "ctx": "#10",
   "msg": "03af"
  },
@@ -163,7 +163,7 @@
  {
   "id": "16500:03cf",
   "jp": "一月ほど前からです。",
-  "en": "",
+  "en": "About a month ago.",
   "ctx": "#10",
   "msg": "03e6"
  },
@@ -177,7 +177,7 @@
  {
   "id": "16500:0406",
   "jp": "その間に１０人程の",
-  "en": "",
+  "en": "About ten kids have vanished since then. Some of them went straight from the beds they were sleeping in.",
   "ctx": "#10",
   "msg": "047e"
  },
@@ -212,7 +212,7 @@
  {
   "id": "16500:04a4",
   "jp": "怪しい人物を目撃した人とかは？",
-  "en": "",
+  "en": "Anybody see anyone suspicious?",
   "ctx": "#10",
   "msg": "04c5"
  },
@@ -226,7 +226,7 @@
  {
   "id": "16500:04e5",
   "jp": "全然いないよ。",
-  "en": "",
+  "en": "Nobody at all. We don't have one single clue.",
   "ctx": "#10",
   "msg": "0519"
  },
@@ -240,7 +240,7 @@
  {
   "id": "16500:0525",
   "jp": "だがきっと犯人は街の",
-  "en": "",
+  "en": "But whoever did it has to be somewhere near town. Otherwise it couldn't keep happening this often.",
   "ctx": "#10",
   "msg": "059d"
  },
@@ -275,7 +275,7 @@
  {
   "id": "16500:05c3",
   "jp": "このへんで、",
-  "en": "",
+  "en": "Is there anywhere around here where a gang like that could lie low?",
   "ctx": "#10",
   "msg": "0608"
  },
@@ -303,7 +303,7 @@
  {
   "id": "16500:0628",
   "jp": "クリニアの森林、",
-  "en": "",
+  "en": "The Great Crinia Forest, the Rutania Mountains...",
   "ctx": "#10",
   "msg": "0654"
  },
@@ -317,7 +317,7 @@
  {
   "id": "16500:0660",
   "jp": "探すといっても広すぎるぜ、",
-  "en": "",
+  "en": "That's way too much ground to search, though. And the others have already looked there.",
   "ctx": "#10",
   "msg": "06b5"
  },
@@ -345,7 +345,7 @@
  {
   "id": "16500:06db",
   "jp": "………",
-  "en": "",
+  "en": "...Got it. I'll try looking around there.",
   "ctx": "#10",
   "msg": "0716"
  },
@@ -366,7 +366,7 @@
  {
   "id": "16500:0722",
   "jp": "ひょっとして、",
-  "en": "",
+  "en": "Who knows, there might be some spot everybody's missed.",
   "ctx": "#10",
   "msg": "0773"
  },
@@ -394,7 +394,7 @@
  {
   "id": "16500:07d0",
   "jp": "おねがいします。",
-  "en": "",
+  "en": "Please do. My grandson... Please save my grandson.",
   "ctx": "#10",
   "msg": "0804"
  },
@@ -415,7 +415,7 @@
  {
   "id": "16500:082a",
   "jp": "まかしときな、ばあちゃん。",
-  "en": "",
+  "en": "Leave it to me, Granny. I'll find him for ya, no matter what!",
   "ctx": "#10",
   "msg": "086c"
  },
@@ -436,7 +436,7 @@
  {
   "id": "16500:0a2d",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Whew... At this rate I could keep searching forever... Guess I'll give up on this side and try the forest.",
   "ctx": "#10",
   "msg": "0aa8"
  },
@@ -485,7 +485,7 @@
  {
   "id": "16500:0ae9",
   "jp": "今何か声がしたような…",
-  "en": "",
+  "en": "Did I just hear a voice...?",
   "ctx": "#10",
   "msg": "0b02"
  },
@@ -499,7 +499,7 @@
  {
   "id": "16500:0b26",
   "jp": "………助けて",
-  "en": "",
+  "en": "...Help.",
   "ctx": "#10",
   "msg": "0b35"
  },
@@ -513,7 +513,7 @@
  {
   "id": "16500:0bd3",
   "jp": "？？？",
-  "en": "",
+  "en": "??? No doubt about it, that's a kid's voice.",
   "ctx": "#10",
   "msg": "0bfd"
  },
@@ -534,7 +534,7 @@
  {
   "id": "16500:0c73",
   "jp": "助けて！",
-  "en": "",
+  "en": "Help! If they catch me, they'll eat me!!",
   "ctx": "#10",
   "msg": "0ca5"
  },
@@ -569,7 +569,7 @@
  {
   "id": "16500:0d40",
   "jp": "見つけたぞ、逃げ出したガキだ。",
-  "en": "",
+  "en": "There's the brat that ran off.",
   "ctx": "#10",
   "msg": "0d61"
  },
@@ -583,7 +583,7 @@
  {
   "id": "16500:0d89",
   "jp": "…ミツケタ。",
-  "en": "",
+  "en": "...FOUND... HIM.",
   "ctx": "#10",
   "msg": "0d98"
  },
@@ -597,7 +597,7 @@
  {
   "id": "16500:0de9",
   "jp": "あいつらが誘拐犯か？",
-  "en": "",
+  "en": "So those are the kidnappers? You go hide over there. Your Onii-chan here's gonna beat 'em up in no time.",
   "ctx": "#10",
   "msg": "0e5d"
  },
@@ -632,7 +632,7 @@
  {
   "id": "16500:0e7f",
   "jp": "うん！",
-  "en": "",
+  "en": "Okay!",
   "ctx": "#10",
   "msg": "0e88"
  },
@@ -646,7 +646,7 @@
  {
   "id": "16500:0ff5",
   "jp": "ふぅ…",
-  "en": "",
+  "en": "Whew... That takes care of them. That's weird, though. A monster leading a different kind of monster? And those guys were speaking human language, too...",
   "ctx": "#10",
   "msg": "10ae"
  },
@@ -702,7 +702,7 @@
  {
   "id": "16500:112f",
   "jp": "すっごいねー、お兄ちゃん！！！",
-  "en": "",
+  "en": "You're amazing, Onii-chan!!! You really did beat them up!",
   "ctx": "#10",
   "msg": "118a"
  },
@@ -730,7 +730,7 @@
  {
   "id": "16500:11b0",
   "jp": "褒めてくれてありがとよ。",
-  "en": "",
+  "en": "Thanks for the compliment. Uhh... What's your name?",
   "ctx": "#10",
   "msg": "11fb"
  },
@@ -758,7 +758,7 @@
  {
   "id": "16500:121d",
   "jp": "リグっていうんだ。",
-  "en": "",
+  "en": "I'm Rigg.",
   "ctx": "#10",
   "msg": "1232"
  },
@@ -772,7 +772,7 @@
  {
   "id": "16500:1258",
   "jp": "よし、リグ、",
-  "en": "",
+  "en": "Okay, Rigg, I've got a few things to ask ya.",
   "ctx": "#10",
   "msg": "128c"
  },
@@ -793,7 +793,7 @@
  {
   "id": "16500:12ac",
   "jp": "なになに、何でも聞いて。",
-  "en": "",
+  "en": "What, what? Ask me anything!",
   "ctx": "#10",
   "msg": "12c7"
  },
@@ -807,7 +807,7 @@
  {
   "id": "16500:12ed",
   "jp": "リグ達はあいつらに",
-  "en": "",
+  "en": "Those guys kidnapped you and the others, right, Rigg?",
   "ctx": "#10",
   "msg": "131f"
  },
@@ -828,7 +828,7 @@
  {
   "id": "16500:133f",
   "jp": "うーん、わかんない。",
-  "en": "",
+  "en": "Umm, I dunno. 'Cause I was sleeping in my bed at home, and then in the morning...",
   "ctx": "#10",
   "msg": "139e"
  },
@@ -856,14 +856,14 @@
  {
   "id": "16500:13c4",
   "jp": "そうか…",
-  "en": "",
+  "en": "I see...",
   "ctx": "#10",
   "msg": "13cf"
  },
  {
   "id": "16500:13db",
   "jp": "（モンスターが営利誘拐を",
-  "en": "",
+  "en": "(No way monsters would kidnap kids for ransom... But this one's safe and sound, so they weren't after food, either... Then why the heck did they take them??)",
   "ctx": "#10",
   "msg": "1495"
  },
@@ -912,7 +912,7 @@
  {
   "id": "16500:14b5",
   "jp": "どうしたの、お兄ちゃん？",
-  "en": "",
+  "en": "What's wrong, Onii-chan?",
   "ctx": "#10",
   "msg": "14d0"
  },
@@ -926,7 +926,7 @@
  {
   "id": "16500:14f6",
   "jp": "リグはあいつらから",
-  "en": "",
+  "en": "You ran away from those guys, right, Rigg?",
   "ctx": "#10",
   "msg": "1528"
  },
@@ -947,7 +947,7 @@
  {
   "id": "16500:1548",
   "jp": "うん、そうだよ。",
-  "en": "",
+  "en": "Uh-huh, that's right.",
   "ctx": "#10",
   "msg": "155b"
  },
@@ -961,7 +961,7 @@
  {
   "id": "16500:1581",
   "jp": "どこからどうやって",
-  "en": "",
+  "en": "Do you remember where you ran from, and how?",
   "ctx": "#10",
   "msg": "15b9"
  },
@@ -982,7 +982,7 @@
  {
   "id": "16500:15d9",
   "jp": "う～ん………",
-  "en": "",
+  "en": "Ummm... I'm sorry. I was running as hard as I could...",
   "ctx": "#10",
   "msg": "1620"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "16500:1646",
   "jp": "ちょっとしたことでもいいんだ、",
-  "en": "",
+  "en": "Even something little is fine. Can't you remember anything?",
   "ctx": "#10",
   "msg": "1680"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "16500:16a0",
   "jp": "えっとねぇ…",
-  "en": "",
+  "en": "Ummm... They locked us up in a dark place.",
   "ctx": "#10",
   "msg": "16d8"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "16500:16e4",
   "jp": "じめじめしてて、",
-  "en": "",
+  "en": "It was all damp, and there was a big door, and everybody was in there...",
   "ctx": "#10",
   "msg": "172b"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "16500:1751",
   "jp": "みんな？",
-  "en": "",
+  "en": "Everybody? Are all the other kids okay?",
   "ctx": "#10",
   "msg": "1781"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "16500:17a1",
   "jp": "わかんない。",
-  "en": "",
+  "en": "I dunno. We all ran away together, but then all of a sudden it was just me...",
   "ctx": "#10",
   "msg": "1811"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "16500:181d",
   "jp": "ねえ、お兄ちゃん、",
-  "en": "",
+  "en": "Please, Onii-chan, save everybody!",
   "ctx": "#10",
   "msg": "1851"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "16500:1877",
   "jp": "あぁ、助けるさ。",
-  "en": "",
+  "en": "Yeah, I'll save 'em. But to do that, I need ya to remember the place where you were locked up, Rigg.",
   "ctx": "#10",
   "msg": "18e9"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "16500:1909",
   "jp": "うん…",
-  "en": "",
+  "en": "Okay... But... ...Oh, I know! There was a big stone lion.",
   "ctx": "#10",
   "msg": "1961"
  },
@@ -1213,7 +1213,7 @@
  {
   "id": "16500:1987",
   "jp": "石のライオン？",
-  "en": "",
+  "en": "A stone lion? Some kinda ruins, maybe...",
   "ctx": "#10",
   "msg": "19b5"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "16500:19d5",
   "jp": "他には………",
-  "en": "",
+  "en": "And, um... Sorry, I can't remember anything else.",
   "ctx": "#10",
   "msg": "1a0d"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "16500:1a33",
   "jp": "いや、ありがとう。助かるよ。",
-  "en": "",
+  "en": "No, thank you. That helps a lot. Okay, first I'll walk ya back to town.",
   "ctx": "#10",
   "msg": "1a8a"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "16500:1aaa",
   "jp": "大丈夫だよ。",
-  "en": "",
+  "en": "I'm okay. I can go home by myself, so hurry and save everybody.",
   "ctx": "#10",
   "msg": "1afd"
  },
@@ -1325,7 +1325,7 @@
  {
   "id": "16500:1b4c",
   "jp": "本当に大丈夫だよ。",
-  "en": "",
+  "en": "I'm really okay. If I go down this way, I'll get to town, right? Probably.",
   "ctx": "#10",
   "msg": "1ba8"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "16500:1bb4",
   "jp": "ぜったい、",
-  "en": "",
+  "en": "I'll be totally, totally okay.",
   "ctx": "#10",
   "msg": "1be0"
  },
@@ -1374,7 +1374,7 @@
  {
   "id": "16500:1c06",
   "jp": "分かった。でも無理するなよ。",
-  "en": "",
+  "en": "Got it. Don't push it, though.",
   "ctx": "#10",
   "msg": "1c25"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "16500:1c45",
   "jp": "うん。",
-  "en": "",
+  "en": "Uh-huh. Save everybody, okay, Onii-chan?",
   "ctx": "#10",
   "msg": "1c7e"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "16500:1ca4",
   "jp": "ああ、まかしときな。",
-  "en": "",
+  "en": "Yeah, leave it to me.",
   "ctx": "#10",
   "msg": "1cbb"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "16500:1cdb",
   "jp": "じゃ、ボク行くね。",
-  "en": "",
+  "en": "Okay, I'm going now.",
   "ctx": "#10",
   "msg": "1cf0"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "16500:1d4d",
   "jp": "さて、俺も行くか。",
-  "en": "",
+  "en": "Right, time I got going, too.",
   "ctx": "#10",
   "msg": "1d62"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "16500:1ebc",
   "jp": "ガキは連れ戻して",
-  "en": "",
+  "en": "You brought that brat back, didn't ya?",
   "ctx": "#10",
   "msg": "1ee8"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "16500:1f10",
   "jp": "………逃げられた。",
-  "en": "",
+  "en": "...He got away.",
   "ctx": "#10",
   "msg": "1f25"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "16500:1f4d",
   "jp": "なにぃ！",
-  "en": "",
+  "en": "What!?",
   "ctx": "#10",
   "msg": "1f58"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "16500:1f80",
   "jp": "人間に邪魔された。",
-  "en": "",
+  "en": "Human got in the way.",
   "ctx": "#10",
   "msg": "1f95"
  },
@@ -1521,7 +1521,7 @@
  {
   "id": "16500:1fbd",
   "jp": "人間………",
-  "en": "",
+  "en": "A human... Could it be an adventurer? What a damn nuisance...",
   "ctx": "#10",
   "msg": "200e"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "16500:2036",
   "jp": "どうする？",
-  "en": "",
+  "en": "What do we do? Report to the chief...",
   "ctx": "#10",
   "msg": "2058"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "16500:2080",
   "jp": "馬鹿なことを言うな。",
-  "en": "",
+  "en": "Don't be stupid. The plan's already behind schedule. If word of this screwup gets out...",
   "ctx": "#10",
   "msg": "20ec"
  },
@@ -1605,7 +1605,7 @@
  {
   "id": "16500:2114",
   "jp": "じゃあどうするんだ。",
-  "en": "",
+  "en": "Then what do we do?",
   "ctx": "#10",
   "msg": "212b"
  },
@@ -1619,7 +1619,7 @@
  {
   "id": "16500:2153",
   "jp": "ガキどもの洗脳は",
-  "en": "",
+  "en": "We keep brainwashing the brats, same as before. You get rid of the human who got in the way.",
   "ctx": "#10",
   "msg": "21b1"
  },
@@ -1654,7 +1654,7 @@
  {
   "id": "16500:21d9",
   "jp": "分かった。",
-  "en": "",
+  "en": "Got it. But will it really work? Brainwashing brats to make them the organization's vanguard...",
   "ctx": "#10",
   "msg": "223f"
  },
@@ -1689,7 +1689,7 @@
  {
   "id": "16500:2267",
   "jp": "首領の計画に不満があるのか。",
-  "en": "",
+  "en": "Got a problem with the chief's plan?",
   "ctx": "#10",
   "msg": "2286"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "16500:22ae",
   "jp": "いや、そうじゃない。",
-  "en": "",
+  "en": "No, it's not that.",
   "ctx": "#10",
   "msg": "22c5"
  },
@@ -1717,7 +1717,7 @@
  {
   "id": "16500:22ed",
   "jp": "だったら",
-  "en": "",
+  "en": "Then quit whining and do it.",
   "ctx": "#10",
   "msg": "231b"
  },
@@ -1738,7 +1738,7 @@
  {
   "id": "16500:2343",
   "jp": "分かった…",
-  "en": "",
+  "en": "Got it...",
   "ctx": "#10",
   "msg": "2350"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "16500:2376",
   "jp": "やっと見つけたぜ、",
-  "en": "",
+  "en": "Finally found ya, you freaks!",
   "ctx": "#10",
   "msg": "23a4"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "16500:243d",
   "jp": "もう絶対に逃がさねえからな、",
-  "en": "",
+  "en": "No way I'm letting you get away this time, so get ready!",
   "ctx": "#10",
   "msg": "246f"
  },
@@ -1794,7 +1794,7 @@
  {
   "id": "16500:2591",
   "jp": "子供達はこの奥か？",
-  "en": "",
+  "en": "Are the kids back in here?",
   "ctx": "#10",
   "msg": "25a6"
  },
@@ -1808,7 +1808,7 @@
  {
   "id": "16500:2780",
   "jp": "お兄ちゃんありがとう！！",
-  "en": "",
+  "en": "Thank you, Onii-chan!!",
   "ctx": "#10",
   "msg": "279b"
  },
@@ -1822,7 +1822,7 @@
  {
   "id": "16500:27c1",
   "jp": "本当にありがとう御座いました。",
-  "en": "",
+  "en": "Thank you, truly. Thank you so much.",
   "ctx": "#10",
   "msg": "27e2"
  },
@@ -1836,7 +1836,7 @@
  {
   "id": "16500:2808",
   "jp": "そんなに",
-  "en": "",
+  "en": "You don't have to thank me that much. I only did it 'cause it was my job.",
   "ctx": "#10",
   "msg": "2857"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "16500:2877",
   "jp": "お兄ちゃん、",
-  "en": "",
+  "en": "Onii-chan, stay a while today, okay? Everybody says they're gonna thank you lots and lots!",
   "ctx": "#10",
   "msg": "28e5"
  },

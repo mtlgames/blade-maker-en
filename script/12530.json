@@ -9,7 +9,7 @@
  {
   "id": "12530:03e2",
   "jp": "いつもならいろいろと商品を",
-  "en": "",
+  "en": "Normally this is where I'd be pushing all kinds of goods on ya, but your shop hasn't got its business license yet, so I can't sell you a thing. Well, come by again, eh?",
   "ctx": "#10",
   "msg": "048b"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12530:04c6",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome! What'll ya be buying today, eh?",
   "ctx": "#10",
   "msg": "04fc"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12530:0618",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome! What'll ya be buying today, eh?",
   "ctx": "#10",
   "msg": "064e"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12530:0665",
   "jp": "いくつか新しいのも入ってるから",
-  "en": "",
+  "en": "New things are in, so take your time and look around.",
   "ctx": "#10",
   "msg": "06a7"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12530:07b6",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome! What'll ya be buying today, eh?",
   "ctx": "#10",
   "msg": "07ec"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12530:0908",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome! What'll ya be buying today, eh?",
   "ctx": "#10",
   "msg": "093e"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12530:0955",
   "jp": "新しい商品を入れてみたんだ。",
-  "en": "",
+  "en": "I've put in some new stock. Why not give it a try?",
   "ctx": "#10",
   "msg": "0995"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12530:0aa4",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome! What'll ya be buying today, eh?",
   "ctx": "#10",
   "msg": "0ada"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12530:0be9",
   "jp": "いらっしゃい。",
-  "en": "",
+  "en": "Welcome! What'll ya be buying today, eh?",
   "ctx": "#10",
   "msg": "0c1f"
  },

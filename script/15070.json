@@ -9,7 +9,7 @@
  {
   "id": "15070:0141",
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "ctx": "#10",
   "msg": "0156"
  },
@@ -23,7 +23,7 @@
  {
   "id": "15070:0221",
   "jp": "仕事の調子はどうだ？",
-  "en": "",
+  "en": "How's work going?",
   "ctx": "#10",
   "msg": "0238"
  },
@@ -36,19 +36,19 @@
  {
   "id": "15070:025e",
   "jp": "最悪だよ。どうしようもないね。",
-  "en": "",
+  "en": "It's the worst. Just hopeless.",
   "ctx": "#10"
  },
  {
   "id": "15070:028c",
   "jp": "こないだ買ったのは全然役に",
-  "en": "",
+  "en": "The stuff I bought last time",
   "ctx": "#10"
  },
  {
   "id": "15070:02af",
   "jp": "立たなかったしさ。",
-  "en": "",
+  "en": "was totally useless, too.",
   "ctx": "#10"
  },
  {
@@ -61,7 +61,7 @@
  {
   "id": "15070:02ed",
   "jp": "そう言われると責任感じるな…",
-  "en": "",
+  "en": "Now I feel responsible...",
   "ctx": "#10",
   "msg": "030c"
  },
@@ -75,7 +75,7 @@
  {
   "id": "15070:0332",
   "jp": "そう思うんだったらちゃんとした",
-  "en": "",
+  "en": "If you do, then sell me something decent.",
   "ctx": "#10",
   "msg": "036c"
  },
@@ -89,7 +89,7 @@
  {
   "id": "15070:0378",
   "jp": "今度失敗したら、ボクはもう後が",
-  "en": "",
+  "en": "If I mess up again, I don't get another chance.",
   "ctx": "#10",
   "msg": "03b0"
  },
@@ -110,7 +110,7 @@
  {
   "id": "15070:043a",
   "jp": "ま、これくらいのサービスは",
-  "en": "",
+  "en": "Well, a discount like this is the least you could do.",
   "ctx": "#10",
   "msg": "046c"
  },
@@ -131,7 +131,7 @@
  {
   "id": "15070:04ac",
   "jp": "今度こそ大丈夫だろうねぇ…",
-  "en": "",
+  "en": "It'd better work this time...",
   "ctx": "#10",
   "msg": "04c9"
  },
@@ -145,7 +145,7 @@
  {
   "id": "15070:0500",
   "jp": "よくそんなあこぎな商売ができる",
-  "en": "",
+  "en": "How do you live with yourself, ripping people off like that?",
   "ctx": "#10",
   "msg": "0530"
  },
@@ -159,7 +159,7 @@
  {
   "id": "15070:053c",
   "jp": "ま、仕方ないから買っていく",
-  "en": "",
+  "en": "Well, I've got no choice, so I'll buy it.",
   "ctx": "#10",
   "msg": "056a"
  },
@@ -187,7 +187,7 @@
  {
   "id": "15070:05bf",
   "jp": "そういうことをするわけね。",
-  "en": "",
+  "en": "So that's how you do things. This shop's a joke.",
   "ctx": "#10",
   "msg": "05f5"
  },
@@ -208,7 +208,7 @@
  {
   "id": "15070:0639",
   "jp": "品切れかぁ…",
-  "en": "",
+  "en": "Sold out, huh... What a useless shop...",
   "ctx": "#10",
   "msg": "0663"
  },
@@ -229,7 +229,7 @@
  {
   "id": "15070:0693",
   "jp": "まいどあり。",
-  "en": "",
+  "en": "Thanks, come again! Hope it goes better this time.",
   "ctx": "#10",
   "msg": "06c5"
  },
@@ -250,7 +250,7 @@
  {
   "id": "15070:06eb",
   "jp": "ありがと。",
-  "en": "",
+  "en": "Thanks. I'll do my best, short of dying.",
   "ctx": "#10",
   "msg": "071f"
  },
@@ -271,7 +271,7 @@
  {
   "id": "15070:07c5",
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "07e0"
  }

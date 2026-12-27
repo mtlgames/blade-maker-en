@@ -9,7 +9,7 @@
  {
   "id": "12020:011e",
   "jp": "おはよう。よく眠れた？",
-  "en": "",
+  "en": "Morning! Did you sleep well?",
   "ctx": "#10",
   "msg": "0137"
  },
@@ -23,7 +23,7 @@
  {
   "id": "12020:0192",
   "jp": "おはよう…",
-  "en": "",
+  "en": "Morning... Huh, aren't we closed today?",
   "ctx": "#10",
   "msg": "01c6"
  },
@@ -44,7 +44,7 @@
  {
   "id": "12020:0221",
   "jp": "商品の手入れは毎日やらないと。",
-  "en": "",
+  "en": "The stock needs looking after every day. Let up even a little and the dust piles right up.",
   "ctx": "#10",
   "msg": "0280"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12020:02a4",
   "jp": "なんか手伝おうか？",
-  "en": "",
+  "en": "Want me to help with something?",
   "ctx": "#10",
   "msg": "02b9"
  },
@@ -86,7 +86,7 @@
  {
   "id": "12020:02dd",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thanks, but I'm fine. This is my job. If I made the master of the shop do it, Grandpa would scold me.",
   "ctx": "#10",
   "msg": "0363"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12020:0387",
   "jp": "ご主人って…",
-  "en": "",
+  "en": "Master of the shop...?",
   "ctx": "#10",
   "msg": "0396"
  },
@@ -135,7 +135,7 @@
  {
   "id": "12020:03ba",
   "jp": "だってそうなんでしょ。",
-  "en": "",
+  "en": "Well, you are, aren't you? Aroa told me. \"Onii-chan's going to take over the shop,\" she said.",
   "ctx": "#10",
   "msg": "0428"
  },
@@ -170,7 +170,7 @@
  {
   "id": "12020:044c",
   "jp": "アロアのやつ…",
-  "en": "",
+  "en": "That Aroa...",
   "ctx": "#10",
   "msg": "045d"
  },
@@ -184,7 +184,7 @@
  {
   "id": "12020:0481",
   "jp": "おじいちゃんも喜んでたわ。",
-  "en": "",
+  "en": "Grandpa was happy about it, too. He must be expecting great things from you, um...",
   "ctx": "#10",
   "msg": "04d6"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12020:04e2",
   "jp": "キミのこと",
-  "en": "",
+  "en": "Now, what would be a good thing to call you?",
   "ctx": "#10",
   "msg": "0512"
  },
@@ -219,13 +219,13 @@
  {
   "id": "12020:0555",
   "jp": "!0アレフでいい",
-  "en": "",
+  "en": "Just Alef is fine",
   "ctx": "#E0"
  },
  {
   "id": "12020:056c",
   "jp": "御主人様がいい",
-  "en": "",
+  "en": "\"Master\" would be nice",
   "ctx": "#E0"
  },
  {
@@ -238,7 +238,7 @@
  {
   "id": "12020:05d3",
   "jp": "!2アレフでいいよ。",
-  "en": "",
+  "en": "Just Alef is fine.",
   "ctx": "#10",
   "msg": "05e8"
  },
@@ -252,7 +252,7 @@
  {
   "id": "12020:060c",
   "jp": "そう、よかった。",
-  "en": "",
+  "en": "Oh, good. I'm no good at being all prim and proper.",
   "ctx": "#10",
   "msg": "0642"
  },
@@ -273,7 +273,7 @@
  {
   "id": "12020:0689",
   "jp": "!2御主人様がいい。",
-  "en": "",
+  "en": "\"Master\" would be nice.",
   "ctx": "#10",
   "msg": "069e"
  },
@@ -287,7 +287,7 @@
  {
   "id": "12020:06c2",
   "jp": "御主人様ぁ？",
-  "en": "",
+  "en": "\"Master\"!? ...",
   "ctx": "#10",
   "msg": "06e1"
  },
@@ -301,7 +301,7 @@
  {
   "id": "12020:06ec",
   "jp": "本気で？",
-  "en": "",
+  "en": "Are you serious?",
   "ctx": "#10",
   "msg": "06f7"
  },
@@ -315,7 +315,7 @@
  {
   "id": "12020:071b",
   "jp": "だめ？",
-  "en": "",
+  "en": "No good?",
   "ctx": "#10",
   "msg": "0724"
  },
@@ -329,7 +329,7 @@
  {
   "id": "12020:0748",
   "jp": "ちょっと呼びづらいんだけど…",
-  "en": "",
+  "en": "It's kind of hard to say...",
   "ctx": "#10",
   "msg": "0767"
  },
@@ -343,14 +343,14 @@
  {
   "id": "12020:078b",
   "jp": "ふぅ………",
-  "en": "",
+  "en": "Phew...",
   "ctx": "#10",
   "msg": "0798"
  },
  {
   "id": "12020:07a3",
   "jp": "じゃあ、アレフでいいよ。",
-  "en": "",
+  "en": "Just Alef is fine, then.",
   "ctx": "#10",
   "msg": "07be"
  },
@@ -371,7 +371,7 @@
  {
   "id": "12020:07f6",
   "jp": "なんかものすごく残念そうね。",
-  "en": "",
+  "en": "You look really disappointed.",
   "ctx": "#10",
   "msg": "0815"
  },
@@ -385,7 +385,7 @@
  {
   "id": "12020:0839",
   "jp": "ところで今日はどうするの？",
-  "en": "",
+  "en": "So, what are you doing today? The shop's closed, so why not go and see the town? It's been ages, hasn't it?",
   "ctx": "#10",
   "msg": "08ab"
  },
@@ -420,7 +420,7 @@
  {
   "id": "12020:08cf",
   "jp": "そうだな。",
-  "en": "",
+  "en": "Good idea. There are a few places I'd like to see, anyway.",
   "ctx": "#10",
   "msg": "0910"
  },
@@ -448,7 +448,7 @@
  {
   "id": "12020:0934",
   "jp": "交易商には",
-  "en": "",
+  "en": "You'd better go and show your face at the trader's. We count on them for all sorts, like getting materials and selling weapons.",
   "ctx": "#10",
   "msg": "09b2"
  },
@@ -476,7 +476,7 @@
  {
   "id": "12020:09be",
   "jp": "明日からは店を開けるって",
-  "en": "",
+  "en": "Grandpa says we're opening up again from tomorrow. It's sure to get busy, so if you want to take it easy, now's your chance!",
   "ctx": "#10",
   "msg": "0a40"
  },
@@ -511,7 +511,7 @@
  {
   "id": "12020:0a64",
   "jp": "分かった。行ってみるよ。",
-  "en": "",
+  "en": "Got it. I'll go take a look.",
   "ctx": "#10",
   "msg": "0a7f"
  },
@@ -525,7 +525,7 @@
  {
   "id": "12020:0c8a",
   "jp": "あれっ、早いわね？",
-  "en": "",
+  "en": "Huh, you're back early! I'm not done cleaning yet, so could you stay out a little longer?",
   "ctx": "#10",
   "msg": "0ce9"
  },
@@ -553,7 +553,7 @@
  {
   "id": "12020:0d0d",
   "jp": "え、ああ、分かったよ。",
-  "en": "",
+  "en": "Uh, yeah, sure.",
   "ctx": "#10",
   "msg": "0d26"
  },
@@ -567,7 +567,7 @@
  {
   "id": "12020:0ed7",
   "jp": "ただいま。",
-  "en": "",
+  "en": "I'm back.",
   "ctx": "#10",
   "msg": "0ee4"
  },
@@ -581,7 +581,7 @@
  {
   "id": "12020:0f25",
   "jp": "あっ、お帰りなさい。",
-  "en": "",
+  "en": "Oh, welcome home! You picked just the right time to come back.",
   "ctx": "#10",
   "msg": "0f74"
  },
@@ -609,7 +609,7 @@
  {
   "id": "12020:0f98",
   "jp": "ちょうど良いって？",
-  "en": "",
+  "en": "The right time for what?",
   "ctx": "#10",
   "msg": "0fad"
  },
@@ -623,7 +623,7 @@
  {
   "id": "12020:0fd1",
   "jp": "休暇を取ってたマッシュが",
-  "en": "",
+  "en": "Mash was off on leave, and he just got back a minute ago.",
   "ctx": "#10",
   "msg": "1009"
  },
@@ -644,7 +644,7 @@
  {
   "id": "12020:102d",
   "jp": "マッシュ？",
-  "en": "",
+  "en": "Mash?",
   "ctx": "#10",
   "msg": "103a"
  },
@@ -658,7 +658,7 @@
  {
   "id": "12020:105e",
   "jp": "うちの鍛冶職人さんだよ。",
-  "en": "",
+  "en": "He's our smith.",
   "ctx": "#10",
   "msg": "1079"
  },
@@ -679,7 +679,7 @@
  {
   "id": "12020:10f3",
   "jp": "こいつか、跡継ぎっていうのは。",
-  "en": "",
+  "en": "So this is the heir, huh? Don't look like ya could count on him for much.",
   "ctx": "#30",
   "msg": "1139"
  },
@@ -700,7 +700,7 @@
  {
   "id": "12020:115d",
   "jp": "あ、ちょっとダメじゃない、",
-  "en": "",
+  "en": "Hey, you can't go saying things like that!",
   "ctx": "#30",
   "msg": "1197"
  },
@@ -721,7 +721,7 @@
  {
   "id": "12020:11bd",
   "jp": "仕方ねえだろ。そう見えるんだから。",
-  "en": "",
+  "en": "Can't help it. That's how he looks.",
   "ctx": "#30",
   "msg": "11e2"
  },
@@ -742,7 +742,7 @@
  {
   "id": "12020:121b",
   "jp": "アレフだ。よろしく。",
-  "en": "",
+  "en": "I'm Alef. Good to meet you.",
   "ctx": "#30",
   "msg": "1232"
  },
@@ -756,7 +756,7 @@
  {
   "id": "12020:1258",
   "jp": "マッシュだ。",
-  "en": "",
+  "en": "Name's Mash. Might not be workin' together for long, but good to meet ya.",
   "ctx": "#30",
   "msg": "12a9"
  },
@@ -784,7 +784,7 @@
  {
   "id": "12020:12cd",
   "jp": "ちょっとぉ！",
-  "en": "",
+  "en": "Heyyy! Why is that the only way you know how to talk!?",
   "ctx": "#30",
   "msg": "1322"
  },
@@ -812,7 +812,7 @@
  {
   "id": "12020:1348",
   "jp": "仕方ねぇだろ。ウソがつけねえんだから。",
-  "en": "",
+  "en": "Can't help it. I ain't able to lie. Ya think I don't know this shop's about to go under?",
   "ctx": "#30",
   "msg": "13b9"
  },
@@ -840,7 +840,7 @@
  {
   "id": "12020:13dd",
   "jp": "だからって言って良いことと",
-  "en": "",
+  "en": "Even so, there are things you can say and things you can't!",
   "ctx": "#30",
   "msg": "1425"
  },
@@ -861,7 +861,7 @@
  {
   "id": "12020:144b",
   "jp": "事実は事実だろ。",
-  "en": "",
+  "en": "Facts are facts. But don't you worry. I owe Cliff-san for a whole lot, so I'll stick around here till the shop goes bust.",
   "ctx": "#30",
   "msg": "14d3"
  },
@@ -896,7 +896,7 @@
  {
   "id": "12020:14f7",
   "jp": "ちょっと、マッシュ！！",
-  "en": "",
+  "en": "Hey, Mash!!",
   "ctx": "#30",
   "msg": "1510"
  },
@@ -910,7 +910,7 @@
  {
   "id": "12020:1661",
   "jp": "まったくもう！",
-  "en": "",
+  "en": "Honestly, that man! I'm sorry. You're not mad, are you?",
   "ctx": "#10",
   "msg": "1691"
  },
@@ -931,7 +931,7 @@
  {
   "id": "12020:16b5",
   "jp": "ベルダが謝る事なんてないよ。",
-  "en": "",
+  "en": "You've got nothing to apologize for, Velda. And I'm not mad, either. But is Mash always like that?",
   "ctx": "#10",
   "msg": "172b"
  },
@@ -966,7 +966,7 @@
  {
   "id": "12020:174f",
   "jp": "まぁね、口はかなり悪いわね。",
-  "en": "",
+  "en": "Pretty much. He's got a real mouth on him.",
   "ctx": "#10",
   "msg": "176e"
  },
@@ -980,7 +980,7 @@
  {
   "id": "12020:1792",
   "jp": "友達とか少なそうだな…",
-  "en": "",
+  "en": "Bet he doesn't have many friends...",
   "ctx": "#10",
   "msg": "17ab"
  },
@@ -994,7 +994,7 @@
  {
   "id": "12020:17cf",
   "jp": "あはは、そうかも。",
-  "en": "",
+  "en": "Ahaha, maybe not! But now it looks like we can open the shop properly. It'll be busy from tomorrow. Think you can handle it?",
   "ctx": "#10",
   "msg": "185e"
  },
@@ -1029,19 +1029,19 @@
  {
   "id": "12020:18a1",
   "jp": "!0大丈夫",
-  "en": "",
+  "en": "I'll be fine",
   "ctx": "#E0"
  },
  {
   "id": "12020:18b2",
   "jp": "たぶん",
-  "en": "",
+  "en": "Probably",
   "ctx": "#E0"
  },
  {
   "id": "12020:18c1",
   "jp": "自信ない…",
-  "en": "",
+  "en": "I'm not so sure...",
   "ctx": "#E0"
  },
  {
@@ -1054,7 +1054,7 @@
  {
   "id": "12020:1926",
   "jp": "!2大丈夫だよ。",
-  "en": "",
+  "en": "I'll be fine. I was made to help out in the shop ever since I was a kid. I'm a bit out of practice, but I'll manage somehow.",
   "ctx": "#10",
   "msg": "19b5"
  },
@@ -1096,7 +1096,7 @@
  {
   "id": "12020:19d9",
   "jp": "頼もしいこと",
-  "en": "",
+  "en": "Well, don't you sound dependable! Not that we could do with anything less.",
   "ctx": "#10",
   "msg": "1a2c"
  },
@@ -1124,7 +1124,7 @@
  {
   "id": "12020:1a50",
   "jp": "でも今度は店主なんだよな…",
-  "en": "",
+  "en": "But this time I'm the owner, huh...",
   "ctx": "#10",
   "msg": "1a6d"
  },
@@ -1138,7 +1138,7 @@
  {
   "id": "12020:1a91",
   "jp": "そうだね。責任重大だね。",
-  "en": "",
+  "en": "That's right. It's a big responsibility!",
   "ctx": "#10",
   "msg": "1aac"
  },
@@ -1152,7 +1152,7 @@
  {
   "id": "12020:1ad0",
   "jp": "今からプレッシャーかけるなよ。",
-  "en": "",
+  "en": "Don't pile on the pressure already.",
   "ctx": "#10",
   "msg": "1af1"
  },
@@ -1166,7 +1166,7 @@
  {
   "id": "12020:1b38",
   "jp": "!2たぶん、",
-  "en": "",
+  "en": "It'll probably work out somehow. I think.",
   "ctx": "#10",
   "msg": "1b6a"
  },
@@ -1187,7 +1187,7 @@
  {
   "id": "12020:1b8e",
   "jp": "なんか頼りないなぁ…",
-  "en": "",
+  "en": "That doesn't fill me with confidence... Come on, you can't be so timid!",
   "ctx": "#10",
   "msg": "1bc6"
  },
@@ -1208,7 +1208,7 @@
  {
   "id": "12020:1bea",
   "jp": "そうは言われても",
-  "en": "",
+  "en": "Easy for you to say, but I'm six years out of practice.",
   "ctx": "#10",
   "msg": "1c24"
  },
@@ -1229,7 +1229,7 @@
  {
   "id": "12020:1c48",
   "jp": "大丈夫よ。",
-  "en": "",
+  "en": "You'll be fine. You'll get used to it in no time.",
   "ctx": "#10",
   "msg": "1c76"
  },
@@ -1250,7 +1250,7 @@
  {
   "id": "12020:1c9a",
   "jp": "そうなるといいけどね。",
-  "en": "",
+  "en": "I sure hope so.",
   "ctx": "#10",
   "msg": "1cb3"
  },
@@ -1264,7 +1264,7 @@
  {
   "id": "12020:1cfa",
   "jp": "!2あんまり自信ないなぁ…",
-  "en": "",
+  "en": "I'm not all that confident...",
   "ctx": "#10",
   "msg": "1d15"
  },
@@ -1278,7 +1278,7 @@
  {
   "id": "12020:1d39",
   "jp": "あ～、だめだよ",
-  "en": "",
+  "en": "Ahh, no, no! You can't start talking like that already.",
   "ctx": "#10",
   "msg": "1d6d"
  },
@@ -1299,7 +1299,7 @@
  {
   "id": "12020:1d91",
   "jp": "そうは言っても、",
-  "en": "",
+  "en": "Maybe not, but honestly, I'm just not confident.",
   "ctx": "#10",
   "msg": "1dc7"
  },
@@ -1320,7 +1320,7 @@
  {
   "id": "12020:1deb",
   "jp": "もぉ、男なんだからそんな",
-  "en": "",
+  "en": "Oh, come on, you're a man, you can't be so timid! Can't you stand up straight and say something like, \"Just leave it to me!\"?",
   "ctx": "#10",
   "msg": "1e74"
  },
@@ -1362,7 +1362,7 @@
  {
   "id": "12020:1e98",
   "jp": "言うのは簡単だけどな。",
-  "en": "",
+  "en": "Saying it's the easy part.",
   "ctx": "#10",
   "msg": "1eb1"
  },
@@ -1376,7 +1376,7 @@
  {
   "id": "12020:1ed5",
   "jp": "大丈夫よ。",
-  "en": "",
+  "en": "You'll be fine. You've got me, and Grandpa, and Aroa with you. And Mash may have a mouth on him, but he's good at what he does.",
   "ctx": "#10",
   "msg": "1f52"
  },
@@ -1411,7 +1411,7 @@
  {
   "id": "12020:1f5e",
   "jp": "アレフさえ最後まで",
-  "en": "",
+  "en": "As long as you hang in there and don't give up till the end, Alef, I'm sure it'll be fine.",
   "ctx": "#10",
   "msg": "1fb3"
  },
@@ -1439,7 +1439,7 @@
  {
   "id": "12020:1fd7",
   "jp": "ありがと、頑張ってみるよ。",
-  "en": "",
+  "en": "Thanks. I'll give it a shot. It's too late to back out now, anyway.",
   "ctx": "#10",
   "msg": "2015"
  },
@@ -1460,7 +1460,7 @@
  {
   "id": "12020:2039",
   "jp": "うん、頑張ろうね。",
-  "en": "",
+  "en": "Yeah, let's do our best! Now, why not get some rest today, so you're ready for tomorrow?",
   "ctx": "#10",
   "msg": "2088"
  },
@@ -1488,7 +1488,7 @@
  {
   "id": "12020:20ac",
   "jp": "ああ、そうさせてもらうよ。",
-  "en": "",
+  "en": "Yeah, I think I'll do that.",
   "ctx": "#10",
   "msg": "20c9"
  }

@@ -9,14 +9,14 @@
  {
   "id": "12330:015c",
   "jp": "すいません、もう閉店…",
-  "en": "",
+  "en": "Sorry, we're already clo...",
   "ctx": "#10",
   "msg": "0175"
  },
  {
   "id": "12330:0181",
   "jp": "あっ、クレイブじゃない。",
-  "en": "",
+  "en": "Oh, it's you, Crave.",
   "ctx": "#10",
   "msg": "019c"
  },
@@ -30,7 +30,7 @@
  {
   "id": "12330:0276",
   "jp": "なんだ、クレイブか。",
-  "en": "",
+  "en": "Oh, just Crave. Hm? Who's that with you?",
   "ctx": "#10",
   "msg": "02ac"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12330:02d2",
   "jp": "ああ、実はこの人のことで",
-  "en": "",
+  "en": "Yeah, about him. I got a favor to ask ya.",
   "ctx": "#10",
   "msg": "030e"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12330:0332",
   "jp": "頼み？",
-  "en": "",
+  "en": "A favor? What is it?",
   "ctx": "#10",
   "msg": "0358"
  },
@@ -93,7 +93,7 @@
  {
   "id": "12330:037e",
   "jp": "あのさ、この人をアレフのところ",
-  "en": "",
+  "en": "Look, Alef, could ya give this man a job at your place?",
   "ctx": "#10",
   "msg": "03c0"
  },
@@ -114,7 +114,7 @@
  {
   "id": "12330:03e4",
   "jp": "へ？？",
-  "en": "",
+  "en": "Huh??",
   "ctx": "#10",
   "msg": "03ed"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12330:0448",
   "jp": "ワシはガイア。",
-  "en": "",
+  "en": "The name's Gaia. I'm a smith.",
   "ctx": "#10",
   "msg": "0472"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12330:047e",
   "jp": "今までろくでもない仕事を",
-  "en": "",
+  "en": "Up to now I've been made to do no-good work. It's about time I did some decent work.",
   "ctx": "#10",
   "msg": "04e3"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12330:04ef",
   "jp": "いきなりやってきて厚かましい",
-  "en": "",
+  "en": "I know it's a lot of nerve, turning up out of the blue like this, but would you give this old wreck a try for a while?",
   "ctx": "#10",
   "msg": "056b"
  },
@@ -198,7 +198,7 @@
  {
   "id": "12330:0591",
   "jp": "この人この年で身よりもなんにも",
-  "en": "",
+  "en": "He's this old and he's got no family, no nothing. Can't ya do something for him? C'mon, please!",
   "ctx": "#10",
   "msg": "05ff"
  },
@@ -233,7 +233,7 @@
  {
   "id": "12330:0623",
   "jp": "いきなりやってきて何を頼む",
-  "en": "",
+  "en": "You burst in here asking for a favor, and this is what it is.",
   "ctx": "#10",
   "msg": "0667"
  },
@@ -254,7 +254,7 @@
  {
   "id": "12330:068d",
   "jp": "なぁ、頼むよアレフ。",
-  "en": "",
+  "en": "C'mon, Alef, please. You're the only one I can ask.",
   "ctx": "#10",
   "msg": "06cb"
  },
@@ -275,7 +275,7 @@
  {
   "id": "12330:06ef",
   "jp": "まぁ、腕のいい鍛冶師は何人でも",
-  "en": "",
+  "en": "Well, I can always use another good smith, but...",
   "ctx": "#10",
   "msg": "0731"
  },
@@ -296,7 +296,7 @@
  {
   "id": "12330:0757",
   "jp": "だったら！",
-  "en": "",
+  "en": "Then ya gotta!",
   "ctx": "#10",
   "msg": "0764"
  },
@@ -310,20 +310,20 @@
  {
   "id": "12330:0788",
   "jp": "さて…",
-  "en": "",
+  "en": "Now then...",
   "ctx": "#10",
   "msg": "0791"
  },
  {
   "id": "12330:07d4",
   "jp": "!0雇う",
-  "en": "",
+  "en": "Hire him",
   "ctx": "#E0"
  },
  {
   "id": "12330:07e3",
   "jp": "雇わない",
-  "en": "",
+  "en": "Don't hire him",
   "ctx": "#E0"
  },
  {
@@ -336,7 +336,7 @@
  {
   "id": "12330:0846",
   "jp": "!2頼む、アレフ。",
-  "en": "",
+  "en": "Please, Alef. Hire him and I'll be your loyal customer for the rest of my life. So c'mon...",
   "ctx": "#10",
   "msg": "08b2"
  },
@@ -371,7 +371,7 @@
  {
   "id": "12330:08d6",
   "jp": "仕方ない。",
-  "en": "",
+  "en": "Oh, all right. If you'll go that far for him, Crave, he must be the real thing.",
   "ctx": "#10",
   "msg": "0925"
  },
@@ -392,7 +392,7 @@
  {
   "id": "12330:0931",
   "jp": "いいよ。",
-  "en": "",
+  "en": "Fine. We'd be glad to have him work here.",
   "ctx": "#10",
   "msg": "095d"
  },
@@ -413,7 +413,7 @@
  {
   "id": "12330:0983",
   "jp": "ほんとか！",
-  "en": "",
+  "en": "Ya mean it!?",
   "ctx": "#10",
   "msg": "0990"
  },
@@ -427,7 +427,7 @@
  {
   "id": "12330:09b4",
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah. We'll be counting on you from tomorrow, Gaia-san.",
   "ctx": "#10",
   "msg": "09f9"
  },
@@ -455,7 +455,7 @@
  {
   "id": "12330:0a1d",
   "jp": "こちらこそよろしく頼む。",
-  "en": "",
+  "en": "And I on you.",
   "ctx": "#10",
   "msg": "0a38"
  },
@@ -469,7 +469,7 @@
  {
   "id": "12330:0a5e",
   "jp": "それじゃ、祝杯でも上げに",
-  "en": "",
+  "en": "Then let's go raise a glass to it! Drinks are on me.",
   "ctx": "#10",
   "msg": "0aa1"
  },
@@ -497,7 +497,7 @@
  {
   "id": "12330:0ac5",
   "jp": "ほう、それはありがたいな。",
-  "en": "",
+  "en": "Oh? That's good of you.",
   "ctx": "#10",
   "msg": "0ae2"
  },
@@ -511,7 +511,7 @@
  {
   "id": "12330:0b08",
   "jp": "じゃ、行こうぜ。",
-  "en": "",
+  "en": "Right, let's go!",
   "ctx": "#10",
   "msg": "0b1b"
  },
@@ -525,7 +525,7 @@
  {
   "id": "12330:0b70",
   "jp": "!2うちは今、苦しいんだよな。",
-  "en": "",
+  "en": "Money's tight here right now. Taking on more people is a bit...",
   "ctx": "#10",
   "msg": "0bb2"
  },
@@ -546,7 +546,7 @@
  {
   "id": "12330:0bd8",
   "jp": "そんなこと言わないで頼むよ。",
-  "en": "",
+  "en": "Aw, don't say that. Please! I'll talk your shop up everywhere I go, I promise.",
   "ctx": "#10",
   "msg": "0c3f"
  },
@@ -574,7 +574,7 @@
  {
   "id": "12330:0c63",
   "jp": "できることなら聞いてやりたい",
-  "en": "",
+  "en": "If I could do it for you, I would. But what I can't do, I can't do. Sorry.",
   "ctx": "#10",
   "msg": "0ccf"
  },
@@ -609,7 +609,7 @@
  {
   "id": "12330:0cf5",
   "jp": "………そうか。",
-  "en": "",
+  "en": "...I see.",
   "ctx": "#10",
   "msg": "0d06"
  }

@@ -2,7 +2,7 @@
  {
   "id": "12061:026a",
   "jp": "あんたクレイブの知り合い",
-  "en": "",
+  "en": "Seems you're a friend of Crave's. If you're a friend of his, I figure I can trust you. Come by any time and make yourself at home.",
   "msg": "02f4"
  },
  {
@@ -38,7 +38,7 @@
  {
   "id": "12061:0306",
   "jp": "この店は冒険者連中の",
-  "en": "",
+  "en": "I started this place so adventurers would have somewhere to swap information. That's why it's turned into their hangout. If you have dealings with that crowd too, drop in now and then, and you might hear some interesting stories.",
   "msg": "03e5"
  },
  {
@@ -92,7 +92,7 @@
  {
   "id": "12061:03eb",
   "jp": "クレイブのやつ、",
-  "en": "",
+  "en": "That Crave sure looked happy to see you. It's been a long time since I've seen a face like that on him. He's been kind of down lately, you see. Seems somebody he owed a lot to passed away...",
   "msg": "04be"
  },
  {
@@ -146,7 +146,7 @@
  {
   "id": "12061:04d0",
   "jp": "この店にはたいてい冒険者が",
-  "en": "",
+  "en": "There's usually an adventurer or two in here. If you're lucky, you might hear tales from their travels, or get them to sell you a rare item.",
   "msg": "054c"
  },
  {
@@ -182,7 +182,7 @@
  {
   "id": "12061:0552",
   "jp": "あらいらっしゃい、",
-  "en": "",
+  "en": "Oh, welcome! Take your time and enjoy yourself, okay?",
   "msg": "057e"
  },
  {

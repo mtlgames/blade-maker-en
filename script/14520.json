@@ -9,7 +9,7 @@
  {
   "id": "14520:0125",
   "jp": "昔はモンスターなんて滅多に",
-  "en": "",
+  "en": "Used to be you'd hardly ever see a monster. Now the damn things come right up near the village. It's a dangerous world.",
   "ctx": "#10",
   "msg": "01ab"
  },
@@ -44,7 +44,7 @@
  {
   "id": "14520:01d1",
   "jp": "木こりのエッジと、",
-  "en": "",
+  "en": "They got Edge the woodcutter, and then his wife Lidell, who went lookin' for him. Leave it be and it'll only get worse, I say. So that's why we called ya here.",
   "ctx": "#10",
   "msg": "028d"
  },
@@ -93,7 +93,7 @@
  {
   "id": "14520:02b1",
   "jp": "そのモンスターはいつ頃から",
-  "en": "",
+  "en": "When did this monster first begin to appear?",
   "ctx": "#10",
   "msg": "02f1"
  },
@@ -114,7 +114,7 @@
  {
   "id": "14520:0311",
   "jp": "一ヶ月くらい前からかな。",
-  "en": "",
+  "en": "About a month back, I guess. But nobody's seen it since it got Lidell-san. Maybe it's already gone...",
   "ctx": "#10",
   "msg": "0399"
  },
@@ -149,7 +149,7 @@
  {
   "id": "14520:03bf",
   "jp": "馬鹿なことを言うな。",
-  "en": "",
+  "en": "Don't talk rot! It's lullin' us, that's what, and then it'll be after somebody else!",
   "ctx": "#10",
   "msg": "0420"
  },
@@ -177,7 +177,7 @@
  {
   "id": "14520:0440",
   "jp": "そこまでの知能があるのかねぇ。",
-  "en": "",
+  "en": "You think it's that smart?",
   "ctx": "#10",
   "msg": "0461"
  },
@@ -191,7 +191,7 @@
  {
   "id": "14520:0485",
   "jp": "まぁ、最近見なくなったのは",
-  "en": "",
+  "en": "Well, it's true we ain't seen it lately, but it could still be lurking up in the mountains.",
   "ctx": "#10",
   "msg": "04e0"
  },
@@ -212,7 +212,7 @@
  {
   "id": "14520:04ec",
   "jp": "あんたはそれを確かめて、",
-  "en": "",
+  "en": "We want you to go make sure, and if it's still around, finish it off for us.",
   "ctx": "#10",
   "msg": "0545"
  },
@@ -240,7 +240,7 @@
  {
   "id": "14520:0569",
   "jp": "分かりました。",
-  "en": "",
+  "en": "I understand.",
   "ctx": "#10",
   "msg": "057a"
  },
@@ -254,7 +254,7 @@
  {
   "id": "14520:05a0",
   "jp": "獣道を山頂に辿っていくと",
-  "en": "",
+  "en": "Follow the animal trail up toward the peak and there's a big cave. If the thing's got a nest, that'll be it, I reckon.",
   "ctx": "#10",
   "msg": "060c"
  },
@@ -289,7 +289,7 @@
  {
   "id": "14520:0630",
   "jp": "報酬は、奴を倒して戻ってきたら",
-  "en": "",
+  "en": "As for your pay, beat it and come back, and you'll get the sum we promised.",
   "ctx": "#10",
   "msg": "0678"
  },
@@ -310,7 +310,7 @@
  {
   "id": "14520:069c",
   "jp": "はい。",
-  "en": "",
+  "en": "Very well. I'll be going, then...",
   "ctx": "#10",
   "msg": "06b8"
  },
@@ -331,7 +331,7 @@
  {
   "id": "14520:083c",
   "jp": "おじいさんが言ってたのは",
-  "en": "",
+  "en": "This must be the cave the old man spoke of. It does feel as though something is in here, but...",
   "ctx": "#10",
   "msg": "08a8"
  },
@@ -359,7 +359,7 @@
  {
   "id": "14520:08b4",
   "jp": "もう少し奥まで",
-  "en": "",
+  "en": "I suppose I'll have to go a little further in.",
   "ctx": "#10",
   "msg": "08e8"
  },
@@ -380,7 +380,7 @@
  {
   "id": "14520:0943",
   "jp": "もう終わりだ、終わりなんだよ！",
-  "en": "",
+  "en": "It's over! It's all over, damn it!",
   "ctx": "#10",
   "msg": "0964"
  },
@@ -394,7 +394,7 @@
  {
   "id": "14520:0988",
   "jp": "あなた、待って、待って！",
-  "en": "",
+  "en": "Darling, wait! Wait!",
   "ctx": "#10",
   "msg": "09a3"
  },
@@ -422,7 +422,7 @@
  {
   "id": "14520:0a21",
   "jp": "さあ、殺してくれ。",
-  "en": "",
+  "en": "Go on, kill me. I'm good and ready for it.",
   "ctx": "#10",
   "msg": "0a55"
  },
@@ -443,7 +443,7 @@
  {
   "id": "14520:0a79",
   "jp": "ゴブリン？",
-  "en": "",
+  "en": "A goblin? But how can it speak like a human?",
   "ctx": "#10",
   "msg": "0aa3"
  },
@@ -464,7 +464,7 @@
  {
   "id": "14520:0ac9",
   "jp": "この姿でいるのは苦痛でしかない",
-  "en": "",
+  "en": "Living in this shape is nothin' but torment. Please, kill me!",
   "ctx": "#10",
   "msg": "0b05"
  },
@@ -485,7 +485,7 @@
  {
   "id": "14520:0b5c",
   "jp": "待って、待って下さい！",
-  "en": "",
+  "en": "Wait, please wait! This man is human!",
   "ctx": "#10",
   "msg": "0b94"
  },
@@ -506,7 +506,7 @@
  {
   "id": "14520:0bba",
   "jp": "どけ、リデル。",
-  "en": "",
+  "en": "Outta the way, Lidell. I can't take this anymore!",
   "ctx": "#10",
   "msg": "0bee"
  },
@@ -527,7 +527,7 @@
  {
   "id": "14520:0c12",
   "jp": "お願いですから見逃して下さい。",
-  "en": "",
+  "en": "I beg you, please let him go. He isn't a monster, he's a human being!",
   "ctx": "#10",
   "msg": "0c75"
  },
@@ -562,7 +562,7 @@
  {
   "id": "14520:0cae",
   "jp": "詳しく話して貰えませんか？",
-  "en": "",
+  "en": "Would you tell me more?",
   "ctx": "#10",
   "msg": "0ccb"
  },
@@ -576,7 +576,7 @@
  {
   "id": "14520:0cf1",
   "jp": "………",
-  "en": "",
+  "en": "... You mean you ain't here to kill me?",
   "ctx": "#10",
   "msg": "0d32"
  },
@@ -604,7 +604,7 @@
  {
   "id": "14520:0d56",
   "jp": "私が頼まれたのはモンスター",
-  "en": "",
+  "en": "I was asked to get rid of a monster. Nobody hired me to commit murder.",
   "ctx": "#10",
   "msg": "0dbe"
  },
@@ -639,7 +639,7 @@
  {
   "id": "14520:0de4",
   "jp": "俺はもう人じゃねえよ。",
-  "en": "",
+  "en": "I ain't human anymore.",
   "ctx": "#10",
   "msg": "0dfd"
  },
@@ -653,7 +653,7 @@
  {
   "id": "14520:0e21",
   "jp": "違います、この人は人間なんです",
-  "en": "",
+  "en": "That's not true, he is human! He's my husband, Edge.",
   "ctx": "#10",
   "msg": "0e63"
  },
@@ -674,7 +674,7 @@
  {
   "id": "14520:0e87",
   "jp": "リデル、もういい。",
-  "en": "",
+  "en": "That's enough, Lidell. Let's end this now.",
   "ctx": "#10",
   "msg": "0eb9"
  },
@@ -688,7 +688,7 @@
  {
   "id": "14520:0ec5",
   "jp": "せっかく村の連中が",
-  "en": "",
+  "en": "The village folks went to the trouble of sendin' this lady. Let's take 'em up on their kindness, eh?",
   "ctx": "#10",
   "msg": "0f39"
  },
@@ -723,7 +723,7 @@
  {
   "id": "14520:0f80",
   "jp": "あなた…",
-  "en": "",
+  "en": "Darling...",
   "ctx": "#10",
   "msg": "0f8b"
  },
@@ -737,7 +737,7 @@
  {
   "id": "14520:0faf",
   "jp": "とにかく何があったかを",
-  "en": "",
+  "en": "In any case, won't you tell me what happened?",
   "ctx": "#10",
   "msg": "0fe9"
  },
@@ -758,14 +758,14 @@
  {
   "id": "14520:100d",
   "jp": "そういってもなぁ…",
-  "en": "",
+  "en": "Easier said than done...",
   "ctx": "#10",
   "msg": "1022"
  },
  {
   "id": "14520:102e",
   "jp": "いつものように仕事に出たんだが",
-  "en": "",
+  "en": "I went out to work, same as always, and I went and botched it. My foot slipped and I fell off a cliff.",
   "ctx": "#10",
   "msg": "10a0"
  },
@@ -793,7 +793,7 @@
  {
   "id": "14520:10ac",
   "jp": "かなり長いこと",
-  "en": "",
+  "en": "I was out cold for a good long while, and when I woke up, I looked like this.",
   "ctx": "#10",
   "msg": "10fb"
  },
@@ -814,7 +814,7 @@
  {
   "id": "14520:1107",
   "jp": "どうしてこんなことに",
-  "en": "",
+  "en": "How the hell I ended up this way, I ain't got the first clue.",
   "ctx": "#10",
   "msg": "1158"
  },
@@ -842,7 +842,7 @@
  {
   "id": "14520:119f",
   "jp": "私も森で見つけたときは",
-  "en": "",
+  "en": "I was shocked too, when I found him in the forest. But apart from how he looks, there's no doubt that he's Edge.",
   "ctx": "#10",
   "msg": "1211"
  },
@@ -877,7 +877,7 @@
  {
   "id": "14520:1235",
   "jp": "崖から落ちた後、",
-  "en": "",
+  "en": "Do you remember anything that happened after you fell?",
   "ctx": "#10",
   "msg": "126f"
  },
@@ -898,21 +898,21 @@
  {
   "id": "14520:1293",
   "jp": "ああ、なんにも…",
-  "en": "",
+  "en": "Nah, not a thing...",
   "ctx": "#10",
   "msg": "12a6"
  },
  {
   "id": "14520:12b2",
   "jp": "いや、一つあったな。",
-  "en": "",
+  "en": "No, wait. There is one thing.",
   "ctx": "#10",
   "msg": "12c9"
  },
  {
   "id": "14520:12d5",
   "jp": "夢かもしれないんだが、",
-  "en": "",
+  "en": "Might've been a dream, but I was strapped down on a bed, and there was this knife kinda thing, like so, pointed at my head...",
   "ctx": "#10",
   "msg": "1353"
  },
@@ -940,7 +940,7 @@
  {
   "id": "14520:135f",
   "jp": "それで、その、",
-  "en": "",
+  "en": "And then, uh, this old geezer with a creepy face leans in close to mine, and he says...",
   "ctx": "#10",
   "msg": "13c3"
  },
@@ -968,7 +968,7 @@
  {
   "id": "14520:13cf",
   "jp": "「蘇生は成功した」",
-  "en": "",
+  "en": "\"The resurrection was a success.\"",
   "ctx": "#10",
   "msg": "13e4"
  },
@@ -982,7 +982,7 @@
  {
   "id": "14520:1408",
   "jp": "蘇生…",
-  "en": "",
+  "en": "Resurrection...",
   "ctx": "#10",
   "msg": "1411"
  },
@@ -996,7 +996,7 @@
  {
   "id": "14520:1435",
   "jp": "夢だろうがな、多分。",
-  "en": "",
+  "en": "Prob'ly just a dream, though. And rememberin' it won't do me a damn bit of good.",
   "ctx": "#10",
   "msg": "1490"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "14520:14b4",
   "jp": "他には何か覚えて",
-  "en": "",
+  "en": "Is there nothing else you remember?",
   "ctx": "#10",
   "msg": "14e0"
  },
@@ -1045,14 +1045,14 @@
  {
   "id": "14520:1504",
   "jp": "なんにもねえよ。",
-  "en": "",
+  "en": "Not a damn thing.",
   "ctx": "#10",
   "msg": "1517"
  },
  {
   "id": "14520:1523",
   "jp": "さ、そろそろ",
-  "en": "",
+  "en": "C'mon, how about you get it over with, nice and quick? I can't stand this body anymore.",
   "ctx": "#10",
   "msg": "157a"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "14520:159e",
   "jp": "それはできません。",
-  "en": "",
+  "en": "That I cannot do.",
   "ctx": "#10",
   "msg": "15b3"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "14520:15d7",
   "jp": "どうして？",
-  "en": "",
+  "en": "Why not?",
   "ctx": "#10",
   "msg": "15e4"
  },
@@ -1108,7 +1108,7 @@
  {
   "id": "14520:1608",
   "jp": "あなたは人間だからです。",
-  "en": "",
+  "en": "Because you are human.",
   "ctx": "#10",
   "msg": "1623"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "14520:1647",
   "jp": "人間だあ？",
-  "en": "",
+  "en": "Human? Lookin' like this?",
   "ctx": "#10",
   "msg": "1669"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "14520:1675",
   "jp": "この醜い、",
-  "en": "",
+  "en": "This ugly, disgustin' body, you call that human?",
   "ctx": "#10",
   "msg": "16a3"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "14520:16c7",
   "jp": "器は人間でないかもしれませんが",
-  "en": "",
+  "en": "The vessel may not be human, but the soul most certainly is. The proof is that Lidell-san is here, alive.",
   "ctx": "#10",
   "msg": "174d"
  },
@@ -1185,7 +1185,7 @@
  {
   "id": "14520:1759",
   "jp": "もしあなたが本当に",
-  "en": "",
+  "en": "If you were truly a monster, Lidell-san could never have stayed safe and sound.",
   "ctx": "#10",
   "msg": "17c3"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "14520:17fc",
   "jp": "だからどうだっていうんだ。",
-  "en": "",
+  "en": "So what if I am? There ain't a soul left who'd take me for human, not with a body like this. I can't go back to town, and I can't do my job, neither.",
   "ctx": "#10",
   "msg": "18be"
  },
@@ -1276,7 +1276,7 @@
  {
   "id": "14520:1905",
   "jp": "私がいるじゃない。",
-  "en": "",
+  "en": "You still have me. I know that you're human.",
   "ctx": "#10",
   "msg": "1954"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "14520:19a5",
   "jp": "自棄にならないことです。",
-  "en": "",
+  "en": "You mustn't give up on yourself. There may yet be a way to make you human again.",
   "ctx": "#10",
   "msg": "1a06"
  },
@@ -1346,14 +1346,14 @@
  {
   "id": "14520:1a2a",
   "jp": "いい加減なこと言わないでくれ。",
-  "en": "",
+  "en": "Don't gimme empty talk.",
   "ctx": "#10",
   "msg": "1a4b"
  },
  {
   "id": "14520:1a57",
   "jp": "俺は、俺はもう…",
-  "en": "",
+  "en": "I'm... I'm already...",
   "ctx": "#10",
   "msg": "1a6a"
  },
@@ -1367,7 +1367,7 @@
  {
   "id": "14520:1bf8",
   "jp": "もういやだ、もうたくさんだ！！",
-  "en": "",
+  "en": "No more! I've had enough!!",
   "ctx": "#10",
   "msg": "1c19"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "14520:1c3d",
   "jp": "見つけたぞ、エッジ。",
-  "en": "",
+  "en": "I have found you, Edge.",
   "ctx": "#10",
   "msg": "1c54"
  },
@@ -1395,7 +1395,7 @@
  {
   "id": "14520:1d53",
   "jp": "だ、誰だ！",
-  "en": "",
+  "en": "Wh-Who's there!?",
   "ctx": "#10",
   "msg": "1d60"
  },
@@ -1409,7 +1409,7 @@
  {
   "id": "14520:1d84",
   "jp": "お前に新しい命を与えた者だ。",
-  "en": "",
+  "en": "The one who gave you new life. Your father, so to speak.",
   "ctx": "#10",
   "msg": "1dbc"
  },
@@ -1423,7 +1423,7 @@
  {
   "id": "14520:1dc8",
   "jp": "だが、お前はその父親の許から",
-  "en": "",
+  "en": "Yet you ran away from that father of yours. And with your foolish human memories still in you, no less.",
   "ctx": "#10",
   "msg": "1e3a"
  },
@@ -1451,7 +1451,7 @@
  {
   "id": "14520:1e46",
   "jp": "お前はとんでもない失敗作だ。",
-  "en": "",
+  "en": "You are an utter failure. But a father does not abandon his darling son.",
   "ctx": "#10",
   "msg": "1ea3"
  },
@@ -1472,7 +1472,7 @@
  {
   "id": "14520:1eaf",
   "jp": "こんどこそ、間違いなく",
-  "en": "",
+  "en": "This time, I shall grant you a new life without fail.",
   "ctx": "#10",
   "msg": "1eeb"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "14520:1fa5",
   "jp": "息子よ、お前は幸運だ。",
-  "en": "",
+  "en": "My son, you are fortunate. You will have been given life three times, after all.",
   "ctx": "#10",
   "msg": "1ff4"
  },
@@ -1535,7 +1535,7 @@
  {
   "id": "14520:204f",
   "jp": "さがって下さい。",
-  "en": "",
+  "en": "Please stand back. I will deal with this.",
   "ctx": "#10",
   "msg": "2085"
  },
@@ -1556,7 +1556,7 @@
  {
   "id": "14520:21f1",
   "jp": "夢の声と同じ声を聞いた。",
-  "en": "",
+  "en": "That was the same voice I heard in my dream. Looks like somebody put me in this body.",
   "ctx": "#10",
   "msg": "224e"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "14520:225a",
   "jp": "だとすれば、",
-  "en": "",
+  "en": "And if that's so, there might be a way to get my old body back, too.",
   "ctx": "#10",
   "msg": "229f"
  },
@@ -1605,7 +1605,7 @@
  {
   "id": "14520:22c3",
   "jp": "ほんとうに！",
-  "en": "",
+  "en": "Really!?",
   "ctx": "#10",
   "msg": "22d2"
  },
@@ -1619,7 +1619,7 @@
  {
   "id": "14520:22f6",
   "jp": "絶対とは言えないが、",
-  "en": "",
+  "en": "Can't say for sure, but it's worth lookin' into. I'm gonna go and search for it, startin' now.",
   "ctx": "#10",
   "msg": "2366"
  },
@@ -1654,7 +1654,7 @@
  {
   "id": "14520:238a",
   "jp": "私も手伝うわ。",
-  "en": "",
+  "en": "I'll help you.",
   "ctx": "#10",
   "msg": "239b"
  },
@@ -1668,7 +1668,7 @@
  {
   "id": "14520:23bf",
   "jp": "だめだ。",
-  "en": "",
+  "en": "No. I want you to go back to town.",
   "ctx": "#10",
   "msg": "23ed"
  },
@@ -1689,7 +1689,7 @@
  {
   "id": "14520:2411",
   "jp": "どうして、どうしてなの？",
-  "en": "",
+  "en": "Why? Tell me why!",
   "ctx": "#10",
   "msg": "242c"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "14520:2450",
   "jp": "お前を危険な目に",
-  "en": "",
+  "en": "I don't wanna put you in danger. And besides...",
   "ctx": "#10",
   "msg": "248d"
  },
@@ -1731,7 +1731,7 @@
  {
   "id": "14520:24b1",
   "jp": "それに？",
-  "en": "",
+  "en": "Besides?",
   "ctx": "#10",
   "msg": "24bc"
  },
@@ -1745,7 +1745,7 @@
  {
   "id": "14520:24e0",
   "jp": "元の姿に戻ったとき、",
-  "en": "",
+  "en": "When I've got my old self back, I want you there at our front door to meet me and say, \"Welcome home.\"",
   "ctx": "#10",
   "msg": "254a"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "14520:2556",
   "jp": "だからお前は家を守っていてくれ",
-  "en": "",
+  "en": "So you look after the house for me. It's the only place I've got to come home to.",
   "ctx": "#10",
   "msg": "25ab"
  },
@@ -1801,7 +1801,7 @@
  {
   "id": "14520:25cf",
   "jp": "エッジ…",
-  "en": "",
+  "en": "Edge...",
   "ctx": "#10",
   "msg": "25da"
  },
@@ -1815,7 +1815,7 @@
  {
   "id": "14520:25fe",
   "jp": "えーっと、",
-  "en": "",
+  "en": "Uhh, what'd you say your name was, lady?",
   "ctx": "#10",
   "msg": "262e"
  },
@@ -1836,7 +1836,7 @@
  {
   "id": "14520:2652",
   "jp": "私ですか？",
-  "en": "",
+  "en": "Mine? It's Ylis.",
   "ctx": "#10",
   "msg": "2674"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "14520:2698",
   "jp": "じゃあ、イリスさん。",
-  "en": "",
+  "en": "All right, Ylis-san. Would you take Lidell back to town for me?",
   "ctx": "#10",
   "msg": "26e7"
  },
@@ -1885,7 +1885,7 @@
  {
   "id": "14520:270b",
   "jp": "分かりました。",
-  "en": "",
+  "en": "Of course. I will see her safely home. You have my word.",
   "ctx": "#10",
   "msg": "2743"
  },
@@ -1906,14 +1906,14 @@
  {
   "id": "14520:2767",
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thanks.",
   "ctx": "#10",
   "msg": "2776"
  },
  {
   "id": "14520:2782",
   "jp": "じゃ、リデル、",
-  "en": "",
+  "en": "Well, Lidell, keep the house nice and tidy till I'm back, y'hear?",
   "ctx": "#10",
   "msg": "27ba"
  },
@@ -1934,7 +1934,7 @@
  {
   "id": "14520:27de",
   "jp": "うん。",
-  "en": "",
+  "en": "Okay. Promise, promise me you'll come home.",
   "ctx": "#10",
   "msg": "281b"
  },

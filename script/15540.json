@@ -9,7 +9,7 @@
  {
   "id": "15540:0167",
   "jp": "なんだか張りきってるね、キミは",
-  "en": "",
+  "en": "You're all fired up. No need to rush like that, you know. It's not like the ruins are going anywhere.",
   "ctx": "#10",
   "msg": "01e7"
  },
@@ -44,7 +44,7 @@
  {
   "id": "15540:023a",
   "jp": "まぁ確かにのんびりしてたら",
-  "en": "",
+  "en": "Well, sure, if we take it easy, somebody else might make off with the good stuff.",
   "ctx": "#10",
   "msg": "0299"
  },
@@ -65,7 +65,7 @@
  {
   "id": "15540:02a5",
   "jp": "ま、それでもいいけどね。",
-  "en": "",
+  "en": "But that's okay, too. I'm not expecting that much this time anyway.",
   "ctx": "#10",
   "msg": "02fa"
  },
@@ -93,7 +93,7 @@
  {
   "id": "15540:034d",
   "jp": "なのにどうして",
-  "en": "",
+  "en": "So why'd I come, you ask? Because I figured it's about time for us to say goodbye.",
   "ctx": "#10",
   "msg": "03bf"
  },
@@ -121,7 +121,7 @@
  {
   "id": "15540:03cb",
   "jp": "いつまでもボクと一緒にいる",
-  "en": "",
+  "en": "You can't stay with me forever. You're not human, so you've got to go back to your own world.",
   "ctx": "#10",
   "msg": "0468"
  },
@@ -156,7 +156,7 @@
  {
   "id": "15540:0474",
   "jp": "で、キミと別れるのにいい場所を",
-  "en": "",
+  "en": "So I'm thinking I'll look for a good place for us to part...",
   "ctx": "#10",
   "msg": "04b8"
  },
@@ -177,7 +177,7 @@
  {
   "id": "15540:050b",
   "jp": "仕方ないよ。",
-  "en": "",
+  "en": "We've got no choice. There are people out to get you, like last time.",
   "ctx": "#10",
   "msg": "055c"
  },
@@ -198,7 +198,7 @@
  {
   "id": "15540:0568",
   "jp": "ボクと一緒にいるよりは、",
-  "en": "",
+  "en": "You're better off living by yourself somewhere humans can't get to than being with me.",
   "ctx": "#10",
   "msg": "05e0"
  },
@@ -233,7 +233,7 @@
  {
   "id": "15540:0629",
   "jp": "キミには翼があるからボクなんか",
-  "en": "",
+  "en": "You've got wings, so you can even go places I could never go.",
   "ctx": "#10",
   "msg": "0680"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15540:068c",
   "jp": "せっかくドラゴンとして",
-  "en": "",
+  "en": "You got to be born a dragon, after all. You can't hang around with some human forever.",
   "ctx": "#10",
   "msg": "0702"
  },
@@ -289,7 +289,7 @@
  {
   "id": "15540:074b",
   "jp": "大丈夫だよ。",
-  "en": "",
+  "en": "You'll be fine. You're a dragon. You're the strongest creature in the world. You can make it on your own.",
   "ctx": "#10",
   "msg": "07c1"
  },
@@ -324,7 +324,7 @@
  {
   "id": "15540:080a",
   "jp": "でも、このへんじゃまだ人間が",
-  "en": "",
+  "en": "But humans still come around here, so we've got to find someplace else. And I've got to get some work done while I'm at it.",
   "ctx": "#10",
   "msg": "08a3"
  },
@@ -359,7 +359,7 @@
  {
   "id": "15540:08af",
   "jp": "さ、まだ奥の方に行こう。",
-  "en": "",
+  "en": "Come on, let's go deeper.",
   "ctx": "#10",
   "msg": "08ca"
  },
@@ -373,7 +373,7 @@
  {
   "id": "15540:0b31",
   "jp": "やっぱり大したものはないなー。",
-  "en": "",
+  "en": "Yeah, nothing much here. Looks like most of it's already been carted off.",
   "ctx": "#10",
   "msg": "0b88"
  },
@@ -401,7 +401,7 @@
  {
   "id": "15540:0bd1",
   "jp": "残念だけど仕方ないよ。",
-  "en": "",
+  "en": "Too bad, but that's how it goes. Let's check just a little further in, though. There might still be something left.",
   "ctx": "#10",
   "msg": "0c64"
  },
@@ -443,7 +443,7 @@
  {
   "id": "15540:0d5c",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's wrong?",
   "ctx": "#10",
   "msg": "0d6b"
  },
@@ -457,7 +457,7 @@
  {
   "id": "15540:0e09",
   "jp": "あ、あんた、また出てきたの！！",
-  "en": "",
+  "en": "Y-You! You're back again!!",
   "ctx": "#10",
   "msg": "0e2a"
  },
@@ -471,7 +471,7 @@
  {
   "id": "15540:0e50",
   "jp": "相変わらず口のききかたを知らん",
-  "en": "",
+  "en": "Still a brat who doesn't know how to speak properly, I see.",
   "ctx": "#10",
   "msg": "0e84"
  },
@@ -492,7 +492,7 @@
  {
   "id": "15540:0eaa",
   "jp": "あんたなんかにまともな",
-  "en": "",
+  "en": "I don't want to speak properly to the likes of you.",
   "ctx": "#10",
   "msg": "0ede"
  },
@@ -513,7 +513,7 @@
  {
   "id": "15540:0f56",
   "jp": "ふん、減らず口もそこまでだ。",
-  "en": "",
+  "en": "Hmph, that's enough of your lip. Today I will have that dragon back.",
   "ctx": "#10",
   "msg": "0faf"
  },
@@ -541,7 +541,7 @@
  {
   "id": "15540:0fd5",
   "jp": "冗談じゃないよ。",
-  "en": "",
+  "en": "You've got to be kidding. No way am I handing him over to you!",
   "ctx": "#10",
   "msg": "100d"
  },
@@ -562,7 +562,7 @@
  {
   "id": "15540:1033",
   "jp": "我が教団には是が非でもその",
-  "en": "",
+  "en": "Our Order must have that dragon at any cost. We will take it back by any means necessary.",
   "ctx": "#10",
   "msg": "10a7"
  },
@@ -597,7 +597,7 @@
  {
   "id": "15540:10cd",
   "jp": "何でこの子にそんなに",
-  "en": "",
+  "en": "Why are you so hung up on him?",
   "ctx": "#10",
   "msg": "10fd"
  },
@@ -618,7 +618,7 @@
  {
   "id": "15540:1123",
   "jp": "我が神が欲しているからだ。",
-  "en": "",
+  "en": "Because our god desires it. To open the door of the Tower.",
   "ctx": "#10",
   "msg": "115f"
  },
@@ -639,7 +639,7 @@
  {
   "id": "15540:1185",
   "jp": "塔？",
-  "en": "",
+  "en": "The Tower? You mean the one that's supposed to be packed with treasure?",
   "ctx": "#10",
   "msg": "11cc"
  },
@@ -667,7 +667,7 @@
  {
   "id": "15540:11f2",
   "jp": "ふん、俗な伝説だな。",
-  "en": "",
+  "en": "Hmph, a vulgar legend. What lies within is something far more wondrous.",
   "ctx": "#10",
   "msg": "1243"
  },
@@ -695,7 +695,7 @@
  {
   "id": "15540:1269",
   "jp": "なんだよ。",
-  "en": "",
+  "en": "What, then?",
   "ctx": "#10",
   "msg": "1276"
  },
@@ -709,7 +709,7 @@
  {
   "id": "15540:129c",
   "jp": "神だ。",
-  "en": "",
+  "en": "A god. A true god who really existed in the old civilization, with a body of flesh in this world.",
   "ctx": "#10",
   "msg": "12e7"
  },
@@ -730,7 +730,7 @@
  {
   "id": "15540:12f3",
   "jp": "現在のカタリに使われる",
-  "en": "",
+  "en": "Not one of the sham gods that swindlers preach today. An absolute being, with the power to grant our every wish.",
   "ctx": "#10",
   "msg": "1379"
  },
@@ -765,7 +765,7 @@
  {
   "id": "15540:139f",
   "jp": "………",
-  "en": "",
+  "en": "... Are you people stupid?",
   "ctx": "#10",
   "msg": "13c9"
  },
@@ -786,7 +786,7 @@
  {
   "id": "15540:13ef",
   "jp": "なんだと！",
-  "en": "",
+  "en": "What did you say!",
   "ctx": "#10",
   "msg": "13fc"
  },
@@ -800,7 +800,7 @@
  {
   "id": "15540:1422",
   "jp": "絶対の存在だかなんだか",
-  "en": "",
+  "en": "I don't know about your absolute being or whatever, but if he's so precious, how come he's been stuck inside the Tower all this time?",
   "ctx": "#10",
   "msg": "14b1"
  },
@@ -835,7 +835,7 @@
  {
   "id": "15540:14bd",
   "jp": "それに、パシリじゃあるまいし、",
-  "en": "",
+  "en": "Besides, he's not your errand boy. Why should he have to grant your wishes?",
   "ctx": "#10",
   "msg": "1520"
  },
@@ -856,7 +856,7 @@
  {
   "id": "15540:152c",
   "jp": "崇高な存在だったら、",
-  "en": "",
+  "en": "If he were so sublime, he'd never bother with worms like you.",
   "ctx": "#10",
   "msg": "1583"
  },
@@ -898,7 +898,7 @@
  {
   "id": "15540:15d8",
   "jp": "おおかた旧文明で作られた",
-  "en": "",
+  "en": "I bet you're just trying to make a god out of some item the old civilization built. You might fool the idiots around here, but you won't fool me.",
   "ctx": "#10",
   "msg": "167b"
  },
@@ -940,7 +940,7 @@
  {
   "id": "15540:16a1",
   "jp": "黙れ、だまれっ！！",
-  "en": "",
+  "en": "Silence! I said silence!!",
   "ctx": "#10",
   "msg": "16b6"
  },
@@ -954,7 +954,7 @@
  {
   "id": "15540:16dc",
   "jp": "へぇ、図星だったのかな。",
-  "en": "",
+  "en": "Huh, did I hit the mark? You want what you're doing to look holy, so you're plotting to sacrifice him. Well, I'll never let you!",
   "ctx": "#10",
   "msg": "178d"
  },
@@ -996,14 +996,14 @@
  {
   "id": "15540:17b3",
   "jp": "お、おのれ、言わせておけば。",
-  "en": "",
+  "en": "C-Curse you, how dare you.",
   "ctx": "#10",
   "msg": "17d2"
  },
  {
   "id": "15540:182f",
   "jp": "遠慮することはない、",
-  "en": "",
+  "en": "No need to hold back. Deal with the brat however you like!!",
   "ctx": "#10",
   "msg": "186b"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "15540:19ef",
   "jp": "これで終わり？",
-  "en": "",
+  "en": "That's it? You're not tough at all.",
   "ctx": "#10",
   "msg": "1a21"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "15540:1a74",
   "jp": "ふん、まだこれからだ。",
-  "en": "",
+  "en": "Hmph, we have only begun.",
   "ctx": "#10",
   "msg": "1a8d"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "15540:1bda",
   "jp": "げっ！",
-  "en": "",
+  "en": "Gah!",
   "ctx": "#10",
   "msg": "1be3"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "15540:1c09",
   "jp": "さぁ、続きを始めようか。",
-  "en": "",
+  "en": "Now, shall we continue?",
   "ctx": "#10",
   "msg": "1c24"
  },
@@ -1087,7 +1087,7 @@
  {
   "id": "15540:1c4a",
   "jp": "もうつきあってられないよ！",
-  "en": "",
+  "en": "I'm not sticking around for this!",
   "ctx": "#10",
   "msg": "1c67"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "15540:1cd9",
   "jp": "逃がすな。",
-  "en": "",
+  "en": "Do not let them escape.",
   "ctx": "#10",
   "msg": "1ce6"
  },
@@ -1115,7 +1115,7 @@
  {
   "id": "15540:1f3c",
   "jp": "ここまで来れば大丈夫か。",
-  "en": "",
+  "en": "We should be okay out here.",
   "ctx": "#10",
   "msg": "1f57"
  },
@@ -1129,7 +1129,7 @@
  {
   "id": "15540:1fad",
   "jp": "………",
-  "en": "",
+  "en": "... Time to say goodbye, I guess.",
   "ctx": "#10",
   "msg": "1fd7"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "15540:202a",
   "jp": "あいつらも本気みたいだし、",
-  "en": "",
+  "en": "They look serious, too, so from now on I think you'll be safer by yourself.",
   "ctx": "#10",
   "msg": "2087"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "15540:2093",
   "jp": "ボクと一緒じゃ人間の入れる",
-  "en": "",
+  "en": "With me, you can only go where humans can get in. By yourself, you can go anywhere.",
   "ctx": "#10",
   "msg": "210b"
  },
@@ -1206,7 +1206,7 @@
  {
   "id": "15540:2154",
   "jp": "大丈夫だよ、キミはドラゴンだよ",
-  "en": "",
+  "en": "You'll be fine. You're a dragon. You're strong. You can make it on your own.",
   "ctx": "#10",
   "msg": "21af"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "15540:21bb",
   "jp": "ボクだって四つの時から一人で",
-  "en": "",
+  "en": "I've lived by myself since I was four, too. So you'll be fine.",
   "ctx": "#10",
   "msg": "2212"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "15540:225b",
   "jp": "さあ、行きな。",
-  "en": "",
+  "en": "Go on, get going. Go deep into the forest, and they can't follow you.",
   "ctx": "#10",
   "msg": "22b0"
  },
@@ -1283,14 +1283,14 @@
  {
   "id": "15540:22f9",
   "jp": "早く行って！！",
-  "en": "",
+  "en": "Hurry up and go!!",
   "ctx": "#10",
   "msg": "230a"
  },
  {
   "id": "15540:2316",
   "jp": "いつまでもキミの面倒は",
-  "en": "",
+  "en": "I can't look after you forever, you know.",
   "ctx": "#10",
   "msg": "234c"
  },
@@ -1325,7 +1325,7 @@
  {
   "id": "15540:24f7",
   "jp": "さよなら…",
-  "en": "",
+  "en": "Goodbye...",
   "ctx": "#10",
   "msg": "2504"
  },
@@ -1339,14 +1339,14 @@
  {
   "id": "15540:2719",
   "jp": "ふぅ、ここまでくれば安心かな。",
-  "en": "",
+  "en": "Phew, we should be safe here.",
   "ctx": "#10",
   "msg": "273a"
  },
  {
   "id": "15540:2746",
   "jp": "しかしキミも大変だね、",
-  "en": "",
+  "en": "You've got it rough, though, having people like that out to get you.",
   "ctx": "#10",
   "msg": "2795"
  },
@@ -1374,7 +1374,7 @@
  {
   "id": "15540:2818",
   "jp": "でも、すぐにあきらめることに",
-  "en": "",
+  "en": "But they'll have to give up soon. Because pretty soon, you're leaving me to live on your own.",
   "ctx": "#10",
   "msg": "2896"
  },
@@ -1402,7 +1402,7 @@
  {
   "id": "15540:28a2",
   "jp": "そうなれば人間なんかじゃ絶対に",
-  "en": "",
+  "en": "Once you do, no human will ever be able to catch you. You're a dragon, after all.",
   "ctx": "#10",
   "msg": "2915"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "15540:295e",
   "jp": "もう少し奥の方まで行こうか。",
-  "en": "",
+  "en": "Let's go a little further in. That far, there's no way they can follow us.",
   "ctx": "#10",
   "msg": "29bf"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "15540:29e3",
   "jp": "そうはいかん。",
-  "en": "",
+  "en": "I think not.",
   "ctx": "#10",
   "msg": "29f4"
  },
@@ -1472,7 +1472,7 @@
  {
   "id": "15540:2a87",
   "jp": "逃がしはせんぞ。",
-  "en": "",
+  "en": "You will not escape.",
   "ctx": "#10",
   "msg": "2a9a"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "15540:2ac0",
   "jp": "いい加減にしろよな、もう！",
-  "en": "",
+  "en": "Give it a rest already!",
   "ctx": "#10",
   "msg": "2add"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "15540:2b03",
   "jp": "………",
-  "en": "",
+  "en": "... Now. Do it.",
   "ctx": "#10",
   "msg": "2b21"
  },
@@ -1521,7 +1521,7 @@
  {
   "id": "15540:2b47",
   "jp": "なにを…",
-  "en": "",
+  "en": "What are you...",
   "ctx": "#10",
   "msg": "2b52"
  },
@@ -1535,7 +1535,7 @@
  {
   "id": "15540:2c8a",
   "jp": "そういえば…",
-  "en": "",
+  "en": "Come to think of it... I never... gave you... a name...",
   "ctx": "#30",
   "msg": "2cbe"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "15540:2cca",
   "jp": "………",
-  "en": "",
+  "en": "... Rain?",
   "ctx": "#30",
   "msg": "2ce0"
  },
@@ -1591,7 +1591,7 @@
  {
   "id": "15540:2d65",
   "jp": "ごめんね、護ってあげられなかった。",
-  "en": "",
+  "en": "I'm sorry I couldn't protect you. If we'd said goodbye sooner, this wouldn't have happened...",
   "ctx": "#30",
   "msg": "2dd0"
  },
@@ -1612,14 +1612,14 @@
  {
   "id": "15540:2ddc",
   "jp": "ごめんね…",
-  "en": "",
+  "en": "I'm sorry...",
   "ctx": "#30",
   "msg": "2de9"
  },
  {
   "id": "15540:2df5",
   "jp": "でも、仇は絶対にとってやる。",
-  "en": "",
+  "en": "But I'll get them for this. I'll never forgive them, never...",
   "ctx": "#30",
   "msg": "2e3f"
  },
@@ -1633,7 +1633,7 @@
  {
   "id": "15540:2e4b",
   "jp": "あいつらに、神の本当の姿ってのを",
-  "en": "",
+  "en": "I'll show them what their god really is. That's probably what'll hurt them the most...",
   "ctx": "#30",
   "msg": "2ec3"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "15540:2ecf",
   "jp": "………",
-  "en": "",
+  "en": "... I'm sorry I couldn't protect you...",
   "ctx": "#30",
   "msg": "2f01"
  },

@@ -9,7 +9,7 @@
  {
   "id": "17520:0153",
   "jp": "こんなところに呼び出して",
-  "en": "",
+  "en": "You call me out to a place like this. What do you want?",
   "ctx": "#10",
   "msg": "0181"
  },
@@ -30,7 +30,7 @@
  {
   "id": "17520:01a5",
   "jp": "いや、祝い酒でもおごらせて",
-  "en": "",
+  "en": "Oh, I just thought I'd treat you to a drink, to celebrate.",
   "ctx": "#10",
   "msg": "01df"
  },
@@ -51,7 +51,7 @@
  {
   "id": "17520:0207",
   "jp": "祝い酒？",
-  "en": "",
+  "en": "Celebrate?",
   "ctx": "#10",
   "msg": "0212"
  },
@@ -65,7 +65,7 @@
  {
   "id": "17520:0236",
   "jp": "この間の仕事が手際よくいった",
-  "en": "",
+  "en": "That last job went so smoothly that Bask-sama had words of praise for me. And your name came up, too.",
   "ctx": "#10",
   "msg": "02be"
  },
@@ -93,7 +93,7 @@
  {
   "id": "17520:02ca",
   "jp": "バスク様はあんたにかなり",
-  "en": "",
+  "en": "Seems Bask-sama has taken quite an interest in you. He says he'd like to meet you, today if possible.",
   "ctx": "#10",
   "msg": "0338"
  },
@@ -128,7 +128,7 @@
  {
   "id": "17520:0360",
   "jp": "なるほど。",
-  "en": "",
+  "en": "I see. Hence the drink.",
   "ctx": "#10",
   "msg": "0386"
  },
@@ -149,7 +149,7 @@
  {
   "id": "17520:03aa",
   "jp": "そういうことだ。",
-  "en": "",
+  "en": "That's about the size of it.",
   "ctx": "#10",
   "msg": "03bd"
  },
@@ -163,7 +163,7 @@
  {
   "id": "17520:03e5",
   "jp": "それでは、",
-  "en": "",
+  "en": "Then the drink will have to wait. I can't meet him with liquor on my breath.",
   "ctx": "#10",
   "msg": "043e"
  },
@@ -191,7 +191,7 @@
  {
   "id": "17520:0462",
   "jp": "会うのは夜だ。",
-  "en": "",
+  "en": "You're not meeting him till tonight. Just sober up by then.",
   "ctx": "#10",
   "msg": "04a5"
  },
@@ -219,7 +219,7 @@
  {
   "id": "17520:04cd",
   "jp": "いや、そうもいかん。",
-  "en": "",
+  "en": "No. That would not do.",
   "ctx": "#10",
   "msg": "04e4"
  },
@@ -233,14 +233,14 @@
  {
   "id": "17520:0508",
   "jp": "あいかわらず律儀だな。",
-  "en": "",
+  "en": "Ever the man of principle.",
   "ctx": "#10",
   "msg": "0521"
  },
  {
   "id": "17520:052d",
   "jp": "まあいい酒はまた今度にしよう。",
-  "en": "",
+  "en": "Oh, well, the drink can wait. But you'll at least join me for a bite to eat instead.",
   "ctx": "#10",
   "msg": "058a"
  },
@@ -268,7 +268,7 @@
  {
   "id": "17520:05b2",
   "jp": "ああ。",
-  "en": "",
+  "en": "Very well.",
   "ctx": "#10",
   "msg": "05bb"
  },
@@ -282,7 +282,7 @@
  {
   "id": "17520:0751",
   "jp": "緊張してるのか？",
-  "en": "",
+  "en": "Are you nervous? Well, that's not like you at all.",
   "ctx": "#10",
   "msg": "078b"
  },
@@ -317,7 +317,7 @@
  {
   "id": "17520:07e0",
   "jp": "もっと楽にしたほうがいい。",
-  "en": "",
+  "en": "You ought to loosen up a little. With a face like that, you'll make Bask-sama the nervous one.",
   "ctx": "#10",
   "msg": "0849"
  },
@@ -338,7 +338,7 @@
  {
   "id": "17520:0855",
   "jp": "おっ、来たみたいだぞ。",
-  "en": "",
+  "en": "Oh, looks like he's here.",
   "ctx": "#10",
   "msg": "086e"
  },
@@ -352,7 +352,7 @@
  {
   "id": "17520:0910",
   "jp": "バスク様。",
-  "en": "",
+  "en": "Bask-sama. As you commanded, I have brought Lasting-dono.",
   "ctx": "#10",
   "msg": "0959"
  },
@@ -380,7 +380,7 @@
  {
   "id": "17520:09bc",
   "jp": "ご苦労。",
-  "en": "",
+  "en": "Well done.",
   "ctx": "#30",
   "msg": "09c7"
  },
@@ -394,7 +394,7 @@
  {
   "id": "17520:09ef",
   "jp": "ラスティンと申します、閣下。",
-  "en": "",
+  "en": "My name is Lasting, my lord.",
   "ctx": "#30",
   "msg": "0a0e"
  },
@@ -408,7 +408,7 @@
  {
   "id": "17520:0a32",
   "jp": "まだ私がダーラントにいた頃、",
-  "en": "",
+  "en": "I saw you a number of times, back when I was still in Daland. You seem to have aged a good deal since then.",
   "ctx": "#30",
   "msg": "0aab"
  },
@@ -436,7 +436,7 @@
  {
   "id": "17520:0ad3",
   "jp": "無駄に齢を重ねております。",
-  "en": "",
+  "en": "I have merely piled up years, my lord.",
   "ctx": "#30",
   "msg": "0af0"
  },
@@ -450,7 +450,7 @@
  {
   "id": "17520:0b14",
   "jp": "だが腕は相変わらずだ。",
-  "en": "",
+  "en": "Yet your skill is what it always was. I would expect no less of the man who led the knights of the Royal Guard.",
   "ctx": "#30",
   "msg": "0b6d"
  },
@@ -471,7 +471,7 @@
  {
   "id": "17520:0b79",
   "jp": "あなたのような騎士を何故兄上が",
-  "en": "",
+  "en": "Why my brother would throw away a knight such as you, I cannot understand.",
   "ctx": "#30",
   "msg": "0bc1"
  },
@@ -492,7 +492,7 @@
  {
   "id": "17520:0be9",
   "jp": "私の今の状況は、私の行いが",
-  "en": "",
+  "en": "My present circumstances are the result of my own actions. His Majesty is not to blame.",
   "ctx": "#30",
   "msg": "0c42"
  },
@@ -520,7 +520,7 @@
  {
   "id": "17520:0c66",
   "jp": "行いとは、あの事件のことか？",
-  "en": "",
+  "en": "By your actions, you mean that affair?",
   "ctx": "#30",
   "msg": "0c85"
  },
@@ -548,7 +548,7 @@
  {
   "id": "17520:0cda",
   "jp": "あれは十年前だったか。",
-  "en": "",
+  "en": "Ten years ago, was it? Yes, just a month after Daland and Despina had signed the armistice.",
   "ctx": "#30",
   "msg": "0d4f"
  },
@@ -576,7 +576,7 @@
  {
   "id": "17520:0dae",
   "jp": "デスピナの大使をダーラントに迎えての",
-  "en": "",
+  "en": "At a banquet to welcome the Despinan ambassador to Daland, you spilled blood.",
   "ctx": "#30",
   "msg": "0df6"
  },
@@ -590,7 +590,7 @@
  {
   "id": "17520:0e02",
   "jp": "八人、だったな。死んだのは。",
-  "en": "",
+  "en": "Eight men died, I believe. And every one of them served directly under you.",
   "ctx": "#30",
   "msg": "0e50"
  },
@@ -604,7 +604,7 @@
  {
   "id": "17520:0e5c",
   "jp": "あなたはその場で拘束され、",
-  "en": "",
+  "en": "You were seized on the spot, driven from the palace without being allowed a word in your defense, and stripped of your knighthood.",
   "ctx": "#30",
   "msg": "0ecd"
  },
@@ -632,7 +632,7 @@
  {
   "id": "17520:0ef5",
   "jp": "寛大な処分でした。",
-  "en": "",
+  "en": "It was a lenient sentence. I might well have been executed.",
   "ctx": "#30",
   "msg": "0f33"
  },
@@ -653,7 +653,7 @@
  {
   "id": "17520:0f57",
   "jp": "そうだな。",
-  "en": "",
+  "en": "True. To an onlooker, it was indeed a lenient sentence.",
   "ctx": "#30",
   "msg": "0f8f"
  },
@@ -667,7 +667,7 @@
  {
   "id": "17520:0f9b",
   "jp": "だが、真実を知っている者には",
-  "en": "",
+  "en": "But to those who know the truth, it does not look that way.",
   "ctx": "#30",
   "msg": "0fd3"
  },
@@ -702,7 +702,7 @@
  {
   "id": "17520:1028",
   "jp": "私は知っているのだよ、あの事件の真相を。",
-  "en": "",
+  "en": "You see, I know the truth of that affair. And I believe that the sentence you received was unjust.",
   "ctx": "#30",
   "msg": "1093"
  },
@@ -723,7 +723,7 @@
  {
   "id": "17520:109f",
   "jp": "あなたが殺した連中は、",
-  "en": "",
+  "en": "The men you killed were plotting to murder the Despinan ambassador. No doubt they were unhappy with the armistice. You realized what they were up to, and you disposed of them without giving them a chance to say a word.",
   "ctx": "#30",
   "msg": "116d"
  },
@@ -765,7 +765,7 @@
  {
   "id": "17520:1179",
   "jp": "だが、不幸なことに真相は闇に葬られた。",
-  "en": "",
+  "en": "Unhappily, the truth was buried. The peace party feared that this would be the spark for another war, and they hushed the whole thing up.",
   "ctx": "#30",
   "msg": "1209"
  },
@@ -793,7 +793,7 @@
  {
   "id": "17520:1215",
   "jp": "そしてあなたは部下の不始末の責任を",
-  "en": "",
+  "en": "And so you were blamed for your men's misconduct and banished. Not only that, the Royal Guard itself was dissolved.",
   "ctx": "#30",
   "msg": "1286"
  },
@@ -821,7 +821,7 @@
  {
   "id": "17520:12ae",
   "jp": "あの頃のデスピナとダーラントの状況を",
-  "en": "",
+  "en": "Considering how things stood between Despina and Daland then, it could not be avoided.",
   "ctx": "#30",
   "msg": "12fa"
  },
@@ -842,14 +842,14 @@
  {
   "id": "17520:131e",
   "jp": "だが、あなたが全ての罪をかぶることはなかった。",
-  "en": "",
+  "en": "But you need not have borne all the guilt.",
   "ctx": "#30",
   "msg": "134f"
  },
  {
   "id": "17520:135b",
   "jp": "表向きには、あなたが私闘で部下を",
-  "en": "",
+  "en": "Officially, you killed your own men in a private quarrel. For a knight, could there be any greater dishonor?",
   "ctx": "#30",
   "msg": "13d0"
  },
@@ -877,7 +877,7 @@
  {
   "id": "17520:13f8",
   "jp": "不名誉…",
-  "en": "",
+  "en": "Dishonor...",
   "ctx": "#30",
   "msg": "1403"
  },
@@ -891,7 +891,7 @@
  {
   "id": "17520:1427",
   "jp": "一生あなたはこの不名誉を",
-  "en": "",
+  "en": "You must carry this dishonor with you for the rest of your life. That is more painful than death.",
   "ctx": "#30",
   "msg": "148a"
  },
@@ -912,7 +912,7 @@
  {
   "id": "17520:1496",
   "jp": "十年もの間、",
-  "en": "",
+  "en": "For ten long years, you have carried this dishonor. Would you not like to lay down that cross at last?",
   "ctx": "#30",
   "msg": "1518"
  },
@@ -947,7 +947,7 @@
  {
   "id": "17520:1540",
   "jp": "十年…",
-  "en": "",
+  "en": "Ten years...",
   "ctx": "#30",
   "msg": "1549"
  },
@@ -961,7 +961,7 @@
  {
   "id": "17520:1655",
   "jp": "不名誉を払拭する機会が",
-  "en": "",
+  "en": "Would you not like a chance to wipe away that dishonor?",
   "ctx": "#10",
   "msg": "1689"
  },
@@ -982,7 +982,7 @@
  {
   "id": "17520:16b1",
   "jp": "できるのですか…",
-  "en": "",
+  "en": "Can that be done...?",
   "ctx": "#10",
   "msg": "16c4"
  },
@@ -996,14 +996,14 @@
  {
   "id": "17520:16e8",
   "jp": "できる。",
-  "en": "",
+  "en": "It can.",
   "ctx": "#10",
   "msg": "16f3"
  },
  {
   "id": "17520:16ff",
   "jp": "ただ、それはあなた次第だ。",
-  "en": "",
+  "en": "But that depends on you.",
   "ctx": "#10",
   "msg": "171c"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "17520:1744",
   "jp": "どうすればいいのです？",
-  "en": "",
+  "en": "What must I do?",
   "ctx": "#10",
   "msg": "175d"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "17520:1781",
   "jp": "私の仕事をしばらく手伝って",
-  "en": "",
+  "en": "I would like you to help me with my work for a while. If you do, I will arrange for you to have a chance to explain yourself before His Majesty.",
   "ctx": "#10",
   "msg": "1808"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "17520:1830",
   "jp": "仕事？",
-  "en": "",
+  "en": "Your work?",
   "ctx": "#10",
   "msg": "1839"
  },
@@ -1087,7 +1087,7 @@
  {
   "id": "17520:185d",
   "jp": "この間の一件でも分かるように、",
-  "en": "",
+  "en": "As that recent affair made plain, subversives have been on the rise of late. Some are even conspiring with the war party in Despina to stir up unrest.",
   "ctx": "#10",
   "msg": "1915"
  },
@@ -1129,7 +1129,7 @@
  {
   "id": "17520:1921",
   "jp": "そういう連中を始末して欲しい。",
-  "en": "",
+  "en": "I want you to dispose of such people. Secretly, and swiftly.",
   "ctx": "#10",
   "msg": "1965"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "17520:198d",
   "jp": "分かりました。",
-  "en": "",
+  "en": "I understand.",
   "ctx": "#10",
   "msg": "199e"
  },
@@ -1164,7 +1164,7 @@
  {
   "id": "17520:19c2",
   "jp": "では、早速やってもらう。",
-  "en": "",
+  "en": "Then I shall have you begin at once. Bren will give you the details.",
   "ctx": "#10",
   "msg": "1a13"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "17520:1a3b",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, my lord.",
   "ctx": "#10",
   "msg": "1a44"
  },
@@ -1206,7 +1206,7 @@
  {
   "id": "17520:1c03",
   "jp": "もうすぐ来るぞ、準備はいいな。",
-  "en": "",
+  "en": "They'll be here soon. Ready?",
   "ctx": "#10",
   "msg": "1c24"
  },
@@ -1220,7 +1220,7 @@
  {
   "id": "17520:1c4c",
   "jp": "誰をやるんだ、いったい。",
-  "en": "",
+  "en": "Who is it I'm to kill?",
   "ctx": "#10",
   "msg": "1c67"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "17520:1c8b",
   "jp": "不安そうだな。",
-  "en": "",
+  "en": "You sound uneasy.",
   "ctx": "#10",
   "msg": "1c9c"
  },
@@ -1248,7 +1248,7 @@
  {
   "id": "17520:1cc4",
   "jp": "そういう訳じゃない。",
-  "en": "",
+  "en": "It isn't that.",
   "ctx": "#10",
   "msg": "1cdb"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "17520:1cff",
   "jp": "相手が誰だろうがやるしかない。",
-  "en": "",
+  "en": "Whoever it is, you've got to do it. There's no turning back now.",
   "ctx": "#10",
   "msg": "1d3d"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "17520:1d65",
   "jp": "分かっている。",
-  "en": "",
+  "en": "I know.",
   "ctx": "#10",
   "msg": "1d76"
  },
@@ -1297,7 +1297,7 @@
  {
   "id": "17520:1dbd",
   "jp": "よし、来たぞ。",
-  "en": "",
+  "en": "All right, here they come.",
   "ctx": "#10",
   "msg": "1dce"
  },
@@ -1311,7 +1311,7 @@
  {
   "id": "17520:1eb7",
   "jp": "久しぶりの狩りだというのに、",
-  "en": "",
+  "en": "My first hunt in ages, and not so much as a single rabbit shows itself. What is the meaning of this?",
   "ctx": "#10",
   "msg": "1f1e"
  },
@@ -1339,7 +1339,7 @@
  {
   "id": "17520:1f3e",
   "jp": "申し訳ありません。",
-  "en": "",
+  "en": "My apologies, sir. But if you'd wait just a little longer...",
   "ctx": "#10",
   "msg": "1f7a"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "17520:1fbd",
   "jp": "その言葉は聞き飽きた。",
-  "en": "",
+  "en": "I am tired of hearing that. It would seem today is a washout.",
   "ctx": "#10",
   "msg": "1ffd"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "17520:2090",
   "jp": "なんだ貴様は！",
-  "en": "",
+  "en": "Who the hell are you!",
   "ctx": "#10",
   "msg": "20a1"
  },
@@ -1409,7 +1409,7 @@
  {
   "id": "17520:2153",
   "jp": "この森は貴様の様な者が",
-  "en": "",
+  "en": "These woods are no place for the likes of you! Clear off, right now.",
   "ctx": "#10",
   "msg": "21a6"
  },
@@ -1437,7 +1437,7 @@
  {
   "id": "17520:21c6",
   "jp": "たるんどるな、",
-  "en": "",
+  "en": "How very slack, letting a fellow like this in...",
   "ctx": "#10",
   "msg": "21fa"
  },
@@ -1458,7 +1458,7 @@
  {
   "id": "17520:221a",
   "jp": "すぐに追い払います。",
-  "en": "",
+  "en": "I'll drive him off at once.",
   "ctx": "#10",
   "msg": "2231"
  },
@@ -1472,7 +1472,7 @@
  {
   "id": "17520:2373",
   "jp": "き、きさま、",
-  "en": "",
+  "en": "Y-You wretch! Do not think you will get away with this!",
   "ctx": "#10",
   "msg": "23ba"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "17520:23c6",
   "jp": "私の力をもってすれば、",
-  "en": "",
+  "en": "With the power I wield, that life of yours is...",
   "ctx": "#10",
   "msg": "23f6"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "17520:2402",
   "jp": "ぜ、ぜったいに殺してやるぞ！！",
-  "en": "",
+  "en": "I-I'll have you killed! I swear it!!",
   "ctx": "#10",
   "msg": "2423"
  }
