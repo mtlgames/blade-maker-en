@@ -135,7 +135,7 @@
  {
   "id": "13530:0365",
   "jp": "商人だったらそうやって",
-  "en": "You're a merchant, so I'd think bringing it in like that would be more efficient.",
+  "en": "You're a merchant. Wouldn't it make more sense to bring the whole lot at once?",
   "ctx": "#10",
   "msg": "03b2"
  },
@@ -800,7 +800,7 @@
  {
   "id": "13530:11c4",
   "jp": "いやだっていってるでしょ！",
-  "en": "I said I don't want to! Nobody likes a man who won't give up, you know!",
+  "en": "I said I don't want to! Nobody likes a man who won't take no for an answer, you know!",
   "ctx": "#10",
   "msg": "1204"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "13530:1700",
   "jp": "お金は持っていませんが、あの",
-  "en": "I'm not carrying any money, but, um... ... Perhaps this?",
+  "en": "I'm not carrying any money, but, um... Perhaps this?",
   "ctx": "#10",
   "msg": "173f"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "13530:19b2",
   "jp": "ち、挑発してどうすんのよ…",
-  "en": "Wh-Why are you provoking them...",
+  "en": "Wh-Why are you egging them on...?",
   "ctx": "#10",
   "msg": "19cf"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "13530:1ac2",
   "jp": "よろしくって、ちょっとぉ…",
-  "en": "In my hands? Hey, hold on...",
+  "en": "In my hands? Heeey, hold on...",
   "ctx": "#10",
   "msg": "1adf"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "13530:1d4f",
   "jp": "ふぅ、危なかったぁ。",
-  "en": "Phew, that was close. Going by their swordplay, those guys were trained somewhere.",
+  "en": "Phew, that was close. The way they handled those swords, those guys must've been trained somewhere.",
   "ctx": "#10",
   "msg": "1daa"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "13530:1e79",
   "jp": "ありがとうございました。",
-  "en": "Thank you very much.",
+  "en": "Thank you very much!",
   "ctx": "#10",
   "msg": "1e94"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "13530:1f70",
   "jp": "しかしあいつら何者だ？",
-  "en": "But who were those guys? Going by that getup, they weren't your average robbers.",
+  "en": "But who were those guys? Dressed like that, no way they were just robbers.",
   "ctx": "#10",
   "msg": "1fc1"
  },
@@ -1514,7 +1514,7 @@
  {
   "id": "13530:20ed",
   "jp": "私をダーラントまで連れて",
-  "en": "Could you possibly take me with you to Daland? If I can get there, someone will be coming to meet me.",
+  "en": "Could you possibly take me with you to Daland? Someone is supposed to come and meet me if I head that way.",
   "ctx": "#10",
   "msg": "2177"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "13530:2563",
   "jp": "またかよ、",
-  "en": "Again? There's such a thing as being too out of shape.",
+  "en": "Again? How can anybody be this out of shape?",
   "ctx": "#10",
   "msg": "2591"
  },
@@ -2067,7 +2067,7 @@
  {
   "id": "13530:2cb3",
   "jp": "なにふざけたこと言ってるのよ。",
-  "en": "Quit talking nonsense.",
+  "en": "Are you kidding me!?",
   "ctx": "#10",
   "msg": "2cd4"
  },
@@ -2642,7 +2642,7 @@
  {
   "id": "13530:3b1b",
   "jp": "おーい、",
-  "en": "Heyyy, could you two notice me already?",
+  "en": "Heyyy, I'm still standing here, you two.",
   "ctx": "#10",
   "msg": "3b4b"
  },
@@ -2964,7 +2964,7 @@
  {
   "id": "13530:40d2",
   "jp": "でもいったいなんなの、",
-  "en": "What's the deal with you two? Just from your clothes, you both look like you come from good families.",
+  "en": "What's the deal with you two? Going by those clothes, you both come from good families.",
   "ctx": "#10",
   "msg": "4140"
  },
@@ -3181,7 +3181,7 @@
  {
   "id": "13530:4467",
   "jp": "うん、がんばんなよ。",
-  "en": "Yeah, give it all you've got.",
+  "en": "Yeah. You two make it work, okay?",
   "ctx": "#10",
   "msg": "447e"
  }

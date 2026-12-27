@@ -19,8 +19,8 @@ palette keeps working. `python -X utf8 tools/gfx.py` writes the results to `work
 | 9801 | menu atlas | (1ヶ) beside the prices of a recipe; list title Halbert | `1330_forge_detail_via2090` |
 | 6000 | full-screen card | 今回はとりあえずここまでです... (a leftover development card) | |
 | 6800, 6801 | location card, left and right part | 施術都市 アーカムの一角 | `2000` |
-| 6810, 6811 | location card | ダーラントへの街道 | |
-| 6820, 6821 | location card | 王都ダーラント | |
+| 6810, 6811 | location card | ダーラントへの街道 | `2000`, about 40 presses in |
+| 6820, 6821 | location card | 王都ダーラント | `2000`, about 75 presses in |
 | 510 | item cards | Siranui, Ryuzetu | |
 | 511 | item cards | Bore Tail, Rapter Edge, Red Spinnel, Halbert | |
 | 512 | item cards | Sentorn | |

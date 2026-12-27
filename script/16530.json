@@ -338,7 +338,7 @@
  {
   "id": "16530:07ba",
   "jp": "そうだな、本物は一人でいい。",
-  "en": "True. One real one is enough.",
+  "en": "True. There's only room for one real one.",
   "ctx": "#10",
   "msg": "07d9"
  },
@@ -548,7 +548,7 @@
  {
   "id": "16530:0e1d",
   "jp": "わかっています。",
-  "en": "I understand, sir. That's exactly why we use fake adventurers to ruin their good name, and have the humans dispose of the adventurers with their own hands.",
+  "en": "I understand, sir. That's exactly why we use impostors to ruin the adventurers' good name. Then the humans themselves will dispose of them for us.",
   "ctx": "#10",
   "msg": "0eb2"
  },
@@ -695,7 +695,7 @@
  {
   "id": "16530:10ff",
   "jp": "せっかく神様が舞台を",
-  "en": "The heavens went and set the stage for me. If I don't live up to it, I'm just asking to be cursed, right?",
+  "en": "The heavens went and set the stage for me. It'd be a sin to let 'em down, right?",
   "ctx": "#10",
   "msg": "116f"
  },
@@ -744,7 +744,7 @@
  {
   "id": "16530:11d8",
   "jp": "お前らが何者かは知らんが、",
-  "en": "I dunno what you guys are, but as long as you keep piling up evil deeds, I'm gonna cut ya down, no questions asked!",
+  "en": "I dunno what you guys are, but as long as you keep up your dirty work, I'm gonna cut ya down, no questions asked!",
   "ctx": "#10",
   "msg": "1240"
  },
@@ -807,7 +807,7 @@
  {
   "id": "16530:13af",
   "jp": "なんだよ、",
-  "en": "Aw, man. What a waste of a handsome guy.",
+  "en": "Aw, man. And ya had such a handsome face, too!",
   "ctx": "#10",
   "msg": "13e1"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "16530:19fa",
   "jp": "勇ましいことだな。",
-  "en": "How brave. Playing the hero of justice, are you?",
+  "en": "How brave. Playing the champion of justice, are you?",
   "ctx": "#10",
   "msg": "1a2c"
  },

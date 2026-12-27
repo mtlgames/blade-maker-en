@@ -44,7 +44,7 @@
  {
   "id": "13520:01fd",
   "jp": "やっと見つけたぜ。",
-  "en": "Found her at last.",
+  "en": "Ha! Finally found 'er.",
   "ctx": "#10",
   "msg": "0212"
  },
@@ -58,7 +58,7 @@
  {
   "id": "13520:0371",
   "jp": "やっぱり街はいいなぁ。",
-  "en": "Ahh, there's nothing like being in town. It's so soothing.",
+  "en": "Ahh, there's nothing like being back in town. Now I can relax.",
   "ctx": "#10",
   "msg": "03a1"
  },
@@ -576,7 +576,7 @@
  {
   "id": "13520:0e31",
   "jp": "仕方ない。",
-  "en": "Fine. When trouble comes at me, I've gotta swat it away.",
+  "en": "Fine. Somebody comes after me, I fight back.",
   "ctx": "#10",
   "msg": "0e76"
  },
@@ -604,7 +604,7 @@
  {
   "id": "13520:0fba",
   "jp": "き、今日のところはこれくらいで",
-  "en": "I-I'll let you off with this much for today. You should be grateful.",
+  "en": "I-I'll let you off easy for today. You should be grateful.",
   "ctx": "#10",
   "msg": "100d"
  },

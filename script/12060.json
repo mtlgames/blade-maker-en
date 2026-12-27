@@ -44,7 +44,7 @@
  {
   "id": "12060:01e1",
   "jp": "アレフ、俺だよ、俺。",
-  "en": "Alef, it's me, me! Don't ya remember?",
+  "en": "Alef, it's me! It's me! Don't ya remember?",
   "ctx": "#10",
   "msg": "0211"
  },
@@ -476,7 +476,7 @@
  {
   "id": "12060:0b28",
   "jp": "そういうしょーも無いことだけ",
-  "en": "What good's it do to remember only dumb stuff like that!?",
+  "en": "Aw, why'd ya have to go and remember only dumb stuff like that!?",
   "ctx": "#30",
   "msg": "0b6a"
  },
@@ -980,7 +980,7 @@
  {
   "id": "12060:14ad",
   "jp": "仕事の準備を整えるために決まってるだろ。",
-  "en": "To get geared up for work, what else? Well, see ya around!",
+  "en": "To get geared up for work, what else? Well, see ya tomorrow!",
   "ctx": "#30",
   "msg": "14f3"
  },

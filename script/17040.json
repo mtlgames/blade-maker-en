@@ -65,7 +65,7 @@
  {
   "id": "17040:02c0",
   "jp": "どういう仕事かは",
-  "en": "And I'm not supposed to ask what kind of work, am I.",
+  "en": "And I'm not supposed to ask what kind of work, am I?",
   "ctx": "#10",
   "msg": "02f8"
  },
@@ -86,7 +86,7 @@
  {
   "id": "17040:0320",
   "jp": "そうだ。",
-  "en": "That's right. You don't want to ask and get dragged into something you needn't.",
+  "en": "That's right. You don't want to ask and get mixed up in trouble.",
   "ctx": "#10",
   "msg": "0369"
  },
@@ -240,7 +240,7 @@
  {
   "id": "17040:058b",
   "jp": "そうだな。",
-  "en": "So we had.",
+  "en": "Indeed.",
   "ctx": "#10",
   "msg": "0598"
  },

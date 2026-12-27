@@ -436,7 +436,7 @@
  {
   "id": "17520:0ad3",
   "jp": "無駄に齢を重ねております。",
-  "en": "I have merely piled up years, my lord.",
+  "en": "The years have been wasted on me, my lord.",
   "ctx": "#30",
   "msg": "0af0"
  },
@@ -471,7 +471,7 @@
  {
   "id": "17520:0b79",
   "jp": "あなたのような騎士を何故兄上が",
-  "en": "Why my brother would throw away a knight such as you, I cannot understand.",
+  "en": "I cannot understand why my brother would throw away a knight such as you.",
   "ctx": "#30",
   "msg": "0bc1"
  },
@@ -576,7 +576,7 @@
  {
   "id": "17520:0dae",
   "jp": "デスピナの大使をダーラントに迎えての",
-  "en": "At a banquet to welcome the Despinan ambassador to Daland, you spilled blood.",
+  "en": "You stained with blood a banquet held to welcome the Despinan ambassador to Daland.",
   "ctx": "#30",
   "msg": "0df6"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "17520:1fbd",
   "jp": "その言葉は聞き飽きた。",
-  "en": "I am tired of hearing that. It would seem today is a washout.",
+  "en": "I am tired of hearing that. It would seem we shall have no luck today.",
   "ctx": "#10",
   "msg": "1ffd"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "17520:23c6",
   "jp": "私の力をもってすれば、",
-  "en": "With the power I wield, that life of yours is...",
+  "en": "With the power I wield, I could snuff out your life like...",
   "ctx": "#10",
   "msg": "23f6"
  },

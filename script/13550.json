@@ -212,7 +212,7 @@
  {
   "id": "13550:04de",
   "jp": "そうだよ。",
-  "en": "That's right. This war's gotta be stopped, no matter what it takes.",
+  "en": "That's right. I've gotta stop this war, whatever it takes.",
   "ctx": "#10",
   "msg": "052f"
  },
@@ -352,7 +352,7 @@
  {
   "id": "13550:0715",
   "jp": "十五年くらい前の話しかな。",
-  "en": "It was about fifteen years back, I think. Daland and Despina were still right in the thick of the war when a dragon showed up on the front line.",
+  "en": "It was about 15 years back, I think. Daland and Despina were still right in the thick of the war when a dragon showed up on the front line.",
   "ctx": "#10",
   "msg": "07b0"
  },
@@ -604,7 +604,7 @@
  {
   "id": "13550:0bb6",
   "jp": "ねえ、そのドラゴンって",
-  "en": "Hey, where is this dragon!?",
+  "en": "Hey, so where do I find one of those dragons!?",
   "ctx": "#10",
   "msg": "0be6"
  },
@@ -723,7 +723,7 @@
  {
   "id": "13550:0dd9",
   "jp": "………",
-  "en": "...What's she up to, that Anita? She can't seriously mean to...",
+  "en": "...What's Anita up to? She can't seriously mean to...",
   "ctx": "#10",
   "msg": "0e20"
  },
@@ -842,7 +842,7 @@
  {
   "id": "13550:11ab",
   "jp": "ふむ、ドラゴンねぇ。",
-  "en": "Hmm, dragons, eh? The last one to appear was fifteen years ago...",
+  "en": "Hmm, dragons, eh? The last one to appear was 15 years ago...",
   "ctx": "#10",
   "msg": "11e5"
  },
@@ -884,7 +884,7 @@
  {
   "id": "13550:1267",
   "jp": "そうか…",
-  "en": "I see... The trouble is, there's no record of anyone sighting one since that time fifteen years ago.",
+  "en": "I see... The trouble is, there's no record of anyone sighting one in the 15 years since.",
   "ctx": "#10",
   "msg": "12be"
  },
@@ -926,7 +926,7 @@
  {
   "id": "13550:130f",
   "jp": "ここ何年か大陸中に開拓が",
-  "en": "Settlers have been spreading all over the continent these past few years, and still no sightings. It may be that the one fifteen years ago was the last of its kind.",
+  "en": "Settlers have been spreading all over the continent these past few years, and still no sightings. It may be that the one 15 years ago was the last of its kind.",
   "ctx": "#10",
   "msg": "13b4"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "13550:1479",
   "jp": "もともとそう個体数の多い",
-  "en": "They were never very numerous creatures to begin with, so there may be one living quietly somewhere.",
+  "en": "There were never very many of them to begin with, so there may be one living quietly somewhere.",
   "ctx": "#10",
   "msg": "14ed"
  },
@@ -1437,7 +1437,7 @@
  {
   "id": "13550:1dc6",
   "jp": "さ、行こう！",
-  "en": "Right, let's go! I've got no time to stand around dithering in a place like this!",
+  "en": "Right, let's go! I haven't got time to stand around second-guessing myself!",
   "ctx": "#10",
   "msg": "1e0f"
  },

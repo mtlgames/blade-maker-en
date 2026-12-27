@@ -261,7 +261,7 @@
  {
   "id": "13510:0560",
   "jp": "まぁそれは無いと思うけど。",
-  "en": "Well, I doubt that. Anyway, I'd better go and make sure whether there are bandits or not.",
+  "en": "Well, I doubt that. Anyway, I'd better go and see for myself if there are any bandits.",
   "ctx": "#10",
   "msg": "05c1"
  },
@@ -499,7 +499,7 @@
  {
   "id": "13510:0d44",
   "jp": "こういう予感は当たるのね…",
-  "en": "Why are these always right...",
+  "en": "Why do my bad feelings always have to be right...",
   "ctx": "#10",
   "msg": "0d61"
  },
@@ -513,7 +513,7 @@
  {
   "id": "13510:0e8a",
   "jp": "ふぅ、",
-  "en": "Phew. That was easier to clean up than I expected.",
+  "en": "Phew. That was easier than I expected.",
   "ctx": "#10",
   "msg": "0ec7"
  },
@@ -611,7 +611,7 @@
  {
   "id": "13510:10c7",
   "jp": "な、な、なによ、",
-  "en": "Wh-Wh-What!? I didn't do anything to get cursed for! Trouble came at me and I swatted it away, that's all!",
+  "en": "Wh-Wh-What!? I didn't do anything to get cursed for! They came after me, so I fought back, that's all!",
   "ctx": "#10",
   "msg": "113b"
  },
@@ -737,7 +737,7 @@
  {
   "id": "13510:12dc",
   "jp": "実は私はこの先にある",
-  "en": "The fact is, I dwell in the old castle up ahead, but of late some humans have come barging in.",
+  "en": "The fact is, I had been dwelling in the old castle up ahead, but of late some humans came barging in.",
   "ctx": "#10",
   "msg": "1346"
  },
@@ -884,7 +884,7 @@
  {
   "id": "13510:152f",
   "jp": "う゛っ！",
-  "en": "Urk! Wh-What are you saying? I am simply, that is, when it comes to conflict...",
+  "en": "Urk! Wh-What are you saying? As I told you, I am simply not fond of... well...",
   "ctx": "#10",
   "msg": "1578"
  },
@@ -996,7 +996,7 @@
  {
   "id": "13510:16ec",
   "jp": "３０人はいるな。",
-  "en": "There must be 30 of them.",
+  "en": "There are at least 30 of them.",
   "ctx": "#10",
   "msg": "16ff"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "13510:1723",
   "jp": "３０ぅ…",
-  "en": "Thirtyyy... That's way too many.",
+  "en": "Ugh, 30... That's way too many.",
   "ctx": "#10",
   "msg": "174b"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "13510:2053",
   "jp": "やるのなら今しかないな。",
-  "en": "If you mean to do it, it is now.",
+  "en": "If you mean to act, it is now or never.",
   "ctx": "#10",
   "msg": "206e"
  },
@@ -1521,7 +1521,7 @@
  {
   "id": "13510:2188",
   "jp": "ラディル、賞金になって貰うよ！",
-  "en": "Radil, you're my bounty now!",
+  "en": "Radil, I'm cashing you in!",
   "ctx": "#10",
   "msg": "21a9"
  },
@@ -1626,7 +1626,7 @@
  {
   "id": "13510:24a2",
   "jp": "あのねえ、",
-  "en": "Look, when you ask an adventurer to do something and it gets done, it's only normal to pay a reward, you know.",
+  "en": "Look, when you ask an adventurer for a favor and she gets it done, it's only normal to pay up, you know.",
   "ctx": "#10",
   "msg": "2525"
  },
@@ -1892,7 +1892,7 @@
  {
   "id": "13510:2971",
   "jp": "また会おうって…",
-  "en": "Meet again, he says... I'd really rather not, all things considered.",
+  "en": "Meet again, he says... Yeah, I think I'll pass.",
   "ctx": "#10",
   "msg": "29bc"
  },
@@ -2074,7 +2074,7 @@
  {
   "id": "13510:2cdf",
   "jp": "あなたがあいつを殺してくれたおかげで、",
-  "en": "Thanks to you killing him, the position of chief falls right into my lap. Though I expect taking your head will be the condition.",
+  "en": "Thanks to you killing him, the position of chief falls right into my lap. Though I expect I'll have to take your head first.",
   "ctx": "#30",
   "msg": "2d7d"
  },
@@ -2165,7 +2165,7 @@
  {
   "id": "13510:2e7e",
   "jp": "ラディルをあなたが狩ったことを広く",
-  "en": "I need the whole land to hear that it was you who hunted down Radil. The more famous you are, the more your head is worth. There's no point in hunting you before that.",
+  "en": "I need you to spread it far and wide that you're the one who hunted down Radil. The more famous you are, the more your head is worth. There's no point in hunting you before that.",
   "ctx": "#30",
   "msg": "2f28"
  },

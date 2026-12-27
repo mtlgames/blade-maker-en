@@ -37,7 +37,7 @@
  {
   "id": "11330:0253",
   "jp": "焦るんじゃねえよ。",
-  "en": "Don't ya rush me. Days till {I0} is done: {D0}.",
+  "en": "Don't ya rush me. How many days till {I0} is done? {D0}.",
   "ctx": "#10",
   "msg": "0285"
  },
@@ -100,7 +100,7 @@
  {
   "id": "11330:03c5",
   "jp": "I1ですか？",
-  "en": "{I1}? Let's see, days still to go: about {D1}.",
+  "en": "How many more days for {I1}? Oh, about {D1}, I'd say.",
   "ctx": "#10",
   "msg": "03f5"
  },
@@ -163,7 +163,7 @@
  {
   "id": "11330:0533",
   "jp": "I2か？",
-  "en": "{I2}? Days left: about {D2}.",
+  "en": "{I2}? How many more days? About {D2}.",
   "ctx": "#10",
   "msg": "0559"
  },

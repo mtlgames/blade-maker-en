@@ -77,7 +77,7 @@
  {
   "id": "12000:02c4",
   "jp": "神の言葉の中に",
-  "en": "In the words of gods",
+  "en": "In the words of a god",
   "ctx": "#30",
   "msg": "02d5"
  },
@@ -196,7 +196,7 @@
  {
   "id": "12000:057b",
   "jp": "俺は再び手紙に眼を向けた。",
-  "en": "I turned my eyes back to the letter. I'd read it over and over. Word from home, bringing back my childhood.",
+  "en": "I looked back down at the letter. I'd read it over and over. Word from home that had brought back memories of my childhood.",
   "ctx": "!2P2@#30",
   "msg": "05e8"
  },
@@ -252,7 +252,7 @@
  {
   "id": "12000:06ac",
   "jp": "６年ぶりの故郷からの便りは突然の不幸と、",
-  "en": "My first word from home in six years was all sudden tragedy and pleas for my return.",
+  "en": "My first word from home in six years was news of a sudden death, and line after line begging me to come back.",
   "ctx": "#30",
   "msg": "0708"
  },
@@ -490,7 +490,7 @@
  {
   "id": "12000:0c4d",
   "jp": "車輪が刻む単調なリズムと振動の中、",
-  "en": "Amid the steady beat and sway of the wheels, in a corner of my mind half lost to sleep, old memories came floating up.",
+  "en": "The steady beat and sway of the wheels had me half asleep, and old memories came floating up.",
   "ctx": "#30",
   "msg": "0cc2"
  },
@@ -749,7 +749,7 @@
  {
   "id": "12000:124c",
   "jp": "何と言葉を返したかは良く覚えていない。",
-  "en": "I don't really remember what I told her. I think I made up something to dodge it.",
+  "en": "I couldn't quite remember what I'd told her. I'd probably made something up to dodge the question.",
   "ctx": "!2P2@#30",
   "msg": "12a6"
  },
@@ -763,7 +763,7 @@
  {
   "id": "12000:12b2",
   "jp": "ただ、その時感じた良心の痛みだけが",
-  "en": "Only the pang of conscience I felt back then has stayed with me, sharp and clear.",
+  "en": "Only the pang of conscience I'd felt then had stayed with me, sharp and clear.",
   "ctx": "#30",
   "msg": "12f2"
  },
@@ -812,7 +812,7 @@
  {
   "id": "12000:1412",
   "jp": "あれから６年。",
-  "en": "Six years since then. I never dreamed that what brought me back would be seeing my father off for the last time.",
+  "en": "Six years since then. I never dreamed that what finally brought me home would be Dad's death.",
   "ctx": "#30",
   "msg": "1479"
  },
@@ -917,7 +917,7 @@
  {
   "id": "12000:1681",
   "jp": "大きなドアの前で足が止まった。",
-  "en": "My feet stopped in front of the big door. I may have been born in this house, but I'd as good as run away from it and hadn't sent a word since. It all felt pretty awkward.",
+  "en": "I stopped in front of the big door. I may have been born in this house, but I'd as good as run away from it and hadn't sent a word since. It all felt pretty awkward.",
   "ctx": "!2P2@#30",
   "msg": "172e"
  },
@@ -1085,14 +1085,14 @@
  {
   "id": "12000:1a5d",
   "jp": "誰だっけ？）",
-  "en": "(Who's this again?)",
+  "en": "Who's this again?)",
   "ctx": "#30",
   "msg": "1a6c"
  },
  {
   "id": "12000:1a78",
   "jp": "全く見覚えのない顔が目の前にある。",
-  "en": "A face I'd never seen before was right in front of me.",
+  "en": "The face right in front of me didn't ring a single bell.",
   "ctx": "#30",
   "msg": "1a9d"
  },
@@ -1337,7 +1337,7 @@
  {
   "id": "12000:1efb",
   "jp": "俺の声は彼女の耳に届いてないらしい。",
-  "en": "My voice didn't seem to be reaching her ears. Still, I couldn't just go on listening to apologies that plainly meant 'hurry up and go home'.",
+  "en": "Apparently she couldn't hear a word I said. Still, I couldn't just go on listening to apologies that plainly meant 'hurry up and go home'.",
   "ctx": "!2P2@#30",
   "msg": "1f84"
  },
@@ -1414,7 +1414,7 @@
  {
   "id": "12000:20a8",
   "jp": "６年という歳月は、",
-  "en": "Six years, it seems, can really change how a person looks.",
+  "en": "Six years, it seemed, could really change how a person looked.",
   "ctx": "!2P2@#30",
   "msg": "20ee"
  },
@@ -1428,7 +1428,7 @@
  {
   "id": "12000:20fa",
   "jp": "あんなに小さかった妹は見違えるほどに",
-  "en": "My tiny little sister had grown almost beyond recognition. Her face, with just a trace of the old days left in it, now wore glasses.",
+  "en": "My tiny little sister had grown almost beyond recognition. She wore glasses now, and her face held just a trace of the girl I remembered.",
   "ctx": "#30",
   "msg": "216f"
  },
@@ -1491,7 +1491,7 @@
  {
   "id": "12000:2259",
   "jp": "アロアの後ろに立っている老人、",
-  "en": "The old man standing behind Aroa, Reuter, the steward who runs the shop, bowed his head courteously.",
+  "en": "The old man standing behind Aroa bowed his head courteously. It was Reuter, the steward who ran the shop.",
   "ctx": "!2P2@#30",
   "msg": "22c2"
  },
@@ -1624,7 +1624,7 @@
  {
   "id": "12000:2536",
   "jp": "俺とベルダはお互いに軽く頭を下げた。",
-  "en": "Velda and I gave each other a little bow. It was somehow embarrassing.",
+  "en": "Velda and I gave each other a little bow. It felt a bit awkward.",
   "ctx": "!2P2@#30",
   "msg": "2586"
  },

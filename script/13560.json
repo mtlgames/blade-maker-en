@@ -51,7 +51,7 @@
  {
   "id": "13560:0186",
   "jp": "最強のモンスターだもんね、",
-  "en": "They're the strongest monsters there are. No way they've died out. There's gotta be 10... no, 5... Or even just one.",
+  "en": "They're the strongest monsters there are. No way they've died out. There's gotta be ten... no, five... Or even just one.",
   "ctx": "#10",
   "msg": "01fc"
  },
@@ -331,7 +331,7 @@
  {
   "id": "13560:08c0",
   "jp": "あんたなんかに横取りされて",
-  "en": "Like I'd let the likes of you snatch it away!",
+  "en": "No way I'm letting the likes of you snatch it away!",
   "ctx": "#10",
   "msg": "08f4"
  },
@@ -947,7 +947,7 @@
  {
   "id": "13560:15ad",
   "jp": "たまには空を飛ぶのも悪くないと",
-  "en": "I was thinking that it might not be bad to take to the skies once in a while.",
+  "en": "I was thinking it might not be so bad to take to the skies again.",
   "ctx": "#30",
   "msg": "15e1"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "13560:19e1",
   "jp": "………",
-  "en": "...My going there does not mean that it can be stopped for certain.",
+  "en": "...Even if I go, there is no guarantee that the war can be stopped.",
   "ctx": "#30",
   "msg": "1a34"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "13560:1f53",
   "jp": "でも現実に戦争にはならずに",
-  "en": "And yet, war has in fact been averted. It seems the soldiers posted at the border are now being withdrawn.",
+  "en": "And yet, a full-scale war has in fact been avoided. It seems the soldiers posted at the border are now being withdrawn.",
   "ctx": "#10",
   "msg": "1fcb"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "13560:2478",
   "jp": "なにか違ってないか。",
-  "en": "Is there not something wrong with this?",
+  "en": "Have we not got that backwards?",
   "ctx": "#30",
   "msg": "248f"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "13560:259f",
   "jp": "へへ～、やったね。",
-  "en": "Heh heh, all right! Then let's keep up the good wooork!!",
+  "en": "Heh heh, all right! Then let's keep at it together, okaaay!!",
   "ctx": "#30",
   "msg": "25e5"
  },

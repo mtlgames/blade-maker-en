@@ -11,3 +11,7 @@ One line each: the skill file it belongs in, then the fact.
 - `references/platform-ps1.md`: preload bundles can contain compressed script copies too. A pristine menu on a marker build identified nine copies that bypassed the standalone files.
 - `references/platform-ps1.md`: fixed-count stack copies can pass a literal end pointer to the renderer. Even shortening an overlay string froze the game on the first padding NUL. Preserve exact lengths and sprite cuts.
 - `references/pipeline.md`: an apparent line-count operand can be a display mode. Trace when a text opcode actually queues its bytes before grouping messages.
+- `references/translation.md`: review reports are visible as empty files while the review agent runs; a fix agent sent too early reads "no findings". Dispatch on a done-marker written after the report, not on the file.
+- `references/translation.md`: translators working side by side word repeated lines differently; list the same Japanese with several English versions after the merge (`tools/consistency.py`) and settle them before the reviews.
+- `references/translation.md`: a story reviewer sees a menu label without its screen and can "fix" it into nonsense ("No sales" in an empty best-seller row became "No such item"). Look at the screen before taking a finding on a label.
+- `references/graphics.md`: item art can carry misspelt English that contradicts the glossary; the sheet's own letters are enough to correct it.

@@ -23,7 +23,7 @@
  {
   "id": "16010:0223",
   "jp": "よっ、来てやったぜ。",
-  "en": "Hey! I came to see ya.",
+  "en": "Hey! Thought I'd do ya a favor and drop by.",
   "ctx": "#10",
   "msg": "023a"
  },
@@ -293,7 +293,7 @@
  {
   "id": "16010:0708",
   "jp": "理由なんか無い。",
-  "en": "No reason. What's impossible is impossible.",
+  "en": "No reason. It's impossible, and that's that.",
   "ctx": "#10",
   "msg": "0738"
  },
@@ -335,7 +335,7 @@
  {
   "id": "16010:07b4",
   "jp": "お前一人でどうこうなるほど",
-  "en": "We're not so flimsy that you alone could sink us.",
+  "en": "It'll take more than losing you to sink this shop.",
   "ctx": "#10",
   "msg": "07ea"
  },

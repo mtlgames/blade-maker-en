@@ -65,7 +65,7 @@
  {
   "id": "13060:02c7",
   "jp": "そうかぁ？",
-  "en": "You think so? Sure, the pay's good, but you've got to go all that way just to look for some far-fetched Tower.",
+  "en": "You think so? Sure, the pay's good, but you've got to go all that way looking for a Tower that might not even exist.",
   "ctx": "#10",
   "msg": "0352"
  },
@@ -385,7 +385,7 @@
  {
   "id": "13060:08d0",
   "jp": "あーっ、",
-  "en": "Heyyy! I'm just about to go look for it, so don't kill my motivation!",
+  "en": "Heyyy! I'm just about to go look for it! Don't take the wind out of my sails!",
   "ctx": "#10",
   "msg": "0925"
  },
@@ -448,7 +448,7 @@
  {
   "id": "13060:09f1",
   "jp": "おやじさんは異常なまでに信じ",
-  "en": "Your dad really was crazy about this kind of story, huh.",
+  "en": "Your dad believed every word of these stories. It was almost scary, huh.",
   "ctx": "#10",
   "msg": "0a35"
  },
@@ -469,7 +469,7 @@
  {
   "id": "13060:0a59",
   "jp": "おかげでいろいろと迷惑",
-  "en": "And thanks to that, I got put through all kinds of trouble.",
+  "en": "Yeah, and it caused me no end of trouble.",
   "ctx": "#10",
   "msg": "0a8b"
  },
@@ -553,7 +553,7 @@
  {
   "id": "13060:0c41",
   "jp": "ありがと、まけてくれて。",
-  "en": "Thanks for the discount! Go cheap on me again, yeah?",
+  "en": "Thanks for the discount! Cut me a deal next time too, yeah?",
   "ctx": "#10",
   "msg": "0c75"
  },
@@ -574,7 +574,7 @@
  {
   "id": "13060:0cae",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
+  "en": "Hmm, well, I guess that's fair. I'll be back, so gimme a better price next time!",
   "ctx": "#10",
   "msg": "0cf2"
  },
@@ -651,7 +651,7 @@
  {
   "id": "13060:0e37",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
+  "en": "Awww, you don't have what I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0e77"
  },
@@ -665,7 +665,7 @@
  {
   "id": "13060:0e8f",
   "jp": "じゃ、お宝を期待しててね。",
-  "en": "Okay, look forward to treasure!",
+  "en": "Okay, just you wait for that treasure!",
   "ctx": "#10",
   "msg": "0eac"
  },

@@ -30,7 +30,7 @@
  {
   "id": "16000:01bf",
   "jp": "よっ、約束通り来てやったぜ。",
-  "en": "Hey! Here I am, as promised.",
+  "en": "Hey! Here I am, just like I promised ya!",
   "ctx": "#10",
   "msg": "01de"
  },
@@ -1007,7 +1007,7 @@
  {
   "id": "16000:17ff",
   "jp": "さぁ？",
-  "en": "Who knows? She said something about having something to show you.",
+  "en": "Who knows? She said she had something to show you.",
   "ctx": "#10",
   "msg": "1842"
  },
@@ -1413,7 +1413,7 @@
  {
   "id": "16000:1f9c",
   "jp": "じゃ、見せて貰えるか、",
-  "en": "So, can you show me? This Farsight of yours.",
+  "en": "So, can you show me this Farsight of yours?",
   "ctx": "#10",
   "msg": "1fd6"
  },

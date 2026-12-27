@@ -863,7 +863,7 @@
  {
   "id": "15550:1233",
   "jp": "ああ、そうか、",
-  "en": "Oh, I get it. I messed one up. So he hired you to avenge the others, is that it?",
+  "en": "Oh, I get it. I missed one. So he hired you to avenge the others, is that it?",
   "ctx": "#10",
   "msg": "12af"
  },
@@ -912,7 +912,7 @@
  {
   "id": "15550:130a",
   "jp": "冗談じゃない、",
-  "en": "You've got to be kidding. Like I'd let myself get beaten in a place like this!",
+  "en": "You've got to be kidding. No way I'm going down in a place like this!",
   "ctx": "#10",
   "msg": "1351"
  },
@@ -940,7 +940,7 @@
  {
   "id": "15550:1473",
   "jp": "やられるわけにはいかないんだ、",
-  "en": "I can't let myself get beaten. No matter what...",
+  "en": "I can't go down here. No matter what...",
   "ctx": "#10",
   "msg": "14a5"
  },

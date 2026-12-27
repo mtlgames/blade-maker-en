@@ -48,10 +48,12 @@ def body(jp):
 
 
 def punctuation(jp):
-    """English of a unit that is only punctuation (a silence, "!!"): as long as the Japanese. '' for real text."""
+    """English of a unit that is only punctuation (a silence, "!!"): as long as the Japanese, three dots at least. ''
+    for real text."""
     if WORDS.search(jp) or '{' in jp:
         return ''
-    return unicodedata.normalize('NFKC', jp.replace(' / ', ' ').replace('…', '.'))
+    dots = re.sub('…+', lambda m: '.' * max(3, len(m[0])), jp.replace(' / ', ' '))
+    return unicodedata.normalize('NFKC', dots)
 
 
 def units(records, kind):
@@ -142,7 +144,9 @@ def layout(unit, before=''):
         return wrap(unit['en'], limit)
     rows = wrap(before + ' ' + unit['en'], limit)
     if rows[0].startswith(before):
-        return [rows[0][len(before):], *rows[1:]]
+        rest = rows[0][len(before):]
+        half_blank = list(_runs(before))[-1][0] % 2  # an odd run ends on half a blank cell: that is the space
+        return [rest[1:] if half_blank else rest, *rows[1:]]
     return ['', *wrap(unit['en'], limit)]
 
 
@@ -150,7 +154,7 @@ def expand(records, kind):
     """{record id: English with directives}. A unit without English is left out, so the build keeps its Japanese."""
     names = speakers()
     out = {}
-    open_row = {}  # file -> the row an earlier message left open
+    open_row = {}  # file -> (the row an earlier message left open, that message's first id)
     for u in units(records, kind):
         file = u['file']
         if not u['en']:
@@ -165,11 +169,16 @@ def expand(records, kind):
                 rows = wrap(u['en'], DETAIL)
                 out[u['id']] = ''.join(row.ljust(DETAIL) for row in rows[:-1]) + rows[-1]
             continue
-        rows = layout(u, open_row.pop(file, ''))
+        before, opener = open_row.pop(file, ('', None))
+        rows = layout(u, before)
+        if before and not rows[0]:
+            # {@} marks the glyph before it (docs/re/script.md), so the break goes at the end of the earlier string
+            rows = rows[1:]
+            out[opener] = '{@}{;'.join(out[opener].rsplit('{;', 1))
         lead = body(u['rows'][0])[0]
         tail = body(u['rows'][-1])[2]
         if tail.startswith(';'):
-            open_row[file] = rows[-1]
+            open_row[file] = rows[-1], first['id']
         out[first['id']] = braces(lead) + '{@}'.join(rows) + braces(tail)
         for r in u['records'][1:]:
             out[r['id']] = '{#10}' if u['box'] == 'dialogue' else '{#30}'

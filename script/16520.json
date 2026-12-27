@@ -86,7 +86,7 @@
  {
   "id": "16520:0271",
   "jp": "いったいなにが起こったんだか。",
-  "en": "What in the world happened out there? Even thieves don't do things that cruel.",
+  "en": "What in the world happened out there? Even thieves aren't that cruel.",
   "ctx": "#10",
   "msg": "02d0"
  },
@@ -114,7 +114,7 @@
  {
   "id": "16520:02f0",
   "jp": "おそらく積み荷のミスリルを",
-  "en": "They were likely after the Mithril it was carrying, but I never dreamed it would come to this... The poor man.",
+  "en": "They were likely after the Mithril it was carrying, but I never dreamed it would come to this... I feel terrible about that poor man.",
   "ctx": "#10",
   "msg": "0368"
  },
@@ -296,7 +296,7 @@
  {
   "id": "16520:05f3",
   "jp": "わかってる。",
-  "en": "I know. I'll get him his revenge, and get ya your stolen cargo, too.",
+  "en": "I know. I'll get even for him, and get ya your stolen cargo back, too.",
   "ctx": "#10",
   "msg": "0638"
  },
@@ -415,7 +415,7 @@
  {
   "id": "16520:0960",
   "jp": "人間にしか価値の無いものが、",
-  "en": "Monsters attacking for something only humans put any value on...",
+  "en": "Monsters raiding a wagon for something only humans put any value on...",
   "ctx": "#10",
   "msg": "099e"
  },
@@ -548,7 +548,7 @@
  {
   "id": "16520:0d49",
   "jp": "逃がしただと…",
-  "en": "Got away, you say... This could become troublesome.",
+  "en": "You let him get away...? This could become troublesome.",
   "ctx": "#10",
   "msg": "0d7d"
  },
@@ -898,7 +898,7 @@
  {
   "id": "16520:14b9",
   "jp": "そのために貴重な鉱石が無駄に",
-  "en": "And when I think of that precious ore being wasted on it, I just can't get in the mood.",
+  "en": "And when I think of that precious ore going to waste on it... Well, I'm just not in the mood.",
   "ctx": "#10",
   "msg": "1510"
  },
@@ -1094,7 +1094,7 @@
  {
   "id": "16520:18b0",
   "jp": "敵のど真ん中だろうが",
-  "en": "Smack in the middle of the enemy or not, it's all the same to me. Don't go acting tough just 'cause you're back home.",
+  "en": "Middle of the enemy's den or not, it's all the same to me. Don't go acting tough just 'cause you're back home.",
   "ctx": "#10",
   "msg": "191c"
  },
@@ -1129,7 +1129,7 @@
  {
   "id": "16520:1942",
   "jp": "もうこれ以上、",
-  "en": "I'll not have you interfere with our plans any longer. You will disappear, here and now.",
+  "en": "I'll not have you interfere with our plans any longer. I'll be rid of you, here and now.",
   "ctx": "#10",
   "msg": "1997"
  },
@@ -1178,7 +1178,7 @@
  {
   "id": "16520:1b88",
   "jp": "なかなか見事なものだ。",
-  "en": "Quite impressive. But you still waste a lot of movement. Think about fighting in a way that makes better use of what a sword can do.",
+  "en": "Quite impressive. But you still waste a lot of movement. Think about how to make better use of your sword's strengths.",
   "ctx": "#30",
   "msg": "1c0a"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "16520:2130",
   "jp": "ふむ、そうだな。",
-  "en": "Hmm, I see. If the man who saved me says so, I'll take him up on his kindness.",
+  "en": "Hmm, I see. If the man who saved me is offering, I believe I'll take him up on it.",
   "ctx": "#30",
   "msg": "218b"
  },

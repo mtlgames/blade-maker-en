@@ -128,6 +128,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 盗掘屋 | tomb robber | | 盗掘 "tomb robbing" | grave robber |
 | 発掘屋 | digger | | Eimie's trade | |
 | 石板 | stone tablet | | | |
+| 暗殺ギルド | assassins' guild | | led by Berg | |
+| アンデッド | undead | | | |
+| アジト | hideout | | bandits, the impostor's gang | |
 | 平和条約 | peace treaty | | | |
 | 停戦条約 | armistice | | ten years ago | |
 | 主戦派 | war party | | | |

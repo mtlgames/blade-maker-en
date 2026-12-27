@@ -5,8 +5,8 @@ python -X utf8 tools/translate_check.py
 - `batches.py lint`: every line has English that passes the text checks
 - every batch's independent review is settled (work/review/verdicts: ok or fixed)
 - every story chapter, written out anew from script/, has a current ok or fixed (work/qa/story/verdicts)
-- every image listed under "To redraw" in docs/re/graphics.md is drawn by tools/gfx.py, and the build
-  (build/stage) holds neither the Japanese one nor a bundle with a copy of it
+- every image listed under "To redraw" in docs/re/graphics.md is drawn by tools/gfx.py, and a fresh
+  tools/build.py (build/stage) holds neither the Japanese one nor a bundle with a copy of it
 """
 import re
 import subprocess
@@ -45,6 +45,9 @@ def story():
 
 
 def graphics():
+    code, log = run('tools/build.py')  # build/stage may hold the marker disc of tools/marker_check.py
+    if code:
+        return code, log
     text = (ROOT / 'docs/re/graphics.md').read_text(encoding='utf-8')
     table = text.split('## To redraw')[1].split('\n## ')[0]
     rows = {int(n) for line in table.splitlines() if line.startswith('| ')

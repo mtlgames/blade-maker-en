@@ -37,7 +37,7 @@
  {
   "id": "13030:0266",
   "jp": "なんだ、朝っぱらから元気だな。",
-  "en": "You're lively, this early on.",
+  "en": "You're awfully lively for this early in the morning.",
   "ctx": "#10",
   "msg": "0287"
  },
@@ -149,7 +149,7 @@
  {
   "id": "13030:044f",
   "jp": "うん、そうなんだよね。",
-  "en": "Yep, they sure are. But I guess it's because it's a risky place that the work comes around to me.",
+  "en": "Yep, they sure are. But if it weren't dangerous out there, I guess I wouldn't have gotten the job.",
   "ctx": "#10",
   "msg": "04c5"
  },
@@ -350,7 +350,7 @@
  {
   "id": "13030:0822",
   "jp": "心配して言ってるんだけどな。",
-  "en": "I'm saying it out of concern.",
+  "en": "Hey, I'm just worried about you.",
   "ctx": "#10",
   "msg": "0841"
  },
@@ -392,7 +392,7 @@
  {
   "id": "13030:08dc",
   "jp": "心からの言葉なのになぁ。",
-  "en": "And I meant it sincerely, too.",
+  "en": "And here I was, speaking from the heart.",
   "ctx": "#10",
   "msg": "08f7"
  },
@@ -469,7 +469,7 @@
  {
   "id": "13030:0ab4",
   "jp": "ありがと、まけてくれて。",
-  "en": "Thanks for the discount! Go cheap on me again, yeah?",
+  "en": "Thanks for the discount! Cut me a deal next time too, yeah?",
   "ctx": "#10",
   "msg": "0ae8"
  },
@@ -490,7 +490,7 @@
  {
   "id": "13030:0b26",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
+  "en": "Hmm, well, I guess that's fair. I'll be back, so gimme a better price next time!",
   "ctx": "#10",
   "msg": "0b6a"
  },
@@ -567,7 +567,7 @@
  {
   "id": "13030:0cb9",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
+  "en": "Awww, you don't have what I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0cf9"
  },

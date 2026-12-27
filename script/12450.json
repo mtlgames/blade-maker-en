@@ -79,7 +79,7 @@
  {
   "id": "12450:020c",
   "jp": "でもまだお宝を見つけたと",
-  "en": "But nobody says they've found the treasure yet. If I hurry, I might still get my hands on something!",
+  "en": "But that doesn't mean they've found the treasure yet. If I hurry, I might still get my hands on something!",
   "ctx": "#10",
   "msg": "0282"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12450:0dd9",
   "jp": "ふふっ、ボクの手に掛かれば",
-  "en": "Heh heh, a cinch when I'm on the job. Now, what's waiting farther in, I wonder?",
+  "en": "Hee hee, too easy for me. Now then, what's back here?",
   "ctx": "#10",
   "msg": "0e3f"
  },
@@ -499,7 +499,7 @@
  {
   "id": "12450:1097",
   "jp": "あ～あ、でもこんなもんなのか、",
-  "en": "Aw, man. But I guess that's how it is with the truth. And here I was hoping I'd maybe get to fight a dragon or something...",
+  "en": "Aw, man. Guess that's the truth for ya. And here I was hoping I'd maybe get to fight a dragon or something...",
   "ctx": "#10",
   "msg": "112e"
  },
@@ -534,7 +534,7 @@
  {
   "id": "12450:113a",
   "jp": "このもって行き場のない気持ちを",
-  "en": "What am I s'posed to do with all these feelings now? Sheesh...",
+  "en": "What am I s'posed to do now that I'm all fired up? Sheesh...",
   "ctx": "#10",
   "msg": "1180"
  },
@@ -842,7 +842,7 @@
  {
   "id": "12450:17cd",
   "jp": "長い間、人の望みを叶えてきたが",
-  "en": "Long have I granted the wishes of men, but you are the first to wish for such a thing.",
+  "en": "I have granted people's wishes for a great many years, but you are the first to wish for such a thing.",
   "ctx": "#30",
   "msg": "181f"
  },
@@ -1115,7 +1115,7 @@
  {
   "id": "12450:1f7e",
   "jp": "元から大したこと無かったのか、",
-  "en": "Maybe there was never much to begin with, maybe it got robbed ages ago. I don't know.",
+  "en": "Maybe there was never much to begin with, maybe tomb robbers cleaned it out ages ago. I don't know.",
   "ctx": "#10",
   "msg": "1fdd"
  },
@@ -1164,7 +1164,7 @@
  {
   "id": "12450:2057",
   "jp": "仕方がないよ、事実なんだし。",
-  "en": "Can't change it. That's the facts.",
+  "en": "Nothing we can do. Facts are facts.",
   "ctx": "#10",
   "msg": "2076"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "12450:255c",
   "jp": "だが塔さえ見つかれば報酬はでる。",
-  "en": "But the fee is paid as long as the Tower is found. We must take back some proof.",
+  "en": "But if the Tower is found, we are paid. We must bring back something as proof.",
   "ctx": "#10",
   "msg": "25b5"
  },
@@ -1682,7 +1682,7 @@
  {
   "id": "12450:2c9f",
   "jp": "たくぅ…",
-  "en": "Sheesh... Don't tell me you found the treasure all by yourself.",
+  "en": "Sheesh... Don't tell me you found treasure and the rest of us didn't.",
   "ctx": "#30",
   "msg": "2cec"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "12450:2dca",
   "jp": "宝があるとかいうのも所詮は伝説だ。",
-  "en": "The treasure, too, was only a legend. Well, such is reality.",
+  "en": "The treasure was only a legend, after all. Well, that's reality for you.",
   "ctx": "#30",
   "msg": "2e1e"
  },
@@ -1850,7 +1850,7 @@
  {
   "id": "12450:2fc9",
   "jp": "ふぅ、お気楽な人はいいよ。",
-  "en": "Haah, must be nice to be so carefree. When I think about making a living, I can't feel like that.",
+  "en": "Haah, must be nice to be so carefree. I've got a living to make. Can't afford to feel like that.",
   "ctx": "#30",
   "msg": "302a"
  },

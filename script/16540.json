@@ -380,7 +380,7 @@
  {
   "id": "16540:0713",
   "jp": "おまえさんのために、",
-  "en": "I'll make you a set of arms and armor, special. As thanks for getting me out of that dark hole.",
+  "en": "I'll make you some gear, special. As thanks for getting me out of that dark hole.",
   "ctx": "#10",
   "msg": "0783"
  },
@@ -408,7 +408,7 @@
  {
   "id": "16540:078f",
   "jp": "それがあれば、",
-  "en": "With those, at least you won't lose so one-sidedly.",
+  "en": "With those, at least it won't be a one-sided beating.",
   "ctx": "#10",
   "msg": "07da"
  },
@@ -625,7 +625,7 @@
  {
   "id": "16540:0b32",
   "jp": "ただヘビがでっかくなった奴だ。",
-  "en": "It's only a snake that grew too big. Nothing to speak of. If you can't even manage that, you'll never handle my arms and armor.",
+  "en": "It's only a snake that grew too big. Nothing to speak of. If you can't even manage that, you'll never handle my gear.",
   "ctx": "#10",
   "msg": "0bb2"
  },
@@ -723,7 +723,7 @@
  {
   "id": "16540:0d1f",
   "jp": "面白いことになってきたな。",
-  "en": "Things are getting interesting. Can I, as I am today, make something that surpasses that set...?",
+  "en": "Things are getting interesting. I wonder if I still have it in me to make something that tops that set...",
   "ctx": "#10",
   "msg": "0d8f"
  },

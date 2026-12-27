@@ -23,7 +23,7 @@
  {
   "id": "12430:0230",
   "jp": "嫌そうな顔をするな。",
-  "en": "Don't pull that face. You'll never make it in the customer trade like that.",
+  "en": "Don't pull that face. No shopkeeper lasts long that way.",
   "ctx": "#10",
   "msg": "027d"
  },
@@ -107,7 +107,7 @@
  {
   "id": "12430:039d",
   "jp": "胡散臭い話は聞こえないように",
-  "en": "My ears are made not to pick up shady talk.",
+  "en": "Sorry, I go deaf whenever something sounds shady.",
   "ctx": "#10",
   "msg": "03d1"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12430:0552",
   "jp": "余程酔狂な連中以外は、",
-  "en": "Only the truly eccentric ever believed in it. But I have recently come by evidence that this Tower does in fact exist.",
+  "en": "Only the truly eccentric ever believed in it. But I have recently come by evidence that this Tower may well exist.",
   "ctx": "#10",
   "msg": "05da"
  },
@@ -282,7 +282,7 @@
  {
   "id": "12430:06b3",
   "jp": "この場所が、まだ開拓の手が一切",
-  "en": "The place is one that no settler has ever set a hand to. It would seem to be worth a survey.",
+  "en": "The place is completely untouched by settlers, you see. It would seem to be worth a survey.",
   "ctx": "#10",
   "msg": "0727"
  },
@@ -345,7 +345,7 @@
  {
   "id": "12430:07c4",
   "jp": "お前さんに頼みたいのは、",
-  "en": "What I want from you is to find me adventurers who will survey the Tower.",
+  "en": "What I'd like from you, young master, is to find me adventurers who will survey the Tower.",
   "ctx": "#10",
   "msg": "0813"
  },
@@ -478,7 +478,7 @@
  {
   "id": "12430:0a15",
   "jp": "そうだ。人選はお前さんに",
-  "en": "Exactly. I leave the choice of people to you.",
+  "en": "Exactly. Who you send is up to you.",
   "ctx": "#10",
   "msg": "0a45"
  },
@@ -513,7 +513,7 @@
  {
   "id": "12430:0aae",
   "jp": "そうか。いやいや助かった。",
-  "en": "Splendid. My, what a relief. I know little of such matters, so you were my only hope.",
+  "en": "Splendid. My, what a relief. I know little of such matters, young master. You were my only hope.",
   "ctx": "#10",
   "msg": "0b15"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "12430:1679",
   "jp": "それを確かめるために",
-  "en": "That's what the survey is for, to find out.",
+  "en": "That's what they're going there to find out, isn't it?",
   "ctx": "#10",
   "msg": "16af"
  },

@@ -112,7 +112,7 @@
  {
   "id": "18020:0400",
   "jp": "え、ええ、まぁ。",
-  "en": "Ah, well... no, I haven't.",
+  "en": "W-Well... no, I haven't.",
   "ctx": "#10",
   "msg": "0413"
  },
@@ -280,7 +280,7 @@
  {
   "id": "18020:06ea",
   "jp": "あえてあるなら、",
-  "en": "If I had to name something, it would be whether I can get today's shopping done cheaply.",
+  "en": "If I had to name something, it would be whether I'll get a good price on today's shopping.",
   "ctx": "#10",
   "msg": "075c"
  },
@@ -350,7 +350,7 @@
  {
   "id": "18020:086e",
   "jp": "ありがとうございます！",
-  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
+  "en": "Thank you so much! You really are a lifesaver, letting me have it so cheaply!!",
   "ctx": "#10",
   "msg": "08c9"
  },

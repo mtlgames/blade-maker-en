@@ -121,7 +121,7 @@
  {
   "id": "16510:04bf",
   "jp": "たいしたもんだな、あんた。",
-  "en": "You're really something, you.",
+  "en": "You're really something, you know that?",
   "ctx": "#10",
   "msg": "04dc"
  },
@@ -583,7 +583,7 @@
  {
   "id": "16510:0c8d",
   "jp": "ゼルフィスって、あの有名な？",
-  "en": "Zelphis? You mean the famous one?",
+  "en": "Zelphis? You mean THE Zelphis?",
   "ctx": "#10",
   "msg": "0cac"
  },
@@ -646,7 +646,7 @@
  {
   "id": "16510:0d95",
   "jp": "引き際は心得てるよ。",
-  "en": "I know when to back off. You hurry up and run, too, pops.",
+  "en": "I know when to back off. And you'd better get outta here quick, pops.",
   "ctx": "#10",
   "msg": "0dcb"
  },
@@ -1101,7 +1101,7 @@
  {
   "id": "16510:1821",
   "jp": "今回の一件といい、",
-  "en": "First those kidnapped kids, and now this. Both times there were monsters mixed up in it that speak human language...",
+  "en": "First those kidnapped kids, and now this. Both times, there were monsters mixed up in it that could talk like people...",
   "ctx": "#10",
   "msg": "1897"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "16510:1af0",
   "jp": "湖に巣くってたモンスターの",
-  "en": "It was poison from some monsters nesting in the lake. But you can quit worrying now. I took care of 'em for good.",
+  "en": "It was poison from some monsters nesting in the lake. But you can quit worrying now. I took care of 'em.",
   "ctx": "#10",
   "msg": "1b6a"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "16510:1d2a",
   "jp": "街を救ってくれたお礼だ。",
-  "en": "Thanks for saving the town.",
+  "en": "A little thank-you for saving the town.",
   "ctx": "#10",
   "msg": "1d45"
  },
@@ -1409,7 +1409,7 @@
  {
   "id": "16510:1eb3",
   "jp": "頑張ってゼルフィスみたいな",
-  "en": "Keep at it, and become an adventurer like Zelphis.",
+  "en": "Keep at it, and go be an adventurer like Zelphis, you hear?",
   "ctx": "#10",
   "msg": "1eef"
  },

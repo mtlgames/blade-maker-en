@@ -86,7 +86,7 @@
  {
   "id": "12030:02ad",
   "jp": "馬鹿にされたくなかったら、",
-  "en": "If you do not wish to be looked down on, it is high time you quit being an adventurer. It is no job for a woman to stick at.",
+  "en": "If you do not wish to be looked down on, it is high time you quit being an adventurer. It is not work a woman can keep up.",
   "ctx": "#10",
   "msg": "0323"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12030:0343",
   "jp": "まだ言いやがるかこの野郎っ",
-  "en": "You're still at it, you jerk!?",
+  "en": "You still running your mouth, you bastard!?",
   "ctx": "#10",
   "msg": "0360"
  },
@@ -329,7 +329,7 @@
  {
   "id": "12030:07df",
   "jp": "あんたの馬鹿にしてる女ってのが",
-  "en": "I'll show you just how far one of these women you look down on can go!",
+  "en": "I'll show you just how far this woman you're looking down on can go!",
   "ctx": "#10",
   "msg": "0827"
  },
@@ -483,7 +483,7 @@
  {
   "id": "12030:0afc",
   "jp": "あんたとは関係ないが、",
-  "en": "You, nothing. But that armor and that sword have plenty to do with me. If you go and cause some incident with our goods, it's a nuisance for us.",
+  "en": "You? Nothing. But that armor and that sword are another story. If you go and cause trouble with our goods, it's a nuisance for us.",
   "ctx": "#30",
   "msg": "0b7c"
  },
@@ -546,7 +546,7 @@
  {
   "id": "12030:0c1e",
   "jp": "この６年くらい無関係だったからな。",
-  "en": "I've had nothing to do with it for six years or so. But as of yesterday, I do again.",
+  "en": "I've been out of the picture for six years or so. But as of yesterday, I'm back in it.",
   "ctx": "#30",
   "msg": "0c6c"
  },
@@ -665,7 +665,7 @@
  {
   "id": "12030:0e1b",
   "jp": "去年からあんたんとこの店にいろいろ",
-  "en": "Your shop's been doing me all kinds of good turns since last year. With Cliff dead and all, I was wondering what'd happen, but the shop's gonna keep going after all. That's a relief!",
+  "en": "Your shop's helped me out a whole lot since last year. With Cliff dead and all, I was wondering what'd happen, but the shop's gonna keep going after all. That's a relief!",
   "ctx": "#30",
   "msg": "0ed2"
  },
@@ -749,7 +749,7 @@
  {
   "id": "12030:11ff",
   "jp": "なんなんだよ、いったい…",
-  "en": "What in the world was all that about...",
+  "en": "What the hell was all that about...",
   "ctx": "#10",
   "msg": "121a"
  }

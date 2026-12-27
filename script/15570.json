@@ -191,7 +191,7 @@
  {
   "id": "15570:03e2",
   "jp": "ふーん。",
-  "en": "Hmm. If it came out of some ruins, maybe you can trust it a little.",
+  "en": "Hmm. If it came out of some ruins, maybe there's something to it.",
   "ctx": "#10",
   "msg": "0437"
  },
@@ -219,7 +219,7 @@
  {
   "id": "15570:0459",
   "jp": "どうだ、もちろん塔が見つから",
-  "en": "So, what do you say? You'll be paid even if you don't find the Tower, of course. It can't be a bad deal.",
+  "en": "So, what do you say? You'll be paid even if you don't find the Tower, of course. You can't call that a bad deal.",
   "ctx": "#10",
   "msg": "04b8"
  },

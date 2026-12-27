@@ -9,7 +9,7 @@
  {
   "id": "17570:0107",
   "jp": "何年ぶりだろうな。",
-  "en": "How many years has it been? Though I never thought we would meet again like this.",
+  "en": "How many years has it been? I must say, I never thought we would meet again like this.",
   "ctx": "#10",
   "msg": "015e"
  },
@@ -107,7 +107,7 @@
  {
   "id": "17570:02b9",
   "jp": "そうではない。",
-  "en": "No, nothing like that. To put the conclusion first, you will not be put to death.",
+  "en": "No, nothing like that. To come straight to the point, you will not be put to death.",
   "ctx": "#10",
   "msg": "030a"
  },
@@ -303,7 +303,7 @@
  {
   "id": "17570:0618",
   "jp": "………",
-  "en": "...So that's how it was... I was the only one being made to dance...",
+  "en": "...So that's how it was... I alone was being played for a fool...",
   "ctx": "#10",
   "msg": "065f"
  },
@@ -352,7 +352,7 @@
  {
   "id": "17570:06e4",
   "jp": "形はどうあれ国が割れることなく",
-  "en": "However it came about, a revolt was nipped in the bud with the least possible harm, and the country was not split. We can overlook that much sacrifice.",
+  "en": "However it came about, a revolt was nipped in the bud with the least possible harm, and the country was not split. Losses on that scale, we can overlook.",
   "ctx": "#10",
   "msg": "0777"
  },
@@ -506,7 +506,7 @@
  {
   "id": "17570:097e",
   "jp": "バスク様も表向きは病死と",
-  "en": "Officially, Bask-sama will have died of an illness.",
+  "en": "Officially, it will be said that Bask-sama died of an illness.",
   "ctx": "#10",
   "msg": "09b2"
  },
@@ -583,7 +583,7 @@
  {
   "id": "17570:0ab9",
   "jp": "「そなたの忠誠に一点の曇りも",
-  "en": "\"No one knows better than I that there is not a single cloud upon your loyalty. Forgive me for being too blind to repay it.\" Those were his words.",
+  "en": "\"No one knows better than I that your loyalty is without the slightest blemish. Forgive me for being too blind to repay it.\" Those were his words.",
   "ctx": "#10",
   "msg": "0b58"
  },

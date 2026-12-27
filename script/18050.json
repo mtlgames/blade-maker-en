@@ -51,7 +51,7 @@
  {
   "id": "18050:0293",
   "jp": "なんかいつもと顔つきが違う",
-  "en": "There's something different about your face today.",
+  "en": "You've got a different look about you today.",
   "ctx": "#10",
   "msg": "02c1"
  },
@@ -247,7 +247,7 @@
  {
   "id": "18050:05cd",
   "jp": "じゃ、商品の方で少しはサービス",
-  "en": "Then let me do you a little service on the merchandise instead.",
+  "en": "Then how about a little special service on the prices instead?",
   "ctx": "#10",
   "msg": "0607"
  },
@@ -282,7 +282,7 @@
  {
   "id": "18050:06d8",
   "jp": "ありがとうございます。",
-  "en": "Thank you very much! Please make it cheap next time, too.",
+  "en": "Thank you very much! I do hope you'll give me a good price next time, too.",
   "ctx": "#10",
   "msg": "0718"
  },

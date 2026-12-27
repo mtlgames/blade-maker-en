@@ -9,7 +9,7 @@
  {
   "id": "12080:015c",
   "jp": "へぇ、静かなもんだな。",
-  "en": "Huh, it's quiet here. It used to be a lot more imposing. I guess that's what peace does.",
+  "en": "Huh, it's quiet here. There used to be guards all over the place. I guess that's what peace does.",
   "ctx": "#10",
   "msg": "01c3"
  },
@@ -212,7 +212,7 @@
  {
   "id": "12080:04d6",
   "jp": "くどいですよ。",
-  "en": "You are being persistent, sir.",
+  "en": "You have had your answer, sir.",
   "ctx": "#10",
   "msg": "04e7"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12080:06d7",
   "jp": "言いおったな。",
-  "en": "So you've said it. Then I shall do as you wish, and go through by force.",
+  "en": "You dare say that to me? Then I shall do as you wish, and go through by force.",
   "ctx": "#10",
   "msg": "0722"
  },
@@ -709,7 +709,7 @@
  {
   "id": "12080:0eee",
   "jp": "しつこいぞ、ロイター。",
-  "en": "You are persistent, Reuter.",
+  "en": "Enough, Reuter.",
   "ctx": "#10",
   "msg": "0f07"
  },
@@ -926,7 +926,7 @@
  {
   "id": "12080:13b6",
   "jp": "そうか。",
-  "en": "I see. See that you work as hard as your father did.",
+  "en": "I see. Then work hard, and see that you live up to your father.",
   "ctx": "#30",
   "msg": "13ee"
  },
@@ -1141,7 +1141,7 @@
  {
   "id": "12080:1ad1",
   "jp": "アレフ様が正式に",
-  "en": "You have been formally recognized as the heir, Alef-sama. From tomorrow, we may open the shop for proper business.",
+  "en": "You have been formally recognized as the heir, Alef-sama. Starting tomorrow, we may properly open the shop.",
   "ctx": "#10",
   "msg": "1b47"
  },

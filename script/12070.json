@@ -261,7 +261,7 @@
  {
   "id": "12070:0590",
   "jp": "昔より本の数は増えてるぞ、",
-  "en": "I've more books than in the old days. Books on management, books for smiths and such, so do come and have a browse now and then.",
+  "en": "I've got more books than in the old days. Books on management, books for smiths and such, so do come and have a browse now and then.",
   "ctx": "#10",
   "msg": "0604"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12070:0686",
   "jp": "儲かっちゃいないよ。",
-  "en": "Oh, there's no money in it. But lately I've a regular who brings in some quite rare books to sell.",
+  "en": "Oh, there's no money in it. But lately one of my regulars has been bringing in some quite rare books to sell.",
   "ctx": "#10",
   "msg": "06e9"
  },
@@ -436,7 +436,7 @@
  {
   "id": "12070:095a",
   "jp": "そうだな、１０００ぐらいでいいかい？",
-  "en": "Let's see, would 1000 do you?",
+  "en": "Let's see, would 1,000 do?",
   "ctx": "#10",
   "msg": "0981"
  },
@@ -639,7 +639,7 @@
  {
   "id": "12070:0d71",
   "jp": "よかったですよ、お店がなくならなくて。",
-  "en": "I'm so glad the shop isn't closing. Yours was the most honest one in all of Daland, you know.",
+  "en": "I'm so glad the shop isn't closing. You always had the fairest prices in all of Daland, you know.",
   "ctx": "#30",
   "msg": "0de4"
  },
@@ -790,7 +790,7 @@
  {
   "id": "12070:108e",
   "jp": "なんか所帯じみた話だなぁ。",
-  "en": "You sound like you're minding a household.",
+  "en": "You sound like you're counting the grocery money.",
   "ctx": "#30",
   "msg": "10ab"
  },
@@ -958,7 +958,7 @@
  {
   "id": "12070:140c",
   "jp": "………？",
-  "en": "...? And what might you be so flustered about, sir?",
+  "en": "...? What's got you so flustered?",
   "ctx": "#30",
   "msg": "1436"
  },
@@ -1021,7 +1021,7 @@
  {
   "id": "12070:1514",
   "jp": "ええ、まぁ…",
-  "en": "Well, yes... They're from the library my late father left me, so I'd rather not sell them, but needs must when the devil drives. There's nothing else for it.",
+  "en": "Well, yes... They're from the library my late father left me, so I'd rather not sell them, but sentiment doesn't pay the bills. There's nothing else for it.",
   "ctx": "#30",
   "msg": "15a9"
  },

@@ -314,7 +314,7 @@
  {
   "id": "15000:06c8",
   "jp": "ま、気長に行こうよ。",
-  "en": "Well, let's take it slow.",
+  "en": "Well, let's give it time.",
   "ctx": "#10",
   "msg": "06df"
  },
@@ -363,7 +363,7 @@
  {
   "id": "15000:07ad",
   "jp": "なんかあっと言う間でさ、",
-  "en": "It all went by so fast, I haven't really formed any opinion of it.",
+  "en": "It all went by so fast, I don't really know what to say about it.",
   "ctx": "#10",
   "msg": "07fc"
  },
@@ -937,7 +937,7 @@
  {
   "id": "15000:121f",
   "jp": "へぇ、余裕だね。",
-  "en": "Huh. Aren't you relaxed.",
+  "en": "Huh. Pretty relaxed about it, aren't you?",
   "ctx": "#10",
   "msg": "1232"
  },
@@ -1168,7 +1168,7 @@
  {
   "id": "15000:16b9",
   "jp": "そうだなぁ、",
-  "en": "Let's see... There's a huge gap between a hit and a miss, so I can't call it a very good business.",
+  "en": "Let's see... You either hit it big or come up empty, so it's not exactly a great business.",
   "ctx": "#10",
   "msg": "1725"
  },
@@ -1294,7 +1294,7 @@
  {
   "id": "15000:18ab",
   "jp": "メシの種はそう簡単に",
-  "en": "I don't give away my meal ticket that easy.",
+  "en": "I don't tell just anybody where my next meal's coming from.",
   "ctx": "#10",
   "msg": "18db"
  },

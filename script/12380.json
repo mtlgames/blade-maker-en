@@ -9,7 +9,7 @@
  {
   "id": "12380:0050",
   "jp": "嫌な感じだ。",
-  "en": "It was a bad feeling. I was deep asleep, and yet one part of my mind was strangely, clearly awake.",
+  "en": "It was a bad feeling. I was deep in sleep, and yet one part of my mind was strangely wide awake.",
   "ctx": "#30",
   "msg": "00bb"
  },
@@ -72,7 +72,7 @@
  {
   "id": "12380:0177",
   "jp": "やたらと鮮明なあの時の夢。",
-  "en": "That dream of that day, all too vivid.",
+  "en": "The dream of that day, all too vivid.",
   "ctx": "#30",
   "msg": "0194"
  },
@@ -121,7 +121,7 @@
  {
   "id": "12380:02a8",
   "jp": "アロアが立てなくなったのは俺のせいだ。",
-  "en": "It's my fault that Aroa can't stand.",
+  "en": "It was my fault that Aroa could no longer stand.",
   "ctx": "#30",
   "msg": "02d1"
  },
@@ -149,7 +149,7 @@
  {
   "id": "12380:0352",
   "jp": "だが、また思い出すことになる。",
-  "en": "But I would remember it again. For as long as I hadn't healed Aroa...",
+  "en": "But I would remember it again. Until the day I healed Aroa...",
   "ctx": "#30",
   "msg": "039a"
  },

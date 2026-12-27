@@ -60,3 +60,17 @@ The dynamic script viewer accepts original IDs alongside `--disc build/blade_mak
 
 This phase checks insertion and representative windows. It does not prove every story branch, variable value,
 sprite slice, image label or final English wrap. Graphics remain Japanese until the graphics pass.
+
+## What phase 6 built on these limits
+
+- A message is one unit (`tools/units.py`): the English of a whole message sits in `en` of its first string, and the
+  build wraps it over the message's strings. A repeated message (same speaker, box and Japanese) is translated once.
+  At most 118 pairs are queued per message; `insert.check_queue` fails the build above that.
+- Choice windows grow to their longest English option, up to 24 letters (192 px): `insert.widen` edits the width in
+  the choice instruction and in the ones that save and restore the background.
+- The labels of the recipe and item screens are cut from strips of text. `tools/labels.py` moves the cuts so that HP
+  Heal, Timed, Summon, Invincible, Bomb and Up fit in full, and gives the category list a longer string. Seen in game
+  with `tools/debug/item.lua`, which shows any item in the stock screen (item ids: weapons and items from 0).
+- An odd run before a colour change leaves half a blank cell; `insert.english` moves the neighbouring space or mark so
+  that no gap shows.
+- Music Player shows the description of Iron Ore, and Summoner says "Other": the original does both.

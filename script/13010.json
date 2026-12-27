@@ -121,7 +121,7 @@
  {
   "id": "13010:03b8",
   "jp": "かつては国も手が出せなかった",
-  "en": "The kingdom couldn't touch that bandit chief, and now he's a skulking wanted man.",
+  "en": "The kingdom couldn't touch that bandit chief, and now he's sneaking around with a bounty on his head, huh.",
   "ctx": "#10",
   "msg": "0419"
  },
@@ -182,7 +182,7 @@
  {
   "id": "13010:0502",
   "jp": "正義の味方でも気取る気？",
-  "en": "Playing hero of justice?",
+  "en": "Out to play the hero?",
   "ctx": "#E0"
  },
  {
@@ -216,7 +216,7 @@
  {
   "id": "13010:05cb",
   "jp": "そりゃあもう。",
-  "en": "You bet. It wasn't just stealing, he did arson and even assassination. He's the lowest of the low.",
+  "en": "You bet. And not just stealing, either. Arson, assassination, the works. He's the lowest of the low.",
   "ctx": "#10",
   "msg": "0643"
  },
@@ -321,7 +321,7 @@
  {
   "id": "13010:07ac",
   "jp": "!2まぁそうだよな。",
-  "en": "Yeah, I guess so. He's been stealing and killing just as he pleased. He'd better fall, or we're all in trouble.",
+  "en": "Yeah, I guess so. He's been stealing and killing just as he pleased. It's about time he took a fall.",
   "ctx": "#10",
   "msg": "081e"
  },
@@ -440,7 +440,7 @@
  {
   "id": "13010:09b2",
   "jp": "ま、無理なようだったらさっさと",
-  "en": "If it looks like too much, I'll just run for it, so I'll be fine. Thanks for worrying.",
+  "en": "If it looks like too much, I'll just run for it, so I'll be fine. Thanks for looking out for me.",
   "ctx": "#10",
   "msg": "0a19"
  },
@@ -468,7 +468,7 @@
  {
   "id": "13010:0a60",
   "jp": "!2正義の味方でも気取る気か？",
-  "en": "Playing hero of justice?",
+  "en": "Out to play the hero?",
   "ctx": "#10",
   "msg": "0a7f"
  },
@@ -629,7 +629,7 @@
  {
   "id": "13010:0d97",
   "jp": "ありがと、まけてくれて。",
-  "en": "Thanks for the discount! Go cheap on me again, yeah?",
+  "en": "Thanks for the discount! Cut me a deal next time too, yeah?",
   "ctx": "#10",
   "msg": "0dcb"
  },
@@ -650,7 +650,7 @@
  {
   "id": "13010:0e09",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
+  "en": "Hmm, well, I guess that's fair. I'll be back, so gimme a better price next time!",
   "ctx": "#10",
   "msg": "0e4d"
  },
@@ -727,7 +727,7 @@
  {
   "id": "13010:0f9c",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
+  "en": "Awww, you don't have what I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0fdc"
  },

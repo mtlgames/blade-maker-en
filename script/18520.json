@@ -380,7 +380,7 @@
  {
   "id": "18520:0832",
   "jp": "最近は停戦条約を破棄し、",
-  "en": "Of late, some have begun to insist we scrap the armistice and reopen the war with Despina. The knights and other military men above all.",
+  "en": "Of late, some have begun to insist we scrap the armistice and resume the war with Despina. The knights and other military men above all.",
   "ctx": "#10",
   "msg": "08b6"
  },
@@ -436,7 +436,7 @@
  {
   "id": "18520:0941",
   "jp": "では、デュラン様は和平派で、",
-  "en": "Then you're of the peace party, Duran-sama, and to overturn that, the war party took your daughter...",
+  "en": "Then you're of the peace party, Duran-sama, and the war party took your daughter to make you change your mind...",
   "ctx": "#10",
   "msg": "099a"
  },
@@ -478,7 +478,7 @@
  {
   "id": "18520:09fc",
   "jp": "無駄なことをするものだ。",
-  "en": "It is a futile thing to do. I am not such a fool as to bend the fate of the nation because my daughter has been taken.",
+  "en": "It is a futile thing to do. I am not such a fool as to compromise the good of the nation because my daughter has been taken.",
   "ctx": "#10",
   "msg": "0a70"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18520:0e89",
   "jp": "親友の苦境を救うのは当たり前だ",
-  "en": "\"It's only natural to help a best friend in trouble! A request? Why must you be so distant!?\" That's what he would say.",
+  "en": "\"Of course I'd help my best friend out of trouble! A request? Since when do we stand on ceremony!?\" That's what he would say.",
   "ctx": "#10",
   "msg": "0efd"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "18520:14b5",
   "jp": "面倒かけやがって、",
-  "en": "Damn nuisance. We went easy on ya 'cause you're a woman, and that was our mistake.",
+  "en": "Damn nuisance. We figured a woman'd be a pushover, and that was our mistake.",
   "ctx": "#10",
   "msg": "1500"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "18520:1a70",
   "jp": "死にたいらしいな、若造。",
-  "en": "You must wanna die, whelp.",
+  "en": "You must wanna die, boy.",
   "ctx": "#10",
   "msg": "1a8b"
  },
@@ -1570,7 +1570,7 @@
  {
   "id": "18520:2015",
   "jp": "城までは私が案内します。",
-  "en": "I will guide you to the castle. Could you not find some way to defeat those knights?",
+  "en": "I will guide you to the castle. Won't you please find some way to defeat those knights?",
   "ctx": "#10",
   "msg": "2074"
  },
@@ -1766,7 +1766,7 @@
  {
   "id": "18520:233c",
   "jp": "言うことを",
-  "en": "If you won't do as I say, then I will have you return to Daland together with me.",
+  "en": "If you won't do as I say, then you will be returning to Daland with me.",
   "ctx": "#10",
   "msg": "23a6"
  },
@@ -1899,7 +1899,7 @@
  {
   "id": "18520:2723",
   "jp": "女の足だ、",
-  "en": "She is on foot, and a woman. She cannot get far. We will have her soon enough.",
+  "en": "A woman on foot cannot get that far. We will have her soon enough.",
   "ctx": "#10",
   "msg": "276a"
  },
@@ -1927,7 +1927,7 @@
  {
   "id": "18520:278c",
   "jp": "そう願いたいな。",
-  "en": "I do hope so. We went to great pains to abduct her. I would hate to see them wasted.",
+  "en": "I do hope so. We went to great pains to abduct her. I would hate to see all that effort wasted.",
   "ctx": "#10",
   "msg": "27e7"
  },
@@ -2032,7 +2032,7 @@
  {
   "id": "18520:2963",
   "jp": "では我々はダーラントに戻る。",
-  "en": "We are returning to Daland, then. There is the next plan to see to.",
+  "en": "We are returning to Daland, then. We have our next plan to see to.",
   "ctx": "#10",
   "msg": "29a1"
  },
@@ -2130,7 +2130,7 @@
  {
   "id": "18520:2bbc",
   "jp": "馬鹿な、奴らが動くはずがない。",
-  "en": "Absurd. They would never move.",
+  "en": "Absurd. They would never send troops.",
   "ctx": "#10",
   "msg": "2bdd"
  },
@@ -2172,7 +2172,7 @@
  {
   "id": "18520:2ce9",
   "jp": "既にここは完全に包囲しています",
-  "en": "We already have this place completely surrounded. Cease your futile struggling.",
+  "en": "This place is already completely surrounded. Struggling is no use.",
   "ctx": "#10",
   "msg": "2d31"
  },
@@ -2221,7 +2221,7 @@
  {
   "id": "18520:2ee7",
   "jp": "さて、嘘がばれないうちに",
-  "en": "Now then, I had best withdraw before my lie is found out.",
+  "en": "Now then, I had best withdraw before they see through my lie.",
   "ctx": "#10",
   "msg": "2f23"
  },

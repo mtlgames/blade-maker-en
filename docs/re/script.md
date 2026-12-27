@@ -40,6 +40,7 @@ Id: `<file>:<offset of the string's instruction>` (entry-indexed strings: of the
 | `%-2`, `%00`, `%Z4`, `H2000`, `I0`/`D0` | few | number formatting and variable insertion |
 
 Verified in the marker build and disassembly: @ sets the break bit on the preceding glyph (0x80014C34).
+So an @ at the start of a string is lost (seen in scene 2000): `units.expand` puts it at the end of the earlier one.
 `#` selects colour, ! speed (0x800149A0, used as zero speed for speaker lines), P passes an index or -1
 to 0x80020410. Preserve the P commands and their position. A semicolon sets the continuation flag
 at gp+119. % sets number format, H displays a variable, I inserts a name and D the corresponding days.

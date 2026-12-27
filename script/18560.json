@@ -79,7 +79,7 @@
  {
   "id": "18560:01d7",
   "jp": "これも父上の加護のおかげか…",
-  "en": "Is Father watching over me...?",
+  "en": "Is this, too, thanks to Father watching over me...?",
   "ctx": "#10",
   "msg": "01f6"
  },
@@ -226,7 +226,7 @@
  {
   "id": "18560:06a0",
   "jp": "まさか貴様が来るとはな。",
-  "en": "I never imagined that you would be the one to come. I took you for no knight, but it seems someone in Daland has eyes to see after all.",
+  "en": "I never imagined that you would be the one to come. I didn't think you were a knight, but it seems someone in Daland has an eye for talent after all.",
   "ctx": "#30",
   "msg": "0724"
  },
@@ -464,7 +464,7 @@
  {
   "id": "18560:0b64",
   "jp": "お前の言っていることは間違ってはいない。",
-  "en": "What you say is not wrong. But to those whose comrades and family were taken from them by you people of Daland, this thing called peace is a folly that can never be forgiven.",
+  "en": "What you say is not wrong. But to those of us who lost comrades and family to you people of Daland, making peace is a folly that can never be forgiven.",
   "ctx": "#30",
   "msg": "0c2d"
  },
@@ -562,7 +562,7 @@
  {
   "id": "18560:0df8",
   "jp": "これで終わりにしたいですね。",
-  "en": "I hope this will be the end of it. The people of Daland and Despina fighting each other.",
+  "en": "I'd like this to be the last time the people of Daland and Despina fight each other.",
   "ctx": "#10",
   "msg": "0e4f"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18560:129c",
   "jp": "記念セールでもやるか？",
-  "en": "Want to hold a memorial sale? We could sell the gear Ford uses as a set, or something.",
+  "en": "How about a celebration sale? We could sell the gear Ford uses as a set, or something.",
   "ctx": "#10",
   "msg": "12f5"
  },

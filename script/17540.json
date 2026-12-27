@@ -205,7 +205,7 @@
  {
   "id": "17540:0422",
   "jp": "いえ、ただ確かめたいだけです。",
-  "en": "No. I only wish to be certain. Whether what I am doing truly serves the royal house...",
+  "en": "No. I only wish to know for certain whether what I am doing truly serves the royal house...",
   "ctx": "#10",
   "msg": "048f"
  },
@@ -387,7 +387,7 @@
  {
   "id": "17540:0750",
   "jp": "もうあんたは脚をつっこんじ",
-  "en": "You've already stuck your foot in, see. And once you've done that, there's nothing left but to sink. So quit your useless struggling.",
+  "en": "You've already got a leg stuck in the mire, see. And once it's in, there's nothing left but to sink. So no more pointless thrashing around.",
   "ctx": "#10",
   "msg": "07dd"
  },
@@ -611,7 +611,7 @@
  {
   "id": "17540:0b08",
   "jp": "あんたの働きはバスク様の計画に",
-  "en": "The work you did was a very great help to Bask-sama's plan.",
+  "en": "Your work has done wonders for Bask-sama's plan.",
   "ctx": "#10",
   "msg": "0b4c"
  },

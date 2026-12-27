@@ -16,7 +16,7 @@
  {
   "id": "12420:00de",
   "jp": "さみしい思いさせるのもあと少し",
-  "en": "You'll only have to be lonely for a little while more. Then we'll be able to live together again.",
+  "en": "I won't leave you lonely for much longer. Soon we'll be able to live together again.",
   "ctx": "#10",
   "msg": "0148"
  },
@@ -51,7 +51,7 @@
  {
   "id": "12420:01d5",
   "jp": "姉さん、泣かないでよ。",
-  "en": "Don't cry, Sis. This is something God decided, too.",
+  "en": "Don't cry, Sis. This is God's will, too.",
   "ctx": "#30",
   "msg": "0219"
  },
@@ -135,7 +135,7 @@
  {
   "id": "12420:0379",
   "jp": "僕の身体のことは僕が一番よくわかってる。",
-  "en": "I know my own body better than anyone. My life is about to go out.",
+  "en": "I know my own body better than anyone. My life is slipping away.",
   "ctx": "#30",
   "msg": "03c3"
  },
@@ -310,7 +310,7 @@
  {
   "id": "12420:0673",
   "jp": "ウソでしょ、ねぇ、目を開けて、",
-  "en": "You're teasing me, aren't you? Come on, open your eyes. Please, this can't be...",
+  "en": "It's not true, is it? Come on, open your eyes. Please, this can't be...",
   "ctx": "#30",
   "msg": "06b7"
  },
@@ -324,7 +324,7 @@
  {
   "id": "12420:06c3",
   "jp": "お願い、",
-  "en": "Please, I'm begging you, don't leave me alone. Don't go without your big sister.",
+  "en": "Please, I'm begging you, don't leave me alone. Don't leave your big sister behind.",
   "ctx": "#30",
   "msg": "0714"
  },
@@ -387,7 +387,7 @@
  {
   "id": "12420:086d",
   "jp": "絶対に、絶対にあなたの魂を",
-  "en": "I'll get your soul back for you. I will, no matter what.",
+  "en": "I'll get your soul back for you. I will, I promise you I will.",
   "ctx": "#10",
   "msg": "08ab"
  },

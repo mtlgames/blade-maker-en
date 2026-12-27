@@ -163,7 +163,7 @@
  {
   "id": "18030:045d",
   "jp": "そうですね。",
-  "en": "That's true. Have you ever heard of a witch by the name of Fia?",
+  "en": "Perhaps you could. Have you ever heard of a witch by the name of Fia?",
   "ctx": "#10",
   "msg": "04b2"
  },
@@ -212,7 +212,7 @@
  {
   "id": "18030:052d",
   "jp": "知っているんですか？",
-  "en": "Do you know her?",
+  "en": "Do you know of her?",
   "ctx": "#10",
   "msg": "0544"
  },
@@ -233,13 +233,13 @@
  {
   "id": "18030:05b6",
   "jp": "!0知ってる",
-  "en": "I know her",
+  "en": "I know of her",
   "ctx": "#E0"
  },
  {
   "id": "18030:05c9",
   "jp": "知らない",
-  "en": "I don't know her",
+  "en": "I don't know of her",
   "ctx": "#E0"
  },
  {
@@ -252,7 +252,7 @@
  {
   "id": "18030:062a",
   "jp": "!2そうだ、思い出した。",
-  "en": "I remember now. I heard about her back in Arkham. She's a witch who's lived over a hundred years, and she makes medicines and poisons for a living.",
+  "en": "I remember now. I heard about her back in Arkham. Supposedly she's a witch who's lived over 100 years and makes medicines and poisons for a living.",
   "ctx": "#10",
   "msg": "06c5"
  },
@@ -553,7 +553,7 @@
  {
   "id": "18030:0b9f",
   "jp": "そうですね、こないだ売って",
-  "en": "Let me see. What you sold me the other day was quite useful, so I'd like you to sell me something useful again.",
+  "en": "Let me see. What you sold me the other day was quite useful, so I'd like something just as useful today.",
   "ctx": "#10",
   "msg": "0c29"
  },
@@ -588,7 +588,7 @@
  {
   "id": "18030:0cb8",
   "jp": "ありがとうございます！",
-  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
+  "en": "Thank you so much! You really are a lifesaver, letting me have it so cheaply!!",
   "ctx": "#10",
   "msg": "0d13"
  },

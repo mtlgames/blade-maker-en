@@ -37,7 +37,7 @@
  {
   "id": "16550:01b5",
   "jp": "明るいところでお前と会うのは",
-  "en": "This may be the first time I've met you in a bright place. So, what do you want, calling me out here?",
+  "en": "This may be the first time I've seen you in the light. So, what do you want, calling me out here?",
   "ctx": "#10",
   "msg": "0227"
  },
@@ -114,7 +114,7 @@
  {
   "id": "16550:0307",
   "jp": "もう俺の許に戻ってくる",
-  "en": "Have you no mind to come back to me?",
+  "en": "Have you no intention of coming back to me?",
   "ctx": "#10",
   "msg": "0337"
  },
@@ -450,7 +450,7 @@
  {
   "id": "16550:086a",
   "jp": "今その若造のために、",
-  "en": "I'm making arms and armor for that whelp right now. Arms and armor to defeat you.",
+  "en": "I'm making gear for that whelp right now. Gear to defeat you.",
   "ctx": "#10",
   "msg": "08c7"
  },
@@ -611,7 +611,7 @@
  {
   "id": "16550:0b21",
   "jp": "話しが早いな。",
-  "en": "You're quick to get to the point. The border wasteland should do. The place where you were possessed by 'Power'.",
+  "en": "You're quick to get to the point. The border wasteland should do. The place where 'power' took hold of you.",
   "ctx": "#10",
   "msg": "0b93"
  },
@@ -730,7 +730,7 @@
  {
   "id": "16550:0df4",
   "jp": "さあ、それはおまえさん次第だな。",
-  "en": "Well, that depends on you. However fine the arms I make, whether their strength gets drawn out is up to the one who wields them.",
+  "en": "Well, that depends on you. I can make the finest gear there is, but it's up to the one who uses it to draw out its strength.",
   "ctx": "#30",
   "msg": "0e7e"
  },
@@ -842,7 +842,7 @@
  {
   "id": "16550:1011",
   "jp": "困っている人や、",
-  "en": "I fight for people who are in trouble, people who are calling for help. That's me.",
+  "en": "I'm fighting for people who are in trouble, for anybody who's calling for help.",
   "ctx": "#30",
   "msg": "1064"
  },
@@ -863,7 +863,7 @@
  {
   "id": "16550:1070",
   "jp": "いつでも救いを求めている人々のために",
-  "en": "I wanna be like Zelphis, who always fought for the people looking to be saved.",
+  "en": "I wanna be like Zelphis. He always fought for anybody who needed saving.",
   "ctx": "#30",
   "msg": "10c6"
  },
@@ -898,7 +898,7 @@
  {
   "id": "16550:112c",
   "jp": "武器は所詮、道具にすぎん。",
-  "en": "A weapon is only a tool. It has to be controlled by the heart of whoever wields it, and used properly.",
+  "en": "A weapon is only a tool. It's up to the heart of whoever wields it to keep it under control and use it right.",
   "ctx": "#30",
   "msg": "1193"
  },
@@ -919,7 +919,7 @@
  {
   "id": "16550:119f",
   "jp": "その力に魅せられ、力のままに剣を振るえば",
-  "en": "Fall under the spell of its power, swing your sword as it wants, and you'll surely destroy yourself.",
+  "en": "Fall under the spell of its power, let that power swing the sword for you, and you'll surely destroy yourself.",
   "ctx": "#30",
   "msg": "11f1"
  },
@@ -989,7 +989,7 @@
  {
   "id": "16550:1303",
   "jp": "いろいろと奴とは縁があってな。",
-  "en": "He and I go back a ways, for various reasons. Though I expect this will cut that tie, too.",
+  "en": "He and I have a long history. Though I expect this will be the end of it.",
   "ctx": "#30",
   "msg": "1353"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "16550:1a0d",
   "jp": "ほぉ、古い名前を知っているな。",
-  "en": "Oh? That's an old name you know.",
+  "en": "Oh? So you know that old name.",
   "ctx": "#30",
   "msg": "1a2e"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "16550:212e",
   "jp": "魅入られちまったのさ、",
-  "en": "He was bewitched. By 'Power'.",
+  "en": "He was bewitched. By 'power'.",
   "ctx": "#10",
   "msg": "215c"
  },
@@ -1598,7 +1598,7 @@
  {
   "id": "16550:21b1",
   "jp": "自分の持つ力に操られているのさ",
-  "en": "He's being controlled by the power he holds. So he's always seeking a place and an opponent to use it on.",
+  "en": "He's being controlled by the power he holds. So he's always seeking a place to use it, and an opponent to use it on.",
   "ctx": "#10",
   "msg": "221a"
  },
@@ -1836,7 +1836,7 @@
  {
   "id": "16550:25af",
   "jp": "今日はもう休め。",
-  "en": "Get some rest for today. Brooding over it won't change anything.",
+  "en": "That's enough for today. Get some rest. Brooding over it won't change anything.",
   "ctx": "#10",
   "msg": "25f8"
  },

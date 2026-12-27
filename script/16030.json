@@ -163,7 +163,7 @@
  {
   "id": "16030:0465",
   "jp": "主には害獣退治だ。",
-  "en": "Pest control, mostly. Settlers clearing land run into monsters a lot, so there's plenty of requests.",
+  "en": "Pest control, mostly. Settlers clearing land run into monsters a lot, so I get plenty of requests.",
   "ctx": "#10",
   "msg": "04e3"
  },
@@ -198,7 +198,7 @@
  {
   "id": "16030:0507",
   "jp": "力仕事か。",
-  "en": "Muscle work. Yeah, that's you, all right.",
+  "en": "Takes muscle, huh. Yeah, that suits you, all right.",
   "ctx": "#10",
   "msg": "0533"
  },
@@ -289,7 +289,7 @@
  {
   "id": "16030:0687",
   "jp": "へっ、まさかお前知らないのか？",
-  "en": "Huh? Don't tell me you don't know him! Not that I ever met the guy myself.",
+  "en": "Huh? Don't tell me you've never heard of him! Not that I ever met the guy myself.",
   "ctx": "#10",
   "msg": "06ea"
  },
@@ -310,13 +310,13 @@
  {
   "id": "16030:072d",
   "jp": "!0知ってる",
-  "en": "I know him",
+  "en": "I've heard of him",
   "ctx": "#E0"
  },
  {
   "id": "16030:0740",
   "jp": "知らない",
-  "en": "I don't know him",
+  "en": "Never heard of him",
   "ctx": "#E0"
  },
  {
@@ -462,7 +462,7 @@
  {
   "id": "16030:09ca",
   "jp": "あぁ、目標だよ。",
-  "en": "Yeah, he's my goal. Zelphis wasn't just strong. He only ever drew his sword for people in trouble, and only ever used his power for justice.",
+  "en": "Yeah, he's the one I look up to. Zelphis wasn't just strong. He only ever drew his sword for people in trouble, and only ever used his power for justice.",
   "ctx": "#10",
   "msg": "0a84"
  },
@@ -707,7 +707,7 @@
  {
   "id": "16030:0e6b",
   "jp": "凄まじい死闘が一昼夜続いた。",
-  "en": "The death match raged for a whole day and night. But the last one standing was Zelphis.",
+  "en": "They fought tooth and nail for a whole day and night. But the last one standing was Zelphis.",
   "ctx": "#30",
   "msg": "0ec8"
  },
@@ -861,7 +861,7 @@
  {
   "id": "16030:1152",
   "jp": "ふむ………",
-  "en": "Hmm... And this Zelphis is your goal, then.",
+  "en": "Hmm... So this Zelphis is the one you look up to.",
   "ctx": "#30",
   "msg": "118e"
  },
@@ -924,7 +924,7 @@
  {
   "id": "16030:1384",
   "jp": "なるほどな。",
-  "en": "I see. But if you want to be like Zelphis, you've still got a lot of polishing to do.",
+  "en": "I see. But if you want to be like Zelphis, you've still got a long way to go.",
   "ctx": "#10",
   "msg": "13f2"
  },
@@ -973,7 +973,7 @@
  {
   "id": "16030:145f",
   "jp": "じゃ、腕を上げるためにも装備は",
-  "en": "Then you'll need perfect gear, to help you get better.",
+  "en": "Then you'll want the best gear you can get for all that training.",
   "ctx": "#10",
   "msg": "14a1"
  },

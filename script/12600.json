@@ -184,7 +184,7 @@
  {
   "id": "12600:0406",
   "jp": "!2職人さんが作れるアイテムは",
-  "en": "Buy books on weapons and items at the old bookshop, and our craftsmen can make more items.",
+  "en": "Buy books on weapons and items at the old bookshop, and our craftsmen will learn to make more kinds of items.",
   "ctx": "#10",
   "msg": "046b"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12600:0d93",
   "jp": "!2アイテムは、武器と違って利益が",
-  "en": "Items make less profit than weapons, but lots of people want them, so keep some made.",
+  "en": "Items make less profit than weapons, but lots of people want them, so I think it's worth making some ahead of time.",
   "ctx": "#10",
   "msg": "0e04"
  },
@@ -646,7 +646,7 @@
  {
   "id": "12600:0e10",
   "jp": "特に薬はどんな人にとっても",
-  "en": "Medicine especially is something everybody needs, so try not to ever run out.",
+  "en": "Especially medicine! Everybody needs it, so try to always keep some in stock.",
   "ctx": "#10",
   "msg": "0e77"
  },
@@ -702,7 +702,7 @@
  {
   "id": "12600:0f45",
   "jp": "お客さんを呼ぶためには、",
-  "en": "To bring in customers, first, stock good products. Sell them at fair prices. And make the shop an easy place to walk into.",
+  "en": "To bring in customers, first, stock good products. Sell them at fair prices. And make the shop look inviting.",
   "ctx": "#10",
   "msg": "0fe0"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "12600:1f15",
   "jp": "人気商品を上手く作り出せれば、",
-  "en": "If you succeed in making a popular product, sales will rise above the usual.",
+  "en": "If you succeed in making a popular product, you can expect higher sales than usual.",
   "ctx": "#10",
   "msg": "1f72"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "12600:1ff4",
   "jp": "交易商で買うことの出来る絵や",
-  "en": "A picture or a potted plant from the trader may also draw customers in.",
+  "en": "Certain pictures and potted plants sold by the trader also have the power to draw customers.",
   "ctx": "#10",
   "msg": "2059"
  },
@@ -1829,7 +1829,7 @@
  {
   "id": "12600:2713",
   "jp": "できればこの平和な状態が",
-  "en": "I would be most grateful if this peace could go on forever, if at all possible.",
+  "en": "I would be most grateful if this peace could last forever.",
   "ctx": "#10",
   "msg": "2770"
  },
@@ -1941,7 +1941,7 @@
  {
   "id": "12600:2949",
   "jp": "!2クリフ様が遺跡探索に熱心だった",
-  "en": "It seems Cliff-sama explored ruins so keenly to prove that the Tower exists.",
+  "en": "It seems Cliff-sama explored ruins so keenly in order to learn whether the Tower truly existed.",
   "ctx": "#10",
   "msg": "29b0"
  },
@@ -2025,7 +2025,7 @@
  {
   "id": "12600:2b06",
   "jp": "ま、盗掘連中が後をたたぬはず",
-  "en": "Small wonder there is no end of looters.",
+  "en": "Small wonder there is no end of tomb robbers.",
   "ctx": "#10",
   "msg": "2b36"
  },
@@ -2074,7 +2074,7 @@
  {
   "id": "12600:2bf4",
   "jp": "自信をもっていいのではない",
-  "en": "I daresay you may have confidence in yourself.",
+  "en": "I daresay you have every reason to be confident.",
   "ctx": "#10",
   "msg": "2c24"
  },
@@ -2277,7 +2277,7 @@
  {
   "id": "12600:3058",
   "jp": "今後の経営の参考に購入して",
-  "en": "Why not buy it, as a guide to running the shop from now on?",
+  "en": "Why not buy it as a guide to running the shop?",
   "ctx": "#10",
   "msg": "3092"
  },
@@ -2424,7 +2424,7 @@
  {
   "id": "12600:33b3",
   "jp": "借金ができてから、お父さん無茶",
-  "en": "Father worked much too hard after we got into debt. And then he ruined his health...",
+  "en": "Father worked much too hard after we got into debt. That's how he got so sick...",
   "ctx": "#10",
   "msg": "3414"
  },
@@ -3010,7 +3010,7 @@
  {
   "id": "12600:3f41",
   "jp": "大砂海の古代アメリカ遺跡を探検",
-  "en": "In the ancient America ruins of the Great Sand Sea, I dug up this very tome!",
+  "en": "Exploring the ruins of ancient America in the Great Sand Sea, I dug up this very tome!",
   "ctx": "#10",
   "msg": "3f9a"
  },
@@ -3365,7 +3365,7 @@
  {
   "id": "12600:45a7",
   "jp": "これがホントの",
-  "en": "Now those are what you call real \"fossil gags\"! Thank you, you've been a lovely crowd...!",
+  "en": "And that's what I call digging up old material! Thank you, you've been a lovely crowd...!",
   "ctx": "#10",
   "msg": "45f6"
  },
@@ -3421,7 +3421,7 @@
  {
   "id": "12600:4691",
   "jp": "今回はわしの負けじゃが、",
-  "en": "You win this time, but next time I'll make you give up with even better material!",
+  "en": "You win this round, but next time I'll have you crying uncle with even better material!",
   "ctx": "#10",
   "msg": "46f4"
  },
@@ -3801,7 +3801,7 @@
  {
   "id": "12600:4f02",
   "jp": "うまみが足りない！",
-  "en": "It lacks umami! You've grown complacent! Shirou!",
+  "en": "It lacks umami! You've grown complacent, Shiro!",
   "ctx": "#10",
   "msg": "4f32"
  },
@@ -3822,7 +3822,7 @@
  {
   "id": "12600:4f58",
   "jp": "シロウってだれじゃ？",
-  "en": "Who's Shirou?",
+  "en": "Who's Shiro?",
   "ctx": "#10",
   "msg": "4f6f"
  },
@@ -3917,31 +3917,31 @@
  {
   "id": "12600:5606",
   "jp": "となりの家にカコイが",
-  "en": "My neighbor's new fence is up!",
+  "en": "Next door's put up a fence!",
   "ctx": "#10"
  },
  {
   "id": "12600:5623",
   "jp": "出来たってね！",
-  "en": "I'd tell you what I think...",
+  "en": "Do I like it, you ask?",
   "ctx": "#10"
  },
  {
   "id": "12600:563a",
   "jp": "ヘー！！",
-  "en": "But no of-fence!!",
+  "en": "I'm on the fence!!",
   "ctx": "#10"
  },
  {
   "id": "12600:564c",
   "jp": "メガネにはメガネーんです！",
-  "en": "New glasses? Spec-tacular!",
+  "en": "I love glasses! Spec-tacular!",
   "ctx": "#10"
  },
  {
   "id": "12600:5670",
   "jp": "フトンがフっトンだ！",
-  "en": "Futon blew off! Bed and gone!",
+  "en": "My futon blew away! Now it's an air mattress!",
   "ctx": "#10"
  },
  {
@@ -3971,19 +3971,19 @@
  {
   "id": "12600:570b",
   "jp": "鏡を蚊が見てる",
-  "en": "Itch a mosquito in my mirror!",
+  "en": "A mosquito at the mirror! How vein!",
   "ctx": "#10"
  },
  {
   "id": "12600:5723",
   "jp": "剣とハルバード",
-  "en": "A sword AND a Halberd?",
+  "en": "Why wave that Halberd about?",
   "ctx": "#10"
  },
  {
   "id": "12600:573b",
   "jp": "ドライセンっちゅーのや",
-  "en": "For what Draisen, I ask you!?",
+  "en": "'Cause I'm Draisen the roof!",
   "ctx": "#10"
  },
  {
@@ -4001,25 +4001,25 @@
  {
   "id": "12600:579a",
   "jp": "月曜こそヘマはふマンデぇ。",
-  "en": "Monday's blunders? Mon-dane!",
+  "en": "Monday again? It's Moan-day!",
   "ctx": "#10"
  },
  {
   "id": "12600:57be",
   "jp": "もう火曜なのにアイツはまだ",
-  "en": "It's Tuesday and he's still",
+  "en": "Back in two days, he told me.",
   "ctx": "#10"
  },
  {
   "id": "12600:57e1",
   "jp": "帰ってこないのカヨ～ウ。",
-  "en": "not back. Did he Tues his way?",
+  "en": "I thought he meant Tuesday!",
   "ctx": "#10"
  },
  {
   "id": "12600:5803",
   "jp": "水曜はメロンがやスイヨウ～。",
-  "en": "Melons are cheap on Wednesday, so wed there. You cantaloupe!",
+  "en": "When's the day for cheap melons? Why, When's-day!",
   "ctx": "#10"
  },
  {
@@ -4043,13 +4043,13 @@
  {
   "id": "12600:588c",
   "jp": "土曜は一番下の娘にドウヨウを",
-  "en": "On Saturday my youngest girl",
+  "en": "When do I sit my little girl",
   "ctx": "#10"
  },
  {
   "id": "12600:58b1",
   "jp": "聞かせてやるんじゃ～。",
-  "en": "sat-a-day for nursery rhymes!",
+  "en": "down for rhymes? Sat-her-day!",
   "ctx": "#10"
  },
  {
@@ -4061,7 +4061,7 @@
  {
   "id": "12600:58f6",
   "jp": "ビーフ銘菓（ピースメーカー）",
-  "en": "Then send for the Peacemaker!",
+  "en": "Peacemaker? Nah, Beefmaker!",
   "ctx": "#10"
  },
  {
@@ -4073,13 +4073,13 @@
  {
   "id": "12600:5940",
   "jp": "この刀おまえのか？",
-  "en": "Is this sword yours?",
+  "en": "Whose sword is this?",
   "ctx": "#10"
  },
  {
   "id": "12600:595b",
   "jp": "シラヌイ（知らない）",
-  "en": "That Shiranui-sance? Not mine!",
+  "en": "Shiranui? Sure wish I knew!",
   "ctx": "#10"
  }
 ]

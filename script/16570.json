@@ -184,7 +184,7 @@
  {
   "id": "16570:042c",
   "jp": "あの未開の地か…",
-  "en": "That untamed place... Well, I guess any kinda monster could be living out there and it wouldn't be strange.",
+  "en": "That untamed place... Well, yeah, I wouldn't be surprised to find any kinda monster out there.",
   "ctx": "#10",
   "msg": "0498"
  },
@@ -254,7 +254,7 @@
  {
   "id": "16570:0549",
   "jp": "ダーラントとデスピナの開戦も",
-  "en": "And with war between Daland and Despina getting close, what better way to make your name as a mercenary than slaying a dragon, don't you think?",
+  "en": "And with war between Daland and Despina getting close, what better way to make your name as a mercenary than slaying a dragon?",
   "ctx": "#10",
   "msg": "05e4"
  },
@@ -485,7 +485,7 @@
  {
   "id": "16570:094d",
   "jp": "ゼルフィスを、",
-  "en": "Then I'll just have to surpass Zelphis.",
+  "en": "Fine, then. I'm gonna surpass Zelphis.",
   "ctx": "#10",
   "msg": "097f"
  },

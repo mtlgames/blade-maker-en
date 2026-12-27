@@ -198,7 +198,7 @@
  {
   "id": "15500:07b4",
   "jp": "でも荒らした様子もないし、",
-  "en": "But the place isn't torn up and the items are still here, so it doesn't look like a digger.",
+  "en": "But the place isn't torn up and the items are still here. Guess it wasn't a digger.",
   "ctx": "#10",
   "msg": "081b"
  },
@@ -653,7 +653,7 @@
  {
   "id": "15500:1023",
   "jp": "愚か者が…",
-  "en": "Fool... Receive your punishment from the messenger of the forebears.",
+  "en": "Fool... Receive your punishment from the messenger of our forebears.",
   "ctx": "#10",
   "msg": "1062"
  },
@@ -709,7 +709,7 @@
  {
   "id": "15500:122f",
   "jp": "なにが先人の使いだか。",
-  "en": "Messenger of the forebears, my foot. It's just a spirit summoned by a trap.",
+  "en": "Messenger of your forebears, my foot. It's just a spirit summoned by a trap.",
   "ctx": "#10",
   "msg": "1284"
  },

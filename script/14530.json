@@ -30,7 +30,7 @@
  {
   "id": "14530:0120",
   "jp": "まだきちんと確かめたわけでは",
-  "en": "I haven't made properly sure of it yet, but I might be able to find a way to call back your soul.",
+  "en": "I haven't made certain of it yet, but I might be able to find a way to call back your soul.",
   "ctx": "#10",
   "msg": "0194"
  },
@@ -58,7 +58,7 @@
  {
   "id": "14530:01a0",
   "jp": "この間の仕事でね。",
-  "en": "It was on that job the other day. I got hold of something like a clue.",
+  "en": "It was on that job the other day. I found what might be a clue.",
   "ctx": "#10",
   "msg": "01ef"
  },
@@ -156,7 +156,7 @@
  {
   "id": "14530:0558",
   "jp": "ひょっとして、またあの連中に…",
-  "en": "Could it be those people again...?",
+  "en": "Could those people have gotten to him again...?",
   "ctx": "#10",
   "msg": "0579"
  },
@@ -240,7 +240,7 @@
  {
   "id": "14530:0728",
   "jp": "一体どういう依頼なんです？",
-  "en": "What sort of job is this, to call me out to a place like this?",
+  "en": "What sort of job is it? Why call me out to a place like this?",
   "ctx": "#10",
   "msg": "0766"
  },
@@ -415,7 +415,7 @@
  {
   "id": "14530:0a30",
   "jp": "迷惑かもしれんがあんたしか",
-  "en": "Might be a bother to you, but you were all I could think of.",
+  "en": "Might be a bother to you, but I couldn't think of anybody else.",
   "ctx": "#10",
   "msg": "0a6c"
  },
@@ -660,7 +660,7 @@
  {
   "id": "14530:0f29",
   "jp": "仕方ねえさ。",
-  "en": "No wonder. This place is full of grudges. They're from all the folks he hacked to pieces.",
+  "en": "No wonder. This place is thick with hate. The hate of all the folks he hacked to pieces.",
   "ctx": "#10",
   "msg": "0f8f"
  },
@@ -940,7 +940,7 @@
  {
   "id": "14530:13bf",
   "jp": "奴のいる場所は、",
-  "en": "He's down below these ruins. Some more of my kind might show up, so let's take it careful.",
+  "en": "He's down below these ruins. Some more of my kind might show up, so let's watch our step.",
   "ctx": "#10",
   "msg": "1431"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "14530:1891",
   "jp": "今のも、エッジさんと同じ様な",
-  "en": "Were those also people in the same state as Edge-san, I wonder...?",
+  "en": "Those just now... Were they people like Edge-san, too, I wonder...?",
   "ctx": "#10",
   "msg": "18cd"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "14530:1d86",
   "jp": "一体なにものなのです、",
-  "en": "What in the world are you?",
+  "en": "Who in the world are you?",
   "ctx": "#10",
   "msg": "1db2"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "14530:20f7",
   "jp": "元々は魔法の研究をしていたのだが、",
-  "en": "Originally I was researching magic, but as I looked into the workings of life, I became quite engrossed. I have been at that research ever since.",
+  "en": "Originally I was researching magic, but as I looked into the workings of life, I became quite engrossed. I have pursued it ever since.",
   "ctx": "#30",
   "msg": "218b"
  },
@@ -1787,7 +1787,7 @@
  {
   "id": "14530:2582",
   "jp": "本来なら人の身体に移すべきなのだろうが、",
-  "en": "Properly, one ought to move them into a human body, I suppose, but I have no wish to use living humans in experiments. So I used monsters. They are quite sturdily made, which is convenient.",
+  "en": "Ideally the transfer would be into a human body, I suppose, but I have no wish to use living humans in experiments. So I used monsters. They are quite sturdily made, which is convenient.",
   "ctx": "#30",
   "msg": "265c"
  },
@@ -1850,7 +1850,7 @@
  {
   "id": "14530:26dc",
   "jp": "移すって何を？",
-  "en": "Move them? Move what?",
+  "en": "Transfer? Transfer what?",
   "ctx": "#30",
   "msg": "26ed"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "14530:2711",
   "jp": "解りやすく言えば『魂』だな。",
-  "en": "To put it simply, the \"soul.\"",
+  "en": "To put it simply, the 'soul.'",
   "ctx": "#30",
   "msg": "2730"
  },
@@ -1976,7 +1976,7 @@
  {
   "id": "14530:297a",
   "jp": "それは、元の姿で",
-  "en": "Do you mean they would come back to life just as they used to be?",
+  "en": "Do you mean they would come back to life in their original form?",
   "ctx": "#30",
   "msg": "29b4"
  },
@@ -2151,7 +2151,7 @@
  {
   "id": "14530:2c7c",
   "jp": "交換条件さ。",
-  "en": "A bargain. I, for my part, do not want my research disturbed. It would be a nuisance to have you helping Edge and the like and meddling with me.",
+  "en": "A bargain. I, for my part, do not want my research disturbed. It would be a nuisance if you helped the likes of Edge to meddle in it.",
   "ctx": "#30",
   "msg": "2d08"
  },
@@ -2179,7 +2179,7 @@
  {
   "id": "14530:2d14",
   "jp": "おとなしくしていてもらえるなら、",
-  "en": "If you will be good enough to keep quiet, I shall grant your wish by way of thanks.",
+  "en": "If you will be good enough to stay out of it, I shall grant your wish by way of thanks.",
   "ctx": "#30",
   "msg": "2d64"
  },

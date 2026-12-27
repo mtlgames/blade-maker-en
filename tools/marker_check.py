@@ -146,6 +146,8 @@ def export(path):
             kind = f"choice{wide[r['id']]}"
         jp = visible(r['jp'], True)
         en = visible(english.get(r['id'], ''), False)
+        if kind == 'detail':  # no breaks stored: units.expand pads each row, the game wraps every DETAIL letters
+            en = r'\n'.join(en[i:i + units.DETAIL] for i in range(0, len(en), units.DETAIL))
         if kind in HELP:
             limit = helps[r['id']]
             limits.append(f"{r['id']}\t{limit}")

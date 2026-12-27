@@ -146,7 +146,7 @@
  {
   "id": "13020:0488",
   "jp": "頭を潰しても、",
-  "en": "You can crush the head, but evil doesn't die so easily.",
+  "en": "Turns out evil doesn't fall so easily, even when you cut off its head.",
   "ctx": "#10",
   "msg": "04c0"
  },
@@ -475,7 +475,7 @@
  {
   "id": "13020:0a31",
   "jp": "じゃ、",
-  "en": "Okay, then I guess I'll take you up on that advice.",
+  "en": "Okay, guess I'll take your advice, then.",
   "ctx": "#10",
   "msg": "0a5f"
  },
@@ -559,7 +559,7 @@
  {
   "id": "13020:0bfe",
   "jp": "ありがと、まけてくれて。",
-  "en": "Thanks for the discount! Go cheap on me again, yeah?",
+  "en": "Thanks for the discount! Cut me a deal next time too, yeah?",
   "ctx": "#10",
   "msg": "0c32"
  },
@@ -580,7 +580,7 @@
  {
   "id": "13020:0c70",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
+  "en": "Hmm, well, I guess that's fair. I'll be back, so gimme a better price next time!",
   "ctx": "#10",
   "msg": "0cb4"
  },
@@ -657,7 +657,7 @@
  {
   "id": "13020:0e03",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
+  "en": "Awww, you don't have what I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "0e43"
  },

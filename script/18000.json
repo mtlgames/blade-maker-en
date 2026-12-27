@@ -128,7 +128,7 @@
  {
   "id": "18000:0479",
   "jp": "ありがとうございます！",
-  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
+  "en": "Thank you so much! You really are a lifesaver, letting me have it so cheaply!!",
   "ctx": "#10",
   "msg": "04d4"
  },
@@ -462,7 +462,7 @@
  {
   "id": "18000:0c02",
   "jp": "フォードの後ろ姿に",
-  "en": "You were gawking at Ford's back as he left, weren't you?",
+  "en": "You were gawking at Ford as he walked away, weren't you?",
   "ctx": "#10",
   "msg": "0c30"
  },
@@ -686,7 +686,7 @@
  {
   "id": "18000:0fd6",
   "jp": "はは、ごめん。",
-  "en": "Haha, sorry. I got lost in Ford-san's hair, that's all.",
+  "en": "Haha, sorry. I just couldn't take my eyes off Ford-san's hair.",
   "ctx": "#10",
   "msg": "101d"
  },

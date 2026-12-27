@@ -156,7 +156,7 @@
  {
   "id": "12300:042f",
   "jp": "ああ、アレフ様に会って頂こうと",
-  "en": "Ah, I thought I would have him meet Alef-sama.",
+  "en": "Ah, I thought I would introduce him to Alef-sama.",
   "ctx": "#10",
   "msg": "0463"
  },
@@ -191,7 +191,7 @@
  {
   "id": "12300:0563",
   "jp": "フィンの街で武器職人をやって",
-  "en": "He was a weaponsmith in the town of Fin, but one thing and another happened, and so he has come here.",
+  "en": "He was a weaponsmith in the town of Fin, but one thing led to another, and so he has come here.",
   "ctx": "#10",
   "msg": "05ca"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12300:062f",
   "jp": "いろいろ…",
-  "en": "One thing and another... Well, my shop went under, is what. Still, a man needs money to get by, so I came all the way out to Daland.",
+  "en": "One thing led to another... Well, my shop went under, is what. Still, a man needs money to get by, so I came all the way out to Daland.",
   "ctx": "#30",
   "msg": "06bb"
  },
@@ -324,7 +324,7 @@
  {
   "id": "12300:084e",
   "jp": "そういうことです。",
-  "en": "That's about it. I shouldn't be the one to say it, but I've put food on the table as a weaponsmith for over thirty years now, so I do know my trade.",
+  "en": "That's about it. I don't mean to brag, but I've put food on the table as a weaponsmith for over 30 years now, so I do know my trade.",
   "ctx": "#30",
   "msg": "08ea"
  },
@@ -553,7 +553,7 @@
  {
   "id": "12300:0cfe",
   "jp": "彼には今までの仕事で得た顧客がいます。",
-  "en": "He has customers of his own, won through his work until now. Once they learn that he has started working here, we stand to gain those customers.",
+  "en": "He has built up a clientele of his own over the years. Once they learn that he has started working here, we stand to gain those customers.",
   "ctx": "#30",
   "msg": "0d7d"
  },
@@ -616,7 +616,7 @@
  {
   "id": "12300:0e36",
   "jp": "わかった。",
-  "en": "All right. If you'll go that far for him, Reuter, he can work for us.",
+  "en": "All right. If you speak that highly of him, Reuter, he can work for us.",
   "ctx": "#30",
   "msg": "0e87"
  },
@@ -693,7 +693,7 @@
  {
   "id": "12300:10f6",
   "jp": "おじいちゃんがあれだけ言うん",
-  "en": "If Grandpa goes on about him that much, he must be a really amazing smith, that man!",
+  "en": "If Grandpa praises him that much, he must be a really amazing smith!",
   "ctx": "#10",
   "msg": "1153"
  },

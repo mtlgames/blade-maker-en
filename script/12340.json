@@ -184,7 +184,7 @@
  {
   "id": "12340:0495",
   "jp": "そうです。",
-  "en": "That's right! Drink this and any injury will heal, and even terrible fatigue will be blown away in one go!",
+  "en": "That's right! Drink this and any injury will heal, and even terrible fatigue will vanish in a flash!",
   "ctx": "#30",
   "msg": "04f6"
  },
@@ -371,7 +371,7 @@
  {
   "id": "12340:0871",
   "jp": "私、薬って苦手なの、ゴメンね。",
-  "en": "I'm no good with medicine. Sorry!",
+  "en": "I can't stand medicine. Sorry!",
   "ctx": "#30",
   "msg": "0892"
  },
@@ -441,7 +441,7 @@
  {
   "id": "12340:09e9",
   "jp": "ち、ちょっと、なに言い出すのよ。",
-  "en": "H-hey, what are you saying!? By rights you're the one who should drink it, Alef!",
+  "en": "H-hey, what are you saying!? If anybody should drink it, it's you, Alef!",
   "ctx": "#30",
   "msg": "0a4e"
  },
@@ -490,7 +490,7 @@
  {
   "id": "12340:0ad2",
   "jp": "だったらなんで私に振るのよ。",
-  "en": "Then why pass it to me?",
+  "en": "Then why are you making ME try it?",
   "ctx": "#30",
   "msg": "0af1"
  },
@@ -693,7 +693,7 @@
  {
   "id": "12340:0fed",
   "jp": "ふにゃ～～～。",
-  "en": "Funyaaaaah...",
+  "en": "Fwaaaaah...",
   "ctx": "#30",
   "msg": "0ffe"
  },
@@ -924,7 +924,7 @@
  {
   "id": "12340:13ab",
   "jp": "しばらくの間、アルテアに新薬の",
-  "en": "I can't let Althea develop any new medicines for a while...",
+  "en": "I'd better keep Althea from developing any new medicines for a while...",
   "ctx": "#30",
   "msg": "13eb"
  },

@@ -408,7 +408,7 @@
  {
   "id": "13500:08f6",
   "jp": "ふむ…",
-  "en": "Hmm... Well, y'see, about two months back, a shady-looking bunch settled in up around the old closed mine.",
+  "en": "Hmm... Well, y'see, about two months back, a shady-looking bunch settled in up around the abandoned mine.",
   "ctx": "#10",
   "msg": "0966"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "13500:19b6",
   "jp": "武鉄鉱っていう鉱石だ。",
-  "en": "It's an ore called Black Ore. There's a vein of it here.",
+  "en": "It's called Black Ore. There's a vein of it here.",
   "ctx": "#10",
   "msg": "19f2"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "13500:1c49",
   "jp": "大変だぁ！！！",
-  "en": "We got troubllle!!!",
+  "en": "We got trouuuble!!!",
   "ctx": "#10",
   "msg": "1c5a"
  },
@@ -1619,7 +1619,7 @@
  {
   "id": "13500:252f",
   "jp": "いや、",
-  "en": "Aye, but I never thought you'd go that far all on your own.",
+  "en": "Aye, but I never thought you'd pull it off all on your own.",
   "ctx": "#10",
   "msg": "257a"
  },

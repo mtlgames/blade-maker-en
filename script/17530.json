@@ -37,7 +37,7 @@
  {
   "id": "17530:019c",
   "jp": "前の仕事の続きだ。",
-  "en": "A continuation of the last job.",
+  "en": "There is more to the last job.",
   "ctx": "#10",
   "msg": "01b1"
  },
@@ -51,7 +51,7 @@
  {
   "id": "17530:01d9",
   "jp": "続き？",
-  "en": "A continuation?",
+  "en": "More?",
   "ctx": "#10",
   "msg": "01e2"
  },
@@ -373,7 +373,7 @@
  {
   "id": "17530:083c",
   "jp": "いや、ちょっと気になる",
-  "en": "Nothing. Something is just bothering me a little...",
+  "en": "Nothing. Just something that troubles me...",
   "ctx": "#10",
   "msg": "0868"
  },
@@ -492,7 +492,7 @@
  {
   "id": "17530:0a2e",
   "jp": "もう後戻りはできやしねえ。",
-  "en": "There's no turning back now. All you can do is keep going, as far as it takes you.",
+  "en": "There's no turning back now. All you can do is keep going, right to the bitter end.",
   "ctx": "#10",
   "msg": "0a81"
  },
@@ -1087,7 +1087,7 @@
  {
   "id": "17530:1962",
   "jp": "かまわん、道具としては有能だ。",
-  "en": "Let him. He is an able tool. Until I sit upon the throne, I shall get all the use out of him I can.",
+  "en": "Let him. As a tool, he serves me well. Until I sit upon the throne, I shall get all the use out of him I can.",
   "ctx": "#10",
   "msg": "19c3"
  },

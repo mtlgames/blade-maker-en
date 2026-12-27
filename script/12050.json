@@ -177,7 +177,7 @@
  {
   "id": "12050:045f",
   "jp": "さっきロイターさんが来てな、",
-  "en": "Reuter-san was in here a while ago and told me about you. Said you'd likely be a lot of bother, so he asked me to see you right.",
+  "en": "Reuter-san was in here a while ago and told me about you. Said you'd likely be needing a favor or two, so he asked me to look out for you.",
   "ctx": "#10",
   "msg": "04ed"
  },
@@ -730,7 +730,7 @@
  {
   "id": "12050:0e31",
   "jp": "これでも安いくらいだろ。",
-  "en": "That's still on the cheap side. You'll only stick a price tag on it for three times that.",
+  "en": "That's still on the cheap side. You'll just slap a price tag on it for triple that anyway.",
   "ctx": "#10",
   "msg": "0e84"
  },
@@ -779,7 +779,7 @@
  {
   "id": "12050:0efc",
   "jp": "毎度あり～。",
-  "en": "Thaaanks, come again.",
+  "en": "Thanks, come again!",
   "ctx": "#10",
   "msg": "0f0b"
  },
@@ -919,7 +919,7 @@
  {
   "id": "12050:11ec",
   "jp": "発掘ぅ？",
-  "en": "Excavate? Tomb robbing, you mean!",
+  "en": "Excavaaate? Tomb robbing, you mean!",
   "ctx": "#30",
   "msg": "1212"
  },
@@ -940,7 +940,7 @@
  {
   "id": "12050:1238",
   "jp": "口は災いの元って知ってる？",
-  "en": "Ever heard that loose lips cause trouble?",
+  "en": "Ever heard what they say about loose lips?",
   "ctx": "#30",
   "msg": "1255"
  },
@@ -980,7 +980,7 @@
  {
   "id": "12050:135a",
   "jp": "!2なぁ、遺跡って旧文明のやつか？",
-  "en": "Say, are these old civilization ruins?",
+  "en": "Say, are these ruins from the old civilization?",
   "ctx": "#30",
   "msg": "137d"
  },
@@ -1064,7 +1064,7 @@
  {
   "id": "12050:14db",
   "jp": "人聞きの悪いこと言わないでくれる。",
-  "en": "Do you mind not making me sound like a crook? Sure, I don't have permission. But how am I supposed to get it from people who died over a thousand years ago?",
+  "en": "Do you mind not making me sound like a crook? Sure, I don't have permission. But how am I supposed to get it from people who died over 1,000 years ago?",
   "ctx": "#30",
   "msg": "1577"
  },

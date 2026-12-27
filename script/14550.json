@@ -184,7 +184,7 @@
  {
   "id": "14550:048b",
   "jp": "塔の所在について書かれた本は",
-  "en": "Have you no books about where the Tower stands?",
+  "en": "Are there any books that say where the Tower stands?",
   "ctx": "#10",
   "msg": "04c1"
  },
@@ -422,7 +422,7 @@
  {
   "id": "14550:088a",
   "jp": "悪いことは言わんから、",
-  "en": "Take my advice, and don't you go believing in a story like this either.",
+  "en": "Take my advice, and don't go believing in a tale like this yourself.",
   "ctx": "#10",
   "msg": "08e3"
  },
@@ -583,7 +583,7 @@
  {
   "id": "14550:0c88",
   "jp": "いいカンしてるね。",
-  "en": "Good instincts you've got.",
+  "en": "You've got good instincts.",
   "ctx": "#10",
   "msg": "0c9d"
  },
@@ -695,7 +695,7 @@
  {
   "id": "14550:0eb3",
   "jp": "さっきから私のことをつけて",
-  "en": "You have been following me for some time now. What exactly do you intend?",
+  "en": "You have been following me for some time now. What is it you want with me?",
   "ctx": "#10",
   "msg": "0f08"
  },
@@ -821,7 +821,7 @@
  {
   "id": "14550:10ee",
   "jp": "図星みたいだね。",
-  "en": "Bull's-eye, looks like.",
+  "en": "Looks like I hit the mark.",
   "ctx": "#10",
   "msg": "1101"
  },

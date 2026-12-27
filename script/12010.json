@@ -373,7 +373,7 @@
  {
   "id": "12010:0742",
   "jp": "ま、それで義理は果たせるしな。",
-  "en": "Well, that'll square things with him.",
+  "en": "Well, at least I'll have done my duty by him.",
   "ctx": "#10",
   "msg": "0763"
  },
@@ -485,7 +485,7 @@
  {
   "id": "12010:093d",
   "jp": "ベルダ、アロア様を奥へ。",
-  "en": "Velda, take Aroa-sama inside.",
+  "en": "Velda, take Aroa-sama to the back.",
   "ctx": "#10",
   "msg": "0958"
  },
@@ -548,7 +548,7 @@
  {
   "id": "12010:0bc2",
   "jp": "なんでも跡取りが戻ってきた",
-  "en": "I hear the heir has come home, hasn't he? Thought I'd just drop by and have a little look at his face.",
+  "en": "I hear the heir has come home, hasn't he? Thought I'd just drop by and get a look at him.",
   "ctx": "#10",
   "msg": "0c30"
  },
@@ -653,7 +653,7 @@
  {
   "id": "12010:0d69",
   "jp": "おぉ、挨拶がまだだったな。",
-  "en": "Oh, I haven't introduced myself yet, have I? I'm Barth, and I lend money for a living. I happen to have lent a little to your father, too, and that's the connection that brings me here.",
+  "en": "Oh, I haven't introduced myself yet, have I? I'm Barth, a moneylender. I happen to have lent your father a little something, too, and that's what brings me here.",
   "ctx": "#10",
   "msg": "0e1d"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "12010:1405",
   "jp": "親父らしいな。",
-  "en": "That's Dad for you. So, is there any prospect of paying it back?",
+  "en": "That's Dad for you. So, have we got any way to pay it back?",
   "ctx": "#10",
   "msg": "143d"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "12010:15e1",
   "jp": "バースはこの店に借金を返す力が",
-  "en": "Barth believes that this shop has the power to repay the debt.",
+  "en": "Barth believes that this shop can earn enough to repay the debt.",
   "ctx": "#10",
   "msg": "161d"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "12010:1821",
   "jp": "アロア様はまだ１１才、",
-  "en": "Aroa-sama is still only 11. She is far too young to manage a shop.",
+  "en": "Aroa-sama is still only eleven. She is far too young to manage a shop.",
   "ctx": "#10",
   "msg": "1870"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "12010:1ed6",
   "jp": "聞いちゃったのじゃないだろっ！",
-  "en": "Don't you 'heard about that' me! There's no telling what'd happen to you with a guy like him!",
+  "en": "Never mind 'You heard about that'! There's no telling what'd happen to you with a guy like him!",
   "ctx": "#10",
   "msg": "1f4c"
  },
@@ -1647,7 +1647,7 @@
  {
   "id": "12010:2009",
   "jp": "あのね、可哀想だと思ったの。",
-  "en": "Well, I felt sorry for you.",
+  "en": "Well, I just thought it'd be so sad.",
   "ctx": "#10",
   "msg": "2028"
  },
@@ -2025,7 +2025,7 @@
  {
   "id": "12010:263a",
   "jp": "…お前が犠牲になるのを黙って",
-  "en": "...Well, I can't just stand by and watch you be sacrificed.",
+  "en": "...Well, I can't just stand by and let you pay the price.",
   "ctx": "#10",
   "msg": "267e"
  },
@@ -2060,7 +2060,7 @@
  {
   "id": "12010:26d1",
   "jp": "夜逃げっていう手もある。",
-  "en": "There's always skipping town by night.",
+  "en": "We could always skip town in the night.",
   "ctx": "#10",
   "msg": "26ec"
  },
@@ -2186,7 +2186,7 @@
  {
   "id": "12010:28cd",
   "jp": "ふぅ………",
-  "en": "Phew...",
+  "en": "Haah...",
   "ctx": "#10",
   "msg": "28da"
  },
@@ -2298,7 +2298,7 @@
  {
   "id": "12010:2a92",
   "jp": "………;",
-  "en": "... Did he.",
+  "en": "... I see.",
   "ctx": "#10",
   "msg": "2aad"
  },
@@ -2375,7 +2375,7 @@
  {
   "id": "12010:2c54",
   "jp": "………ふぅ、",
-  "en": "...Phew. I'll just rest a little for now.",
+  "en": "...Haah. I'll just rest a little for now.",
   "ctx": "#10",
   "msg": "2c8a"
  },

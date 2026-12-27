@@ -58,7 +58,7 @@
  {
   "id": "17030:02a0",
   "jp": "………",
-  "en": "...It's good work.",
+  "en": "...It's a good trade.",
   "ctx": "#10",
   "msg": "02c0"
  },
@@ -93,7 +93,7 @@
  {
   "id": "17030:0315",
   "jp": "いい仕事をしていると言った",
-  "en": "I said, you do good work.",
+  "en": "I said, yours is a good trade.",
   "ctx": "#10",
   "msg": "0341"
  },
@@ -114,7 +114,7 @@
  {
   "id": "17030:0365",
   "jp": "いい仕事…ですか。",
-  "en": "Good work... you think so?",
+  "en": "A good trade... you think so?",
   "ctx": "#10",
   "msg": "037a"
  },

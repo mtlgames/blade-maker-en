@@ -106,7 +106,7 @@
  {
   "id": "12610:0438",
   "jp": "あこぎな店だな、今日は帰らせて",
-  "en": "What a grasping shop. I shall be leaving for today.",
+  "en": "Such extortion! I shall take my leave for today.",
   "ctx": "#10",
   "msg": "046a"
  },
@@ -455,7 +455,7 @@
  {
   "id": "12610:0dee",
   "jp": "失礼な店ね。",
-  "en": "What a rude shop.",
+  "en": "How rude!",
   "ctx": "#10",
   "msg": "0dfd"
  },
@@ -539,7 +539,7 @@
  {
   "id": "12610:0f6e",
   "jp": "それまでに、良い商品を揃えて",
-  "en": "Have some good products in stock for me by then.",
+  "en": "Have some good merchandise in for me by then.",
   "ctx": "#10",
   "msg": "0fa0"
  },
@@ -567,7 +567,7 @@
  {
   "id": "12610:0fed",
   "jp": "それまでに、良い商品を揃えて",
-  "en": "Have some good products in stock for me by then.",
+  "en": "Have some good merchandise in for me by then.",
   "ctx": "#10",
   "msg": "101f"
  },
@@ -859,7 +859,7 @@
  {
   "id": "12610:1b37",
   "jp": "………",
-  "en": "... You're a very young owner.",
+  "en": "... You're rather young to be the owner.",
   "ctx": "#10",
   "msg": "1b5d"
  },
@@ -957,7 +957,7 @@
  {
   "id": "12610:1d41",
   "jp": "冗談は相手を見て言うことだな。",
-  "en": "Choose who you joke with. At the wrong time and place, it could cost you your life.",
+  "en": "Watch who you joke with. At the wrong time and place, it could cost you your life.",
   "ctx": "#10",
   "msg": "1d9e"
  },
@@ -1055,7 +1055,7 @@
  {
   "id": "12610:1f33",
   "jp": "５月の末にまた来る。",
-  "en": "I'll be back at the end of May. If it's good, I'll buy.",
+  "en": "I'll be back at the end of May. If you have anything good, I'll buy it.",
   "ctx": "#10",
   "msg": "1f71"
  },
@@ -1124,7 +1124,7 @@
  {
   "id": "12610:232c",
   "jp": "クリフさんとはいろいろと懇意",
-  "en": "Cliff-san and I were on very good terms. I trust that you and I will continue the same way.",
+  "en": "Cliff-san and I were on very good terms. I trust you and I will get along just as well.",
   "ctx": "#10",
   "msg": "23a4"
  },
@@ -1173,7 +1173,7 @@
  {
   "id": "12610:2474",
   "jp": "確かに受け取りました。",
-  "en": "Received with thanks. If you have more good things, I will call again.",
+  "en": "Everything is in order. If you have anything else of interest, I will call again.",
   "ctx": "#10",
   "msg": "24c9"
  },
@@ -1613,7 +1613,7 @@
  {
   "id": "12610:301a",
   "jp": "ま、客を選ぶのも商売のやり方の",
-  "en": "Picking customers may be one way to do business, but judge their quality first, or you'll regret it someday.",
+  "en": "Maybe picking customers is one way to do business, but take a good look at who you're turning away, or you'll regret it someday.",
   "ctx": "#10",
   "msg": "30ac"
  },
@@ -1690,7 +1690,7 @@
  {
   "id": "12610:3196",
   "jp": "まぁいい、今日はあきらめるよ。",
-  "en": "Ah well. I'll give up today.",
+  "en": "Ah well. I'll leave it for today.",
   "ctx": "#10",
   "msg": "31b7"
  },
@@ -1801,7 +1801,7 @@
  {
   "id": "12610:36a9",
   "jp": "あんたが主人になっても、",
-  "en": "Even with you in charge, I plan to keep doing business with this shop. Good to meet you.",
+  "en": "New owner or not, I plan to keep doing business with this shop. Good to meet you.",
   "ctx": "#10",
   "msg": "370f"
  },
@@ -2129,7 +2129,7 @@
  {
   "id": "12610:3ff2",
   "jp": "どうしても手に入れたいものが",
-  "en": "There is something I must have at any cost. Whether this shop has it, I wonder...",
+  "en": "There is something I simply must have. Whether this shop has it, I wonder...",
   "ctx": "#10",
   "msg": "404d"
  },
@@ -2164,7 +2164,7 @@
  {
   "id": "12610:40e7",
   "jp": "あなたの店はなかなか良い物を",
-  "en": "Your shop keeps quite a good stock, I see. I will use it again if I have the chance.",
+  "en": "Your shop carries some rather fine goods, I see. Given the chance, I will shop here again.",
   "ctx": "#10",
   "msg": "4157"
  },

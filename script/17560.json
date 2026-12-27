@@ -37,7 +37,7 @@
  {
   "id": "17560:011e",
   "jp": "あんなものは知らない、",
-  "en": "I don't know that thing. I've never even seen it... I shouldn't have.",
+  "en": "I don't know that thing. I've never even seen it... I can't have.",
   "ctx": "#10",
   "msg": "0158"
  },
@@ -191,7 +191,7 @@
  {
   "id": "17560:0531",
   "jp": "俺を呼ぶのは何者か、",
-  "en": "Who it is that calls me, and what it is they call me for...",
+  "en": "Who is calling me, and to what end...",
   "ctx": "#10",
   "msg": "057a"
  },
@@ -219,7 +219,7 @@
  {
   "id": "17560:0630",
   "jp": "長いな…",
-  "en": "It's long...",
+  "en": "It's a long way...",
   "ctx": "#30",
   "msg": "063b"
  },
@@ -268,7 +268,7 @@
  {
   "id": "17560:0711",
   "jp": "求めるもの？",
-  "en": "What I seek? I have no such thing. Not anymore. There is nothing left to me now.",
+  "en": "What I seek? I no longer seek anything. There is nothing left to me now.",
   "ctx": "#30",
   "msg": "076c"
  },
@@ -296,7 +296,7 @@
  {
   "id": "17560:078e",
   "jp": "嘘だ。",
-  "en": "Lies. You are a great liar, Lasting.",
+  "en": "Lies. You are a liar through and through, Lasting.",
   "ctx": "#30",
   "msg": "07c0"
  },
@@ -639,7 +639,7 @@
  {
   "id": "17560:0e60",
   "jp": "準備は出来ましたか？",
-  "en": "Are you ready?",
+  "en": "Is everything ready?",
   "ctx": "#10",
   "msg": "0e77"
  },
@@ -821,7 +821,7 @@
  {
   "id": "17560:1267",
   "jp": "全て、壊れてしまえ。",
-  "en": "Let everything break. Until nothing is left, until all of it is beyond repair.",
+  "en": "Let it all fall to ruin. Until nothing is left, until it is utterly destroyed.",
   "ctx": "#30",
   "msg": "12a5"
  },
@@ -884,7 +884,7 @@
  {
   "id": "17560:136f",
   "jp": "自分を必要としない世界など、",
-  "en": "A world that does not need you is of no use to you.",
+  "en": "You have no need of a world that does not need you.",
   "ctx": "#30",
   "msg": "13b1"
  },
@@ -912,7 +912,7 @@
  {
   "id": "17560:13fe",
   "jp": "ああ、こんな世界など全て塵に変えてやる。",
-  "en": "Yes. I'll turn this whole world to dust. Completely, with nothing left.",
+  "en": "Yes. I'll turn this whole world to dust. Leave nothing behind. Nothing at all.",
   "ctx": "#30",
   "msg": "144a"
  },

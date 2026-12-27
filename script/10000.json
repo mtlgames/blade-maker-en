@@ -23,7 +23,7 @@
  {
   "id": "10000:0135",
   "jp": "一日あたりの来客数はもっとも@多かった時で#70H093人#10でした。",
-  "en": "The most customers we had in a single day was {#70}{H093}{#10}.",
+  "en": "Our highest daily customer count was {#70}{H093}{#10}.",
   "ctx": "#10",
   "msg": "0175"
  },

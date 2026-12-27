@@ -184,7 +184,7 @@
  {
   "id": "15520:03b0",
   "jp": "場所はこれから案内する。",
-  "en": "I'll take you there. It's some ruins that got found just lately. There's a chance a metal called Orihalcon is still down in the basement, and I want you to go get it.",
+  "en": "I'll take you there. It's some ruins they only just found. There's a chance a metal called Orihalcon is still down below, and I want you to go get it.",
   "ctx": "#10",
   "msg": "047c"
  },
@@ -471,7 +471,7 @@
  {
   "id": "15520:09bc",
   "jp": "でも、それだけに面白いものが",
-  "en": "But that means there might be something good in here. I'll get my hopes up.",
+  "en": "But that means there might be something good in here. Now I'm looking forward to it.",
   "ctx": "#10",
   "msg": "0a0b"
  },
@@ -506,7 +506,7 @@
  {
   "id": "15520:0bf8",
   "jp": "一体どこにあるんだろ、",
-  "en": "Where the heck is it, this Orihalcon? I'm worn out already.",
+  "en": "Where the heck is this Orihalcon? I'm worn out already.",
   "ctx": "#10",
   "msg": "0c51"
  },
@@ -870,7 +870,7 @@
  {
   "id": "15520:14a8",
   "jp": "うーん、返事はいいんだけどなぁ。",
-  "en": "Hmmm, you do give a nice answer. It's times like this that not speaking the same language is a pain.",
+  "en": "Hmmm, you sure answer like you mean it. It's times like this that not speaking the same language is a pain.",
   "ctx": "#30",
   "msg": "150d"
  },

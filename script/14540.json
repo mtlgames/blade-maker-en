@@ -9,7 +9,7 @@
  {
   "id": "14540:00bd",
   "jp": "神よ、私が望んでいることは、",
-  "en": "O God, is what I wish for a blasphemy against You?",
+  "en": "O God, is it blasphemy against You, this thing I wish for?",
   "ctx": "#10",
   "msg": "0103"
  },
@@ -142,7 +142,7 @@
  {
   "id": "14540:0340",
   "jp": "あの、おぞましい実験の",
-  "en": "There, where those ghastly experiments are being done, I will try once more to see what kind of thing it is that I am wishing for.",
+  "en": "There, where those ghastly experiments are being done, I will try once more to see what it truly is that I am wishing for.",
   "ctx": "#10",
   "msg": "03dd"
  },
@@ -422,7 +422,7 @@
  {
   "id": "14540:0a8d",
   "jp": "まぁ幸い記憶の方はこっちの方に移して",
-  "en": "Well, luckily I had moved my memories over to this side, which is how I am able to talk with you like this.",
+  "en": "Well, luckily I had moved my memories over here beforehand, which is how I am able to talk with you like this.",
   "ctx": "#30",
   "msg": "0af8"
  },
@@ -555,7 +555,7 @@
  {
   "id": "14540:0de8",
   "jp": "その失敗の",
-  "en": "I want you to clean up that failure for me.",
+  "en": "I want you to clean up after that failure for me.",
   "ctx": "#10",
   "msg": "0e16"
  },
@@ -716,7 +716,7 @@
  {
   "id": "14540:1089",
   "jp": "だがとりあえず、",
-  "en": "But first of all, nothing can begin until that failure is disposed of. Won't you see to it for me somehow?",
+  "en": "But for now, I can get nowhere until that failure is disposed of. Won't you see to it for me somehow?",
   "ctx": "#10",
   "msg": "1101"
  },
@@ -779,7 +779,7 @@
  {
   "id": "14540:1192",
   "jp": "じゃが、あんたも見ておくと",
-  "en": "And it may be as well for you to see it, too. To see just what sort of thing was born as a result of touching on a taboo.",
+  "en": "And it may be as well for you to see it, too. To see just what sort of thing was born from the breaking of a taboo.",
   "ctx": "#10",
   "msg": "121b"
  },
@@ -954,7 +954,7 @@
  {
   "id": "14540:170b",
   "jp": "よくやってくれた。",
-  "en": "Well done. I must say, though, it is quite something that you could defeat that.",
+  "en": "Well done. I must say, though, I am impressed. To think you could defeat that.",
   "ctx": "#10",
   "msg": "175a"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "14540:1f88",
   "jp": "興味が湧いたのと、",
-  "en": "Curiosity, and by way of thanks for cleaning up after me.",
+  "en": "Partly curiosity, and partly thanks for cleaning up after me.",
   "ctx": "#10",
   "msg": "1fc0"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "14540:21da",
   "jp": "あんたとの約束は",
-  "en": "It seems I won't be able to keep my promise to you. I have done you wrong.",
+  "en": "It seems I won't be able to keep my promise to you. I'm sorry about that.",
   "ctx": "#10",
   "msg": "222f"
  },

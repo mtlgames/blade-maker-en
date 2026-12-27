@@ -380,7 +380,7 @@
  {
   "id": "14500:072b",
   "jp": "せっかく財産全てをなげうって、",
-  "en": "And after I threw in my whole fortune and staked it on this dig!",
+  "en": "And after I staked my whole fortune on this dig!",
   "ctx": "#10",
   "msg": "0773"
  },
@@ -457,7 +457,7 @@
  {
   "id": "14500:08d3",
   "jp": "………",
-  "en": "... Your workplace is the temple in the cave, further in that way.",
+  "en": "... The job is at the temple, in the cave further on from here.",
   "ctx": "#10",
   "msg": "0918"
  },
@@ -744,7 +744,7 @@
  {
   "id": "14500:1045",
   "jp": "それじゃ、",
-  "en": "Well then, shall we start the cleaning?",
+  "en": "Well then, shall we do a little housecleaning?",
   "ctx": "#10",
   "msg": "1073"
  },
@@ -996,7 +996,7 @@
  {
   "id": "14500:17ab",
   "jp": "でもそのためにはお姉ちゃんが",
-  "en": "But for that, your big sister has to work hard, doesn't she? I didn't find any clues on this job, but I promise I'll find a way to put you back the way you were, Bezel.",
+  "en": "But for that, Onee-chan has to work hard, doesn't she? I didn't find any clues on this job, but I promise I'll find a way to get you back to how you were, Bezel.",
   "ctx": "#30",
   "msg": "1867"
  },

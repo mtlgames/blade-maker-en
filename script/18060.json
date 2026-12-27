@@ -37,7 +37,7 @@
  {
   "id": "18060:025a",
   "jp": "ええ。",
-  "en": "Yes. I'm grateful to you for introducing me to such a good job. Truly, thank you very much.",
+  "en": "Yes. I'm grateful to you for putting such a good job my way. Truly, thank you very much.",
   "ctx": "#10",
   "msg": "02c2"
  },
@@ -114,7 +114,7 @@
  {
   "id": "18060:0391",
   "jp": "うまいこと見つかるといいな。",
-  "en": "Hope you find something good.",
+  "en": "Hope you manage to find it.",
   "ctx": "#10",
   "msg": "03b0"
  },
@@ -170,7 +170,7 @@
  {
   "id": "18060:0496",
   "jp": "エルニアっていう危険地帯に",
-  "en": "It's fair pay, considering that we're going somewhere as dangerous as Elnia, but it is a good job, this one.",
+  "en": "The pay is only fair, considering we're off to somewhere as dangerous as Elnia, but it really is a good job.",
   "ctx": "#10",
   "msg": "050c"
  },
@@ -261,7 +261,7 @@
  {
   "id": "18060:0681",
   "jp": "ありがとうございます！",
-  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
+  "en": "Thank you so much! You really are a lifesaver, letting me have it so cheaply!!",
   "ctx": "#10",
   "msg": "06dc"
  },

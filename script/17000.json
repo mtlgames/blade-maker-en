@@ -233,7 +233,7 @@
  {
   "id": "17000:04cc",
   "jp": "グラードさんも引き取った",
-  "en": "Grad-san says he's making good money, too, passing the weapons he takes in on to adventurers.",
+  "en": "Grad-san says he's making good money, too, reselling those weapons to adventurers.",
   "ctx": "#10",
   "msg": "0523"
  },
@@ -602,7 +602,7 @@
  {
   "id": "17000:0d16",
   "jp": "お前も武器屋なら、",
-  "en": "If you run a weapon shop, take no interest in what does not concern you and think only of your trade. Idle prying can make people uncomfortable.",
+  "en": "You run a weapon shop. Keep your mind on your trade, not on what does not concern you. Idle prying can make people uncomfortable.",
   "ctx": "#10",
   "msg": "0db1"
  },
@@ -777,7 +777,7 @@
  {
   "id": "17000:10eb",
   "jp": "近衛師団の",
-  "en": "He was a commander in the Royal Guard! Isn't that something?",
+  "en": "He used to be the commander of the Royal Guard! Isn't that something?",
   "ctx": "#10",
   "msg": "112e"
  },
@@ -805,7 +805,7 @@
  {
   "id": "17000:1152",
   "jp": "団将…",
-  "en": "A commander... So what's a man like that doing here?",
+  "en": "The commander... So how does a man who rose that high end up an adventurer?",
   "ctx": "#10",
   "msg": "1182"
  },
@@ -847,7 +847,7 @@
  {
   "id": "17000:1201",
   "jp": "ま、いろいろあるんじゃないの。",
-  "en": "Well, there must be a story there. You know, some murky, stickyyy reason that folks like us could never understand.",
+  "en": "Well, there must be a story there. You know, some reaaally messy reason that folks like us could never understand.",
   "ctx": "#10",
   "msg": "127d"
  },

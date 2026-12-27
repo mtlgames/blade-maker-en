@@ -114,7 +114,7 @@
  {
   "id": "17510:0304",
   "jp": "確か、騎士の半分が爵位を",
-  "en": "Half the knights were to lose their rank, and they resisted.",
+  "en": "Half the knights were to be stripped of their titles, and they resisted, I believe.",
   "ctx": "#10",
   "msg": "0346"
  },
@@ -135,7 +135,7 @@
  {
   "id": "17510:036a",
   "jp": "それだけ知っていれば十分だ。",
-  "en": "That's all you need to know. Your job this time is to crush the head of that bunch.",
+  "en": "That's all you need to know. Your job this time is to take out their leader.",
   "ctx": "#10",
   "msg": "03c3"
  },
@@ -226,7 +226,7 @@
  {
   "id": "17510:0502",
   "jp": "質が落ちたものだな、騎士団も。",
-  "en": "So knights have sunk this low.",
+  "en": "So the knights aren't what they once were.",
   "ctx": "#10",
   "msg": "0523"
  },
@@ -415,7 +415,7 @@
  {
   "id": "17510:0856",
   "jp": "そうだ。",
-  "en": "Right. He's a man with a strong sense of duty, and he wishes to settle this affair by his own hand, somehow or other.",
+  "en": "Right. He's a man with a strong sense of duty, and he's determined to settle this affair himself, one way or another.",
   "ctx": "#10",
   "msg": "08d2"
  },
@@ -443,7 +443,7 @@
  {
   "id": "17510:08de",
   "jp": "だが、自分の手駒は今回の一件",
-  "en": "But his own pieces are no use to him in this particular affair. And so, out of everyone, Bask-sama has singled you out.",
+  "en": "But his own pawns are no use to him in this particular affair. And so, out of everyone, Bask-sama has singled you out.",
   "ctx": "#10",
   "msg": "0960"
  },
@@ -555,7 +555,7 @@
  {
   "id": "17510:0ad0",
   "jp": "元近衛師団の団将ならば",
-  "en": "If a former commander of the Royal Guard disposes of the rebels, the royal house's authority won't be tarnished.",
+  "en": "If the former commander of the Royal Guard disposes of the rebels, the royal house's authority won't be tarnished.",
   "ctx": "#10",
   "msg": "0b33"
  },
@@ -1122,7 +1122,7 @@
  {
   "id": "17510:166c",
   "jp": "本当に質が落ちたな、",
-  "en": "Knights today really have sunk low. Though it did make it easier to hold back.",
+  "en": "Knights today really aren't what they once were. Though it did make it easier to hold back.",
   "ctx": "#10",
   "msg": "16d2"
  },
@@ -1304,7 +1304,7 @@
  {
   "id": "17510:1b54",
   "jp": "この方はな、",
-  "en": "This man was once a commander of the Royal Guard in Daland.",
+  "en": "This man was once the commander of the Royal Guard in Daland.",
   "ctx": "#10",
   "msg": "1ba1"
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "17510:1c7d",
   "jp": "覚えている人間がいるとは",
-  "en": "I'm honored that anyone remembers. I thought old men were there to be forgotten.",
+  "en": "I'm honored that anyone remembers. I thought old men were soon forgotten.",
   "ctx": "#10",
   "msg": "1ce3"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "17510:1f51",
   "jp": "それが本当なら嬉しい話です。",
-  "en": "If that is true, I am delighted. With your strength added to ours, we shall be more solid than ever.",
+  "en": "If that is true, I am delighted. With your skill added to ours, we shall be stronger than ever.",
   "ctx": "#10",
   "msg": "1fae"
  },
@@ -1654,7 +1654,7 @@
  {
   "id": "17510:2120",
   "jp": "国の柱石たる騎士の数を減らし、",
-  "en": "It cut down its knights, the nation's very pillars, and coldly cast out even men of merit like you.",
+  "en": "It thinned the ranks of its knights, the nation's very pillars, and coldly cast out even men of merit like you.",
   "ctx": "#10",
   "msg": "217b"
  },
@@ -1675,7 +1675,7 @@
  {
   "id": "17510:2187",
   "jp": "百年に渡る帝国との戦争で",
-  "en": "The blood shed and the lives lost in a hundred years of war with the empire are being trampled and forgotten in this sham of a peace.",
+  "en": "The blood shed and the lives lost in 100 years of war with the empire are being trampled and forgotten in this sham of a peace.",
   "ctx": "#10",
   "msg": "220d"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "17510:2219",
   "jp": "我々は立たねばなりません。",
-  "en": "We must rise up. If we are to repay the souls of our forefathers, we must purge this country, and we must do it now!",
+  "en": "We must rise up. If we are to honor the souls of our forefathers, we must purge this country, and we must do it now!",
   "ctx": "#10",
   "msg": "228f"
  },

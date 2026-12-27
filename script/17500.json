@@ -100,7 +100,7 @@
  {
   "id": "17500:0254",
   "jp": "殺していいんだな。",
-  "en": "And I'm free to kill him.",
+  "en": "I'm free to kill him, then?",
   "ctx": "#10",
   "msg": "0269"
  },
@@ -282,7 +282,7 @@
  {
   "id": "17500:057d",
   "jp": "わからん。",
-  "en": "No idea. But the old man at the tavern is tied up with him somehow, that's certain. Try squeezing him a little.",
+  "en": "No idea. But the tavern owner is tied up with him somehow, that's certain. Try squeezing him a little.",
   "ctx": "#10",
   "msg": "05f1"
  },
@@ -436,7 +436,7 @@
  {
   "id": "17500:0888",
   "jp": "しかし、かつてのエリートも",
-  "en": "Still, once one of the elite, and now just another expendable. Time can be so very cruel...",
+  "en": "Still, once one of the elite, and now merely expendable. Time can be so very cruel...",
   "ctx": "#10",
   "msg": "08e9"
  },
@@ -681,7 +681,7 @@
  {
   "id": "17500:0e86",
   "jp": "喋るなら今のうちだ。",
-  "en": "Talk while you still can. You don't want to be regretting it once you can't move, do you?",
+  "en": "Talk while you still can. Once you can't move, it'll be too late for regrets.",
   "ctx": "#10",
   "msg": "0ed5"
  },
@@ -800,7 +800,7 @@
  {
   "id": "17500:10e9",
   "jp": "うだくだ喋ってる暇があったら",
-  "en": "If you have time to babble, come at me. You're good for nothing but violence, and I've no ears for anything you have to say!",
+  "en": "If you have time to babble, come at me. You're good for nothing but violence. I will not listen to a word you have to say!",
   "ctx": "#10",
   "msg": "1165"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "17500:197f",
   "jp": "二人は教会にいる！",
-  "en": "They're at the church! Please, save Rita! You have to save her!!",
+  "en": "They're at the church! Please, save Rita! You have to save Rita!!",
   "ctx": "#10",
   "msg": "19cc"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "17500:241b",
   "jp": "後から必ず行く。",
-  "en": "I'll come after you, I promise. So please...",
+  "en": "I'll follow you, I promise. So please...",
   "ctx": "#10",
   "msg": "2445"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "17500:25ce",
   "jp": "じゃあ、",
-  "en": "So that makes you the last of the assassins.",
+  "en": "So that makes you the last assassin they can send after me.",
   "ctx": "#10",
   "msg": "25fe"
  },
@@ -1990,7 +1990,7 @@
  {
   "id": "17500:2b1a",
   "jp": "ダグラスは、ダグラスは…",
-  "en": "Where's Douglas? Is Douglas...",
+  "en": "Is Douglas... Is Douglas...",
   "ctx": "#10",
   "msg": "2b35"
  },

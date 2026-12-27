@@ -135,7 +135,7 @@
  {
   "id": "12020:03ba",
   "jp": "だってそうなんでしょ。",
-  "en": "Well, you are, aren't you? Aroa told me. \"Onii-chan's going to take over the shop,\" she said.",
+  "en": "Well, you are, aren't you? Aroa told me. 'Onii-chan's going to take over the shop,' she said.",
   "ctx": "#10",
   "msg": "0428"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12020:04e2",
   "jp": "キミのこと",
-  "en": "Now, what would be a good thing to call you?",
+  "en": "Now, what should I call you?",
   "ctx": "#10",
   "msg": "0512"
  },
@@ -329,7 +329,7 @@
  {
   "id": "12020:0748",
   "jp": "ちょっと呼びづらいんだけど…",
-  "en": "It's kind of hard to say...",
+  "en": "I'd feel kind of funny calling you that...",
   "ctx": "#10",
   "msg": "0767"
  },
@@ -343,7 +343,7 @@
  {
   "id": "12020:078b",
   "jp": "ふぅ………",
-  "en": "Phew...",
+  "en": "Haah...",
   "ctx": "#10",
   "msg": "0798"
  },
@@ -448,7 +448,7 @@
  {
   "id": "12020:0934",
   "jp": "交易商には",
-  "en": "You'd better go and show your face at the trader's. We count on them for all sorts, like getting materials and selling weapons.",
+  "en": "You should stop by the trader's and say hello. We count on them for all sorts of things, like getting materials and selling weapons.",
   "ctx": "#10",
   "msg": "09b2"
  },
@@ -476,7 +476,7 @@
  {
   "id": "12020:09be",
   "jp": "明日からは店を開けるって",
-  "en": "Grandpa says we're opening up again from tomorrow. It's sure to get busy, so if you want to take it easy, now's your chance!",
+  "en": "Grandpa says we're reopening tomorrow. It's sure to get busy, so if you want to take it easy, now's your chance!",
   "ctx": "#10",
   "msg": "0a40"
  },
@@ -812,7 +812,7 @@
  {
   "id": "12020:1348",
   "jp": "仕方ねぇだろ。ウソがつけねえんだから。",
-  "en": "Can't help it. I ain't able to lie. Ya think I don't know this shop's about to go under?",
+  "en": "Can't help it. I ain't no good at lyin'. Ya think I don't know this shop's about to go under?",
   "ctx": "#30",
   "msg": "13b9"
  },
@@ -994,7 +994,7 @@
  {
   "id": "12020:17cf",
   "jp": "あはは、そうかも。",
-  "en": "Ahaha, maybe not! But now it looks like we can open the shop properly. It'll be busy from tomorrow. Think you can handle it?",
+  "en": "Ahaha, maybe not! But now it looks like we can open the shop properly. It'll be busy starting tomorrow. Think you can handle it?",
   "ctx": "#10",
   "msg": "185e"
  },
@@ -1054,7 +1054,7 @@
  {
   "id": "12020:1926",
   "jp": "!2大丈夫だよ。",
-  "en": "I'll be fine. I was made to help out in the shop ever since I was a kid. I'm a bit out of practice, but I'll manage somehow.",
+  "en": "I'll be fine. I had to help out in the shop when I was a kid. I'm a bit out of practice, but I'll manage somehow.",
   "ctx": "#10",
   "msg": "19b5"
  },
@@ -1096,7 +1096,7 @@
  {
   "id": "12020:19d9",
   "jp": "頼もしいこと",
-  "en": "Well, don't you sound dependable! Not that we could do with anything less.",
+  "en": "Well, don't you sound dependable! Good thing, too, or we'd be in trouble.",
   "ctx": "#10",
   "msg": "1a2c"
  },

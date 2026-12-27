@@ -161,7 +161,7 @@
  {
   "id": "12090:0447",
   "jp": "限りある日数で効率よく",
-  "en": "To earn efficiently in the limited days we have, we must win ourselves some big customers.",
+  "en": "To earn all we can in the few days we have, we must win ourselves some big customers.",
   "ctx": "#10",
   "msg": "04ad"
  },
@@ -196,7 +196,7 @@
  {
   "id": "12090:04d1",
   "jp": "そりゃそうだな。",
-  "en": "Makes sense. If we just scrape by on small sales to small customers, there'll never be enough time.",
+  "en": "Makes sense. If we just scrape by on small orders, there'll never be enough time.",
   "ctx": "#10",
   "msg": "053d"
  },
@@ -350,7 +350,7 @@
  {
   "id": "12090:0797",
   "jp": "でも、こっちの思惑通りに",
-  "en": "But are there really that many adventurers who'll go out and make a name just the way we want?",
+  "en": "But are there really that many adventurers who'll go out and make a name for themselves just the way we want?",
   "ctx": "#10",
   "msg": "07f0"
  },
@@ -714,7 +714,7 @@
  {
   "id": "12090:0e20",
   "jp": "そういえばそうでしたな。",
-  "en": "Now that you mention it, that is so. Then, as for attending to customers, please ask Velda. Now, Velda, I leave it to you.",
+  "en": "Ah, so you did, now that you mention it. As for how to attend to customers, please ask Velda. Now, Velda, I leave it to you.",
   "ctx": "#10",
   "msg": "0ea2"
  },
@@ -882,7 +882,7 @@
  {
   "id": "12090:123a",
   "jp": "お客さんの相手よ。",
-  "en": "Serving a customer, silly. She's come at such a good time, after all. Besides, Anita's one of the six adventurers, so you'll be dealing with her from now on too.",
+  "en": "Serving a customer, silly. She's dropped by at the perfect time! Besides, Anita's one of the six adventurers, so you'll be dealing with her from now on too.",
   "ctx": "#10",
   "msg": "12ec"
  },
@@ -1221,7 +1221,7 @@
  {
   "id": "12090:1a57",
   "jp": "ありがと、まけてくれて。",
-  "en": "Thanks for the discount! Go cheap on me again, yeah?",
+  "en": "Thanks for the discount! Cut me a deal next time too, yeah?",
   "ctx": "#10",
   "msg": "1a8b"
  },
@@ -1242,7 +1242,7 @@
  {
   "id": "12090:1ad2",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
+  "en": "Hmm, well, I guess that's fair. I'll be back, so gimme a better price next time!",
   "ctx": "#10",
   "msg": "1b16"
  },
@@ -1319,7 +1319,7 @@
  {
   "id": "12090:1c77",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
+  "en": "Awww, you don't have what I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "1cb7"
  },
@@ -1632,7 +1632,7 @@
  {
   "id": "12090:22ef",
   "jp": "まぁな。",
-  "en": "I guess so. I've done it since I was a kid, so it sort of comes back to me.",
+  "en": "I guess so. I started when I was a kid, so it sort of comes back to me.",
   "ctx": "#10",
   "msg": "2346"
  },
@@ -1674,7 +1674,7 @@
  {
   "id": "12090:23ab",
   "jp": "さて、",
-  "en": "Well, we're off to a good start, so let's get fired up and keep it going.",
+  "en": "Well, we're off to a good start, so let's go all out.",
   "ctx": "#10",
   "msg": "23f6"
  },
@@ -1835,7 +1835,7 @@
  {
   "id": "12090:2767",
   "jp": "あのね、",
-  "en": "You see, we're out of Akagi, the katana, so I'd like you to go and ask Mash to make some. I've got cleaning to do, so...",
+  "en": "Listen, we're out of Akagi katanas. Could you go and ask Mash to make some? I've got cleaning to do, so...",
   "ctx": "#10",
   "msg": "2802"
  },
@@ -2099,7 +2099,7 @@
  {
   "id": "12090:2edf",
   "jp": "あら、",
-  "en": "Oh, you could hear it all the way in the smithy? This girl went and spilled her luggage everywhere...",
+  "en": "Oh, you could hear it all the way in the smithy? This girl went and dropped her luggage all over the floor...",
   "ctx": "#30",
   "msg": "2f36"
  },
@@ -2328,7 +2328,7 @@
  {
   "id": "12090:3377",
   "jp": "う゛ぅぅ…",
-  "en": "Uuugh... Thank you so much.",
+  "en": "Sniffle... Thank you so much.",
   "ctx": "#30",
   "msg": "33a3"
  },
@@ -2776,7 +2776,7 @@
  {
   "id": "12090:3ce6",
   "jp": "それでグリンダっていう人に",
-  "en": "So you asked this Glinda to refer a crafter to you, and this is who showed up.",
+  "en": "So you asked this Glinda to recommend a crafter, and this is who showed up.",
   "ctx": "#10",
   "msg": "3d3d"
  },
@@ -2907,7 +2907,7 @@
  {
   "id": "12090:3f70",
   "jp": "ほんとですかぁ！！！",
-  "en": "Do you really mean it!!!",
+  "en": "Do you reeeally mean it!!!",
   "ctx": "#10",
   "msg": "3f87"
  },
@@ -3173,7 +3173,7 @@
  {
   "id": "12090:43c5",
   "jp": "ベルダ、",
-  "en": "Velda, show her the workroom or something.",
+  "en": "Velda, how about showing her the workroom?",
   "ctx": "#10",
   "msg": "43f5"
  },
@@ -3530,7 +3530,7 @@
  {
   "id": "12090:4afe",
   "jp": "でもどうせなら武器職人を",
-  "en": "But if you're gonna hire, I wish you'd got a weaponsmith. Then I could take it easy.",
+  "en": "But if you were gonna hire somebody, I wish it'd been a weaponsmith. Then I could take it easy.",
   "ctx": "#10",
   "msg": "4b51"
  },
@@ -3621,7 +3621,7 @@
  {
   "id": "12090:4c71",
   "jp": "作る物がちがうからね。",
-  "en": "Well, they make different things. Besides, Cliff-san set this place aside for an item workshop in the first place, so it's finally getting its chance to be used!",
+  "en": "Well, they make different things. Besides, Cliff-san set this room aside as an item workshop from the start, so now we finally get to use it!",
   "ctx": "#10",
   "msg": "4d12"
  },

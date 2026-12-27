@@ -128,7 +128,7 @@
  {
   "id": "14000:03a2",
   "jp": "そのためには冒険者のみんなに",
-  "en": "For that, we need all our adventurers to do their best. If they don't spread the word about us, we won't get any customers.",
+  "en": "Then we need our adventurers out there giving it their all! If they don't spread the word about us, we won't get any customers.",
   "ctx": "#10",
   "msg": "0424"
  },
@@ -674,7 +674,7 @@
  {
   "id": "14000:0e98",
   "jp": "うらやましいです。",
-  "en": "I envy you. Being able to do something for your brother or sister...",
+  "en": "I envy you. To be able to do something for a brother or sister...",
   "ctx": "#10",
   "msg": "0ee5"
  },
@@ -821,7 +821,7 @@
  {
   "id": "14000:11c2",
   "jp": "イリスさんってね、",
-  "en": "You know, Ylis-san used to be the young lady of a trading family, a well-known one even in Daland.",
+  "en": "You know, Ylis-san's the daughter of a trader who was a pretty big name, even here in Daland.",
   "ctx": "#10",
   "msg": "1234"
  },

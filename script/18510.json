@@ -212,7 +212,7 @@
  {
   "id": "18510:04ea",
   "jp": "道具が余計なことを",
-  "en": "Tools would do better not to think about needless things.",
+  "en": "A tool would do well not to think more than it needs to.",
   "ctx": "#10",
   "msg": "051a"
  },
@@ -226,7 +226,7 @@
  {
   "id": "18510:0526",
   "jp": "盗みか殺ししか出来ない",
-  "en": "Stealing and killing are all you can do. Put those brains of yours to work and nothing will come out. It is a waste of effort.",
+  "en": "Stealing and killing are all you can do. Put those brains of yours to work and you would come up with nothing. A waste of effort.",
   "ctx": "#10",
   "msg": "0596"
  },
@@ -618,7 +618,7 @@
  {
   "id": "18510:0e7f",
   "jp": "大したものだ。",
-  "en": "Impressive. With strength like that, why do you let yourself be used for money?",
+  "en": "Impressive. With strength like that, why do you let money be your master?",
   "ctx": "#10",
   "msg": "0eeb"
  },
@@ -653,7 +653,7 @@
  {
   "id": "18510:0f11",
   "jp": "家庭の事情があるんですよ。",
-  "en": "I have my family circumstances. Now then, I'll have you prepare yourself as well.",
+  "en": "Family circumstances, you see. Now then, I suggest you prepare yourself as well.",
   "ctx": "#10",
   "msg": "0f66"
  },
@@ -863,7 +863,7 @@
  {
   "id": "18510:1435",
   "jp": "なるほど、",
-  "en": "I see. So there was still someone behind the scenes. I'll have you give yourself up, too.",
+  "en": "I see. So there was still a mastermind behind all this. You had best give up, too.",
   "ctx": "#10",
   "msg": "1488"
  },
@@ -891,7 +891,7 @@
  {
   "id": "18510:14ac",
   "jp": "ふん、観念するのはお前だ。",
-  "en": "Hmph. It is you who will give up.",
+  "en": "Hmph. The one who had best give up is you.",
   "ctx": "#10",
   "msg": "14c9"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "18510:1c8b",
   "jp": "あの容姿からしてデスピナの",
-  "en": "From his looks, he's a Despinan, there's no mistaking it...",
+  "en": "Judging by his looks, he is Despinan, without a doubt...",
   "ctx": "#10",
   "msg": "1ccd"
  },

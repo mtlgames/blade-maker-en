@@ -36,7 +36,7 @@ item	none	16	work/qa/shots/width/1310_stock_list/f003960.png	x92..219 before cou
 enemy	none	16	work/qa/shots/width/field-1310_stock_list/final.png	Forced enemy slot in the fixed name column. No independent battle label found. See docs/re/widths.md.
 material	none	16	work/qa/shots/width/1330_forge_detail_via2090/f005850.png	x74..201 before x232. 16-byte name slot.
 detail	self	26	work/qa/shots/width/1310_stock_list/f004590.png	x52..259. Automatic wrapping at 13 pairs. Five 16 px rows tested.
-categories	stored	14	work/qa/shots/width/1310_stock_list/f003780.png	Five sprite strips. First 8 letters feed the left column, then 2/2/2/6/4 on the right.
+categories	stored	16	work/qa/menus/9010/f003390.png	Five sprite strips, two columns of 8 letters each. Was 14 (2/2/2/6/4 on the right, 60 bytes copied) until tools/labels.py gave the list a longer string.
 recipe	stored	24	work/qa/shots/width/1330_forge_detail_via2090/f005850.png	Four rows of twelve tiles split into subfields. Preserve UV grid.
 attributes	stored	24	work/qa/shots/width/1310_stock_list/f004590.png	Detail stat labels cut from the same 6-letter strips as recipe.
 warning	stored	32	work/qa/shots/width/1330_forge_detail_via2090/f008550.png	x32..287, four rows including blank second line, 256 px.

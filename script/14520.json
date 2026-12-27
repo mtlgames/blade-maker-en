@@ -149,7 +149,7 @@
  {
   "id": "14520:03bf",
   "jp": "馬鹿なことを言うな。",
-  "en": "Don't talk rot! It's lullin' us, that's what, and then it'll be after somebody else!",
+  "en": "Don't talk rot! It's lullin' us into lettin' our guard down, that's what, and then it'll be after somebody else!",
   "ctx": "#10",
   "msg": "0420"
  },
@@ -289,7 +289,7 @@
  {
   "id": "14520:0630",
   "jp": "報酬は、奴を倒して戻ってきたら",
-  "en": "As for your pay, beat it and come back, and you'll get the sum we promised.",
+  "en": "Your pay'll be the sum we promised, once you've beaten it and come back.",
   "ctx": "#10",
   "msg": "0678"
  },
@@ -422,7 +422,7 @@
  {
   "id": "14520:0a21",
   "jp": "さあ、殺してくれ。",
-  "en": "Go on, kill me. I'm good and ready for it.",
+  "en": "Go on, kill me. I've made my peace with it.",
   "ctx": "#10",
   "msg": "0a55"
  },
@@ -1318,7 +1318,7 @@
  {
   "id": "14520:19a5",
   "jp": "自棄にならないことです。",
-  "en": "You mustn't give up on yourself. There may yet be a way to make you human again.",
+  "en": "You mustn't give up on yourself. There may yet be a way to restore your human form.",
   "ctx": "#10",
   "msg": "1a06"
  },
@@ -1346,14 +1346,14 @@
  {
   "id": "14520:1a2a",
   "jp": "いい加減なこと言わないでくれ。",
-  "en": "Don't gimme empty talk.",
+  "en": "Don't go givin' me false hope.",
   "ctx": "#10",
   "msg": "1a4b"
  },
  {
   "id": "14520:1a57",
   "jp": "俺は、俺はもう…",
-  "en": "I'm... I'm already...",
+  "en": "I... I can't... Not anymore...",
   "ctx": "#10",
   "msg": "1a6a"
  },
@@ -1745,7 +1745,7 @@
  {
   "id": "14520:24e0",
   "jp": "元の姿に戻ったとき、",
-  "en": "When I've got my old self back, I want you there at our front door to meet me and say, \"Welcome home.\"",
+  "en": "When I'm back to lookin' like my old self, I want you there at our front door to meet me and say, \"Welcome home.\"",
   "ctx": "#10",
   "msg": "254a"
  },

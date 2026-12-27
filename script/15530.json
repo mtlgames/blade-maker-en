@@ -9,7 +9,7 @@
  {
   "id": "15530:00db",
   "jp": "これからここの地下に",
-  "en": "I'm about to go do a job down under this place, and you're going to help me, got it?",
+  "en": "I've got a job to do underground here, and you're going to help me, got it?",
   "ctx": "#10",
   "msg": "013a"
  },
@@ -191,7 +191,7 @@
  {
   "id": "15530:0720",
   "jp": "そういうアイテムでも",
-  "en": "It'd be nice if an item for that were buried here.",
+  "en": "I wish there were an item buried here that'd let us talk.",
   "ctx": "#10",
   "msg": "075a"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15530:0887",
   "jp": "お気楽に鳴くなよぉ。",
-  "en": "Quit squawking so happily!",
+  "en": "Hey, don't squawk so happily about it.",
   "ctx": "#10",
   "msg": "089e"
  },
@@ -331,7 +331,7 @@
  {
   "id": "15530:0a55",
   "jp": "ちぇっ、",
-  "en": "Tch. Of all the pains to get caught by...",
+  "en": "Tch. Of all the people to spot me...",
   "ctx": "#10",
   "msg": "0a83"
  },
@@ -639,7 +639,7 @@
  {
   "id": "15530:1680",
   "jp": "へ～、こんなとこがあったんだ。",
-  "en": "Ohhh, so there was a place like this. It looks untouched, so I might find all kinds of good stuff.",
+  "en": "Ohhh, I had no idea this was here. It looks untouched, so I might find all kinds of good stuff.",
   "ctx": "#10",
   "msg": "16fa"
  },

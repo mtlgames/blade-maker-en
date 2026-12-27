@@ -170,7 +170,7 @@
  {
   "id": "12370:03c0",
   "jp": "積もったらいいなぁ。",
-  "en": "I hope it settles.",
+  "en": "I hope it sticks.",
   "ctx": "#30",
   "msg": "03d7"
  },
@@ -205,7 +205,7 @@
  {
   "id": "12370:0457",
   "jp": "ねぇ、みんなもこの雪をみてるのかな？",
-  "en": "Hey, do you think they can all see it too?",
+  "en": "Hey, do you think everyone's seeing this snow too?",
   "ctx": "#30",
   "msg": "047e"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12370:04a2",
   "jp": "みんなって？",
-  "en": "They all who?",
+  "en": "Who's everyone?",
   "ctx": "#30",
   "msg": "04b1"
  },
@@ -247,7 +247,7 @@
  {
   "id": "12370:051f",
   "jp": "仕事先でこの雪を見てるのかなぁって。",
-  "en": "I wonder if they see it where they work.",
+  "en": "I was wondering if they're seeing this snow wherever their work's taken them.",
   "ctx": "#30",
   "msg": "0546"
  },
@@ -310,7 +310,7 @@
  {
   "id": "12370:065a",
   "jp": "へぇ、そんなこと言えるようになったんだ。",
-  "en": "Oh? So you can say things like that now.",
+  "en": "Well, listen to you! So you can say things like that now.",
   "ctx": "#30",
   "msg": "0685"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12370:06d8",
   "jp": "ここに戻ってきたときは嫌がってたのにね、",
-  "en": "When you first came back here, you hated it, didn't you? This work.",
+  "en": "You hated this job when you first came back here, didn't you?",
   "ctx": "#30",
   "msg": "0716"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12370:08b5",
   "jp": "みんな、頑張ってるかな…",
-  "en": "I wonder if everyone's doing all right...",
+  "en": "I wonder if everyone's hard at work out there...",
   "ctx": "#30",
   "msg": "08d0"
  }

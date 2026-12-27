@@ -76,7 +76,7 @@
  {
   "id": "15020:0348",
   "jp": "!2おかげさまで繁盛してるよ。",
-  "en": "It's booming, thanks to you.",
+  "en": "It's booming, thanks for asking.",
   "ctx": "#10",
   "msg": "0367"
  },
@@ -111,7 +111,7 @@
  {
   "id": "15020:03e2",
   "jp": "キミんとこの武器を使って",
-  "en": "I do great work with your weapons. That's why this place has a name.",
+  "en": "I'm out there doing great work with your weapons. That's how this place is making a name for itself.",
   "ctx": "#10",
   "msg": "043f"
  },
@@ -405,7 +405,7 @@
  {
   "id": "15020:0919",
   "jp": "ウソがつけないなんて商売人",
-  "en": "Can't lie? Then I'd say you're a failure as a merchant.",
+  "en": "Can't lie? Then I'd say you're in the wrong business.",
   "ctx": "#10",
   "msg": "0951"
  },

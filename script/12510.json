@@ -282,7 +282,7 @@
  {
   "id": "12510:08b8",
   "jp": "よかったよ、一時はどうなる",
-  "en": "Thank goodness. I didn't know what would become of them for a while there. Even adventurers come in useful now and then.",
+  "en": "Thank goodness. For a while there, I didn't know how it would all turn out. Even adventurers come in useful now and then.",
   "ctx": "#10",
   "msg": "0936"
  },
@@ -317,7 +317,7 @@
  {
   "id": "12510:0a77",
   "jp": "あっ、お兄ちゃんって武器屋の",
-  "en": "Oh! You're the Onii-chan from the weapon shop, aren't you?",
+  "en": "Oh! Onii-chan, you're from the weapon shop, aren't you?",
   "ctx": "#10",
   "msg": "0ab1"
  },
@@ -408,7 +408,7 @@
  {
   "id": "12510:0c07",
   "jp": "クレイブの守備範囲って…",
-  "en": "Just how wide is Crave's appeal...?",
+  "en": "Just how wide a net does Crave cast...?",
   "ctx": "#10",
   "msg": "0c22"
  },
@@ -1080,7 +1080,7 @@
  {
   "id": "12510:1cc4",
   "jp": "つまんなーい！",
-  "en": "No faaair! I'm bored!",
+  "en": "That's no fuuun!",
   "ctx": "#10",
   "msg": "1cd5"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "12510:1e0b",
   "jp": "以前に比べて、最近は生臭い依頼",
-  "en": "Compared to before, I get a lot of unsavory jobs lately. Is that because the world's getting restless, too?",
+  "en": "A lot more of my jobs end in bloodshed these days. Is that another sign of trouble brewing?",
   "ctx": "#10",
   "msg": "1e81"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "12510:21e6",
   "jp": "やっとのおもいでそこの発掘権を",
-  "en": "After all the trouble I took to get the digging rights there, relations between Daland and Despina have become delicate of late, so I can't very well start.",
+  "en": "I went to such trouble to secure the digging rights there, and now relations between Daland and Despina have become delicate, so I can't very well start.",
   "ctx": "#10",
   "msg": "2299"
  },

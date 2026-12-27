@@ -51,7 +51,7 @@
  {
   "id": "12390:01c9",
   "jp": "ほぉ、ワシの目に狂いはなかった",
-  "en": "Oho, so my eye didn't fail me. You seem to be quite the businessman, you know.",
+  "en": "Oho, it seems my eye for people is as good as ever. You're quite the businessman, you know.",
   "ctx": "#10",
   "msg": "0235"
  },
@@ -618,7 +618,7 @@
  {
   "id": "12390:0e28",
   "jp": "いってらっしゃーい。",
-  "en": "See you laterrr!",
+  "en": "See you laaater!",
   "ctx": "#10",
   "msg": "0e3f"
  },
@@ -709,7 +709,7 @@
  {
   "id": "12390:113d",
   "jp": "そうか、だろうな。",
-  "en": "I'll bet it is. Your goods go down well in other towns too.",
+  "en": "I'll bet it is. Your goods are a hit in other towns too.",
   "ctx": "#10",
   "msg": "1194"
  },
@@ -828,7 +828,7 @@
  {
   "id": "12390:1385",
   "jp": "二時間経過。",
-  "en": "Two hours pass.",
+  "en": "Two hours later.",
   "ctx": "#10",
   "msg": "1394"
  },
@@ -961,7 +961,7 @@
  {
   "id": "12390:173b",
   "jp": "おめでとー！！！",
-  "en": "Congratulationsss!!!",
+  "en": "Congratulaaations!!!",
   "ctx": "#30",
   "msg": "174e"
  },
@@ -1024,7 +1024,7 @@
  {
   "id": "12390:1857",
   "jp": "ふふーん、おいわいだよ、お祝い。",
-  "en": "Heh heh, it's a party! A celebration!",
+  "en": "Hee hee, it's a party! A celebration!",
   "ctx": "#30",
   "msg": "187a"
  },
@@ -1038,7 +1038,7 @@
  {
   "id": "12390:18a0",
   "jp": "見事に借金を返しきったお祝いですよ。",
-  "en": "To celebrate your paying off the debt so splendidly.",
+  "en": "To celebrate how splendidly you have paid off the debt.",
   "ctx": "#30",
   "msg": "18c7"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "12390:1aab",
   "jp": "感謝はするが、恩きせがましいにも程が",
-  "en": "I'm grateful, but don't you think there's a limit to how much you can rub it in?",
+  "en": "I'm grateful, but do you have to rub it in like that?",
   "ctx": "#30",
   "msg": "1aeb"
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "12390:2458",
   "jp": "無茶するなよ。",
-  "en": "Don't do anything so reckless.",
+  "en": "Don't push yourself like that.",
   "ctx": "#10",
   "msg": "2469"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "12390:24c2",
   "jp": "いや、あやまるのは俺の方か。",
-  "en": "No, I'm the one who should be sorry. I made you worry this much, Aroa.",
+  "en": "No, I'm the one who should be sorry, for making you worry like this, Aroa.",
   "ctx": "#10",
   "msg": "251f"
  },
@@ -1722,7 +1722,7 @@
  {
   "id": "12390:278e",
   "jp": "じゃ、明日からまた頑張ろうね。",
-  "en": "Then let's do our best again from tomorrow!",
+  "en": "Then let's do our best again, starting tomorrow!",
   "ctx": "#10",
   "msg": "27af"
  },
@@ -1981,7 +1981,7 @@
  {
   "id": "12390:2c9b",
   "jp": "翌日、俺はアーカムへ向かうこと",
-  "en": "The next day, I left for Arkham. I figured that with a thing like this, the sooner the better.",
+  "en": "I decided to set out for Arkham the very next day. With a thing like this, I figured, the sooner the better.",
   "ctx": "#10",
   "msg": "2d09"
  },
@@ -2149,7 +2149,7 @@
  {
   "id": "12390:3171",
   "jp": "励ましの言葉に手を振って応える。",
-  "en": "I waved back at her words of encouragement. But I couldn't hear Aroa's voice.",
+  "en": "I waved in answer to the cheering behind me. But I couldn't hear Aroa's voice.",
   "ctx": "#30",
   "msg": "31bb"
  },
@@ -2163,7 +2163,7 @@
  {
   "id": "12390:31c7",
   "jp": "構わずに歩みをすすめる。",
-  "en": "I kept on walking. If I stopped here, I might never make it to Arkham.",
+  "en": "I kept on walking. If I stopped here, I'd never make it to Arkham. Or so I was afraid.",
   "ctx": "#30",
   "msg": "3230"
  },
@@ -2212,7 +2212,7 @@
  {
   "id": "12390:32b8",
   "jp": "大きな声。",
-  "en": "A loud voice. It was rare for her to shout as loudly as that.",
+  "en": "She was shouting. I hardly ever heard her raise her voice like that.",
   "ctx": "#30",
   "msg": "3307"
  },
@@ -2268,7 +2268,7 @@
  {
   "id": "12390:33b0",
   "jp": "振り返らなくても大丈夫だ。",
-  "en": "I didn't need to turn around. The home I had to return to was there, and there was someone waiting for me.",
+  "en": "I didn't need to turn around. The place I would come home to was there, and so was someone waiting for me.",
   "ctx": "#30",
   "msg": "3421"
  },

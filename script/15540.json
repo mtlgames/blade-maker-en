@@ -254,7 +254,7 @@
  {
   "id": "15540:068c",
   "jp": "せっかくドラゴンとして",
-  "en": "You got to be born a dragon, after all. You can't hang around with some human forever.",
+  "en": "You were lucky enough to be born a dragon, so you can't hang around with some human forever.",
   "ctx": "#10",
   "msg": "0702"
  },
@@ -492,7 +492,7 @@
  {
   "id": "15540:0eaa",
   "jp": "あんたなんかにまともな",
-  "en": "I don't want to speak properly to the likes of you.",
+  "en": "Why should I speak properly to somebody like you?",
   "ctx": "#10",
   "msg": "0ede"
  },
@@ -709,7 +709,7 @@
  {
   "id": "15540:129c",
   "jp": "神だ。",
-  "en": "A god. A true god who really existed in the old civilization, with a body of flesh in this world.",
+  "en": "A god. A true god who really existed in the old civilization, with a physical body in this world.",
   "ctx": "#10",
   "msg": "12e7"
  },
@@ -856,7 +856,7 @@
  {
   "id": "15540:152c",
   "jp": "崇高な存在だったら、",
-  "en": "If he were so sublime, he'd never bother with worms like you.",
+  "en": "If he were that high and mighty, he'd never bother with worms like you.",
   "ctx": "#10",
   "msg": "1583"
  },
@@ -996,7 +996,7 @@
  {
   "id": "15540:17b3",
   "jp": "お、おのれ、言わせておけば。",
-  "en": "C-Curse you, how dare you.",
+  "en": "C-Curse you! I have heard enough!",
   "ctx": "#10",
   "msg": "17d2"
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "15540:21bb",
   "jp": "ボクだって四つの時から一人で",
-  "en": "I've lived by myself since I was four, too. So you'll be fine.",
+  "en": "I've been on my own since I was four. If I can make it, so can you.",
   "ctx": "#10",
   "msg": "2212"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "15540:295e",
   "jp": "もう少し奥の方まで行こうか。",
-  "en": "Let's go a little further in. That far, there's no way they can follow us.",
+  "en": "Let's go a little further in. Once we're that far, there's no way they can follow us.",
   "ctx": "#10",
   "msg": "29bf"
  },
@@ -1619,7 +1619,7 @@
  {
   "id": "15540:2df5",
   "jp": "でも、仇は絶対にとってやる。",
-  "en": "But I'll get them for this. I'll never forgive them, never...",
+  "en": "But I'll avenge you, I swear it. I'll never forgive them, never...",
   "ctx": "#30",
   "msg": "2e3f"
  },

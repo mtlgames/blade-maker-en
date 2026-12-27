@@ -23,7 +23,7 @@
  {
   "id": "13540:019c",
   "jp": "なにを言ってんのよ。",
-  "en": "What are you talking about? I'm taking the girl home to her parents. I don't see why I should have to hear \"give her back\" from you.",
+  "en": "What are you talking about? I'm doing the girl a favor, taking her home to her parents. Who are you to tell me to give her back?",
   "ctx": "#10",
   "msg": "0225"
  },
@@ -744,7 +744,7 @@
  {
   "id": "13540:0fa2",
   "jp": "それにあの女との腐れ縁も",
-  "en": "Besides, it's about time I cut my rotten ties with that woman.",
+  "en": "Besides, I keep getting stuck with that woman. It's about time I put an end to it.",
   "ctx": "#10",
   "msg": "0fe0"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "13540:152d",
   "jp": "でもその娘がこともあろうに、",
-  "en": "And then that girl, of all things, fell for a knight of Daland who'd come as an envoy.",
+  "en": "And then, of all people, that girl went and fell for a knight of Daland who'd come as an envoy.",
   "ctx": "#10",
   "msg": "1592"
  },
@@ -1150,7 +1150,7 @@
  {
   "id": "13540:17bc",
   "jp": "ということはもう一つの",
-  "en": "So the other buyer's the bunch that's against the peace?",
+  "en": "So the other buyer's that bunch who don't want peace?",
   "ctx": "#10",
   "msg": "1817"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "13540:19b5",
   "jp": "できれば戦争になった方が",
-  "en": "If possible, I'd prefer a war. It would make our line of work easier.",
+  "en": "Personally, I'd rather it came to war. It would make our line of work so much easier.",
   "ctx": "#10",
   "msg": "1a04"
  },
@@ -1325,7 +1325,7 @@
  {
   "id": "13540:1b16",
   "jp": "見張りにはもう少し",
-  "en": "You should post better lookouts. You'd be better off putting up a scarecrow than that lot.",
+  "en": "Post some decent lookouts next time. A scarecrow would've done a better job than that lot.",
   "ctx": "#10",
   "msg": "1b86"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "13540:20fa",
   "jp": "あの娘の所在が分かればそうなるわ。",
-  "en": "There will be, once they learn where she is. How delightful, that what you've done may pull the trigger on a war.",
+  "en": "There will be, once they learn where she is. How delightful. What you've done may be the very thing that starts a war.",
   "ctx": "#30",
   "msg": "2173"
  },
@@ -1612,7 +1612,7 @@
  {
   "id": "13540:21f1",
   "jp": "おもしろいことを言うわね。",
-  "en": "What an amusing thing to say. What can one mere adventurer do?",
+  "en": "What an amusing thing to say. What could one little adventurer possibly do?",
   "ctx": "#30",
   "msg": "224c"
  },
@@ -1724,7 +1724,7 @@
  {
   "id": "13540:24db",
   "jp": "本当にありがとうございました。",
-  "en": "Thank you, truly.",
+  "en": "Thank you so very much.",
   "ctx": "#10",
   "msg": "24fc"
  },

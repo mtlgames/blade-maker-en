@@ -142,7 +142,7 @@
  {
   "id": "18530:0346",
   "jp": "盛ったのは暗殺ギルドの連中だ。",
-  "en": "It was the assassins' guild who did it. But we do not know who hired them. The man took his own life before we could get it out of him.",
+  "en": "The assassins' guild did it. But we do not know who hired them. The men took their own lives before we could get it out of them.",
   "ctx": "#10",
   "msg": "03be"
  },
@@ -394,7 +394,7 @@
  {
   "id": "18530:07cb",
   "jp": "………いいえ",
-  "en": ".........No.",
+  "en": "...No.",
   "ctx": "#10",
   "msg": "07da"
  },
@@ -408,7 +408,7 @@
  {
   "id": "18530:0800",
   "jp": "もう百年は生きている魔導師だ。",
-  "en": "She is a mage who has lived a good hundred years. She has long made not only poisons, but all manner of medicines and items.",
+  "en": "She is a mage who has lived a good 100 years. She has long made not only poisons, but all manner of medicines and items.",
   "ctx": "#10",
   "msg": "086b"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18530:0f60",
   "jp": "年寄り…",
-  "en": "Old...",
+  "en": "Old, am I...",
   "ctx": "#10",
   "msg": "0f6b"
  },
@@ -758,7 +758,7 @@
  {
   "id": "18530:0f8b",
   "jp": "お前にしてもどうしたところで",
-  "en": "And as for you, nothing you do will beat us. Be quiet and do as you are told.",
+  "en": "As for you, nothing you do can beat us. Stop resisting and do as you are told.",
   "ctx": "#10",
   "msg": "0fec"
  },
@@ -786,7 +786,7 @@
  {
   "id": "18530:100c",
   "jp": "まったく…",
-  "en": "Honestly... Customers these days have really gone downhill. I kindly make a medicine for old times' sake, it gets used for something like that, and now it's time to shut me up, is it?",
+  "en": "Honestly... Customers these days have really gone downhill. I go to the trouble of making some medicine for old times' sake, it gets used for something like that, and now it's time to shut me up, is it?",
   "ctx": "#10",
   "msg": "10c2"
  },
@@ -989,7 +989,7 @@
  {
   "id": "18530:13e2",
   "jp": "あの時預けていた勝負、",
-  "en": "That duel we postponed. This time, I'll have you accept it.",
+  "en": "About that duel we postponed. This time, I must insist that you accept.",
   "ctx": "#10",
   "msg": "141e"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "18530:165f",
   "jp": "見事なものだな。",
-  "en": "Magnificent. Your skill is wasted on the life of an adventurer. It seems nobody at the court of Daland has eyes to see.",
+  "en": "Magnificent. Your skill is wasted on the life of an adventurer. It seems no one at the court of Daland has an eye for talent.",
   "ctx": "#10",
   "msg": "16ec"
  },
@@ -1311,7 +1311,7 @@
  {
   "id": "18530:1ca4",
   "jp": "せいかーい。",
-  "en": "Bingooo! Hee hee, did I surprise you after all?",
+  "en": "Bingooo! Hee hee, that surprised you, didn't it?",
   "ctx": "#30",
   "msg": "1cde"
  },
@@ -1332,7 +1332,7 @@
  {
   "id": "18530:1d04",
   "jp": "え、ええ、まぁ…",
-  "en": "Y-Yes, well... I'd heard you were a mage who has lived nearly a hundred years.",
+  "en": "Y-Yes, well... I'd heard you were a mage who has lived nearly 100 years.",
   "ctx": "#30",
   "msg": "1d48"
  },
@@ -1430,7 +1430,7 @@
  {
   "id": "18530:1ec1",
   "jp": "毒…",
-  "en": "Poison... Well, it certainly wouldn't do you any good if you drank it, that stuff. But I never dreamed it would be used like that.",
+  "en": "Poison... Well, yes, that stuff would do you a fair bit of harm if you drank it. But I never dreamed it would be used like that.",
   "ctx": "#30",
   "msg": "1f41"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "18530:1faa",
   "jp": "頼まれたときは、ミスリル鉱石を製錬",
-  "en": "When I got the order, I was told it was for refining mithril ore. I've known him for ages, so I even made it cheap for him, and then he goes and...",
+  "en": "When I got the order, I was told it was for refining mithril ore. I've known him for ages, so I even gave him a discount, and then he goes and...",
   "ctx": "#30",
   "msg": "2040"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "18530:2099",
   "jp": "………",
-  "en": "...Hmm. I really shouldn't say, but he did betray me, so it serves him right.",
+  "en": "...Hmm. I really shouldn't say, but he's the one who betrayed me, so oh well.",
   "ctx": "#30",
   "msg": "20fe"
  },
@@ -1633,7 +1633,7 @@
  {
   "id": "18530:2272",
   "jp": "それにさっきキミと戦ってたあの男、",
-  "en": "Besides, that man you were fighting just now was one of that Despina lot, wasn't he?",
+  "en": "Besides, that man you were fighting just now was one of those Despinans, wasn't he?",
   "ctx": "#30",
   "msg": "22bc"
  },

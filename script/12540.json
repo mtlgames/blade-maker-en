@@ -373,7 +373,7 @@
  {
   "id": "12540:0be8",
   "jp": "そうなればおまえさんとこは",
-  "en": "That might make money for you, but it'd be the ruin of my trade.",
+  "en": "That might make money for you, but it'd put me right out of business.",
   "ctx": "#10",
   "msg": "0c4b"
  },
@@ -457,7 +457,7 @@
  {
   "id": "12540:0d9c",
   "jp": "おう、アレフ",
-  "en": "Oho, Alef! I hear you're saddled with some frightful debt.",
+  "en": "Hey, Alef! I hear you're up to your ears in debt.",
   "ctx": "#10",
   "msg": "0ddf"
  },
@@ -590,7 +590,7 @@
  {
   "id": "12540:102d",
   "jp": "大丈夫なのかしら？",
-  "en": "I wonder if she'll be all right. She's still so green, she really ought to stay away from dangerous jobs.",
+  "en": "I wonder if she'll be all right. She's still so green. She really ought to stay away from dangerous jobs.",
   "ctx": "#10",
   "msg": "109d"
  },
@@ -625,7 +625,7 @@
  {
   "id": "12540:10d2",
   "jp": "ゾンビやファントムなんかの",
-  "en": "Undead monsters, your zombie or your phantom, are a real pain to fight, but with a weapon made just for killing them, it's a breeze.",
+  "en": "Undead monsters like zombies and phantoms are a real pain to fight, but with a weapon made just for killing them, it's a breeze.",
   "ctx": "#10",
   "msg": "118c"
  },
@@ -772,7 +772,7 @@
  {
   "id": "12540:1505",
   "jp": "すまない、アレフ",
-  "en": "Sorry, Alef. Could you stand me a drink? My purse is feeling lonely just now.",
+  "en": "Sorry, Alef. Could you stand me a drink? My purse is rather light just now.",
   "ctx": "#10",
   "msg": "1558"
  },
@@ -821,7 +821,7 @@
  {
   "id": "12540:15fa",
   "jp": "なんでも親父さんが政争に巻き込",
-  "en": "Seems his dad got caught up in a power struggle and they were ruined. In other times, he'd be a knight by now.",
+  "en": "Seems his dad got caught up in a power struggle and the family was ruined. If not for that, he'd be a knight by now.",
   "ctx": "#10",
   "msg": "1688"
  },
@@ -912,7 +912,7 @@
  {
   "id": "12540:1939",
   "jp": "戦争が無くなって稼ぎ場所が無く",
-  "en": "Most just lost their livelihood when the war ended, but some were ruined in power struggles, and some committed crimes past mending and were stripped of their rank.",
+  "en": "Most just lost their livelihood when the war ended, but some were ruined in power struggles, and others were stripped of their rank for unforgivable crimes.",
   "ctx": "#10",
   "msg": "19fd"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "12540:1c72",
   "jp": "だから魔法の宿った武器って",
-  "en": "So a weapon with magic in it is handy, but they cost so much I can't get one...",
+  "en": "So enchanted weapons come in handy, but they cost so much I can't get my hands on one...",
   "ctx": "#10",
   "msg": "1cdb"
  },
@@ -1157,7 +1157,7 @@
  {
   "id": "12540:1f79",
   "jp": "さっきまでいた交易商人が",
-  "en": "A merchant was just griping in here. Seems lots of people are looting ruins lately.",
+  "en": "A trader was just in here griping. Seems there's a lot of tomb robbing going on in the ruins lately.",
   "ctx": "#10",
   "msg": "1fdc"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "12540:2101",
   "jp": "ほんの５０年くらいまでは、",
-  "en": "Until just fifty years ago or so, there was many a dragon on this continent.",
+  "en": "Until just 50 years ago or so, there was many a dragon on this continent.",
   "ctx": "#10",
   "msg": "215e"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "12540:216a",
   "jp": "だが、牙や角が珍重されるように",
-  "en": "But once folk began to prize their fangs and horns, their numbers fell off. And once weapons made just for dragons came along, they were gone before you knew it...",
+  "en": "But once folk began to prize their fangs and horns, their numbers fell off. And once weapons made just for slaying dragons came along, they were gone before you knew it...",
   "ctx": "#10",
   "msg": "2232"
  },
@@ -1353,7 +1353,7 @@
  {
   "id": "12540:24ae",
   "jp": "うちのじいさんが若かった頃、",
-  "en": "When my grandpa was young... so a hundred years ago or so.",
+  "en": "When my grandpa was young... so about 100 years ago, I guess.",
   "ctx": "#10",
   "msg": "24f0"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "12540:2561",
   "jp": "人間に殺されすぎていまじゃ幻の",
-  "en": "Humans killed so many, they're next to a legend now. I'd sure like to see one, just once, before I die.",
+  "en": "Humans killed so many, they're practically a myth now. I'd sure like to see one, just once, before I die.",
   "ctx": "#10",
   "msg": "25eb"
  },
@@ -1500,7 +1500,7 @@
  {
   "id": "12540:27b3",
   "jp": "お金使うんだったら、私に",
-  "en": "If he's got money to burn, burn it on me. I'd show him a much better dream.",
+  "en": "If he's going to blow his money, he should blow it on me. I'd show him a much sweeter dream.",
   "ctx": "#10",
   "msg": "2816"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "12540:2847",
   "jp": "子供の頃はおとぎ話って夢を",
-  "en": "As a kid I could believe in the dreams in fairy tales, but at my age...",
+  "en": "When I was little, I could dream that fairy tales were true, but at my age...",
   "ctx": "#10",
   "msg": "289a"
  },

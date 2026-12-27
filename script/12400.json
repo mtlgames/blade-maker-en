@@ -331,7 +331,7 @@
  {
   "id": "12400:0661",
   "jp": "でも、アロアにはちゃんと言わ",
-  "en": "But you have to tell Aroa properly, all right? She's the one who worries about you the most, Alef.",
+  "en": "But make sure you tell Aroa yourself, all right? She's the one who worries about you the most, Alef.",
   "ctx": "#10",
   "msg": "06d9"
  },
@@ -590,7 +590,7 @@
  {
   "id": "12400:0d4d",
   "jp": "無茶するなよ。",
-  "en": "Don't do anything so reckless.",
+  "en": "Don't push yourself like that.",
   "ctx": "#10",
   "msg": "0d5e"
  },
@@ -618,7 +618,7 @@
  {
   "id": "12400:0db7",
   "jp": "いや、あやまるのは俺の方か。",
-  "en": "No, I'm the one who should be sorry. I made you worry this much, Aroa.",
+  "en": "No, I'm the one who should be sorry, for making you worry like this, Aroa.",
   "ctx": "#10",
   "msg": "0e14"
  },
@@ -763,7 +763,7 @@
  {
   "id": "12400:1083",
   "jp": "じゃ、明日からまた頑張ろうね。",
-  "en": "Then let's do our best again from tomorrow!",
+  "en": "Then let's do our best again, starting tomorrow!",
   "ctx": "#10",
   "msg": "10a4"
  },
@@ -805,7 +805,7 @@
  {
   "id": "12400:1132",
   "jp": "さて、そう決まったなら材料の",
-  "en": "Well, now that that's settled, I'll go and buy in some materials.",
+  "en": "Well, now that that's settled, I'll go and stock up on materials.",
   "ctx": "#10",
   "msg": "1174"
  },
@@ -1008,7 +1008,7 @@
  {
   "id": "12400:1584",
   "jp": "翌日、俺はアーカムへ向かうこと",
-  "en": "The next day, I left for Arkham. I figured that with a thing like this, the sooner the better.",
+  "en": "I decided to set out for Arkham the very next day. With a thing like this, I figured, the sooner the better.",
   "ctx": "#10",
   "msg": "15f2"
  },
@@ -1176,7 +1176,7 @@
  {
   "id": "12400:1a5a",
   "jp": "励ましの言葉に手を振って応える",
-  "en": "I waved back at her words of encouragement. But I couldn't hear Aroa's voice.",
+  "en": "I waved in answer to the cheering behind me. But I couldn't hear Aroa's voice.",
   "ctx": "#30",
   "msg": "1aa2"
  },
@@ -1190,7 +1190,7 @@
  {
   "id": "12400:1aae",
   "jp": "構わずに歩みをすすめる。",
-  "en": "I kept on walking. If I stopped here, I might never make it to Arkham.",
+  "en": "I kept on walking. If I stopped here, I'd never make it to Arkham. Or so I was afraid.",
   "ctx": "#30",
   "msg": "1b15"
  },
@@ -1239,7 +1239,7 @@
  {
   "id": "12400:1b9d",
   "jp": "大きな声。",
-  "en": "A loud voice. It was rare for her to shout as loudly as that.",
+  "en": "She was shouting. I hardly ever heard her raise her voice like that.",
   "ctx": "#30",
   "msg": "1bec"
  },
@@ -1295,7 +1295,7 @@
  {
   "id": "12400:1c95",
   "jp": "振り返らなくても大丈夫だ。",
-  "en": "I didn't need to turn around. The home I had to return to was there, and there was someone waiting for me.",
+  "en": "I didn't need to turn around. The place I would come home to was there, and so was someone waiting for me.",
   "ctx": "#30",
   "msg": "1d06"
  },

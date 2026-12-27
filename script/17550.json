@@ -16,7 +16,7 @@
  {
   "id": "17550:00ef",
   "jp": "かつて団将まで勤めた男が",
-  "en": "Once I was a commander. Now I'm hunted for killing a royal...",
+  "en": "Once I was the commander of the Royal Guard. Now I'm hunted for killing a royal...",
   "ctx": "#10",
   "msg": "012f"
  },
@@ -65,7 +65,7 @@
  {
   "id": "17550:01dc",
   "jp": "これも人を殺しすぎた報いか。",
-  "en": "Is this my reward for killing too many?",
+  "en": "Is this the price for killing too many?",
   "ctx": "#10",
   "msg": "01fb"
  },
@@ -107,7 +107,7 @@
  {
   "id": "17550:03cf",
   "jp": "俺はいったい、",
-  "en": "Where is it... that I'm trying to go...",
+  "en": "Where in the world... am I trying to go...",
   "ctx": "#10",
   "msg": "0401"
  },
@@ -282,7 +282,7 @@
  {
   "id": "17550:07df",
   "jp": "まだ、未練があるというのか…",
-  "en": "Do I still have regrets...",
+  "en": "Am I still clinging to something...",
   "ctx": "#10",
   "msg": "07fe"
  },

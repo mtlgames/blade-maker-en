@@ -177,7 +177,7 @@
  {
   "id": "16500:0406",
   "jp": "その間に１０人程の",
-  "en": "About ten kids have vanished since then. Some of them went straight from the beds they were sleeping in.",
+  "en": "About ten kids have vanished since then. Some of them disappeared right out of their beds.",
   "ctx": "#10",
   "msg": "047e"
  },
@@ -583,7 +583,7 @@
  {
   "id": "16500:0d89",
   "jp": "…ミツケタ。",
-  "en": "...FOUND... HIM.",
+  "en": "...FOUND HIM.",
   "ctx": "#10",
   "msg": "0d98"
  },
@@ -597,7 +597,7 @@
  {
   "id": "16500:0de9",
   "jp": "あいつらが誘拐犯か？",
-  "en": "So those are the kidnappers? You go hide over there. Your Onii-chan here's gonna beat 'em up in no time.",
+  "en": "So those are the kidnappers? You go hide over there. Onii-chan here's gonna beat 'em up in no time.",
   "ctx": "#10",
   "msg": "0e5d"
  },
@@ -730,7 +730,7 @@
  {
   "id": "16500:11b0",
   "jp": "褒めてくれてありがとよ。",
-  "en": "Thanks for the compliment. Uhh... What's your name?",
+  "en": "Heh, thanks, kid. Uhh... What's your name?",
   "ctx": "#10",
   "msg": "11fb"
  },
@@ -1010,7 +1010,7 @@
  {
   "id": "16500:1646",
   "jp": "ちょっとしたことでもいいんだ、",
-  "en": "Even something little is fine. Can't you remember anything?",
+  "en": "Even something little is fine. Anything at all come to mind?",
   "ctx": "#10",
   "msg": "1680"
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "16500:1a33",
   "jp": "いや、ありがとう。助かるよ。",
-  "en": "No, thank you. That helps a lot. Okay, first I'll walk ya back to town.",
+  "en": "Don't be. Thanks, that helps a lot. Okay, first I'll walk ya back to town.",
   "ctx": "#10",
   "msg": "1a8a"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "16500:1f4d",
   "jp": "なにぃ！",
-  "en": "What!?",
+  "en": "Whaaat!?",
   "ctx": "#10",
   "msg": "1f58"
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "16500:1f80",
   "jp": "人間に邪魔された。",
-  "en": "Human got in the way.",
+  "en": "A human got in the way.",
   "ctx": "#10",
   "msg": "1f95"
  },
@@ -1836,7 +1836,7 @@
  {
   "id": "16500:2808",
   "jp": "そんなに",
-  "en": "You don't have to thank me that much. I only did it 'cause it was my job.",
+  "en": "Aw, you don't have to thank me that much. I was just doing my job.",
   "ctx": "#10",
   "msg": "2857"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "16500:2877",
   "jp": "お兄ちゃん、",
-  "en": "Onii-chan, stay a while today, okay? Everybody says they're gonna thank you lots and lots!",
+  "en": "Onii-chan, stay a while today, okay? Everybody says they've got a great big thank-you for you!",
   "ctx": "#10",
   "msg": "28e5"
  },

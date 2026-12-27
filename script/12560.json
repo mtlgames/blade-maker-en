@@ -121,7 +121,7 @@
  {
   "id": "12560:0590",
   "jp": "あんまり話しかけないでくれ。",
-  "en": "Don't talk to me so much.",
+  "en": "Give the chatter a rest, will you?",
   "ctx": "#10",
   "msg": "05af"
  },
@@ -296,7 +296,7 @@
  {
   "id": "12560:0a4c",
   "jp": "ふぅ、軽い鎧っていうのはない",
-  "en": "Phew... Isn't there any such thing as light armor?",
+  "en": "Haah... Isn't there any such thing as light armor?",
   "ctx": "#10",
   "msg": "0a7e"
  },
@@ -310,7 +310,7 @@
  {
   "id": "12560:0a8a",
   "jp": "こうも重たい物を毎日身につけて",
-  "en": "Wearing something this heavy every day, I'm worn out.",
+  "en": "Lugging something this heavy around every day wears me right out.",
   "ctx": "#10",
   "msg": "0ad0"
  },
@@ -331,7 +331,7 @@
  {
   "id": "12560:0c04",
   "jp": "モンスター退治や盗賊退治は、",
-  "en": "Hunting monsters and thieves was once knights' work. Now it all belongs to adventurers.",
+  "en": "Hunting monsters and thieves used to be knights' work. Now adventurers have it all to themselves.",
   "ctx": "#10",
   "msg": "0c69"
  },
@@ -415,7 +415,7 @@
  {
   "id": "12560:0dc1",
   "jp": "騎士の数が減らされてるのは宰相",
-  "en": "Chancellor Duran-sama's the one cutting the knights.",
+  "en": "It was Chancellor Duran-sama's idea to cut the number of knights.",
   "ctx": "#10",
   "msg": "0e05"
  },
@@ -569,7 +569,7 @@
  {
   "id": "12560:1202",
   "jp": "陛下の弟のバスク様が治めている",
-  "en": "Ex-knights gather in Fin, they say, the town of Bask-sama, His Majesty's brother.",
+  "en": "Ex-knights are gathering in Fin, they say, the town ruled by His Majesty's brother, Bask-sama.",
   "ctx": "#10",
   "msg": "1269"
  },
@@ -632,7 +632,7 @@
  {
   "id": "12560:135b",
   "jp": "戦場には浮かばれないモンスター",
-  "en": "So many restless monsters rose on battlefields, that's why. In times this peaceful, it's no use at all.",
+  "en": "That's because so many monsters that couldn't rest in peace haunted the battlefields. In times this quiet, though, it's no use at all.",
   "ctx": "#10",
   "msg": "13e3"
  },
@@ -667,7 +667,7 @@
  {
   "id": "12560:1517",
   "jp": "ふぅ…",
-  "en": "Phew... They're shipping me off to a border fort starting next month.",
+  "en": "Haah... They're shipping me off to a border fort starting next month.",
   "ctx": "#10",
   "msg": "1566"
  },
@@ -737,7 +737,7 @@
  {
   "id": "12560:166f",
   "jp": "「チクオンキ」とかいう外国",
-  "en": "It came from abroad, a \"Moo-zick Player\" or some such. By some magic trick it can play all sorts of music.",
+  "en": "It came from abroad, a \"Music Player\" or whatever they call it. By some magic trick it can play all sorts of music.",
   "ctx": "#10",
   "msg": "16f3"
  },
@@ -856,7 +856,7 @@
  {
   "id": "12560:19cb",
   "jp": "今のところ大きな問題にはなって",
-  "en": "It hasn't become a big problem so far, but if this turns into the spark for a war...",
+  "en": "It hasn't become a big problem so far, but if this sparks a war...",
   "ctx": "#10",
   "msg": "1a2a"
  },
@@ -884,7 +884,7 @@
  {
   "id": "12560:1a58",
   "jp": "近いうちにデスピナとダーラント",
-  "en": "They say Despina and Daland will sign a full alliance soon. You think it's true?",
+  "en": "They say Despina and Daland will form a full alliance soon. You think it's true?",
   "ctx": "#10",
   "msg": "1ac1"
  },

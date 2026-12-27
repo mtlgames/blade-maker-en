@@ -93,7 +93,7 @@
  {
   "id": "12310:02b7",
   "jp": "無銭飲食。",
-  "en": "Eating without paying. He put on a fine show of putting it away, but he's hopeless at running away.",
+  "en": "Dine and dash. You should've seen the guy dine. It's the dash he's hopeless at.",
   "ctx": "#10",
   "msg": "0317"
  },
@@ -128,7 +128,7 @@
  {
   "id": "12310:0387",
   "jp": "警邏隊に突き出してやる。",
-  "en": "I'm handin' you to the city watch. Go repent in a cell, and shed that extra meat while you're at it!!",
+  "en": "I'm handin' you to the city watch. Think it over in a cell, and work off some of that flab while you're at it!!",
   "ctx": "#10",
   "msg": "03ea"
  },
@@ -469,7 +469,7 @@
  {
   "id": "12310:0bd3",
   "jp": "いやあ、助かったよ、",
-  "en": "Man, am I saved! Good of you to come!",
+  "en": "Man, am I glad to see you! Good of you to come, pal!",
   "ctx": "#10",
   "msg": "0c03"
  },
@@ -819,7 +819,7 @@
  {
   "id": "12310:12cb",
   "jp": "ほんとか！",
-  "en": "You mean it!? You're a guy who listens to sense, you are!",
+  "en": "You mean it!? I knew you were a guy with sense, pal!",
   "ctx": "#30",
   "msg": "12fd"
  },

@@ -36,10 +36,21 @@ def test_message(monkeypatch):
         units.expand(script, kind)
 
 
+@pytest.mark.parametrize('jp, en', [('…', '...'), ('…？？', '...??'), ('…………！', '....!'), ('！！', '!!'), ('ああ…', '')])
+def test_punctuation(jp, en):
+    assert units.punctuation(jp) == en
+
+
 def test_open_row():
     """A string ending in ; leaves its row open for the next message."""
     script = [record('1:02', 'いらっしゃい…;', 'Welcome...', ctx='#30'), record('1:03', 'ませ', 'sir.', msg='0002', ctx='#30')]
     assert units.expand(script, kind) == {'1:02': 'Welcome...{;}', '1:03': ' sir.'}
+    script[0]['en'] = '...'  # odd: the half cell left over is the space
+    assert units.expand(script, kind) == {'1:02': '...{;}', '1:03': 'sir.'}
+    script[0]['en'] = "...I'd as good as run away from home."
+    script[1]['en'] = 'No, that was running away.'
+    assert units.expand(script, kind) == {'1:02': "...I'd as good as run away from home.{@}{;}",
+                                          '1:03': 'No, that was running away.'}
 
 
 def test_width():

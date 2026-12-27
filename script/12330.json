@@ -142,7 +142,7 @@
  {
   "id": "12330:047e",
   "jp": "今までろくでもない仕事を",
-  "en": "Up to now I've been made to do no-good work. It's about time I did some decent work.",
+  "en": "They've had me doing no-good work up to now. It's about time I did something decent.",
   "ctx": "#10",
   "msg": "04e3"
  },
@@ -163,7 +163,7 @@
  {
   "id": "12330:04ef",
   "jp": "いきなりやってきて厚かましい",
-  "en": "I know it's a lot of nerve, turning up out of the blue like this, but would you give this old wreck a try for a while?",
+  "en": "I know I've got some nerve, turning up out of the blue like this, but would you give this old wreck a try for a while?",
   "ctx": "#10",
   "msg": "056b"
  },
@@ -233,7 +233,7 @@
  {
   "id": "12330:0623",
   "jp": "いきなりやってきて何を頼む",
-  "en": "You burst in here asking for a favor, and this is what it is.",
+  "en": "You burst in here asking for a favor, and it turns out to be this.",
   "ctx": "#10",
   "msg": "0667"
  },
@@ -336,7 +336,7 @@
  {
   "id": "12330:0846",
   "jp": "!2頼む、アレフ。",
-  "en": "Please, Alef. Hire him and I'll be your loyal customer for the rest of my life. So c'mon...",
+  "en": "Please, Alef. Hire him and I'll buy all my gear here for the rest of my life! So c'mon...",
   "ctx": "#10",
   "msg": "08b2"
  },
@@ -427,7 +427,7 @@
  {
   "id": "12330:09b4",
   "jp": "ああ。",
-  "en": "Yeah. We'll be counting on you from tomorrow, Gaia-san.",
+  "en": "Yeah. We'll be counting on you starting tomorrow, Gaia-san.",
   "ctx": "#10",
   "msg": "09f9"
  },
@@ -455,7 +455,7 @@
  {
   "id": "12330:0a1d",
   "jp": "こちらこそよろしく頼む。",
-  "en": "And I on you.",
+  "en": "Likewise.",
   "ctx": "#10",
   "msg": "0a38"
  },

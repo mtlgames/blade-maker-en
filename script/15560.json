@@ -114,7 +114,7 @@
  {
   "id": "15560:03bd",
   "jp": "いったいなんのために犠牲に",
-  "en": "So what did that little guy get sacrificed for...",
+  "en": "So what did that little guy even have to die for...",
   "ctx": "#10",
   "msg": "03ff"
  },
@@ -135,7 +135,7 @@
  {
   "id": "15560:0476",
   "jp": "絶対に復讐してやるんだ、",
-  "en": "I swear I'll get revenge. The kind that'll gall them the most.",
+  "en": "I'll get my revenge, I swear. The kind that'll really eat them up.",
   "ctx": "#10",
   "msg": "04b8"
  },
@@ -219,7 +219,7 @@
  {
   "id": "15560:06dd",
   "jp": "…グロいなぁ。",
-  "en": "...Gross. But if it's saying that, maybe I'll try telling it something.",
+  "en": "...Gross. But hey, it's asking. Might as well say something and see what happens.",
   "ctx": "#30",
   "msg": "073a"
  },
@@ -254,7 +254,7 @@
  {
   "id": "15560:078f",
   "jp": "かしこまりました。",
-  "en": "As you wish, ma'am.",
+  "en": "As you wish.",
   "ctx": "#30",
   "msg": "07a4"
  },
@@ -317,7 +317,7 @@
  {
   "id": "15560:0899",
   "jp": "なるほど、この塔自体が旧文明の",
-  "en": "I get it. The Tower itself is an item from the old civilization. Pretty handy, having all the information burned into my head on its own.",
+  "en": "I get it. The Tower itself is an item from the old civilization. Pretty handy, how it just burns all the information right into my head.",
   "ctx": "#30",
   "msg": "092b"
  },
@@ -345,7 +345,7 @@
  {
   "id": "15560:0937",
   "jp": "でもどうりであいつらが欲しがるはずだよ。",
-  "en": "But no wonder they wanted it. Everything the wisdom of the ancient civilization ever produced is still here in this Tower. With this Tower, you could even become the god of this world...",
+  "en": "But no wonder they wanted it. All the wisdom of the ancient civilization is still here in this Tower. With this Tower, you could even become the god of this world...",
   "ctx": "#30",
   "msg": "09fa"
  },
@@ -436,7 +436,7 @@
  {
   "id": "15560:0b3d",
   "jp": "なんなりと。",
-  "en": "Whatever you desire, ma'am.",
+  "en": "Whatever you desire.",
   "ctx": "#30",
   "msg": "0b4c"
  },
@@ -471,7 +471,7 @@
  {
   "id": "15560:0be6",
   "jp": "かしこまりました。",
-  "en": "As you wish, ma'am.",
+  "en": "As you wish.",
   "ctx": "#30",
   "msg": "0bfb"
  },
@@ -695,7 +695,7 @@
  {
   "id": "15560:11e1",
   "jp": "ボクの野望の手伝いをしてもらいたいんだ。",
-  "en": "I want you to help me with my ambition.",
+  "en": "I want you to help me with a little ambition of mine.",
   "ctx": "#30",
   "msg": "120c"
  },
@@ -758,7 +758,7 @@
  {
   "id": "15560:12d6",
   "jp": "寝言なんかじゃないよ",
-  "en": "I'm not talking in my sleep. I'm dead serious. I've gotten my hands on enough power to do it.",
+  "en": "I'm not talking nonsense. I'm dead serious. I've gotten my hands on enough power to do it.",
   "ctx": "#30",
   "msg": "134e"
  },
@@ -835,7 +835,7 @@
  {
   "id": "15560:1439",
   "jp": "でも、ボクはそんなことに興味はないんだ。",
-  "en": "But I'm not interested in that. What I want is to bring the ancient civilization back. To do that, I've got to make ancient civilization items and spread them all over the world. That's why I need your head for business.",
+  "en": "But I'm not interested in that. What I want is to bring the ancient civilization back. To do that, I've got to make the same items they did and get them out all over the world. That's why I need your head for business.",
   "ctx": "#30",
   "msg": "1529"
  },
@@ -954,7 +954,7 @@
  {
   "id": "15560:16c6",
   "jp": "つまり、ボクらが大陸中の人間の命を",
-  "en": "In other words, we'd hold the life of everybody on the continent in our hands. You know what that means, right?",
+  "en": "In other words, we'd hold the lives of everybody on the continent in our hands. You know what that means, right?",
   "ctx": "#30",
   "msg": "173f"
  },
@@ -1064,7 +1064,7 @@
  {
   "id": "15560:1951",
   "jp": "そんなヨタ話に首を突っ込む気はないな。",
-  "en": "I'm not sticking my neck into a tall tale like that.",
+  "en": "I'm not getting mixed up in a crackpot scheme like that.",
   "ctx": "#30",
   "msg": "197a"
  },

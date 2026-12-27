@@ -65,7 +65,7 @@
  {
   "id": "14510:021b",
   "jp": "冒険者の方にお願いしても",
-  "en": "We asked for adventurers, but hardly anyone would come. You're the only one who finally did, dear, but...",
+  "en": "We kept asking for adventurers, but nobody would come. You're the only one who finally did, but...",
   "ctx": "#10",
   "msg": "0295"
  },
@@ -625,7 +625,7 @@
  {
   "id": "14510:0f5d",
   "jp": "でもね、",
-  "en": "But you see, it's very, very dangerous here. I'll look for your father for you, Ryuna-chan, so let's go back to town together.",
+  "en": "But you see, it's very, very dangerous here. I'll look for your father instead, Ryuna-chan, so let's go back to town together.",
   "ctx": "#10",
   "msg": "0ff2"
  },
@@ -884,7 +884,7 @@
  {
   "id": "14510:17b4",
   "jp": "そうね、私が送っていってあげる",
-  "en": "Yes, let's. I'll take you, so we can go home together.",
+  "en": "Yes, let's go back together. I'll see you all the way home.",
   "ctx": "#10",
   "msg": "17f6"
  },
@@ -954,7 +954,7 @@
  {
   "id": "14510:1934",
   "jp": "どうしてあんなにゾンビが出て",
-  "en": "Why did so many zombies appear, I wonder? Those are things born from the power of sorcery...",
+  "en": "Why did so many zombies appear, I wonder? Zombies are born of magic...",
   "ctx": "#10",
   "msg": "199e"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "14510:1b41",
   "jp": "ふむ、やはりゾンビでは肉体の",
-  "en": "Hmm. As I thought, with zombies the strength of the body is a problem. I must research this a little further...",
+  "en": "Hmm. As I thought, a zombie's body simply isn't strong enough. I must research this a little further...",
   "ctx": "#10",
   "msg": "1bb1"
  },

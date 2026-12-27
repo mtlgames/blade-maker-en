@@ -100,7 +100,7 @@
  {
   "id": "14560:036b",
   "jp": "なんなのかしら、この感触。",
-  "en": "What is this feeling? But it isn't as if I'm being refused. If anything, it's drawing me in...",
+  "en": "What is this feeling? But it isn't pushing me away. If anything, it's drawing me in...",
   "ctx": "#10",
   "msg": "03d6"
  },
@@ -324,7 +324,7 @@
  {
   "id": "14560:093e",
   "jp": "弟を、",
-  "en": "Please bring my brother, bring Bezel, back to life.",
+  "en": "My brother, Bezel. Please bring him back to life.",
   "ctx": "#10",
   "msg": "096c"
  },
@@ -415,7 +415,7 @@
  {
   "id": "14560:0b20",
   "jp": "僅かな間だけなら、この者を蘇生",
-  "en": "For a brief while only, the resurrection of this one is possible. But what will become of the body afterward, once it is an empty shell...",
+  "en": "For a brief while only, I can resurrect this one. But what will become of the body afterward, once it is an empty shell...",
   "ctx": "#10",
   "msg": "0b9c"
  },
@@ -443,7 +443,7 @@
  {
   "id": "14560:0ba8",
   "jp": "汝にとってつらい結果が待って",
-  "en": "An outcome that is painful to you will be waiting.",
+  "en": "What awaits you then will be painful.",
   "ctx": "#10",
   "msg": "0bdc"
  },
@@ -513,7 +513,7 @@
  {
   "id": "14560:0d1f",
   "jp": "…ねえさ…ん？",
-  "en": "...Sis...ter?",
+  "en": "...S... Sis...?",
   "ctx": "#30",
   "msg": "0d30"
  },
@@ -646,7 +646,7 @@
  {
   "id": "14560:0fd2",
   "jp": "ねぇ、目を開けて。",
-  "en": "Please, open your eyes. Like you did just now. I want to hear you call me \"Sister\" one more time...",
+  "en": "Please, open your eyes. Like you did just now. I want to hear you call me \"Sis\" one more time...",
   "ctx": "#30",
   "msg": "102f"
  },
@@ -786,7 +786,7 @@
  {
   "id": "14560:128e",
   "jp": "ごめんね、姉さんバカだよね。",
-  "en": "I'm sorry. Your sister's so silly, isn't she? Not noticing such a simple thing.",
+  "en": "I'm sorry. Your sister's such a fool, isn't she? Not noticing such a simple thing.",
   "ctx": "#30",
   "msg": "12da"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "14560:1906",
   "jp": "もうずっといっしょよ、ずっと…",
-  "en": "We'll be together always now, always...",
+  "en": "Now we'll always be together, always...",
   "ctx": "#30",
   "msg": "1927"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "14560:1954",
   "jp": "このまま、ずっといっしょにいようね。",
-  "en": "Let's stay together like this, always. Don't leave your sister behind anymore, all right...?",
+  "en": "Let's stay together like this, always. Don't ever leave your sister behind again, all right...?",
   "ctx": "#30",
   "msg": "19a8"
  },

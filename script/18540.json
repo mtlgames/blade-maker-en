@@ -93,7 +93,7 @@
  {
   "id": "18540:0263",
   "jp": "誤解を招くようなこと言わないで",
-  "en": "Please don't say things that invite misunderstanding. So, do you think we can manage the remaining ingredients?",
+  "en": "Please don't say things people could take the wrong way. So, do you think we can get the remaining ingredients?",
   "ctx": "#10",
   "msg": "02d1"
  },
@@ -436,7 +436,7 @@
  {
   "id": "18540:0852",
   "jp": "そうですね。",
-  "en": "That's true. But when someone is in trouble, and is asking for help on top of that, I simply can't abandon them.",
+  "en": "That's true. But when people are in trouble and crying out for help, I simply can't abandon them.",
   "ctx": "#10",
   "msg": "08db"
  },
@@ -569,7 +569,7 @@
  {
   "id": "18540:0a72",
   "jp": "分かったよ。",
-  "en": "All right, all right. But don't push yourself too hard.",
+  "en": "All right. But don't push yourself too hard.",
   "ctx": "#10",
   "msg": "0aa0"
  },
@@ -625,7 +625,7 @@
  {
   "id": "18540:0d05",
   "jp": "旧文明の遺跡か…",
-  "en": "Ruins of the old civilization... This is quite a size.",
+  "en": "Ruins of the old civilization... They're rather large.",
   "ctx": "#10",
   "msg": "0d37"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18540:1177",
   "jp": "ふぅ、なんとか片づきましたね。",
-  "en": "Phew, that's them dealt with.",
+  "en": "Phew, I managed to deal with them somehow.",
   "ctx": "#10",
   "msg": "1198"
  },
@@ -884,7 +884,7 @@
  {
   "id": "18540:15fa",
   "jp": "今度はもっといますね。",
-  "en": "There are more of them this time. ...!! Here they come!",
+  "en": "There are more of them this time.{@}!!{@}Here they come!",
   "ctx": "#10",
   "msg": "162f"
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "18540:1c25",
   "jp": "キミが頑張ってるんだから、",
-  "en": "You've been working so hard, I have to live up to that, don't I? Mind you, it's only this quick because it's me.",
+  "en": "You've been working so hard, I have to do my part too, don't I? Mind you, nobody but me could do it this fast.",
   "ctx": "#10",
   "msg": "1ca1"
  },

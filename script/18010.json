@@ -86,7 +86,7 @@
  {
   "id": "18010:0326",
   "jp": "よかったですよ、本当に。",
-  "en": "I'm glad, I truly am. There's no other shop in Daland as honest as this one, you know.",
+  "en": "I'm glad, I truly am. No other shop in Daland has prices as fair as this one's, you know.",
   "ctx": "#10",
   "msg": "0385"
  },
@@ -224,7 +224,7 @@
  {
   "id": "18010:0600",
   "jp": "家の事情ってものがいろいろと",
-  "en": "There are, shall we say, various family circumstances. I have to keep my necessary expenses down, even if only by a little.",
+  "en": "There are, shall we say, various family circumstances. I have to trim even the necessary expenses wherever I can.",
   "ctx": "#10",
   "msg": "0676"
  },
@@ -273,7 +273,7 @@
  {
   "id": "18010:06d3",
   "jp": "ええ、大変なんです。",
-  "en": "Yes, it is rather rough. So if something were to come of it, that would be a great help.",
+  "en": "Yes, it is rather rough. So if my praise did get me something, it would be a great help.",
   "ctx": "#10",
   "msg": "0724"
  },
@@ -329,7 +329,7 @@
  {
   "id": "18010:07db",
   "jp": "ほんの少しの差なんですけどね。",
-  "en": "Only by the slightest margin. To me, though, it's quite a large one.",
+  "en": "The difference is only slight. To me, though, it matters a great deal.",
   "ctx": "#10",
   "msg": "0823"
  },
@@ -483,7 +483,7 @@
  {
   "id": "18010:0ae8",
   "jp": "ありがとうございます！",
-  "en": "Thank you so much! To let me have it so cheaply, you really are a lifesaver!!",
+  "en": "Thank you so much! You really are a lifesaver, letting me have it so cheaply!!",
   "ctx": "#10",
   "msg": "0b43"
  },

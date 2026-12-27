@@ -93,7 +93,7 @@
  {
   "id": "14060:0331",
   "jp": "そうですね、",
-  "en": "Yes. I'll take good care on the way.",
+  "en": "You're right. I'll be careful.",
   "ctx": "#10",
   "msg": "0361"
  },
@@ -142,7 +142,7 @@
  {
   "id": "14060:03f3",
   "jp": "いえ、イリスさんがこんな",
-  "en": "Well, I never thought you'd take on such a dubious job, Ylis-san.",
+  "en": "Well, I never thought you'd take a job based on such a tall tale, Ylis-san.",
   "ctx": "#10",
   "msg": "0454"
  },
@@ -226,7 +226,7 @@
  {
   "id": "14060:054e",
   "jp": "いい仕事を紹介してくれたから、",
-  "en": "You introduced me to a good job, so today I'll be buying all sorts of things.",
+  "en": "You found me such a good job, so today I'll be buying all sorts of things.",
   "ctx": "#10",
   "msg": "05a5"
  },

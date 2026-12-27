@@ -37,7 +37,7 @@
  {
   "id": "11340:028a",
   "jp": "I3はできてません。",
-  "en": "{I3} isn't ready yet, sorry! Days left: {D3}.",
+  "en": "I'm sorry! {I3} isn't ready yet. How many more days? Um... {D3}.",
   "ctx": "#10",
   "msg": "02bc"
  },
@@ -58,7 +58,7 @@
  {
   "id": "11340:02ee",
   "jp": "やめるんですか？",
-  "en": "Ohh, you're stopping?",
+  "en": "Ohh, you've changed your mind?",
   "ctx": "#10",
   "msg": "0301"
  },
@@ -100,7 +100,7 @@
  {
   "id": "11340:03e8",
   "jp": "I4できてないよ",
-  "en": "{I4}? Not done yet, pal. Days left: about {D4}.",
+  "en": "{I4}'s not done yet, pal. How many days? 'Bout {D4}.",
   "ctx": "#10",
   "msg": "041c"
  },
@@ -163,7 +163,7 @@
  {
   "id": "11340:0536",
   "jp": "I5できてないわよ",
-  "en": "{I5} isn't done yet. Days left... oh, about {D5}.",
+  "en": "{I5} isn't done yet. How many more days, I wonder... Oh, about {D5}.",
   "ctx": "#10",
   "msg": "0568"
  },

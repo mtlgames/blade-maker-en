@@ -107,7 +107,7 @@
  {
   "id": "12040:0294",
   "jp": "少しでも早くベゼルさんの身体を",
-  "en": "Please return Bezel-san's body to the earth, as soon as you can. It is a courtesy owed to the one who was called, and it is for your sake as well.",
+  "en": "Please return Bezel-san's body to the earth, as soon as you can. It is how we honor the departed, and it is for your sake as well.",
   "ctx": "#10",
   "msg": "0322"
  },
@@ -156,7 +156,7 @@
  {
   "id": "12040:0454",
   "jp": "おや、",
-  "en": "My, my. It's rare to see you walk into the church like a normal person.",
+  "en": "My, my. It's rare to see you walk into the church so calmly.",
   "ctx": "#10",
   "msg": "04a1"
  },
@@ -770,7 +770,7 @@
  {
   "id": "12040:0fe6",
   "jp": "ええ、何か方法がみつかるまで…",
-  "en": "Yes, until I find some way... No, until I can settle my own feelings, I intend to go on.",
+  "en": "Yes, until I find some way... No, until I can sort out my own feelings, I intend to go on.",
   "ctx": "#30",
   "msg": "104f"
  },

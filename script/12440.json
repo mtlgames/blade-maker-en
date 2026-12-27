@@ -205,7 +205,7 @@
  {
   "id": "12440:0785",
   "jp": "護ってって言ったのにぃ…",
-  "en": "And I asked you to protect meee...",
+  "en": "But I asked you to watch over meee...",
   "ctx": "#10",
   "msg": "07a0"
  },
@@ -219,7 +219,7 @@
  {
   "id": "12440:08c0",
   "jp": "ふぅ、なんとか上手く追い",
-  "en": "Phew, I managed to drive them off somehow. Thank you, Bezel. It's because you are protecting me.",
+  "en": "Phew, I managed to drive them off somehow. Thank you, Bezel. It's because you're watching over me.",
   "ctx": "#10",
   "msg": "0941"
  },
@@ -345,7 +345,7 @@
  {
   "id": "12440:0c9d",
   "jp": "それでも振り払う火の粉は",
-  "en": "Even so, when sparks fall on me, I must brush them off.",
+  "en": "Still, if trouble comes to me, I have to fight it off.",
   "ctx": "#10",
   "msg": "0cd3"
  },

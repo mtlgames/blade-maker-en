@@ -254,7 +254,7 @@
  {
   "id": "14570:05ac",
   "jp": "報酬はいくらでも出す。",
-  "en": "I'll pay any price you ask. Won't you do it for me somehow?",
+  "en": "I'll pay any price you ask. Please, won't you do it for me?",
   "ctx": "#10",
   "msg": "05ea"
  },
@@ -415,7 +415,7 @@
  {
   "id": "14570:0845",
   "jp": "頼む、なんとか仇を討って",
-  "en": "I beg you, won't you avenge them somehow? If you set out quickly, you should still be able to catch up with her.",
+  "en": "I beg you, please avenge them. If you set out quickly, you should still be able to catch up with her.",
   "ctx": "#10",
   "msg": "08b3"
  },
@@ -555,7 +555,7 @@
  {
   "id": "14570:0a82",
   "jp": "そうか。ありがとう。",
-  "en": "You will? Thank you. Then let me tell you the way to the Elnia Mountains in detail.",
+  "en": "You will? Thank you. Then let me give you detailed directions to the Elnia Mountains.",
   "ctx": "#10",
   "msg": "0ad9"
  },

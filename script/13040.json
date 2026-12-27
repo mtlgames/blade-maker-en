@@ -398,7 +398,7 @@
  {
   "id": "13040:0886",
   "jp": "だとすれば相当な奴だろうな、",
-  "en": "If so, he must be quite something, that guy.",
+  "en": "If so, that guy must really be something.",
   "ctx": "#10",
   "msg": "08ba"
  },
@@ -468,7 +468,7 @@
  {
   "id": "13040:09cc",
   "jp": "全てが真実とは思ってないけど、",
-  "en": "I don't think it's all true, but something must have happened to start the rumor, I'm sure of it!",
+  "en": "I don't think it's all true, but something must have happened to start that rumor. I'm sure of it!",
   "ctx": "#10",
   "msg": "0a33"
  },
@@ -580,7 +580,7 @@
  {
   "id": "13040:0cac",
   "jp": "いらっしゃい。",
-  "en": "Welcome. Off to work now? Good on you.",
+  "en": "Welcome. Off to work now? No rest for you, huh.",
   "ctx": "#10",
   "msg": "0ce2"
  },
@@ -804,7 +804,7 @@
  {
   "id": "13040:10f2",
   "jp": "ありがと、まけてくれて。",
-  "en": "Thanks for the discount! Go cheap on me again, yeah?",
+  "en": "Thanks for the discount! Cut me a deal next time too, yeah?",
   "ctx": "#10",
   "msg": "1126"
  },
@@ -825,7 +825,7 @@
  {
   "id": "13040:115f",
   "jp": "ん～、まぁこんなもんかな。",
-  "en": "Hmm, well, I guess that's about right. I'll be back, so go cheaper next time!",
+  "en": "Hmm, well, I guess that's fair. I'll be back, so gimme a better price next time!",
   "ctx": "#10",
   "msg": "11a3"
  },
@@ -902,7 +902,7 @@
  {
   "id": "13040:12e8",
   "jp": "ちぇーっ、欲しいのがないや。",
-  "en": "Awww, there's nothing I want. Oh well, I'll come again.",
+  "en": "Awww, you don't have what I want. Oh well, I'll come again.",
   "ctx": "#10",
   "msg": "1328"
  },
