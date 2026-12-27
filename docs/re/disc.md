@@ -1,0 +1,45 @@
+# Disc, archive, compression
+
+## Prior work
+No earlier English patch or format notes found (two web searches: ブレイドメーカー, then ブレードメーカー + SLPS-01795).
+
+## Files (verified: dumpsxiso)
+| File | Size | What |
+|---|---|---|
+| `SLPS_017.95` | 741,376 | PS-X EXE, loads at 0x80010000, entry 0x80033118: code, font, some strings |
+| `BM.BIN` | 21,424,128 | the one data archive: scripts, images, sound |
+| `BMK_10.STR` | 33,900,032 | opening movie, 320x240, 97 s, with XA audio. Frames show only the English logo and English book text (verified: ffmpeg contact sheet). Audio not listened to (guess: music only; check with speech recognition before release). |
+| `DUMMY.WAV` | 42,336,126 | padding (guess: name and size) |
+
+`tools/skill.py str2352.py IN OUT` turns the extracted STR into 2352-byte sectors so ffmpeg reads it.
+
+## BM.BIN (verified: `tools/bmarc.py`, every file loads; the game's loads match the ids)
+`u16 0, u16 count (991), u32[2]`, then `count` entries `(u32 id, u32 first sector, u32 size)`, sector = 2048 bytes,
+files back to back. The loader at 0x8001E864 takes `a0` = group base, `a1` = number, `a2` = destination, and loads id
+`a0 + a1` (verified: hook log `tools/debug/loads.lua`; for the ids passed as `a0=10000, a1=2000` it reads 12000).
+
+| Ids | Content |
+|---|---|
+| 1-9999 | TIM images (sprites, backgrounds, CGs, UI), almost all packed |
+| 10000-19999 | script bytecode (170 files), all the dialogue and menus |
+| 30000s | VAB sound banks |
+| 40000s, 50000s | sound data and sequences (guess: magic bytes) |
+| 60000-62999 | preload bundles: `u16 0, u16 n`, `(id, offset)` pairs, holding packed copies of images above. **A redrawn image must be replaced in these copies too.** |
+
+## LZ (verified: `tools/bmlz.py`, `tests/test_lz.py`)
+Magic `9d 89 69 6b 65 00`; format in the module docstring. Unpacker in the EXE: 0x8001F648 (called at 0x8001EEF8 after
+the magic check). The Python decoder matches the game's RAM byte for byte (file 12000) and consumes all 818 packed
+files exactly. One header size is off by one against its output (id printed by the test). No compressor yet (phase 3/7
+needs one; a file may also be stored unpacked only if the loader allows it - check: the loader unpacks only when the
+magic matches, 0x8001EEC8-0x8001EF00).
+
+## Load addresses (verified: hook log)
+Script files load at 0x800E2000; another load lands at 0x800F0000, so a script may have to stay under 57,344 bytes
+(guess). Today's largest unpacked script is 43,184 bytes (19997), the largest story one 22,901 (12600). Images load at
+0x801C0000 or 0x80140000.
+
+## Free space
+- Disc: BM.BIN can grow; rebuild the image and rewrite the archive table (phase 3).
+- EXE: the kanji glyph tables (0x80052764-0x8007ACD4, ~165 KB) are unused once no kanji is drawn (guess until a marker
+  build). Zero runs: 1.9 KB at 0x8000F87B, 1 KB at 0x8007B0E0, 4 KB at 0x8007B96D (candidates only: trap-byte test
+  before use). The 200 KB of zeros from 0x800925AF is runtime data (guess), not free.

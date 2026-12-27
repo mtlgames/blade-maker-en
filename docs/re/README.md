@@ -1,15 +1,18 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Every finding says how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **guess** - and why it seems likely. Promote it to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the dump in `rom.sha1`. `python -X utf8 tools/d.py ADDR [COUNT]` disassembles the EXE
+(`tools/d.py xref ADDR` finds references); `tools/survey.py` counts the text; `tools/tim.py sheets work/sweep` renders
+every image.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [disc.md](disc.md) | disc files, the BM.BIN archive, the LZ, load addresses, free space | verified unless marked |
+| [script.md](script.md) | text encoding, script VM, pointers, control codes, EXE strings | layout verified in part; full disassembler is phase 4 |
+| [font.md](font.md) | glyph format and tables, text drawing path | tables and glyphs verified; advance width is a guess |
+| [graphics.md](graphics.md) | the graphics-text survey (every tile-drawn Japanese element) | static sweep done; in-game check in phase 8 |
