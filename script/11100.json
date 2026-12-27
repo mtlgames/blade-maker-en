@@ -116,91 +116,91 @@
  {
   "id": "11100:0599",
   "jp": "#10売る",
-  "en": ""
+  "en": "{#10}Sell"
  },
  {
   "id": "11100:05a0",
   "jp": "#10価格交渉",
-  "en": ""
+  "en": "{#10}Haggle"
  },
  {
   "id": "11100:05ab",
   "jp": "#10お勧め品",
-  "en": ""
+  "en": "{#10}Suggest"
  },
  {
   "id": "11100:05b6",
   "jp": "#10売らない",
-  "en": ""
+  "en": "{#10}Refuse"
  },
  {
   "id": "11100:05c1",
   "jp": "#f0この値段で売る　　　もう一回",
-  "en": ""
+  "en": "{#f0}Sell at this price  Retry"
  },
  {
   "id": "11100:05e0",
   "jp": "#10この枠の中にお客@の注文が表示され@ます。",
-  "en": ""
+  "en": "{#10}Customers'{@}orders appear{@}here."
  },
  {
   "id": "11100:060b",
   "jp": "#10名前の後ろに表示されている数@値は#70『注文数／在庫数』#10です。",
-  "en": ""
+  "en": "{#10}Numbers after the name:{@}{#70}ordered / in stock{#10}"
  },
  {
   "id": "11100:064d",
   "jp": "#10商品の#70合計金額#10です。@これは希望小売額の合計であり@交渉によって変更できます。",
-  "en": ""
+  "en": "{#10}This is the {#70}total price{#10}.{@}It sums up the list prices{@}and can be haggled over."
  },
  {
   "id": "11100:06a2",
   "jp": "#10希望小売り価格で@商品を売ります。",
-  "en": ""
+  "en": "{#10}Sell at the{@}list price."
  },
  {
   "id": "11100:06c6",
   "jp": "#10販売価格の交渉を@します。",
-  "en": ""
+  "en": "{#10}Haggle over{@}the price."
  },
  {
   "id": "11100:06e2",
   "jp": "#10違う商品を買うよ@うに勧めます。",
-  "en": ""
+  "en": "{#10}Suggest another{@}item instead."
  },
  {
   "id": "11100:0704",
   "jp": "#10商品を売らずに客@を追い帰します。",
-  "en": ""
+  "en": "{#10}Turn customer{@}away, no sale."
  },
  {
   "id": "11100:0728",
   "jp": "#10価格交渉はバーゲージで行います。",
-  "en": ""
+  "en": "{#10}You haggle with a bar gauge."
  },
  {
   "id": "11100:074b",
   "jp": "#10左から右へ移動する羽根カーソル@を決定ボタンで止めてください。",
-  "en": ""
+  "en": "{#10}A feather runs left to right.{@}Confirm button stops it."
  },
  {
   "id": "11100:078b",
   "jp": "#10止まった場所の色によって@次のような効果があります。",
-  "en": ""
+  "en": "{#10}The color where it stops{@}decides the effect."
  },
  {
   "id": "11100:07c1",
   "jp": "#10原価より安く売ります。@店は#50赤字#10になりますが、@お客は喜びます。",
-  "en": ""
+  "en": "{#10}Sells below cost.{@}It's a {#50}loss{#10} for you,{@}but customers like it."
  },
  {
   "id": "11100:0808",
   "jp": "#10適正価格です。",
-  "en": ""
+  "en": "{#10}A fair price."
  },
  {
   "id": "11100:0819",
   "jp": "#10定価よりも高く売ります。@当然お客は納得しません。",
-  "en": ""
+  "en": "{#10}Sells above list price.{@}Naturally, they object."
  }
 ]

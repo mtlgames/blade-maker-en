@@ -6,7 +6,9 @@ from pathlib import Path
 
 import bmlz
 import extract
+import labels
 import letters
+import units
 import vm
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -153,11 +155,60 @@ def slot(data, at, size, value):
     data[at:at + size] = value.ljust(size, b'\0')
 
 
+def choice_boxes(items):
+    """Per choice (opcode 91): (its instruction, the offsets of its options, the instructions with its window's
+    rectangle: E9 saves what is behind it, EA puts that back on each way out)."""
+    boxes, saved, asking = [], None, False
+    for x in items:
+        if x.op == 0xE9:
+            saved = x
+        elif x.op == 0x91:
+            boxes.append((x, [], [saved] if saved else []))
+            asking = True
+        elif x.op == 0x96:
+            asking = False
+        elif x.op == 0x95 and asking:
+            boxes[-1][1].append(x.at)
+        elif x.op == 0xEA and boxes:
+            boxes[-1][2].append(x)
+    return boxes
+
+
+def cells(raw):
+    """Characters drawn by an encoded string: everything but its ASCII directives takes two bytes."""
+    n = at = 0
+    while at < len(raw):
+        wide = raw[at] >= 0x80
+        n += wide
+        at += 1 + wide
+    return n
+
+
+def widen(items, edits):
+    """Grow choice windows to their longest English option, in place. edits: {string offset: encoded English}."""
+    for ask, options, frames in choice_boxes(items):
+        need = max((16 * cells(edits[at]) for at in options if at in edits), default=0)
+        if need > 192:
+            raise ValueError(f'{ask.at:04x}: a choice of {need} px, 192 at most')
+        for ins, arg in ((ask, 3), *((f, 2) for f in frames)):
+            if int.from_bytes(ins.args[arg][1], 'little') < need:
+                ins.args[arg] = ('v', need.to_bytes(4, 'little'))
+
+
+def check_queue(fid, items, edits):
+    """No message may queue more cells than the ring holds."""
+    for show, strings in vm.messages(items):
+        n = sum(cells(edits.get(at, raw)) for at, raw in strings)
+        if show is not None and n > units.QUEUE:
+            raise ValueError(f'{fid}:{show:04x}: a message of {n} cells, {units.QUEUE} at most')
+
+
 def patch(tree, files, markers=False):
     exe = tree / 'SLPS_017.95'
     body = bytearray(exe.read_bytes())
     parsed = extract.scripts(files)
     indexed, choices = fields(parsed)
+    english_of = {} if markers else units.expand(records(), lambda r: group(r, indexed, choices))
     scripts, overlays, changes = {}, {}, {}
     report = ['id\tgroup\ttag\tencoded']
     for i, r in enumerate(records()):
@@ -170,17 +221,22 @@ def patch(tree, files, markers=False):
             value = marker(r, tag, kind)
             assert tag in letters.decode(value), key
             report.append(f'{key}\t{kind}\t{tag}\t{value.hex()}')
-        elif r['en']:
-            value = r['en'].encode('ascii') if kind == 'assert' else english(r['en'])
+        elif key in english_of:
+            value = english_of[key].encode('ascii') if kind == 'assert' else english(english_of[key])
         else:
             continue
         if fid == 'exe':
             slot(body, at - extract.EXE_BASE + 0x800, r['max'], value)
         elif 'max' in r:
-            if len(value) != len(r['jp'].encode('cp932')):
-                raise ValueError(f'{key}: overlay copy requires exactly the original byte count')
             if int(fid) not in overlays:
                 overlays[int(fid)] = bytearray(bmlz.unpack(files[int(fid)]))
+            if key == labels.CATEGORIES and not markers:
+                labels.patch(overlays[int(fid)], value)
+                continue
+            if not markers:
+                value += letters.encode(' ' * (len(r['jp'].encode('cp932')) - len(value)))  # 2 letters in 2 bytes
+            if len(value) != len(r['jp'].encode('cp932')):
+                raise ValueError(f'{key}: overlay copy requires exactly the original byte count')
             slot(overlays[int(fid)], at - extract.OVERLAY_BASE, r['max'], value)
         else:
             scripts.setdefault(int(fid), {})[at] = value
@@ -193,6 +249,9 @@ def patch(tree, files, markers=False):
     (tree / 'letters.dat').unlink()
     for fid, edits in scripts.items():
         data, table, items = parsed[fid]
+        if not markers:
+            widen(items, edits)
+            check_queue(fid, items, edits)
         new = vm.assemble(table, items, edits)
         if len(new) > (0x3000 if fid == 19990 else 0xb000):
             raise ValueError(f'{fid}: {len(new)} bytes exceeds script arena')
@@ -210,7 +269,12 @@ def patch(tree, files, markers=False):
 def english(text):
     """Brace-delimited directives. Everything else is printable, including punctuation."""
     out = bytearray()
-    for i, chunk in enumerate(re.split(r'\{([^{}]+)\}', text)):
+    chunks = re.split(r'\{([^{}]+)\}', text)
+    for i in range(0, len(chunks) - 2, 2):
+        # a run of odd length ends on half a blank cell: before a colour change, let it take the space or mark after it
+        if len(chunks[i]) % 2 and chunks[i + 1][0] == '#' and chunks[i + 2][:1] in tuple(' .,!?'):
+            chunks[i], chunks[i + 2] = chunks[i] + chunks[i + 2][0], chunks[i + 2][1:]
+    for i, chunk in enumerate(chunks):
         if i % 2:
             if not CONTROL.fullmatch(chunk):
                 raise ValueError(f'unknown control {chunk!r}')

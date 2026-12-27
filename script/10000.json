@@ -58,12 +58,12 @@
  {
   "id": "10000:027e",
   "jp": "#30簡易ＢＧＭモード@　@左右で曲を選んで@決定ボタンで演奏！@#f0０１２３４５６７８９",
-  "en": ""
+  "en": "{#30}Simple BGM Mode{@}  {@}Left/right: pick a song{@}Confirm button: play!{@}{#f0}0 1 2 3 4 5 6 7 8 9"
  },
  {
   "id": "10000:02d0",
   "jp": "#30ブレードメーカー@キャンセルボタンで終わります",
-  "en": ""
+  "en": "{#30}Blade Maker{@}Cancel button to exit"
  },
  {
   "id": "10000:032e",

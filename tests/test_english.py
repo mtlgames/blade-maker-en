@@ -31,7 +31,7 @@ def test_every_pair():
 
 
 def test_mixed_directives():
-    assert insert.english('Odd{#70}!{@}100%') == letters.encode('Odd') + b'#70' + letters.encode('!') + b'@' + letters.encode('100%')
+    assert insert.english('Odd{#70}x{@}100%') == letters.encode('Odd') + b'#70' + letters.encode('x') + b'@' + letters.encode('100%')
     with pytest.raises(ValueError):
         insert.english('{#INVALID}')
     slot = bytearray(b'Hello\0\xff')

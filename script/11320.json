@@ -37,12 +37,12 @@
  {
   "id": "11320:035b",
   "jp": "#f0売り場@武器工房@アイテム工房@#70自分の部屋",
-  "en": ""
+  "en": "{#f0}Shop Floor{@}Weapon Forge{@}Item Atelier{@}{#70}My Room"
  },
  {
   "id": "11320:046f",
   "jp": "#f0場所移動@移動しない",
-  "en": ""
+  "en": "{#f0}Move{@}Stay Here"
  },
  {
   "id": "11320:04e8",

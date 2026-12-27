@@ -1,0 +1,61 @@
+"""Room for full English words in the menu overlay (BM.BIN 19998), whose labels are cut from strips of text.
+
+The recipe (0x800C4448) and item (0x800C46C4) screens print a strip of 12 cells per row and cut labels out of it by the
+u and width tables below. Japanese STR/DEF/AGL take 3 cells each, English 2, so row 3 also holds "Timed" and row 4
+gets room for "Summon" and "Invincible":
+
+    row 3   STR(2) DEF(2) blank(1) Timed(3) AGL(2) Bomb(2)
+    row 4   HP Heal(4) Summon(3) Invincible(5)
+
+A boost that lasts a while prints the first 4 cells of the Japanese "invincible for a while"; that cut now shows Timed.
+
+The category list (0x800C4684) copied 60 bytes to the stack before printing. Its columns are 4 cells wide, so the only
+limit was the copy: the renderer now reads a longer string placed in the dead copy loop.
+"""
+import struct
+
+BASE = 0x800C4428
+CATEGORIES = '19998:800c4684'
+
+#   address: (original u16s, new u16s). Entries: STR, DEF, AGL, bomb, HP heal, summon, invincible, up/other
+TABLES = {
+    0x800C44C8: ((0, 0x30, 0x60, 0x90, 0, 0x40, 0x60, 0x50), (0, 0x20, 0x80, 0xA0, 0, 0x40, 0x70, 0x50)),  # u, recipe
+    0x800C44E8: ((0x30, 0x30, 0x30, 0x30, 0x40, 0x20, 0x60, 0x30), (0x20, 0x20, 0x20, 0x20, 0x40, 0x30, 0x50, 0x30)),
+    0x800C4710: ((0, 0x30, 0x60, 0x90, 0, 0x40, 0x60, 0xB0), (0, 0x20, 0x80, 0xA0, 0, 0x40, 0x70, 0xB0)),  # u, item
+}
+#   address: (original, new) instruction words
+CODE = {
+    0x800C6A18: (0x00C03821, 0x24070030),  # move a3,a2 -> li a3,0x30: width of Timed, recipe
+    0x800C6A24: (0x24020060, 0x24020050),  # its u and v
+    0x800CA29C: (0x00C03821, 0x24070030),  # the same, item screen
+    0x800CA2A8: (0x24020060, 0x24020050),  # u
+    0x800CA2B0: (0x2402001C, 0x2402000E),  # v
+}
+COPY, TEXT, AFTER = 0x800C8108, 0x800C8120, 0x800C81D4  # the copy loop, the string's new home, the code after the loop
+START, END = 0x800C8200, 0x800C8208  # addiu s3,sp,0x28 (string start); addiu s2,sp,0x64 (string end)
+
+
+def _words(data, address, old, new, fmt):
+    at = address - BASE
+    size = struct.calcsize(fmt)
+    found = struct.unpack(fmt, data[at:at + size])
+    if found != old:
+        raise ValueError(f'{address:08x}: expected {old}, found {found}')
+    data[at:at + size] = struct.pack(fmt, *new)
+
+
+def patch(data, categories):
+    """Edit the unpacked overlay (bytearray) in place. categories: the encoded category list."""
+    for address, (old, new) in TABLES.items():
+        _words(data, address, old, new, '<8H')
+    for address, (old, new) in CODE.items():
+        _words(data, address, (old,), (new,), '<I')
+    if len(categories) > AFTER - TEXT:
+        raise ValueError(f'category list: {len(categories)} bytes, room for {AFTER - TEXT}')
+    _words(data, START, (0x27B30028,), (0,), '<I')
+    _words(data, END, (0x27B20064,), (0,), '<I')
+    data[COPY - BASE:AFTER - BASE] = struct.pack(
+        '<6I', 0x3C13800D, 0x26730000 | (TEXT - 0x800D0000) & 0xFFFF,  # s3 = TEXT
+        0x26720000 | len(categories),  # s2 = s3 + length
+        0x08000000 | (AFTER & 0x0FFFFFFF) >> 2, 0, 0).ljust(AFTER - COPY, b'\0')
+    data[TEXT - BASE:TEXT - BASE + len(categories)] = categories

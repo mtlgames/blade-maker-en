@@ -2,1213 +2,1213 @@
  {
   "id": "exe:80010000",
   "jp": "不正な命令を実行した！",
-  "en": "",
+  "en": "Executed an invalid op!",
   "max": 23
  },
  {
   "id": "exe:80010018",
   "jp": "ＣＡＬＬさせすぎ",
-  "en": "",
+  "en": "CALL nest too deep",
   "max": 19
  },
  {
   "id": "exe:8001002c",
   "jp": "ＣＡＬＬＦさせすぎ",
-  "en": "",
+  "en": "CALLF too deep",
   "max": 19
  },
  {
   "id": "exe:80010040",
   "jp": "ＲＥＴさせすぎ",
-  "en": "",
+  "en": "RET too deep",
   "max": 15
  },
  {
   "id": "exe:80010050",
   "jp": "[SNDLOOP]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [SNDLOOP]!",
   "max": 27
  },
  {
   "id": "exe:8001006c",
   "jp": "ＣＡＬＬＴＢＬさせすぎ",
-  "en": "",
+  "en": "CALLTBL nested too deep",
   "max": 23
  },
  {
   "id": "exe:80010084",
   "jp": "[SE_CHK]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [SE_CHK]!",
   "max": 27
  },
  {
   "id": "exe:800100a0",
   "jp": "ＣＡＬＦＴＢＬさせすぎ",
-  "en": "",
+  "en": "CALFTBL nested too deep",
   "max": 23
  },
  {
   "id": "exe:800100b8",
   "jp": "第一パラは変数です",
-  "en": "",
+  "en": "Param 1 is variable",
   "max": 19
  },
  {
   "id": "exe:800100cc",
   "jp": "文字列をスタックに積めません",
-  "en": "",
+  "en": "Cannot push string on stack",
   "max": 31
  },
  {
   "id": "exe:800100ec",
   "jp": "[SPRITE]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [SPRITE]!",
   "max": 27
  },
  {
   "id": "exe:80010108",
   "jp": "[SPRDEF]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [SPRDEF]!",
   "max": 27
  },
  {
   "id": "exe:80010124",
   "jp": "[SPRITEOFF]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [SPRITEOFF]!",
   "max": 31
  },
  {
   "id": "exe:80010144",
   "jp": "[GETSPPARAM]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [GETSPPARAM]!",
   "max": 31
  },
  {
   "id": "exe:80010164",
   "jp": "[SPPUT]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [SPPUT]!",
   "max": 27
  },
  {
   "id": "exe:80010180",
   "jp": "[DEFMOVE]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [DEFMOVE]!",
   "max": 27
  },
  {
   "id": "exe:8001019c",
   "jp": "[STOPJMP]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [STOPJMP]!",
   "max": 27
  },
  {
   "id": "exe:800103f0",
   "jp": "ＶＨデータがないか、トラックオーバー",
-  "en": "",
+  "en": "No VH data, or too many tracks",
   "max": 39
  },
  {
   "id": "exe:80010418",
   "jp": "ＶＢデータがありません",
-  "en": "",
+  "en": "No VB data",
   "max": 23
  },
  {
   "id": "exe:80010430",
   "jp": "曲のサイズが許容量外",
-  "en": "",
+  "en": "Song exceeds size limit",
   "max": 23
  },
  {
   "id": "exe:80010464",
   "jp": "漢字ｃｏｄｅが不適",
-  "en": "",
+  "en": "Invalid kanji code",
   "max": 19
  },
  {
   "id": "exe:80010478",
   "jp": "文字が多すぎ",
-  "en": "",
+  "en": "Too much text",
   "max": 15
  },
  {
   "id": "exe:800104d8",
   "jp": "[BGPOS]の引数が不正です！",
-  "en": "",
+  "en": "Bad argument for [BGPOS]!",
   "max": 27
  },
  {
   "id": "exe:80010518",
   "jp": "[CARD_OPEN]できません！",
-  "en": "",
+  "en": "[CARD_OPEN] failed!",
   "max": 23
  },
  {
   "id": "exe:80010530",
   "jp": "[CARD_MOVE]できません！",
-  "en": "",
+  "en": "[CARD_MOVE] failed!",
   "max": 23
  },
  {
   "id": "exe:8004d5e0",
   "jp": "盗賊",
-  "en": "",
+  "en": "Thief",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d602",
   "jp": "帝国兵士",
-  "en": "",
+  "en": "Imperial Soldier",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d624",
   "jp": "帝国騎士",
-  "en": "",
+  "en": "Imperial Knight",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d646",
   "jp": "王国兵士",
-  "en": "",
+  "en": "Royal Soldier",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d668",
   "jp": "王国騎士",
-  "en": "",
+  "en": "Royal Knight",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d68a",
   "jp": "暗殺者",
-  "en": "",
+  "en": "Assassin",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d6ac",
   "jp": "暗殺者",
-  "en": "",
+  "en": "Assassin",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d6ce",
   "jp": "盗賊",
-  "en": "",
+  "en": "Thief",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d6f0",
   "jp": "ゴブリン",
-  "en": "",
+  "en": "Goblin",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d712",
   "jp": "トロール",
-  "en": "",
+  "en": "Troll",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d734",
   "jp": "オーク",
-  "en": "",
+  "en": "Orc",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d756",
   "jp": "ファントム",
-  "en": "",
+  "en": "Phantom",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d778",
   "jp": "スケルトン",
-  "en": "",
+  "en": "Skeleton",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d79a",
   "jp": "ゾンビ",
-  "en": "",
+  "en": "Zombie",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d7bc",
   "jp": "ファントム",
-  "en": "",
+  "en": "Phantom",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d7de",
   "jp": "蜂",
-  "en": "",
+  "en": "Bee",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d800",
   "jp": "カマキリ",
-  "en": "",
+  "en": "Mantis",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d822",
   "jp": "芋虫",
-  "en": "",
+  "en": "Caterpillar",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d844",
   "jp": "ゴリラ",
-  "en": "",
+  "en": "Gorilla",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d866",
   "jp": "ワーウルフ",
-  "en": "",
+  "en": "Werewolf",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d888",
   "jp": "サーベル虎",
-  "en": "",
+  "en": "Saber Tiger",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d8aa",
   "jp": "スライム",
-  "en": "",
+  "en": "Slime",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d8cc",
   "jp": "ガーゴイル",
-  "en": "",
+  "en": "Gargoyle",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d8ee",
   "jp": "ゼダ",
-  "en": "",
+  "en": "Zeda",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d910",
   "jp": "アッシュ",
-  "en": "",
+  "en": "Ash",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d932",
   "jp": "レダ",
-  "en": "",
+  "en": "Leda",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d954",
   "jp": "ベゼル",
-  "en": "",
+  "en": "Bezel",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d976",
   "jp": "盗賊首領",
-  "en": "",
+  "en": "Bandit Chief",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d998",
   "jp": "アニタ",
-  "en": "",
+  "en": "Anita",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d9ba",
   "jp": "イリス",
-  "en": "",
+  "en": "Ylis",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d9dc",
   "jp": "エイミー",
-  "en": "",
+  "en": "Eimie",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004d9fe",
   "jp": "クレイブ",
-  "en": "",
+  "en": "Crave",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004da20",
   "jp": "ラスティン",
-  "en": "",
+  "en": "Lasting",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004da42",
   "jp": "フォード",
-  "en": "",
+  "en": "Ford",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004da64",
   "jp": "予備",
-  "en": "",
+  "en": "Spare",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004da86",
   "jp": "予備",
-  "en": "",
+  "en": "Spare",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004daa8",
   "jp": "ワイバーン",
-  "en": "",
+  "en": "Wyvern",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004daca",
   "jp": "ゴーレム",
-  "en": "",
+  "en": "Golem",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004daec",
   "jp": "ヒドラ",
-  "en": "",
+  "en": "Hydra",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004db0e",
   "jp": "最後の敵",
-  "en": "",
+  "en": "Final Enemy",
   "max": 16,
   "table": "enemy"
  },
  {
   "id": "exe:8004e524",
   "jp": "アニタ",
-  "en": "",
+  "en": "Anita",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e544",
   "jp": "イリス",
-  "en": "",
+  "en": "Ylis",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e564",
   "jp": "エイミー",
-  "en": "",
+  "en": "Eimie",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e584",
   "jp": "クレイブ",
-  "en": "",
+  "en": "Crave",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e5a4",
   "jp": "ラスティン",
-  "en": "",
+  "en": "Lasting",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e5c4",
   "jp": "フォード",
-  "en": "",
+  "en": "Ford",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e5e4",
   "jp": "アカギ",
-  "en": "",
+  "en": "Akagi",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e604",
   "jp": "カンナギ",
-  "en": "",
+  "en": "Kannagi",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e624",
   "jp": "ソウリュウ",
-  "en": "",
+  "en": "Soryu",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e644",
   "jp": "シラヌイ",
-  "en": "",
+  "en": "Shiranui",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e664",
   "jp": "リュウゼツ",
-  "en": "",
+  "en": "Ryuzetsu",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e684",
   "jp": "クサナギ",
-  "en": "",
+  "en": "Kusanagi",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e6a4",
   "jp": "ロングソード",
-  "en": "",
+  "en": "Long Sword",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e6c4",
   "jp": "バスタードソード",
-  "en": "",
+  "en": "Bastard Sword",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e6e4",
   "jp": "バトルソード",
-  "en": "",
+  "en": "Battle Sword",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e704",
   "jp": "グレートソード",
-  "en": "",
+  "en": "Great Sword",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e724",
   "jp": "デュエルブレード",
-  "en": "",
+  "en": "Duel Blade",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e744",
   "jp": "イスラエル",
-  "en": "",
+  "en": "Yisrael",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e764",
   "jp": "スラッシュテイル",
-  "en": "",
+  "en": "Slash Tail",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e784",
   "jp": "ボアテイル",
-  "en": "",
+  "en": "Boa Tail",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e7a4",
   "jp": "ラプターエッジ",
-  "en": "",
+  "en": "Raptor Edge",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e7c4",
   "jp": "レッドスピナー",
-  "en": "",
+  "en": "Red Spinner",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e7e4",
   "jp": "ドラゴンテイル",
-  "en": "",
+  "en": "Dragon Tail",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e804",
   "jp": "スピア",
-  "en": "",
+  "en": "Spear",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e824",
   "jp": "ブルースピア",
-  "en": "",
+  "en": "Blue Spear",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e844",
   "jp": "スチールランス",
-  "en": "",
+  "en": "Steel Lance",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e864",
   "jp": "クリムゾンリーフ",
-  "en": "",
+  "en": "Crimson Leaf",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e884",
   "jp": "スクリューパイル",
-  "en": "",
+  "en": "Screw Pile",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e8a4",
   "jp": "ハルバード",
-  "en": "",
+  "en": "Halberd",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e8c4",
   "jp": "ランバージャック",
-  "en": "",
+  "en": "Lumber Jack",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e8e4",
   "jp": "ドライセン",
-  "en": "",
+  "en": "Draisen",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e904",
   "jp": "セントーン",
-  "en": "",
+  "en": "Senton",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e924",
   "jp": "ジェノサイダー",
-  "en": "",
+  "en": "Genocider",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e944",
   "jp": "ソウルクラッシュ",
-  "en": "",
+  "en": "Soul Crush",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e964",
   "jp": "ベクター",
-  "en": "",
+  "en": "Vector",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e984",
   "jp": "スパイダー",
-  "en": "",
+  "en": "Spider",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e9a4",
   "jp": "キャプチュード",
-  "en": "",
+  "en": "Captured",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e9c4",
   "jp": "グラビトン",
-  "en": "",
+  "en": "Graviton",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004e9e4",
   "jp": "エクスプロイダー",
-  "en": "",
+  "en": "Exploder",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ea04",
   "jp": "ハードレザー",
-  "en": "",
+  "en": "Hard Leather",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ea24",
   "jp": "アルファコート",
-  "en": "",
+  "en": "Alpha Coat",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ea44",
   "jp": "ガードシェル",
-  "en": "",
+  "en": "Guard Shell",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ea64",
   "jp": "ソリッドスケイル",
-  "en": "",
+  "en": "Solid Scale",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ea84",
   "jp": "チェーンメイル",
-  "en": "",
+  "en": "Chain Mail",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eaa4",
   "jp": "ブリガンティ",
-  "en": "",
+  "en": "Brigantine",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eac4",
   "jp": "プレートアーマー",
-  "en": "",
+  "en": "Plate Armor",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eae4",
   "jp": "シルバーアーマー",
-  "en": "",
+  "en": "Silver Armor",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eb04",
   "jp": "パラスガーダー",
-  "en": "",
+  "en": "Palace Guard",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eb24",
   "jp": "ホーリープレート",
-  "en": "",
+  "en": "Holy Plate",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eb44",
   "jp": "リフレックス",
-  "en": "",
+  "en": "Reflex",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eb64",
   "jp": "トライアンフ",
-  "en": "",
+  "en": "Triumph",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eb84",
   "jp": "レッドポーション",
-  "en": "",
+  "en": "Red Potion",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eba4",
   "jp": "ブルーポーション",
-  "en": "",
+  "en": "Blue Potion",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ebc4",
   "jp": "エリクサー",
-  "en": "",
+  "en": "Elixir",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ebe4",
   "jp": "パワード",
-  "en": "",
+  "en": "Powered",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ec04",
   "jp": "プロヴィデンス",
-  "en": "",
+  "en": "Providence",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ec24",
   "jp": "エージェント",
-  "en": "",
+  "en": "Agent",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ec44",
   "jp": "ガーディアン",
-  "en": "",
+  "en": "Guardian",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ec64",
   "jp": "サモナー",
-  "en": "",
+  "en": "Summoner",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ec84",
   "jp": "クラッカー",
-  "en": "",
+  "en": "Cracker",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eca4",
   "jp": "ブラスター",
-  "en": "",
+  "en": "Blaster",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ecc4",
   "jp": "デストロイヤー",
-  "en": "",
+  "en": "Destroyer",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ece4",
   "jp": "ガントレット",
-  "en": "",
+  "en": "Gauntlets",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ed04",
   "jp": "メタルフィスト",
-  "en": "",
+  "en": "Metal Fist",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ed24",
   "jp": "セスタス",
-  "en": "",
+  "en": "Cestus",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ed44",
   "jp": "ヒールリング",
-  "en": "",
+  "en": "Heal Ring",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ed64",
   "jp": "モータルリング",
-  "en": "",
+  "en": "Mortal Ring",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ed84",
   "jp": "プロテクトリング",
-  "en": "",
+  "en": "Protect Ring",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004eda4",
   "jp": "スイハッセン",
-  "en": "",
+  "en": "Suihassen",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004edc4",
   "jp": "蓄音機",
-  "en": "",
+  "en": "Music Player",
   "max": 16,
   "table": "item"
  },
  {
   "id": "exe:8004ede4",
   "jp": "鉄鉱石",
-  "en": "",
+  "en": "Iron Ore",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004edfc",
   "jp": "武鉱石",
-  "en": "",
+  "en": "Black Ore",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ee14",
   "jp": "光晶石",
-  "en": "",
+  "en": "Ray Stone",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ee2c",
   "jp": "金剛石",
-  "en": "",
+  "en": "Adamant",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ee44",
   "jp": "ハガネ",
-  "en": "",
+  "en": "Steel",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ee5c",
   "jp": "バイスチール",
-  "en": "",
+  "en": "Bait Steel",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ee74",
   "jp": "イオメタル",
-  "en": "",
+  "en": "Io Metal",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ee8c",
   "jp": "ルストニウム",
-  "en": "",
+  "en": "Lustnium",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004eea4",
   "jp": "紅竹",
-  "en": "",
+  "en": "Hollow Wood",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004eebc",
   "jp": "スチールオーク",
-  "en": "",
+  "en": "Steel Oak",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004eed4",
   "jp": "サギリタケ",
-  "en": "",
+  "en": "Mist Glaze",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004eeec",
   "jp": "ムラサキゴケ",
-  "en": "",
+  "en": "Dark Blood",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ef04",
   "jp": "竜巻草",
-  "en": "",
+  "en": "Twister",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ef1c",
   "jp": "ロアシード",
-  "en": "",
+  "en": "Roa Seed",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ef34",
   "jp": "ホワイトプラム",
-  "en": "",
+  "en": "White Plum",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ef4c",
   "jp": "ロアコットン",
-  "en": "",
+  "en": "Roa Cotton",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ef64",
   "jp": "ジャバのウロコ",
-  "en": "",
+  "en": "Java Scale",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ef7c",
   "jp": "チャンドラーの骨",
-  "en": "",
+  "en": "Chandler Skull",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004ef94",
   "jp": "ゲンブの甲羅",
-  "en": "",
+  "en": "Genbu Shell",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004efac",
   "jp": "エシュミルの爪",
-  "en": "",
+  "en": "Eshumil Claw",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004efc4",
   "jp": "イッカクの角",
-  "en": "",
+  "en": "Ikkaku Tusk",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004efdc",
   "jp": "ゼブルの角",
-  "en": "",
+  "en": "Zebul Horn",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004eff4",
   "jp": "動物素材",
-  "en": "",
+  "en": "Animal Matter",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f00c",
   "jp": "動物素材",
-  "en": "",
+  "en": "Animal Matter",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f024",
   "jp": "聖水",
-  "en": "",
+  "en": "Holy Water",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f03c",
   "jp": "希聖水",
-  "en": "",
+  "en": "Divine Water",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f054",
   "jp": "エルペトオイル",
-  "en": "",
+  "en": "Alphet Oil",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f06c",
   "jp": "スピナーオイル",
-  "en": "",
+  "en": "Spinner Oil",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f084",
   "jp": "プラムゲル",
-  "en": "",
+  "en": "Plum Gel",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f09c",
   "jp": "アッシュビーの蜜",
-  "en": "",
+  "en": "Ashbee Honey",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f0b4",
   "jp": "流体係素材",
-  "en": "",
+  "en": "Fluid Matter",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f0cc",
   "jp": "流体係素材",
-  "en": "",
+  "en": "Fluid Matter",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f0e4",
   "jp": "ミスリル",
-  "en": "",
+  "en": "Mithril",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f0fc",
   "jp": "シルバークオーツ",
-  "en": "",
+  "en": "Silver Quartz",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f114",
   "jp": "ヒイロカネ",
-  "en": "",
+  "en": "Orihalcon",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f12c",
   "jp": "流星の粉",
-  "en": "",
+  "en": "Meteor Dust",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f144",
   "jp": "陽輝石",
-  "en": "",
+  "en": "Shine Jewel",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f15c",
   "jp": "ダークマター",
-  "en": "",
+  "en": "Dark Matter",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f174",
   "jp": "魔導係素材",
-  "en": "",
+  "en": "Magic Matter",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:8004f18c",
   "jp": "魔導係素材",
-  "en": "",
+  "en": "Magic Matter",
   "max": 16,
   "table": "material"
  },
  {
   "id": "exe:80092508",
   "jp": "数が変",
-  "en": "",
+  "en": "Bad num",
   "max": 7
  },
  {
   "id": "exe:80092558",
   "jp": "数が変",
-  "en": "",
+  "en": "Bad num",
   "max": 7
  }
 ]

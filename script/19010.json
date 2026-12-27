@@ -44,66 +44,66 @@
  {
   "id": "19010:0329",
   "jp": "#f0部屋を出る@移動しない",
-  "en": ""
+  "en": "{#f0}Leave Room{@}Stay Here"
  },
  {
   "id": "19010:036a",
   "jp": "#10最初に、@作りたいアイテムの@種類を選びます。",
-  "en": ""
+  "en": "{#10}First, choose the{@}type of item you{@}want to make."
  },
  {
   "id": "19010:0399",
   "jp": "#10その職人が作れない種類は@#50赤#10く表示されます。",
-  "en": ""
+  "en": "{#10}Types this craftsman{@}can't make are {#50}red{#10}."
  },
  {
   "id": "19010:03cd",
   "jp": "#10今回は、@#70アカギ#10しか作れないので@刀を選んでください。",
-  "en": ""
+  "en": "{#10}You can only make the{@}{#70}Akagi{#10} this time, so{@}please pick Katana."
  },
  {
   "id": "19010:040a",
   "jp": "#10現在作ることができる@刀の一覧です。",
-  "en": ""
+  "en": "{#10}These are the katana{@}you can make now."
  },
  {
   "id": "19010:0430",
   "jp": "#10名前の左にある矢印は@商品の人気を表しています。",
-  "en": ""
+  "en": "{#10}The arrow left of a name{@}shows its popularity."
  },
  {
   "id": "19010:0462",
   "jp": "#10現在は#50不人気#10です。",
-  "en": ""
+  "en": "{#10}It's {#50}unpopular{#10}."
  },
  {
   "id": "19010:047d",
   "jp": "#10この数字は@その商品の在庫を表します。",
-  "en": ""
+  "en": "{#10}This number is how many{@}you have in stock."
  },
  {
   "id": "19010:04a5",
   "jp": "#10アイテム名と@アイテムの効果が@表示されています。",
-  "en": ""
+  "en": "{#10}The item's name{@}and effects are{@}shown here."
  },
  {
   "id": "19010:04d8",
   "jp": "#10原価と売り値です。",
-  "en": ""
+  "en": "{#10}Cost and price."
  },
  {
   "id": "19010:04ed",
   "jp": "#10アイテムを作るのに必要な@素材名です。右側には@必要な数が表示されます。",
-  "en": ""
+  "en": "{#10}The materials you need.{@}The number needed is{@}shown on the right."
  },
  {
   "id": "19010:0536",
   "jp": "#10アカギを選択すると、@次へ進みます。",
-  "en": ""
+  "en": "{#10}Choose the Akagi{@}to go on."
  },
  {
   "id": "19010:055c",
   "jp": "#10ほとんどのアイテムは、@一度にたくさん作ったほうが@安上がりです。",
-  "en": ""
+  "en": "{#10}Most items cost less{@}if you make many{@}at once."
  }
 ]

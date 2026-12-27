@@ -191,11 +191,11 @@
  {
   "id": "11340:0635",
   "jp": "#f0売り場@妹の部屋@武器工房@#70自分の部屋",
-  "en": ""
+  "en": "{#f0}Shop Floor{@}Aroa's Room{@}Weapon Forge{@}{#70}My Room"
  },
  {
   "id": "11340:074c",
   "jp": "#f0部屋を出る@移動しない",
-  "en": ""
+  "en": "{#f0}Leave Room{@}Stay Here"
  }
 ]

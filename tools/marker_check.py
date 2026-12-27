@@ -14,6 +14,7 @@ import extract
 import insert
 import letters
 import probes
+import units
 import vm
 from skill import SCRIPTS
 
@@ -99,6 +100,19 @@ HELP = {
 }
 
 
+def help_limits(parsed):
+    """{id: letters per row} of the tutorial windows."""
+    fields = insert.fields(parsed)
+    out = {}
+    for r in insert.records():
+        kind = insert.group(r, *fields)
+        if kind in HELP:
+            fid, offset = r['id'].split(':')
+            entry = parsed[int(fid)][1].index(int(offset, 16)) + 1
+            out[r['id']] = 2 * HELP[kind][entry - 10]
+    return out
+
+
 def field_shot(scene):
     dest = probes.OUT / ('field-' + scene)
     args = [sys.executable, '-X', 'utf8', str(Path(SCRIPTS) / 'emu.py'), 'build/blade_maker_en.cue',
@@ -115,18 +129,25 @@ def field_shot(scene):
 def export(path):
     parsed = extract.scripts(extract.sources()[0])
     fields = insert.fields(parsed)
+    english = units.expand(insert.records(), lambda r: insert.group(r, *fields))
     rows = ['#id\tgroup\tjp\ten']
     limits = ['#id\tletters']
+    helps = help_limits(parsed)
+    wide = {}  # an option's string -> the width the build gives its window
+    for fid, (_, _, items) in parsed.items():
+        insert.widen(items, {int(k[6:], 16): insert.english(v) for k, v in english.items() if k.startswith(f'{fid}:')})
+        for ask, options, _ in insert.choice_boxes(items):
+            wide.update({f'{fid}:{at:04x}': int.from_bytes(ask.args[3][1], 'little') for at in options})
     for r in insert.records():
         kind = insert.group(r, *fields)
         if kind == 'assert':  # printf console, no screen box
             continue
+        if kind.startswith('choice'):
+            kind = f"choice{wide[r['id']]}"
         jp = visible(r['jp'], True)
-        en = visible(r['en'], False)
+        en = visible(english.get(r['id'], ''), False)
         if kind in HELP:
-            fid, offset = r['id'].split(':')
-            entry = parsed[int(fid)][1].index(int(offset, 16)) + 1
-            limit = 2 * HELP[kind][entry - 10]
+            limit = helps[r['id']]
             limits.append(f"{r['id']}\t{limit}")
             if max([len(s) * 2 for s in jp.split(r'\n')] + [len(s) for s in en.split(r'\n')]) > limit:
                 sys.exit(f"{r['id']}: exceeds {limit} letters in help window")

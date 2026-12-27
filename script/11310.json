@@ -29,47 +29,47 @@
  {
   "id": "11310:0344",
   "jp": "#f0妹の部屋@武器工房@アイテム工房@#70自分の部屋",
-  "en": ""
+  "en": "{#f0}Aroa's Room{@}Weapon Forge{@}Item Atelier{@}{#70}My Room"
  },
  {
   "id": "11310:04d8",
   "jp": "#f0場所移動@移動しない",
-  "en": ""
+  "en": "{#f0}Move{@}Stay Here"
  },
  {
   "id": "11310:04ee",
   "jp": "#f0冒険者リスト@顧客リスト@在庫リスト@店の経営情報@システム",
-  "en": ""
+  "en": "{#f0}Adventurers{@}Customers{@}Stock List{@}Shop Report{@}System"
  },
  {
   "id": "11310:0529",
   "jp": "#f0会話速度：速い",
-  "en": ""
+  "en": "{#f0}Text: Fast"
  },
  {
   "id": "11310:053a",
   "jp": "#f0会話速度：普通",
-  "en": ""
+  "en": "{#f0}Text: Normal"
  },
  {
   "id": "11310:054b",
   "jp": "#f0会話速度：遅い",
-  "en": ""
+  "en": "{#f0}Text: Slow"
  },
  {
   "id": "11310:055c",
   "jp": "#f0会話音　：無し",
-  "en": ""
+  "en": "{#f0}Text Beep: Off"
  },
  {
   "id": "11310:056d",
   "jp": "#f0会話音　：有り",
-  "en": ""
+  "en": "{#f0}Text Beep: On"
  },
  {
   "id": "11310:057e",
   "jp": "#f0セーブ@ロード@？？？？？？？",
-  "en": ""
+  "en": "{#f0}Save{@}Load{@}?????????????"
  },
  {
   "id": "11310:0655",
@@ -126,206 +126,206 @@
  {
   "id": "11310:0889",
   "jp": "#10アニタ@イリス@エイミー@クレイブ@ラスティン@フォード",
-  "en": ""
+  "en": "{#10}Anita{@}Ylis{@}Eimie{@}Crave{@}Lasting{@}Ford"
  },
  {
   "id": "11310:08bf",
   "jp": "#10ラディッシュ@シガニー@ローズ@トッド@スコット@カイエン@キース@セイル",
-  "en": ""
+  "en": "{#10}Radish{@}Sigourney{@}Rhodes{@}Todd{@}Scott{@}Cayenne{@}Keith{@}Sail"
  },
  {
   "id": "11310:0905",
   "jp": "#10【現在の装備】",
-  "en": ""
+  "en": "{#10}Current Gear"
  },
  {
   "id": "11310:0916",
   "jp": "#10に興味がある。@消耗品　　武器全般@売れ筋商品@【備考】",
-  "en": ""
+  "en": "{#10}are of interest.{@}Supplies  Weapons {@}Hot Items {@}Notes"
  },
  {
   "id": "11310:094e",
   "jp": "#f0？？？？？？@？？？？？？@在庫リスト@店の経営情報@システム",
-  "en": ""
+  "en": "{#f0}?????????{@}?????????{@}Stock List{@}Shop Report{@}System"
  },
  {
   "id": "11310:098b",
   "jp": "#10%-2ＬＶ　H2000@%-3ＳＴＲ　　H2001（H2002）@ＤＥＦ　　H2003（H2004）@ＡＧＬ　　H2005（H2006）%00",
-  "en": ""
+  "en": "{#10}{%-2}LV    {H2000}{@}{%-3}STR       {H2001} ({H2002}){@}DEF       {H2003} ({H2004}){@}AGL       {H2005} ({H2006}){%00}"
  },
  {
   "id": "11310:09ed",
   "jp": "アーカムの薬種商。　　　　@薬だけでなく、癒しに関わる@ものならなんでも買い入れて@くれる。",
-  "en": ""
+  "en": "An apothecary from Arkham.{@}Buys not only medicine but{@}anything to do with{@}healing."
  },
  {
   "id": "11310:0a46",
   "jp": "トゥーレにあるアイテム屋の@女主人。　　　　　　　　　@魔法に関するアイテムならば@何でも言い値で買い入れる。",
-  "en": ""
+  "en": "Owner of an item shop in{@}Thule. Buys anything{@}related to magic at the{@}asking price."
  },
  {
   "id": "11310:0ab1",
   "jp": "武器コレクターとして名高い@貴族。　　　　　　　　　　@ちょっとでも名の知れた武具@なら何でも買ってくれる。",
-  "en": ""
+  "en": "A noble known for his arms{@}collection. Buys any arms{@}of even minor fame."
  },
  {
   "id": "11310:0b1a",
   "jp": "フィンの貴族につかえている@騎士。　　　　　　　　　　@質のいい武器ならば金に糸目@をつけない。",
-  "en": ""
+  "en": "A knight serving a noble{@}of Fin. Spares no expense{@}for arms of good quality."
  },
  {
   "id": "11310:0b77",
   "jp": "大陸と交易している商人。　@ダーラント独自の物品は大陸@で高く売れるため、何でも言@い値で購入してくれる。",
-  "en": ""
+  "en": "A merchant who trades with{@}the continent, where goods{@}from Daland fetch a lot.{@}Pays any asking price."
  },
  {
   "id": "11310:0bde",
   "jp": "クラウベの商人。　　　　　@砂海の果てでは武器や薬は貴@重なため、たいていのものは@言い値で購入してくれる。",
-  "en": ""
+  "en": "A merchant from Klaube.{@}Arms and medicine are rare{@}beyond the sand sea, so he{@}buys most at your price."
  },
  {
   "id": "11310:0c47",
   "jp": "貴族に雇われている冒険者。@武具の目利きであり、主人の@ために良い武器を探している@らしい。",
-  "en": ""
+  "en": "An adventurer hired by a{@}noble. An expert judge of{@}arms, seeking good weapons{@}for his master."
  },
  {
   "id": "11310:0ca0",
   "jp": "デスピナの商人。　　　　　@薬、武器、どちらでも品質の@良いものでさえあれば何でも@買っていく。",
-  "en": ""
+  "en": "A merchant from Despina.{@}Medicine or weapons, buys{@}anything as long as the{@}quality is good."
  },
  {
   "id": "11310:0cfd",
   "jp": "メモリーカードを調べています@メモリーカードに手を触れないで@ください",
-  "en": ""
+  "en": "Checking the memory card.{@}Do not touch the{@}memory card."
  },
  {
   "id": "11310:0d41",
   "jp": "メモリーカードがみつかりません@差込口１にメモリーカードを@さしてください",
-  "en": ""
+  "en": "No memory card found.{@}Please insert a memory card{@}into slot 1."
  },
  {
   "id": "11310:0d89",
   "jp": "メモリーカードが初期化されて@いません@　別のメモリーカードを使う@　いまここで初期化する",
-  "en": ""
+  "en": "The memory card is{@}not formatted.{@}  Use another memory card{@}  Format it now"
  },
  {
   "id": "11310:0de0",
   "jp": "【ブレードメーカー】のブロックが@ありません@データをセーブするには@２ブロックの空き容量が必要です@　セーブをやめる@　ブロックをつくる",
-  "en": ""
+  "en": "There are no Blade Maker{@}blocks on this card.{@}Saving needs{@}2 free blocks.{@}  Do not save{@}  Create blocks"
  },
  {
   "id": "11310:0e65",
   "jp": "空き容量がたりません@別のメモリーカードを使うか@管理画面で不要なデータを@処分してください",
-  "en": ""
+  "en": "Not enough free space.{@}Use another memory card, or{@}delete data you don't need{@}on the management screen."
  },
  {
   "id": "11310:0ebe",
   "jp": "セーブに失敗しました@　別のデータ@　セーブやめる",
-  "en": ""
+  "en": "Save failed.{@}  Another slot{@}  Cancel save"
  },
  {
   "id": "11310:0eee",
   "jp": "ロードに失敗しました@　別のデータ@　ロードやめる",
-  "en": ""
+  "en": "Load failed.{@}  Another slot{@}  Cancel load"
  },
  {
   "id": "11310:0f1e",
   "jp": "データがありません@",
-  "en": ""
+  "en": "No data{@}"
  },
  {
   "id": "11310:0f31",
   "jp": "%-2H2000月H2001日%-4　　　　　H2003Ｇ%00",
-  "en": ""
+  "en": "{%-2}{H2000}/{H2001}  {%-4}          {H2003}G{%00}"
  },
  {
   "id": "11310:0f59",
   "jp": "%-2H2000月H2001日%-4　H2002%Z4H2003Ｇ%00",
-  "en": ""
+  "en": "{%-2}{H2000}/{H2001}  {%-4}  {H2002}{%Z4}{H2003}G{%00}"
  },
  {
   "id": "11310:0f81",
   "jp": "データのセーブ@データのロード",
-  "en": ""
+  "en": "Save Data{@}Load Data"
  },
  {
   "id": "11310:0f9e",
   "jp": "メモリーカードが抜かれました@ロードを中止します@　もういちど@　ロードやめる",
-  "en": ""
+  "en": "The memory card was removed.{@}Loading canceled.{@}  Try again{@}  Cancel load"
  },
  {
   "id": "11310:0fe9",
   "jp": "データが破損しています@ロードできません",
-  "en": ""
+  "en": "The data is corrupted{@}and cannot be loaded."
  },
  {
   "id": "11310:1010",
   "jp": "上書きされますがよろしいですか？@　いいえ@　はい",
-  "en": ""
+  "en": "Overwrite this data?{@}  No{@}  Yes"
  },
  {
   "id": "11310:1040",
   "jp": "初期化中です@メモリーカードに手を触れないで@ください",
-  "en": ""
+  "en": "Formatting.{@}Do not touch the{@}memory card."
  },
  {
   "id": "11310:1074",
   "jp": "初期化できませんでした",
-  "en": ""
+  "en": "Could not format the card."
  },
  {
   "id": "11310:108a",
   "jp": "メモリーカードが抜かれました@初期化を中止します@　もういちど@　初期化やめる",
-  "en": ""
+  "en": "The memory card was removed.{@}Formatting canceled.{@}  Try again{@}  Cancel format"
  },
  {
   "id": "11310:10d5",
   "jp": "メモリーカードが抜かれました@セーブを中止します@　もういちど@　セーブやめる",
-  "en": ""
+  "en": "The memory card was removed.{@}Saving canceled.{@}  Try again{@}  Cancel save"
  },
  {
   "id": "11310:1120",
   "jp": "#f0セーブ@ロード@蓄音機",
-  "en": ""
+  "en": "{#f0}Save{@}Load{@}Music Player"
  },
  {
   "id": "11310:1137",
   "jp": "#f0音楽鑑賞♪@ＢＧＭ@０１２３４５６７８９",
-  "en": ""
+  "en": "{#f0}Music Room{@}BGM   {@}0 1 2 3 4 5 6 7 8 9"
  },
  {
   "id": "11310:1160",
   "jp": "データをセーブしています@メモリーカードに手を触れないで@ください",
-  "en": ""
+  "en": "Saving data.{@}Do not touch the{@}memory card."
  },
  {
   "id": "11310:11a0",
   "jp": "データをロードしています@メモリーカードに手を触れないで@ください",
-  "en": ""
+  "en": "Loading data.{@}Do not touch the{@}memory card."
  },
  {
   "id": "11310:11e0",
   "jp": "メモリーカードが初期化されて@いません@　別のメモリーカードを使う@　ロードやめる",
-  "en": ""
+  "en": "The memory card is{@}not formatted.{@}  Use another memory card{@}  Cancel load"
  },
  {
   "id": "11310:122f",
   "jp": "別のメモリーカードをセットして@決定ボタンを押してください",
-  "en": ""
+  "en": "Insert another memory card{@}and press the confirm button."
  },
  {
   "id": "11310:1268",
   "jp": "#10このデータに上書きしていいですか@　やめる@　上書きする",
-  "en": ""
+  "en": "{#10}Overwrite this data?{@}  Cancel{@}  Overwrite"
  },
  {
   "id": "11310:12a1",
   "jp": "メモリーカードが抜かれました@ブロックの作成を中止します",
-  "en": ""
+  "en": "The memory card was removed.{@}Block creation canceled."
  },
  {
   "id": "11310:12d8",
   "jp": "ブロックの作成に失敗しました",
-  "en": ""
+  "en": "Could not create the blocks."
  }
 ]

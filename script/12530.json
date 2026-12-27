@@ -198,256 +198,256 @@
  {
   "id": "12530:0c32",
   "jp": "#f0別の場所へ@店に戻る",
-  "en": ""
+  "en": "{#f0}Elsewhere{@}Back to Shop"
  },
  {
   "id": "12530:0ceb",
   "jp": "#10売りたい",
-  "en": ""
+  "en": "{#10}Sell"
  },
  {
   "id": "12530:0cf6",
   "jp": "#10買いたい",
-  "en": ""
+  "en": "{#10}Buy"
  },
  {
   "id": "12530:0d01",
   "jp": "#10道具",
-  "en": ""
+  "en": "{#10}Tools"
  },
  {
   "id": "12530:0d08",
   "jp": "#10素材",
-  "en": ""
+  "en": "{#10}Materials"
  },
  {
   "id": "12530:0d0f",
   "jp": "#10その他",
-  "en": ""
+  "en": "{#10}Other"
  },
  {
   "id": "12530:0d18",
   "jp": "#10観葉植物",
-  "en": ""
+  "en": "{#10}Potted Plant"
  },
  {
   "id": "12530:0d23",
   "jp": "#10風景画",
-  "en": ""
+  "en": "{#10}Landscape"
  },
  {
   "id": "12530:0d2c",
   "jp": "#10竜の絵",
-  "en": ""
+  "en": "{#10}Dragon Picture"
  },
  {
   "id": "12530:0d35",
   "jp": "#10陶器の猫",
-  "en": ""
+  "en": "{#10}China Cat"
  },
  {
   "id": "12530:0d40",
   "jp": "#10タペストリー",
-  "en": ""
+  "en": "{#10}Tapestry"
  },
  {
   "id": "12530:0d4f",
   "jp": "#10ぬいぐるみ",
-  "en": ""
+  "en": "{#10}Stuffed Toy"
  },
  {
   "id": "12530:0d5c",
   "jp": "#10蓄音機",
-  "en": ""
+  "en": "{#10}Music Player"
  },
  {
   "id": "12530:0da1",
   "jp": "#10鉱物／金属　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Ores, Metals{%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:0dc1",
   "jp": "#10薬草／種子　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Herbs, Seeds{%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:0de1",
   "jp": "#10骨／爪　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Bones, Claws{%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:0e01",
   "jp": "#10液体／油脂　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Liquids, Oil{%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:0e21",
   "jp": "#10魔法物質　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Magic Matter{%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:0e41",
   "jp": "#10%Z2H2000／H2001%00",
-  "en": ""
+  "en": "{#10}{%Z2}{H2000}/{H2001}{%00}"
  },
  {
   "id": "12530:0e56",
   "jp": "#10　%-4H2000%Z4H2001%00Ｇ",
-  "en": ""
+  "en": "{#10}  {%-4}{H2000}{%Z4}{H2001}{%00}G"
  },
  {
   "id": "12530:0e70",
   "jp": "#10　　　　　%-4H2001%00Ｇ",
-  "en": ""
+  "en": "{#10}          {%-4}{H2001}{%00}G"
  },
  {
   "id": "12530:0e8a",
   "jp": "#f0冒険者リスト@顧客リスト@在庫リスト@店の経営情報@－－－－－－",
-  "en": ""
+  "en": "{#f0}Adventurers{@}Customers{@}Stock List{@}Shop Report{@}------------"
  },
  {
   "id": "12530:0ec9",
   "jp": "#10アニタ@イリス@エイミー@クレイブ@ラスティン@フォード",
-  "en": ""
+  "en": "{#10}Anita{@}Ylis{@}Eimie{@}Crave{@}Lasting{@}Ford"
  },
  {
   "id": "12530:0eff",
   "jp": "#10ラディッシュ@シガニー@ローズ@トッド@スコット@カイエン@キース@セイル",
-  "en": ""
+  "en": "{#10}Radish{@}Sigourney{@}Rhodes{@}Todd{@}Scott{@}Cayenne{@}Keith{@}Sail"
  },
  {
   "id": "12530:0f45",
   "jp": "#10【現在の装備】",
-  "en": ""
+  "en": "{#10}Current Gear"
  },
  {
   "id": "12530:0f56",
   "jp": "#10に興味がある。@消耗品　　武器全般@売れ筋商品@【備考】",
-  "en": ""
+  "en": "{#10}are of interest.{@}Supplies  Weapons {@}Hot Items {@}Notes"
  },
  {
   "id": "12530:0f8e",
   "jp": "#10%-2ＬＶ　H2000@%-3ＳＴＲ　　H2001（H2002）@ＤＥＦ　　H2003（H2004）@ＡＧＬ　　H2005（H2006）%00",
-  "en": ""
+  "en": "{#10}{%-2}LV    {H2000}{@}{%-3}STR       {H2001} ({H2002}){@}DEF       {H2003} ({H2004}){@}AGL       {H2005} ({H2006}){%00}"
  },
  {
   "id": "12530:0ff0",
   "jp": "アーカムの薬種商。　　　　@薬だけでなく、癒しに関わる@ものならなんでも買い入れて@くれる。",
-  "en": ""
+  "en": "An apothecary from Arkham.{@}Buys not only medicine but{@}anything to do with{@}healing."
  },
  {
   "id": "12530:1049",
   "jp": "トゥーレにあるアイテム屋の@女主人。　　　　　　　　　@魔法に関するアイテムならば@何でも言い値で買い入れる。",
-  "en": ""
+  "en": "Owner of an item shop in{@}Thule. Buys anything{@}related to magic at the{@}asking price."
  },
  {
   "id": "12530:10b4",
   "jp": "武器コレクターとして名高い@貴族。　　　　　　　　　　@ちょっとでも名の知れた武具@なら何でも買ってくれる。",
-  "en": ""
+  "en": "A noble known for his arms{@}collection. Buys any arms{@}of even minor fame."
  },
  {
   "id": "12530:111d",
   "jp": "フィンの貴族につかえている@騎士。　　　　　　　　　　@質のいい武器ならば金に糸目@をつけない。",
-  "en": ""
+  "en": "A knight serving a noble{@}of Fin. Spares no expense{@}for arms of good quality."
  },
  {
   "id": "12530:117a",
   "jp": "大陸と交易している商人。　@ダーラント独自の物品は大陸@で高く売れるため、何でも言@い値で購入してくれる。",
-  "en": ""
+  "en": "A merchant who trades with{@}the continent, where goods{@}from Daland fetch a lot.{@}Pays any asking price."
  },
  {
   "id": "12530:11e1",
   "jp": "クラウベの商人。　　　　　@砂海の果てでは武器や薬は貴@重なため、たいていのものは@言い値で購入してくれる。",
-  "en": ""
+  "en": "A merchant from Klaube.{@}Arms and medicine are rare{@}beyond the sand sea, so he{@}buys most at your price."
  },
  {
   "id": "12530:124a",
   "jp": "貴族に雇われている冒険者。@武具の目利きであり、主人の@ために良い武器を探している@らしい。",
-  "en": ""
+  "en": "An adventurer hired by a{@}noble. An expert judge of{@}arms, seeking good weapons{@}for his master."
  },
  {
   "id": "12530:12a3",
   "jp": "デスピナの商人。　　　　　@薬、武器、どちらでも品質の@良いものでさえあれば何でも@買っていく。",
-  "en": ""
+  "en": "A merchant from Despina.{@}Medicine or weapons, buys{@}anything as long as the{@}quality is good."
  },
  {
   "id": "12530:130e",
   "jp": "#10武具",
-  "en": ""
+  "en": "{#10}Arms"
  },
  {
   "id": "12530:1315",
   "jp": "#10道具",
-  "en": ""
+  "en": "{#10}Tools"
  },
  {
   "id": "12530:131c",
   "jp": "#10素材",
-  "en": ""
+  "en": "{#10}Materials"
  },
  {
   "id": "12530:1323",
   "jp": "#10未使用",
-  "en": ""
+  "en": "{#10}Unused"
  },
  {
   "id": "12530:132c",
   "jp": "#10刀　　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Katana      {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:134c",
   "jp": "#10剣　　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Swords      {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:136c",
   "jp": "#10細剣　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Rapiers     {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:138c",
   "jp": "#10槍　　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Spears      {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:13ac",
   "jp": "#10斧槍　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Halberds    {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:13cc",
   "jp": "#10銃　　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Guns        {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:13ec",
   "jp": "#10革鎧　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Light Armor {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:140c",
   "jp": "#10金属鎧　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Metal Armor {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:142c",
   "jp": "#10薬品　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Medicine    {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:144c",
   "jp": "#10彫像　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Statues     {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:146c",
   "jp": "#10爆弾　　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Bombs       {%-2}{H2000} types{%00}"
  },
  {
   "id": "12530:148c",
   "jp": "#10装飾具　　　　%-2H2000種類%00",
-  "en": ""
+  "en": "{#10}Accessories {%-2}{H2000} types{%00}"
  }
 ]
