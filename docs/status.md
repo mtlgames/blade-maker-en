@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started). Phases 0-8 passed by 2026-12-28.
+- **Phase:** 9. Release complete. Phases 0–9 passed on 2026-12-28.
 - **Done:** repo wired; emulator and tools in `tools/`; recon in `docs/re/`; debug tool in `tools/debug/`
   (180 scenes from a cold boot, a save written by the game and edited, string viewer; `docs/re/debug.md`);
   identity build, archive packer, script VM reassembler, English engine (`docs/re/`).
@@ -15,9 +15,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Phase 8: `tools/qa_check.py` is the gate. It wants tours made on the very disc in `build/`, all messages read back
   letter by letter, the map plates centred, every string shown or waived with a reason (`docs/text_unshown.tsv`), and
   a current codex verdict for every sheet.
-- **Next:** phase 9. Write `tools/release.py` from the skill's `assets/release.py`, set its command as phase 9's
-  `check`, take the 4 project-page shots, fill the README, play the release candidate with playtesters
-  (`docs/bugs.md`). End at a verified zip: no `gh release create`, no change of visibility (D8).
+- **Release 1.0** is local at `release/Blade_Maker_EN_v1.0.zip` (xdelta plus README).
+  `python -X utf8 tools/release.py --version 1.0 --force` passed in 3m30s. All 68 tests passed.
+  PCSX-Redux booted `build/blade_maker_en.cue` to the title menu. The BIN SHA-1 is
+  `93c4f8b55937d117d634208b8f180cf786db3b29`. The clean patch round trip reproduced it byte for byte.
+  The audit and ZIP read-back passed. All 556 visual sheets and 14 story chapters passed with no stale scenes.
+  Four frames are in `docs/screenshots/`. See `docs/bugs.md` for 118 turns across 14 chapter samples.
+- **Next** is up to the owner. No publication or visibility change (D8). Keep the local QA results for reruns.
+  A changed BIN requires fresh playtests and updated checksums as well as the tours below.
 - **QA after any change of the build:** every English tour run is tied to the whole disc, so one changed letter means
   all of them again: `tools/tour.py run`, then `tools/menu_tour.py` (both in the background, on a copy in
   `work/qa/disc`; about half an hour when the emulator slots are free). Sheets whose pixels stay the same keep their
@@ -45,6 +50,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not seen in game:** enemy names (no window shows them), 14 lines of goods lists the game itself never opens, 41
   strings that are copies of seen ones, the developers' error texts. `docs/text_unshown.tsv` has each with its reason.
 - **Open bugs:** none of ours. Original bug, kept: amounts over 9,999 G in Reuter's final accounts can lose zeros (D14).
-- **Not tested:** keyboard input in the emulator's window (unattended run; scripted pad input works). The opening movie
-  plays to its end on the build; its audio was not listened to (speech recognition before release).
+- **Coverage limits** include keyboard input, continuous play through every branch and normal arrival at the end of
+  Velda's isolated advice routine (same stop on the Japanese warp). Scripted pad input works. The opening movie
+  plays to its end. Automated speech detection found no speech in the 96.75 s audio track.
 - **Waiting on the user:** not blocking: should D14 be fixed (one character in two strings, then a new tour)?

@@ -35,3 +35,4 @@ One line each: the skill file it belongs in, then the fact.
 - `references/emulator-qa.md` §Text coverage: a waiver "copy of ID" should be checked by the tool (same source, same English, ID drawn), or it goes stale unnoticed (`tools/text_cover.py`).
 - `references/translation.md` §Review: re-reviewing a chapter after minor fixes brings new minors, some asking for the wording just replaced. Apply one round, then waive with the reason.
 - `scripts/vqa.py`: the verdict file takes the chunk's name, so a second round with chunk `text_00.txt` replaces the first round's `text_00.tsv` and its verdicts are gone. Give each round's chunks their own prefix.
+- `references/pipeline.md` §Release. The harness repeats the recorded check after success. Include `--force` for the local ZIP or an existing version will fail the second run before any checks.

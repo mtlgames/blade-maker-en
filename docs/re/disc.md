@@ -8,7 +8,7 @@ No earlier English patch or format notes found (two web searches: ブレイド�
 |---|---|---|
 | `SLPS_017.95` | 741,376 | PS-X EXE, loads at 0x80010000, entry 0x80033118: code, font, some strings |
 | `BM.BIN` | 21,424,128 | the one data archive: scripts, images, sound |
-| `BMK_10.STR` | 33,900,032 | opening movie, 320x240, 97 s, with XA audio. Frames show only the English logo and English book text (verified: ffmpeg contact sheet). Audio not listened to (guess: music only; check with speech recognition before release). |
+| `BMK_10.STR` | 33,900,032 | opening movie, 320x240, 97 s, with XA audio. Frames show only the English logo and English book text (verified by ffmpeg contact sheet). No speech detected in 96.75 s of audio by faster-whisper small with Japanese selected and VAD enabled (16 kHz mono). |
 | `DUMMY.WAV` | 42,336,126 | padding (guess: name and size) |
 
 `tools/skill.py str2352.py IN OUT` turns the extracted STR into 2352-byte sectors so ffmpeg reads it.

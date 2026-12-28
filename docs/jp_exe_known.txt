@@ -1,0 +1,4 @@
+06B7E3  u16 table at 8007AF92, see extract.NOT_TEXT (PS-X EXE header 0x800)
+06B7F7  same table
+06C043  second copy at 8007B7F2
+06C057  same table
