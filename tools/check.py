@@ -1,7 +1,8 @@
-"""The one-command check (the pre-commit hook runs it): dump hash, every test, and the script checks.
+"""The one-command check (the pre-commit hook runs it): dump hash, every test, the script checks, and a fresh build
+compared with the original disc (tools/disc_check.py).
 
 The steps don't depend on each other, so they run at the same time; output is printed per step, in order.
-Exit 1 if any step fails. A clone without the dump skips the hash step; a wrong dump still fails.
+Exit 1 if any step fails. A clone without the dump skips the steps that need it; a wrong dump still fails.
 """
 import subprocess
 import sys
@@ -15,8 +16,9 @@ def main():
     if any((ROOT / "rom").glob("*.bin")):
         steps.append(["tools/check_rom.py"])
         steps.append(["tools/batches.py", "lint"])  # reads the window layout from the disc
+        steps.append(["tools/disc_check.py"])  # builds build/; the only step that writes there
     else:
-        print("no dump in rom/: hash check and script lint skipped")
+        print("no dump in rom/: hash check, script lint and disc check skipped")
     steps.append(["-m", "pytest", "-q", "tests"])
     running = [(" ".join(step), subprocess.Popen([sys.executable, "-X", "utf8", *step], cwd=ROOT, encoding="utf-8",
                                                  stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
