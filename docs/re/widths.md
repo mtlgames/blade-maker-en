@@ -71,6 +71,9 @@ sprite slice, image label or final English wrap. Graphics remain Japanese until 
 - The labels of the recipe and item screens are cut from strips of text. `tools/labels.py` moves the cuts so that HP
   Heal, Timed, Summon, Invincible, Bomb and Up fit in full, and gives the category list a longer string. Seen in game
   with `tools/debug/item.lua`, which shows any item in the stock screen (item ids: weapons and items from 0).
+- The question on the way out of a room or shop (`leave` in `docs/boxes.tsv`) had a window of its own, 80 px wide, not
+  the menu's 96: it cut "Back to Shop" to "Back to Sh". Found by walking out in phase 8; `tools/labels.py` (`EXIT`)
+  makes it 96.
 - An odd run before a colour change leaves half a blank cell; `insert.english` moves the neighbouring space or mark so
   that no gap shows.
 - Music Player shows the description of Iron Ore, and Summoner says "Other": the original does both.

@@ -46,6 +46,14 @@ to 0x80020410. Preserve the P commands and their position. A semicolon sets the 
 at gp+119. % sets number format, H displays a variable, I inserts a name and D the corresponding days.
 Keep numeric arguments intact. Treat the complete raw directives as units, see `tools/insert.py`.
 
+Rows and variables (phase 8, seen on screen):
+- Every string starts a new row. `;` at its end joins it to the next one, and so does a last `%00`: a line that ends in
+  a number needs an `@` after it when another string follows (10000:0398 lacked it).
+- `I0`-`I5` and `D0`-`D5` read the smiths' order slots at 0x8009B8D8 (item, count; 4 bytes each). A name looked up in
+  an empty slot (0xFFFF) hangs the game, in the original too: `tour.ORDERS` fills them for the string viewer.
+- Script text outside messages (menus, memory card, tutorial windows, shop lists) is a table entry, counted from 1 and
+  looked up by 0x8002D3C0. `tools/debug/force.lua` puts any entry into a window the game opens by itself.
+
 ## EXE strings (verified: table strides; `tools/extract.py` asserts the zero padding)
 | Table | First | Records | Record | Name (with NUL) |
 |---|---|---|---|---|

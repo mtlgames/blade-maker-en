@@ -1569,3 +1569,45 @@ open one needs an edit, or a tick and a reason by hand. Decisions already here s
   waived: wording taste raised by a rerun over unchanged text: {D0} can be 1, so "{D0}-day" is the form that always agrees; left for a playtest to judge
 - [x] 11310:0f31, 11310:0f59 - Save records show the date and money on hand - Both omit the space before G used consistently in Reuter's financial report and required by the glossary. - `{H2003} G{%00}` in both entries.
   waived: a fixed-column save-record row, figures then G as in the Japanese; the glossary's space is for prose
+- [x] 11330:0533 - Gaia estimates the remaining work - "Another {D2}-day job" sounds like a fresh commission, making the progress check ambiguous. - "{I2}? Days left? About {D2}, I'd say."
+  waived: fixed: the line now reads as proposed
+- [x] 19010:0099 - Mash announces the completion time immediately after accepting the job - "Just another {D0}-day stretch" implies work has already been underway and weakens his confident delivery. - "{I0}? That's a {D0}-day job...!"
+  waived: fixed: the line now reads as proposed
+- [x] 19990:0a38 - A wicked person forged Soul Crush - "Made by an evil heart" obscures the maker's role in the connection to Dark Matter's dependence on its refiner's heart at 19990:21c0. - "Forged by one with evil in their heart, this halberd is possessed by Dark Matter. It rends even the soul."
+  waived: fixed: "Forged by one with an evil heart", the miasma kept
+- [x] 12090:14b2 - Alef doesn't recognize Anita - "Never seen her before" contradicts their meeting yesterday more categorically than the Japanese. The branch establishes that he's forgotten her. - "I don't remember her"
+  waived: fixed: "I don't know her"
+- [x] 12300:062f - Ortega's former shop is gone - "My shop went under" implies financial failure and possibly ownership, narrowing the deliberately vague account of what happened in Fin. - "One thing led to another... Well, the shop I worked at's gone, is what. Still, a man needs money to get by, so I came all the way out to Daland."
+  waived: fixed: "my shop's gone, is what"
+- [x] 12370:065a - Velda teases Alef about his newfound confidence - "Never thought I'd hear you say that" leaves his following "I guess so" without a natural conversational hook. - "Well, listen to you! Getting pretty confident in our weapons, aren't you?"
+  waived: kept: the review before this one rejected "never thought I'd hear you say that", and "I guess so" needs the question
+- [x] 12510:0fc1 - The adventurer's acquaintances could make their names hunting Radil - Switching to generic "yourself" weakens the connection to the previous line - "Manhunts aren't my line, so I sat this one out. But if they pull it off, they'll really make a name for themselves."
+  waived: fixed: "they'll really make a name for themselves"
+- [x] 12510:1932 - Monsters attacked a shipment as an organized group - "Attacked some goods" sounds awkward and distracts from the unsettling news that monsters are coordinating - "I hear monsters attacked a shipment recently. Apparently, several of them were working together as an organized group..."
+  waived: fixed: "attacked a shipment"
+- [x] 12540:06e8 - Crave was delighted to meet Alef - "That Crave sure looked happy to have met you" sounds stiff beside the speaker's casual, sympathetic follow-up - "Boy, did Crave look happy to see you."
+  waived: fixed: the line now reads as proposed
+- [x] 12540:0cbe - The tavern is thriving thanks to prosperous adventurers - "My place is doing quite well too" briefly softens the owner's otherwise conversational voice - "Adventurers have been flush lately. Guess that's why business is booming here too."
+  waived: fixed: the line now reads as proposed
+- [x] 11330:0253 - Mash brusquely tells Alef when the weapon will be ready - "Another {D0}-day stretch" sounds unusually roundabout for Mash - "Don't rush me. Days left on {I0}? {D0}."
+  waived: kept: "{D0}-day" is right for one day as well, and "{D0}." alone is curt even for Mash
+- [x] 11340:0536 - Fia casually estimates the remaining crafting time - "Another {D5}-day wait" repeats Ortega's, Althea's and Marcus's phrasing, making their otherwise distinctive voices sound scripted - "Still working on {I5}. How many more days? Hmm... Maybe {D5}."
+  waived: kept: "{D5}-day" is right for one day as well; "Hmm... Maybe {D5}" isn't in the Japanese
+- [x] 19010:01b9 - Ortega invites Alef to return when the armor is ready - "Another {D1}-day wait, I'm afraid" implies a regrettable delay during the initial tutorial order - "{I1}? Come on back for it in {D1} days."
+  waived: kept: "in {D1} days" is wrong when the order takes one day
+- [x] 12350:029e - Aroa insists that Fia keep looking at her - "Pay attention to Aroa" loses the direct echo of looking away that makes the enchanted plea funny - "Onee-samaaa... You mustn't look away. Please, please keep looking at Aroa."
+  waived: kept: the joke reads without the echo
+- [x] 12370:065a - Velda marvels at Alef's newfound confidence in the shop - "You've learned to talk big" makes her teasing sound slightly dismissive during an otherwise tender acknowledgment of how much he's changed - "Well, listen to you! I never thought I'd hear you say that."
+  waived: kept: the review before this one rejected "never thought I'd hear you say that", and "I guess so" needs the question
+- [x] 12540:15fa - Ford would have become a knight had his family escaped ruin - "He'd be a knight by now" could refer to his father, the preceding sentence's subject - "Seems his dad got caught up in a power struggle and the family was ruined. If not for that, Ford would be a knight by now."
+  waived: kept: the sentence is about Ford, whom the two are talking about
+- [x] 11310:0f31, 11310:0f59 - Save data displays the date and shop funds - Both formats omit the space before G used in Reuter's financial report and required by the glossary - `{%-2}{H2000}/{H2001}  {%-4}         {H2003} G{%00}` / `{%-2}{H2000}/{H2001}  {%-4} {H2002}{%Z4}{H2003} G{%00}`
+  waived: kept: a figure in a row of the save list, written like the game's own drawn "5000G"; the space is for sentences
+- [x] 11340:028a, 11340:03e8, 11340:0536 - The three crafters estimate their remaining production time - Repeating "another {D}-day wait" across all three makes their otherwise distinct voices briefly sound like the same clerk - Althea: "I'm sorry! {I3} isn't ready yet. How many more days? Um... {D3}." / Marcus: "Still working on {I4}, pal. Days to go? Maybe {D4}." / Fia: "Still working on {I5}. How many more days, I wonder... About {D5}, I suppose."
+  waived: kept: ruled in two earlier rounds: the three ask in the same words in Japanese, and the lines around differ in voice
+- [x] 11370:026c, 11370:02ab - God is always watching - "Watching over us" makes the priest's repeated remark purely reassuring, losing the possible teasing warning, especially alongside the Holy Water description at 19990:1d80 - "God is always watching."
+  waived: kept: "always watching" stays as a hint; "over us" is what a priest says
+- [x] 19010:01b9 - Ortega asks the player to return in the specified number of days - "Another" implies a previous wait, and "I'm afraid" adds an apology absent from his easygoing tutorial exchange - "{I1}? It'll be a {D1}-day wait. Come on back then."
+  waived: kept: "another" counts from the day the player asks, on a visit after the order
+- [x] 19995:800c4654 - No applicable product - "No sales" suggests a transaction history or sales result instead of an empty product selection - "No match"
+  waived: kept: it stands on the week's sales figures when nothing was sold (menu_tour.py, week)

@@ -958,7 +958,7 @@
  {
   "id": "12090:14b2",
   "jp": "彼女なんか知らない",
-  "en": "Never seen her before",
+  "en": "I don't know her",
   "ctx": "#E0"
  },
  {
@@ -1744,7 +1744,7 @@
  {
   "id": "12090:25f5",
   "jp": "なかなか来ないんだな、客って。",
-  "en": "Customers sure take their time coming, don't they.",
+  "en": "Customers sure take their time coming, don't they?",
   "ctx": "#10",
   "msg": "2616"
  },

@@ -45,7 +45,11 @@ PLACE_CELLS = 7
 SHOP = '11300:009a'
 SHOP_PITCH = {0x800C9768: (0x00A32823, 0), 0x800C9778: (0x2407000E, 0x24070010)}  # i * 14 -> i * 16; width 14 -> 16
 SHOP_X = 0x800C9770  # addiu a1,a1,0xC6: the first cell's x
-COPY, TEXT, AFTER = 0x800C8108, 0x800C8120, 0x800C81D4  # the copy loop, the string's new home, the code after the loop
+# The window that asks on the way out of a room (0x800CB228, two rows): its width, 80 pixels, in the calls that save the
+# picture, run the menu and put the picture back. "Back to Shop" needs 96, the width of the room menu beside it.
+EXIT = {at: (0x24060050, 0x24060060) for at in (0x800CB244, 0x800CB268, 0x800CB2CC, 0x800CB2F0)}
+
+COPY, TEXT, AFTER =0x800C8108, 0x800C8120, 0x800C81D4  # the copy loop, the string's new home, the code after the loop
 START, END = 0x800C8200, 0x800C8208  # addiu s3,sp,0x28 (string start); addiu s2,sp,0x64 (string end)
 
 
@@ -71,9 +75,9 @@ def places(data, english):
     """Write the widths of the English place names into the unpacked map overlay. english: {string id: English}."""
     for key, (address, first, old) in PLACES.items():
         _words(data, address, old, place_widths(english[key], first), f'<{len(old)}H')
-    for address, (old, new) in SHOP_PITCH.items():
+    for address, (old, new) in (SHOP_PITCH | EXIT).items():
         _words(data, address, (old,), (new,), '<I')
-    x = 0xBE + (PLACE_CELLS - place_widths(english[SHOP], 0)[0]) * 8  # as the other places are centred
+    x =0xBE + (PLACE_CELLS - place_widths(english[SHOP], 0)[0]) * 8  # as the other places are centred
     _words(data, SHOP_X, (0x24A500C6,), (0x24A50000 | x,), '<I')
 
 

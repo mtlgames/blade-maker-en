@@ -13,7 +13,7 @@ choice176	none	22	work/qa/shots/width/choice176.png	Op 91 width 176 px from x64.
 choice192	none	24	work/qa/shots/width/choice192.png	Op 91 width 192 px from x64. Cursor to the left. One row per choice.
 map	stored	14	work/qa/shots/width/1300/f004150.png	Location ribbon, 112 px. Keep @ between names, one selected at a time.
 menu	stored	12	work/qa/shots/width/1310_save/f003600.png	96 px at x48. One label per 16 px row.
-leave	stored	10	work/qa/shots/width/1310_leave_menu/f003900.png	80 px at x32, two rows.
+leave	stored	12	work/qa/menus/en/1400_left/f005100.png	96 px at x32, two rows. Was 10 (80 px) until tools/labels.py widened the window.
 options	none	14	work/qa/shots/width/title_option/f003600.png	x104..215. Speed and sound are separate single rows.
 system	stored	14	work/qa/shots/width/1310_save/f003870.png	x48..159, two settings above three commands.
 music	stored	28	work/qa/shots/width/0.3/f004200.png	Music test at x32, 256 px window. Keep blank and track-number rows.

@@ -88,7 +88,7 @@ def group(r, indexed, choices):
                 return 'stats'
             if (fid == 11310 and 0x9ed <= at <= 0xca0) or (fid == 12530 and 0xff0 <= at <= 0x12a3):
                 return 'profile'
-        if r['jp'].startswith('#f0') and '移動しない' in r['jp']:
+        if r['jp'].startswith('#f0') and ('移動しない' in r['jp'] or '別の場所へ' in r['jp']):
             return 'leave'
         if r['jp'].startswith('#10'):
             if 'H20' in r['jp']:

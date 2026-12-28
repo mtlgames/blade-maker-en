@@ -22,7 +22,7 @@ CREDITS = 0x8F  # the op that rolls them
 HOME = '300 -;6 circle;200 -;6 circle;200 -;6 triangle;100 -'
 DOWN, UP, RIGHT, OK = ';6 down;30 -', ';6 up;30 -', ';6 right;30 -', ';6 circle'
 FULL = ['COUNT=99', 'GOLD=59999']  # the screens read the low half of the gold; the assets then have seven digits
-PAPER = (30, 15, 250, 215)  # the parchment of the stock screen
+PAPER = (30, 15, 276, 215)  # the parchment of the stock screen
 CARD = (118, 8, 214, 128)
 
 
@@ -41,10 +41,14 @@ def groups():
         'title': (150, 3000), 'title_continue': (3000, 3600), 'title_option': (3000, 3600)}.items()}}
     out['home'] = {s: job(s, span(*r)) for s, r in {
         '1310_home_menu': (3300, 4200), '1310_shop_figures': (4100, 4400), '1310_system_menu': (4100, 4400),
-        '1310_save': (4100, 4800), '1310_leave_menu': (3450, 3900), '1320_send_via2090': (3300, 5400),
-        '1330_forge_category_via2090': (3300, 5200), '1330_forge_list_via2090': (5000, 5400),
-        '1340_mix_menu_via2090': (3300, 5200)}.items()}
-    out['home']['save_write'] = job('1310_save_write', span(4600, 8000, 200))
+        '1310_save': (4100, 4800), '1310_leave_menu': (3600, 3900),
+        '1330_forge_category_via2090': (4200, 5200), '1330_forge_list_via2090': (5000, 5400),
+        '1340_mix_menu_via2090': (4500, 5200)}.items()}
+    # the others walk about the room at random and circle talks to whoever stands next to Alef: walk him up and down,
+    # then Aroa's line and the world map
+    walk = ''.join(f';40 {way};6 circle;30 -' for way in ['right'] * 5 + ['left'] * 5)
+    out['home']['send'] = job('1320_send_via2090', span(3900, 6900, 200), keys='300 -' + walk * 4)
+    out['home']['save_write'] =job('1310_save_write', span(4600, 8000, 200))
     out['home']['week'] = job('1310_week', [4900], 'WEEKLY=1', keys=down[3] + ';500 -')
     out['home']['month'] = job('1310', span(4100, 6500, 300), 'GOLD=59999', lua=['stress.lua'],
                                keys=down[3] + ';500 -' + ';6 circle;294 -' * 6)
@@ -65,6 +69,10 @@ def groups():
         '9000_via2090', span(3900, 9900, 200), keys='900 -;' + '6 down;60 -;' * n + '6 circle;400 -'
         + ';6 circle;194 -' * 27) for n in range(4)}
     out['lessons']['9010'] = job('9010', span(3150, 6150, 200), 'LESSON=1', keys='500 -' + ';6 circle;194 -' * 14)
+    # variable 45: a lesson is on. Circle turns its windows; the last ones wait for the player to do as told
+    for name, scene in (('smith', '9010'), ('sales', '9000_via2090'), ('sales1100', '1100')):
+        out['lessons'][name] = job(scene, span(3300, 9900, 150), 'VARS={[45]=1}', lua=['vars.lua'],
+                                   keys='500 -' + ';6 circle;144 -' * 44)
     # full shelves: ten categories, each list read to its end
     for name, values in (('full', FULL), ('one', ['COUNT=1', 'GOLD=0'])):
         shelf = {}
@@ -103,8 +111,66 @@ def groups():
     out['forge'] = {name: job(
         '1330_forge_detail_via2090', span(5400, 7600, 200), *values, lua=['stress.lua'],
         keys=page + ';4 up;12 -' * quantity + ';6 circle;300 -;6 circle;500 -') for name, quantity, *values in (
-        ('no_material', 30, 'MATERIALS=2'), ('no_room', 60, 'COUNT=99'),
         ('too_long', 95, 'COUNT=0', 'MATERIALS=999'), ('order', 1))}
+    # the scene sets its own materials: hold the 34 counts at 2 (variables 581, 583 ...)
+    held = 'VARS={' + ','.join(f'[{581 + 2 * i}]=2' for i in range(34)) + '}'
+    out['forge']['no_material'] = job('1330_forge_detail_via2090', span(5400, 6300, 150), held, 'VARS_FROM=3600',
+                                      lua=['vars.lua'], keys=page + ';4 up;12 -' * 30 + ';6 circle;500 -')
+    out['forge']['no_room'] = job('1330_forge_detail_via2090', span(4950, 5700, 150), 'COUNT=99', lua=['stress.lua'],
+                                  keys=page + ';60 up;500 -')  # it says so after eight frames of up
+    # what walking out of a room asks, and the shops' own lists (reached by a jump: they need a talk with the owner)
+    out['doors'] = {}
+    for scene in ('1370', '1380', '1390', '1400', '2031', '2061_via2090'):
+        out['doors'][f'{scene}_left'] = job(scene, [5100], keys='300 -' + ';6 circle;130 -' * 8 + ';240 left;600 -')
+    # the church's and the bookshop's goods; variables 220-229: the book is on sale, seven fit. The lists of 1370 and
+    # 1400 are dead code: their tables lack the price rows and the original halts there too ("invalid kanji code")
+    for name, scene, books in (('church', '2520', ()), ('books', '2550', range(220, 227)),
+                               ('books2', '2550', range(223, 230))):
+        out['doors'][name] = {**job(
+            f'{scene}_via2090', span(4200, 5400, 60), 'VARS={' + ','.join(f'[{v}]=1' for v in books) + '}',
+            keys='1000 -;6 circle;300 -' + ';6 down;54 -' * 7 + ';6 circle;150 -' * 3, lua=['vars.lua', 'force.lua']),
+            'go': 0xF0}
+    # the bazaar: the kinds of tools to sell, materials and furnishings to buy (variable 14 is the day, the choice
+    # grows with the months), and a total of five digits
+    pick = ';6 circle;194 -'
+    for name, keys, more in (
+            ('sell_tools', pick + DOWN + pick, ()), ('buy_tools', DOWN + pick * 2, ()),
+            ('buy_materials', DOWN + pick + DOWN + pick * 2, ()),
+            ('buy_other', DOWN + pick + DOWN * 2 + pick, ('VARS={[14]=320}',)),
+            ('buy_player', DOWN + pick + DOWN * 2 + pick, ('VARS={[14]=70}',)),
+            ('buy_total', DOWN + pick * 2 + DOWN * 6 + ';600 right;200 -', ('GOLD=59999', 'COUNT=0'))):
+        out['doors'][name] = job('2530', span(3500, 4800, 100), 'BAZAAR=1', *more, keys='550 -' + keys + ';300 -',
+                                 lua=['vars.lua', 'stress.lua'])
+    # Windows few players see. Memory card messages: all dialogs are 256 pixels wide, so each message is put into one
+    # that a save opens by itself, of three rows (entry 31) or of six (34). System menu: circle changes a setting; flag
+    # 86 is the Music Player bought.
+    system = HOME + DOWN * 4 + ';6 circle;200 -'
+    out['rare'] = {f'card_message{n}': job('1310_save_write', [4100], f'ENTRY={n}', 'OF=31', lua=['force.lua'])
+                   for n in (32, 36, 37, 43, 44, 45, 46, 51, 52, 54, 55, 56, 57)}
+    out['rare'] |= {f'card_message{n}': job('1310_save_write', [5000], f'ENTRY={n}', 'OF=34', lua=['force.lua'])
+                    for n in (33, 35, 42, 47, 48, 53)}
+    out['rare'] |= {
+        'save_gold': job('1310_save_write', span(5000, 7400, 300), 'COUNT=0', 'GOLD=59999', lua=['stress.lua']),
+        'settings': job('1310', span(3800, 4800, 50), keys=system + (';6 circle;94 -' * 3) + DOWN
+                        + ';6 circle;94 -' * 3),
+        'music': job('1310', span(3900, 4900, 100), 'FLAG=86', lua=['vars.lua'],
+                     keys=system + DOWN * 4 + ';6 circle;200 -' + ';6 right;94 -' * 3),
+        'haggle': job('9000_via2090', span(6600, 12000, 150), 'VARS={[45]=1}', lua=['vars.lua'],
+                      keys='500 -' + ';6 circle;144 -' * 22 + ';6 up;60 -;6 up;60 -' + ';6 circle;144 -' * 34),
+    }
+    for n in range(4):  # the 39 materials' own pages
+        out['rare'][f'materials{n}'] = job(
+            '1310', span(4700 + 300 * n, 7400 + 300 * n, 300), *FULL, lua=['stress.lua'], box=PAPER,
+            keys=HOME + DOWN * 2 + ';6 circle;200 -' + RIGHT + DOWN * 4 + ';6 circle;250 -' + ';6 down;24 -' * (10 * n)
+            + ';6 circle;114 -;6 cross;114 -;6 down;54 -' * 11)
+    # the rooms' own exits, without a talk first
+    for scene in ('1320_via2090', '1330_via2090', '1340_via2090', '1350', '1360'):
+        out['rare'][f'{scene}_walk'] = job(scene, [4500, 4600], keys='600 -;460 left;300 -')
+    for scene in ('1330_via2090', '1340_via2090'):  # asked on other days, in the same window
+        out['rare'][f'{scene}_leave'] = job(scene, [4500, 4600], 'ENTRY=8', 'OF=5', lua=['force.lua'],
+                                            keys='600 -;460 left;300 -')
+    out['rare']['move'] =job('1310', span(3600, 4400, 100), keys='300 -;6 circle;200 -;6 circle;200 -;600 right;300 -')
+    out['rare']['movie_viewer'] =job('0.3', [4200], 'ENTRY=2', 'OF=1', lua=['force.lua'])  # no way in was found
     battle = ['VIEW_SETTLE=1000000000', 'STAY=1']
     out['battle'] = {s: job(s, span(3200, 9000, 400), *battle, lua=['pages.lua']) for s in ('1200', '1210_via2090')}
     return out
@@ -134,6 +200,11 @@ def run(lang, name, spec):
     for lua in scripts(lang, spec):
         cmd += ['--script', str(ROOT / 'tools/debug' / lua)]
     jump = [f'JUMP={x.at}' for x in tour.items(lang, spec['jump']) if x.op == CREDITS][-1:] if 'jump' in spec else []
+    if 'go' in spec:  # instead of the walk (op DE) or the look at the date before it (F4): the words that open the list
+        code = tour.items(lang, 10000 + int(spec['scene'].split('_')[0]))
+        to = next(n for n, x in enumerate(code) if x.op == spec['go'])
+        to = max(n for n in range(to) if code[n].op == tour.STRING and code[n - 1].op != tour.STRING)
+        jump += [f'REPLACE={next(x.at for x in code if x.op in (0xDE, 0xF4))}', f'GO={code[to].at}']
     for value in [*spec['vars'], *jump]:
         cmd += ['--var', value]
     code = tour.run_cmd(cmd, out / 'emu.txt', 300)

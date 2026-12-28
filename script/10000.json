@@ -86,7 +86,7 @@
  {
   "id": "10000:0398",
   "jp": "最終的な店の資産は、@#70H1800%04H1801Ｇ#10でした。%00",
-  "en": "The shop's final assets came to {#70}{H1800}{%04}{H1801} G{#10}.",
+  "en": "The shop's final assets came to {#70}{H1800}{%04}{H1801} G{#10}.{@}",
   "ctx": "#10"
  },
  {

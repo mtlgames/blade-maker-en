@@ -590,7 +590,7 @@
  {
   "id": "12510:0fc1",
   "jp": "俺は捕り物は専門外だから行かな",
-  "en": "Manhunts aren't my line, so I didn't go. But if it works out, it's a real chance to make a name for yourself.",
+  "en": "Manhunts aren't my line, so I didn't go. But if they pull it off, they'll really make a name for themselves.",
   "ctx": "#10",
   "msg": "102a"
  },
@@ -954,7 +954,7 @@
  {
   "id": "12510:1932",
   "jp": "最近、輸送中の荷がモンスターに",
-  "en": "I hear monsters attacked some goods in transit recently. They say several were involved, working as an organized group...",
+  "en": "I hear monsters attacked a shipment recently. They say several were involved, working as an organized group...",
   "ctx": "#10",
   "msg": "19c8"
  },

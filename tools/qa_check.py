@@ -17,11 +17,12 @@ import menu_tour
 import tour
 
 ROOT = tour.ROOT
-PLATE = '198,199,104,13'  # the inside of the maps' name plate
+PLATE = '190,199,112,13'  # the inside of the maps' name plate, its middle at x 246
+OFF = 12  # margins may differ by this much: names sit on a grid of 8 pixels
 
 
 def skill(script, *args):
-    return subprocess.run([sys.executable, '-X', 'utf8', str(tour.SCRIPTS / script), *map(str, args)], cwd=ROOT,
+    return subprocess.run([sys.executable, '-X', 'utf8', f'{tour.SCRIPTS}/{script}', *map(str, args)], cwd=ROOT,
                           capture_output=True, text=True, encoding='utf-8', errors='replace')
 
 
@@ -42,14 +43,18 @@ def stale():
 
 
 def plates():
-    """Map plates whose name is more than half a cell (8 pixels) off the middle."""
+    """Map plates whose name is off the middle, or that are blank where the original's isn't."""
+    def measure(lang, name, frame):
+        shot = menu_tour.RUNS / lang / name / f'f{frame:06d}.png'
+        return skill('inkbox.py', shot, PLATE, '--tol', OFF, '--ink', '65,65,65', '--diff', 30)
+
     out = []
     for name, spec in menu_tour.groups()['maps'].items():
         for frame in spec['shots']:
-            shot = menu_tour.RUNS / 'en' / name / f'f{frame:06d}.png'
-            done = skill('inkbox.py', shot, PLATE, '--tol', 9, '--ink', '65,65,65', '--diff', 30)
-            if done.returncode == 1:
-                out.append(f'{name} f{frame}: {done.stdout.strip()}')
+            done = measure('en', name, frame)
+            blank = 'NO INK' in done.stdout and 'NO INK' in measure('jp', name, frame).stdout
+            if done.returncode and not blank:
+                out.append(f'{name} f{frame}: {(done.stdout + done.stderr).strip()}')
     return out
 
 
@@ -67,7 +72,7 @@ def main():
 
     step('tour runs on this disc', stale() if tour.copied() else ['the build changed since the tours'])
     report = tour.QA / 'tour/problems.txt'
-    step('text read back', report.read_text(encoding='utf-8').split('\n')[:-1] if report.exists() else ['no tour'])
+    step('text read back', [x for x in report.read_text(encoding='utf-8').splitlines() if x] if report.exists() else ['no tour'])
     step('map plates', plates())
     cover = subprocess.run([sys.executable, '-X', 'utf8', 'tools/text_cover.py'], cwd=ROOT, capture_output=True,
                            text=True, encoding='utf-8', errors='replace')

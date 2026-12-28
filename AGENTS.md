@@ -12,6 +12,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Extract:  `python -X utf8 tools/extract.py` -> script/ (keeps English); `--check`: roundtrip and coverage
 - Strings:  `python -X utf8 tools/debug/view.py 12000` or `12000:0016`, the ids of script/ (`--disc`/`--bm` for a build)
 - Scenes:   `python -X utf8 tools/debug/check.py` (every scene from a cold boot, a save round trip, the viewer)
+- QA tour:  `python -X utf8 tools/tour.py run` (scenes, then the string viewer; `--jp`: the original), `python -X utf8 tools/menu_tour.py [GROUP]` -> sheets in work/qa/tour; `python -X utf8 tools/text_cover.py`; gate: `python -X utf8 tools/qa_check.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (lists rebuildable/downloadable files; `--yes` deletes)
 

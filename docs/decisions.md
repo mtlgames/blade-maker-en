@@ -26,3 +26,4 @@ Decided by the agent under D6 (the owner may overrule them):
 | D11 | 2026-12-28 | Speech of the Tower (汝) | "thou", plain formal English | Plain formal English; "thou" reads as parody in short boxes |
 | D12 | 2026-12-28 | 人 after a number of customers on the balance sheets | "people", nothing | Nothing: the label already says Customers |
 | D13 | 2026-12-28 | One line (12600:2206) gives the debt as 1,000,000 G | keep, correct | 300,000 G, as every other line and the game's own ledger say |
+| D14 | 2026-12-28 | Reuter's final accounts (10000:0398 and the line after) print amounts over 9,999 G in two parts with `%04`, which pads nothing (the parser at 0x8001595C knows only `+`, `-` and `Z`): 100,005 G reads "105 G", in the original too. Read from the code, not seen | keep, `%Z4` as the shop lists have it | Kept as in the original for now; the fix is one character in two strings |

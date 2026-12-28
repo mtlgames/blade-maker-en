@@ -77,6 +77,9 @@ PLACE_WIDTHS = {  # address: (original, new) u16 per place, the names as they ar
 }
 PLACE_CODE = {  # the town's first place, 5 cells of 16 pixels in the middle: address: (original, new) instruction
     0x800C9768: (0x00A32823, 0), 0x800C9770: (0x24A500C6, 0x24A500CE), 0x800C9778: (0x2407000E, 0x24070010),
+    # the window on the way out of a room, 80 -> 96 pixels wide
+    0x800CB244: (0x24060050, 0x24060060), 0x800CB268: (0x24060050, 0x24060060),
+    0x800CB2CC: (0x24060050, 0x24060060), 0x800CB2F0: (0x24060050, 0x24060060),
 }
 
 

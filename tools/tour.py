@@ -26,6 +26,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 from functools import cache
 from pathlib import Path
+from types import SimpleNamespace
 
 from PIL import Image, ImageDraw
 
@@ -92,14 +93,14 @@ def original(lang, fid):
     return {b.at: a.at for a, b in zip(items('jp', fid), items(lang, fid), strict=True)}
 
 
-def emu(lang, out, *more, frames=FRAMES):
+def emu(lang, out, *more, frames=FRAMES, lua=()):
     """Exit code of one run; its folder is emptied of the last run first."""
     out.mkdir(parents=True, exist_ok=True)
     for old in [*out.glob('*.png'), out / 'log.txt', out / 'done']:
         old.unlink(missing_ok=True)
     cmd = [sys.executable, '-X', 'utf8', str(Path(SCRIPTS) / 'emu.py'), str(DISCS[lang][0]), '--out', str(out),
            '--debugger', '--frames', str(frames), '--var', 'VIEW_SETTLE=1000000000', '--var', "WKEYS='1 -'"]
-    for path in LUA:
+    for path in [*LUA, *lua]:
         cmd += ['--script', str(path)]
     for value in more:
         cmd += ['--var', value]
@@ -232,6 +233,63 @@ def check(pages):
     return out
 
 
+def carried(message, best):
+    """Whether a message that doesn't wait for the button was read on the pages of the one that goes on below it."""
+    fid, at = message
+    after = next((m for m in best if m[0] == fid and messages('en', fid)[m[1]][4] == at), None)
+    if not after:
+        return False
+    got = [row for page in best[after] for row in readback.rows(page.shot, page.box, INKS)]
+    rows, start = text_rows('en', message)
+    return all(any(row.startswith(want.rstrip()) for row in got) for want in rows[start:])
+
+
+def check_pieces(pages_of):
+    """Problems of the joined messages, and their sheets. pages_of: {(fid, first string): [pages of each showing]}.
+    The game starts a row with every string that prints something, so the rows must read like that on screen."""
+    problems, tiles = [], []
+    for fid, strings, _ in pieces():
+        texts = [x.args[-1][1] for x in strings]
+        rows = [r for t in texts for r in readback.expected([t], 15) if r.strip()]
+        shown = [p for p in pages_of.get((fid, strings[0].at), []) if len(p.strings) == len(texts)
+                 and p.strings == [x.at for x in strings]]
+        name = f'{fid}:{original("en", fid)[strings[0].at]:04x}'
+        if not shown:
+            problems.append(f'{name}: joined message not shown')
+            continue
+        got = [row for page in shown[0].pages for row in readback.rows(page.shot, page.box, INKS) if row]
+        problems += [f'{shown[0].pages[-1].shot}: joined message, not on screen: {want!r}'
+                     for want in rows if not any(readback.same(want, row) for row in got)]
+        problems += [f'{shown[0].pages[-1].shot}: joined message, unexpected: {row!r}'
+                     for row in got if not any(readback.same(want, row) for want in rows)]
+        tiles += [(f'{name} {p.number + 1}/{len(shown[0].pages)}', p) for p in covering(shown[0].pages)]
+    for n in range(0, len(tiles), 36):
+        sheet([(label, crop(p)) for label, p in tiles[n:n + 36]], QA / f'tour/text/pieces_{n // 36:02d}.png', 3)
+    print(f'joined messages: {len(pieces())}, {len(tiles)} windows')
+    return problems
+
+
+def piece_pages():
+    """{(fid, first string): [showing]} from the viewer runs; a showing has .strings, the offsets it was built from,
+    and .pages."""
+    out = {}
+    for folder in view_folders():
+        places = json.loads((folder / 'pieces.json').read_text(encoding='utf-8'))
+        by_place = {place: (fid, ats) for place, fid, ats in places}
+        shots = {}
+        for line in (folder / 'log.txt').read_text(encoding='utf-8', errors='replace').splitlines():
+            if line.startswith('PAGE '):
+                name, *box = line.split()[1:]
+                place = int(name.split('_')[1], 16)
+                if place in by_place:
+                    fid, ats = by_place[place]
+                    shots.setdefault(place, []).append(Page(folder, name, tuple(map(int, box)), (fid, ats[0])))
+        for place, pages in shots.items():
+            fid, ats = by_place[place]
+            out.setdefault((fid, ats[0]), []).append(SimpleNamespace(strings=ats, pages=pages))
+    return out
+
+
 def check_all(showings):
     """The problems of each showing of a message, up to the first without any."""
     out = []
@@ -263,7 +321,7 @@ def assemble(blocks):
     def op(code, *values):
         buf.extend(struct.pack('<B' + 'I' * len(values), code, *values))
 
-    for kind, fid, what in blocks:
+    for at_block, (kind, fid, what) in enumerate(blocks):
         if kind == 'page':
             offsets, strings, operand, clear, _ = messages('en', fid)[what]
             narration = narrated(strings)
@@ -276,8 +334,16 @@ def assemble(blocks):
                 places[len(buf)] = (fid, at)
                 buf.extend(struct.pack('<BH', 0x95, len(buf) + 3 + len(text)) + text)
             buf.extend(b'\x97' + operand)
-            if clear:
+            following = next((b[2] for b in blocks[at_block + 1:at_block + 2] if b[:2] == (kind, fid)), None)
+            if clear or messages('en', fid).get(following, [None] * 5)[4] != what:  # the next one isn't in this box
                 buf.append(CLEAR)
+        elif kind == 'piece':
+            window = False
+            for ins in what[0]:
+                places[len(buf)] = (fid, ins.at)
+                raw(ins)
+            raw(what[1])
+            buf.append(CLEAR)
         else:
             if window is not False:
                 window = False
@@ -334,6 +400,56 @@ def choices():
     return out
 
 
+GOTO, CALL, RETURN, STRING, CHOICE, DRAW = 0x64, 0x66, 0x68, 0x95, 0x96, 0x97
+
+
+@cache
+def pieces(lang='en'):
+    """[(fid, instructions of its strings, drawing instruction)] of the messages the script puts together on the way:
+    a random line in the middle, or an effect between two strings. Every way through the code from one cleared box to
+    the next op 97 is followed; one is kept for each string that messages() doesn't have."""
+    out = []
+    for fid in sorted(files(lang)):
+        if fid not in extract.SCRIPTS:
+            continue
+        code = items(lang, fid)
+        index = {x.at: n for n, x in enumerate(code)}
+        known = {at for m in messages(lang, fid).values() for at in m[0]}
+        wanted = {x.at for x in code if x.op == STRING and x.at not in known}
+        starts = [n + 1 for n, x in enumerate(code) if x.op in (CLEAR, RETURN)] if wanted else []
+        todo = [(n, (), (), 0) for n in starts]
+        while todo and wanted:
+            n, strings, back, steps = todo.pop()
+            if n >= len(code) or steps > 80:
+                continue
+            x = code[n]
+            jumps = [index[v] for k, v in x.args if k == 'j' and v in index]
+            if x.op == DRAW and not strings:  # nothing to draw yet
+                todo.append((n + 1, strings, back, steps + 1))
+            elif x.op == DRAW:
+                new =wanted & {s.at for s in strings}
+                if new:
+                    wanted -= new
+                    out.append((fid, strings, x))
+            elif x.op == GOTO:
+                todo += [(j, strings, back, steps + 1) for j in jumps]
+            elif x.op == CALL:
+                todo += [(j, strings, (*back, n + 1), steps + 1) for j in jumps]
+            elif x.op == RETURN:
+                todo += [(back[-1], strings, back[:-1], steps + 1)] if back else []
+            elif x.op != CLEAR and x.op is not None:
+                # a choice has its own window: the message starts anew after it
+                more = (*strings, x) if x.op == STRING else () if x.op == CHOICE else strings
+                todo += [(j, more, back, steps + 1) for j in (*jumps, n + 1)]
+    return out
+
+
+# The smiths' six orders at 0x8009B8D8 (item, count), which I0-I5 and D0-D5 of a text insert. Without an order the
+# game looks a name up past its tables and hangs, so the viewer sets the longest names.
+ORDERS = 'VARS={' + ','.join(f'[{16576 + 2 * n}]={item},[{16577 + 2 * n}]=99'
+                             for n, item in enumerate((7, 63, 61, 41, 40, 33))) + '}'
+
+
 def view(missing):
     """Show messages (their first offsets on the English disc) and every choice in the viewer. Returns the block
     folders and the failed ones."""
@@ -353,6 +469,7 @@ def view(missing):
                 strings = messages('en', fid)[one][1]
                 units.append((narrated(strings), ('page', fid, one), sum(len(s) + 3 for s in strings) + 6))
     units.sort(key=lambda u: u[0])
+    units += [('piece', ('piece', fid, (strings, draw)), 400) for fid, strings, draw in pieces()]
     units += [('choice', ('choice', fid, what), 200) for fid, what in choices()]
     for group, unit, cost in units:
         if block and (group != kind or size + cost > LIMIT):
@@ -363,19 +480,25 @@ def view(missing):
         size += cost
     if block:
         plan.append(block)
-    todo = {}
+    todo, ends = {}, {}
     for n, block in enumerate(plan):
         data, places, end = assemble(block)
         folder = QA / f'tour/run/view/{n:02d}'
         folder.mkdir(parents=True, exist_ok=True)
         (folder / 'script.bin').write_bytes(data)
         (folder / 'shows.txt').write_text('0', encoding='ascii')
+        joined, keys = [], iter(places)
+        for _, fid, what in block if block[0][0] == 'piece' else ():  # a block holds one kind
+            ats = [x.at for x in what[0]]
+            joined.append(([next(keys) for _ in ats][0], fid, ats))
+        (folder / 'pieces.json').write_text(json.dumps(joined), encoding='utf-8')
         (folder / 'places.json').write_text(json.dumps([[k, *v] for k, v in places.items()]), encoding='utf-8')
-        todo[n] = (folder, hashlib.sha1(data).hexdigest() + str(end))
-    ends = {n: todo[n][1][40:] for n in todo}
+        todo[n] = (folder, hashlib.sha1(data).hexdigest() + str(end) + (ORDERS if n == 0 else ''))
+        ends[n] = end
     bad = jobs(todo, 'en', lambda n: emu(
         'en', todo[n][0], f"SCENE='{HOST}'", f"VIEW='{(todo[n][0] / 'script.bin').as_posix()}'",
-        f"SHOWS='{(todo[n][0] / 'shows.txt').as_posix()}'", f'STOP_AT={ends[n]}', 'IDLE=2500', frames=90000))
+        f"SHOWS='{(todo[n][0] / 'shows.txt').as_posix()}'", f'STOP_AT={ends[n]}', 'IDLE=2500', ORDERS, frames=90000,
+        lua=[ROOT / 'tools/debug/vars.lua']))
     (QA / 'tour/run/view/blocks.txt').write_text('\n'.join(str(f.name) for f, _ in todo.values()), encoding='ascii')
     return bad
 
@@ -507,16 +630,17 @@ def make_frames():
                 last = image
             if message:
                 shown.add(message)
-        for n in range(0, len(tiles), 12):
-            part = tiles[n:n + 12]
-            name = f'{folder.name}_{n // 12:02d}.png'
-            sheet([(label, im) for label, im, _ in part], en / name, 3)
+        # one column of three: the reviewer gets it beside the original's, and a wider pair is shrunk past reading
+        for n in range(0, len(tiles), 3):
+            part = tiles[n:n + 3]
+            name = f'{folder.name}_{n // 3:02d}.png'
+            sheet([(label, im) for label, im, _ in part], en / name, 1)
             pair = []
             for label, _, message in part:
                 shot = message and twins.get((scene, (message[0], original('en', message[0])[message[1]])))
                 pair.append((label if shot else label + ' (no twin)',
                              Image.open(shot).convert('RGB') if shot else Image.new('RGB', (320, 240))))
-            sheet(pair, jp / name, 3)
+            sheet(pair, jp / name, 1)
             total += 1
     print(f'frame sheets: {total}')
 
@@ -558,12 +682,13 @@ def report():
                 best[message] = showings[found.index([])]
             else:
                 problems += found[0]
-    missing = [m for m in all_messages() if m not in best and m not in texts]
+    missing = [m for m in all_messages() if m not in best and m not in texts and not carried(m, best)]
     problems += [f'{ident(m)}: no run showed it' for m in missing]
     ids = {f'{fid}:{original("en", fid)[at]:04x}' for fid, at in drawn if fid in extract.SCRIPTS
            and at in original('en', fid)}
     (QA / 'tour/shown.txt').write_text('\n'.join(sorted(ids)) + '\n', encoding='utf-8')
     make_sheets(best)
+    problems += check_pieces(piece_pages())
     make_frames()
     problems += choice_sheets()
     print(f'{len(best)} of {len(all_messages())} messages read back in full')
