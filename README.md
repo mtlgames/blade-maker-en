@@ -6,7 +6,7 @@ Alef has until the end of May to pay off his father's debt. Forge weapons, keep 
 business and see how your gear changes the lives of six adventurers.
 
 **Playing in English** requires your own Japanese disc. The repository contains the complete translation
-and build tools. The v1.0 patch is prepared locally. See [Releases](../../releases) for published patches.
+and build tools. Download the v1.0 patch from [Releases](../../releases).
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.

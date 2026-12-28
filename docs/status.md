@@ -15,13 +15,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Phase 8: `tools/qa_check.py` is the gate. It wants tours made on the very disc in `build/`, all messages read back
   letter by letter, the map plates centred, every string shown or waived with a reason (`docs/text_unshown.tsv`), and
   a current codex verdict for every sheet.
-- **Release 1.0** is local at `release/Blade_Maker_EN_v1.0.zip` (xdelta plus README).
+- **Release 1.0** is published as GitHub release `v1.0` (D16): `Blade_Maker_EN_v1.0.zip` (xdelta plus README).
   `python -X utf8 tools/release.py --version 1.0 --force` passed in 3m30s. All 68 tests passed.
   PCSX-Redux booted `build/blade_maker_en.cue` to the title menu. The BIN SHA-1 is
   `93c4f8b55937d117d634208b8f180cf786db3b29`. The clean patch round trip reproduced it byte for byte.
   The audit and ZIP read-back passed. All 556 visual sheets and 14 story chapters passed with no stale scenes.
   Four frames are in `docs/screenshots/`. See `docs/bugs.md` for 118 turns across 14 chapter samples.
-- **Next** is up to the owner. No publication or visibility change (D8). Keep the local QA results for reruns.
+- **Next:** player bug reports. After the release `clean.py` freed the disk: rebuildable and downloadable files
+  (disc tree, tools, frames) may be missing; restore them with the commands in `AGENTS.md`.
   A changed BIN requires fresh playtests and updated checksums as well as the tours below.
 - **QA after any change of the build:** every English tour run is tied to the whole disc, so one changed letter means
   all of them again: `tools/tour.py run`, then `tools/menu_tour.py` (both in the background, on a copy in

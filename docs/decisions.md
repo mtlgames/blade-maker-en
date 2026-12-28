@@ -15,7 +15,7 @@ D1-D8 come from the owner's standing answers for unattended runs.
 | D5 | 2026-12-28 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); the Japanese logo stays only if it has no official English version |
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking |
 | D7 | 2026-12-28 | Review agent | claude, codex, opencode, antigravity | codex |
-| D8 | 2026-12-28 | Publishing | - | Push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip |
+| D8 | 2026-12-28 | Publishing | - | Push to main; never `gh release create`, never change the repo's visibility. The run ends at a verified release zip. Replaced by D16 for v1.0 |
 
 Decided by the agent under D6 (the owner may overrule them):
 
@@ -28,3 +28,9 @@ Decided by the agent under D6 (the owner may overrule them):
 | D13 | 2026-12-28 | One line (12600:2206) gives the debt as 1,000,000 G | keep, correct | 300,000 G, as every other line and the game's own ledger say |
 | D14 | 2026-12-28 | Reuter's final accounts (10000:0398 and the line after) print amounts over 9,999 G in two parts with `%04`, which pads nothing (the parser at 0x8001595C knows only `+`, `-` and `Z`): 100,005 G reads "105 G", in the original too. Read from the code, not seen | keep, `%Z4` as the shop lists have it | Kept as in the original for now; the fix is one character in two strings |
 | D15 | 2026-12-28 | First local patch version | 0.9, 1.0 | 1.0 for the complete translation. The phase check uses `--force` so the harness can repeat it with the same local filenames. D8 still applies. |
+
+Decided by the owner after the unattended run:
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D16 | 2026-12-28 | Publish v1.0 | - | The owner asked to publish the game and then clean up: repo public, GitHub release v1.0 with the verified zip. Later releases again need the owner's word |
