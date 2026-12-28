@@ -26,7 +26,7 @@ open one needs an edit, or a tick and a reason by hand. Decisions already here s
 - [x] 12050:0efc - Eimie cheekily delivers the merchant's customary farewell after winning the negotiation - The stretched spelling and period depart from the fixed phrase used again by the bookshop owner at 12070:19eb - "Thanks, come again!"
   fixed (03_03_around_town, first pass)
 - [x] 12060:14ad - Crave explicitly says he'll see Alef tomorrow - "See ya around!" drops the specific farewell. The Japanese itself differs from his tentative plan to visit the shop the day after tomorrow at 12060:1404, but the two meetings need not be the same - "To get geared up for work, what else? Well, see ya tomorrow!"
-  fixed (03_03_around_town, first pass)
+  superseded: the line is now "see ya then"; the reason is in docs/review-rejected.tsv
 - [x] 12080:0eee - Lasting impatiently tells Reuter to quit pestering him - "You are persistent, Reuter" sounds almost complimentary after two increasingly curt refusals - "Enough, Reuter."
   fixed (03_03_around_town, first pass)
 - [x] 12330:0846 - Crave promises Alef his lifelong patronage - "I'll be your loyal customer for the rest of my life" sounds unusually formal for his desperate, boyish bargaining - "Please, Alef. Give him a job and I'll buy my gear from ya for the rest of my life! So c'mon..."
@@ -1553,3 +1553,15 @@ open one needs an edit, or a tick and a reason by hand. Decisions already here s
   waived: two passes pull this line apart (an apology, or too plain); the plain wording stays
 - [x] 16560:1480 - Crave condemns Zelphis to repent in the afterlife - "You can regret every evil thing you've done" sounds cumbersome and weakens the final condemnation - "You can repent for all you've done in the next world."
   waived: a matter of taste, kept: the batch review asked for "regret", without a comical ring
+- [x] 11330:0253 / 19010:0099 - Mash gives the time until completion - Repeating "another {D0}-day stretch" sounds labored for his gruff, direct delivery - "Don't rush me. {I0} takes {D0} days." / "{I0}? A {D0}-day job...!"
+  waived: "stretch" is Mash's own word in both of his lines; "{D0} days" breaks when one day is left, and "{I0} takes" when the item is Gauntlets
+- [x] 11330:0533 - Gaia estimates the remaining production time - "Another {D2}-day job" suggests a separate commission instead of progress on the existing one - "{I2}? About {D2} days to go."
+  waived: "{D2} days to go" breaks when one day is left; "another" says it goes on from the work already done
+- [x] 11310:0f31 / 11310:0f59 - Save records display the shop's money - The missing space before G conflicts with Reuter's financial report and the glossary - Use `{H2003} G{%00}` in both entries.
+  waived: fixed columns of the save list; a space would push the G off its place
+- [x] 19990:0a38 - A wicked person made the halberd possessed by Dark Matter - "Made by an evil heart" sounds awkward and obscures the connection to the refiner's heart at 19990:21c0 - "Forged by one with evil in their heart, this halberd is possessed by Dark Matter. Its power rends even the soul."
+  waived: naming "one with evil in their heart" makes the text a row too long for its window
+- [x] 12060:09f3 - Alef says he remembered Crave's name - In the branch where Crave supplies his own name, Alef takes a little too much credit for remembering it. The Japanese shares this awkwardness. - "Don't sulk. At least I remember your name now."
+  waived: the Japanese says the same in both branches; "remembered" was asked for by the review before
+- [x] 12060:0d58 - Crave indignantly denies taking his current gear without paying - "I'd never do that!" sits oddly after the extended recollection of him doing exactly that as a child. - "I didn't swipe it! I bought it fair and square! Your dad picked it out for me, Alef..."
+  waived: as in the Japanese (そんなことしねえよ): his flat denial right after the list of his pranks is the joke

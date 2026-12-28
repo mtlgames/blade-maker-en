@@ -18,6 +18,8 @@ SCRIPT = ROOT / "script"
 TOKEN = re.compile(r"\{[^}]*\}")  # control codes and placeholders; must survive translation
 FREE = {"{@}"}  # layout codes the English may place freely
 VARIABLE = r"\{[HID]\d+\}"  # a number or name the game draws: "1st" comes out as "1th"
+AGREES = re.compile(  # a singular verb after an item name, or a singular article before it: "Gauntlets is", "a Gauntlets"
+    r"\{I\d+\}\s+(?!as\b)[a-z]*s(?:n't)?\b|\b(?:an?|this|that|each|every|another|one)\s+\{I\d+\}", re.IGNORECASE)
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "様": "-sama", "さま": "-sama", "くん": "-kun", "君": "-kun", "ちゃん": "-chan",
               "殿": "-dono"}  # only after a katakana name of the glossary

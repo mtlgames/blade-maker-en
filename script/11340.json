@@ -37,7 +37,7 @@
  {
   "id": "11340:028a",
   "jp": "I3はできてません。",
-  "en": "I'm sorry! {I3} isn't ready yet. There's another {D3}-day wait...",
+  "en": "I'm sorry! I haven't finished {I3} yet. There's another {D3}-day wait...",
   "ctx": "#10",
   "msg": "02bc"
  },
@@ -163,7 +163,7 @@
  {
   "id": "11340:0536",
   "jp": "I5できてないわよ",
-  "en": "{I5} isn't done yet. Hmm... Another {D5}-day wait, I suppose.",
+  "en": "Not done with {I5} yet. Hmm... Another {D5}-day wait, I suppose.",
   "ctx": "#10",
   "msg": "0568"
  },

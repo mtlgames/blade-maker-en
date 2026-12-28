@@ -19,3 +19,4 @@ One line each: the skill file it belongs in, then the fact.
 - `references/graphics.md`: a test that looks for original ink joined across the edge of a clear rect found a stray column of an old letter that a zoomed look had passed.
 - `references/graphics.md`: item art can carry misspelt English that contradicts the glossary; the sheet's own letters are enough to correct it.
 - `references/translation.md` §Review: a later review pass can ask for the wording an earlier pass rejected (twice here), and the line has changed, so no hash sees it. Before applying a story finding, grep its id in the batch reports; settle a real contradiction with a ruling the reviewer is shown.
+- `references/translation.md`: an item name drawn by a variable can be plural ("Gauntlets is complete!"). Ban a singular verb after it as well as a/an before it; the check (`AGREES` in `tools/textformat.py`) found four more lines than the reviewer.

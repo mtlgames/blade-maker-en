@@ -31,7 +31,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from textformat import (FREE, HONORIFICS, LISTS, NEWLINE, PADS, PRINTF, ROOT, SCRIPT, TOKEN, VARIABLE, docs, encodable,
+from textformat import (AGREES, FREE,HONORIFICS, LISTS, NEWLINE, PADS, PRINTF, ROOT, SCRIPT, TOKEN, VARIABLE, docs, encodable,
                         entry_key, group_of, limit_label, lines, needs_english, story, untranslated, width,
                         width_problems, write_doc)
 
@@ -122,6 +122,9 @@ def problems(entry, en, terms):
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if m := re.search(VARIABLE + r"('?[a-z]+)\b", en):  # "1th", "Boots's": the name or number isn't known here
         out.append(f'suffix {m[1]!r} glued onto a variable (rephrase: "No. [var]", "still working on [var]")')
+    if m := AGREES.search(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en)):  # "Gauntlets is complete!"
+        out.append(f"{m[0]!r} takes the item for singular, but it can be Gauntlets (rephrase: "
+                   '"I haven\'t finished [var] yet")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:

@@ -16,7 +16,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   by allowed ranges) as part of the one-command check; set phase 7's `check` to that command. `docs/polish.md` has no
   open line.
 - **Text work:** `tools/batches.py fix FILE.tsv` merges `id<TAB>English` lines into `script/` after checking them;
-  `batches.py lint` checks everything; `tools/consistency.py` lists Japanese lines with several English versions (the
+  `batches.py lint` checks everything, also that no line takes an item name (`{I0}`) for singular; `tools/consistency.py` lists Japanese lines with several English versions (the
   rest are on purpose).
 - **Reviews:** any edit of `script/`, the glossary, the style reference, the synopsis or the story brief makes the
   story reviews it touches stale, and the phase 6 gate fails until codex has read those chapters again:

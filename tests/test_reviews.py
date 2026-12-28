@@ -83,3 +83,11 @@ def test_report_goes_stale_when_a_finding_is_turned_down(chapter):
                                      ('{H001}G', False), ('{I4} is done', False)])
 def test_suffix_on_a_variable(en, bad):
     assert any('glued' in p for p in batches.problems({'jp': en}, en, [])) == bad
+
+
+@pytest.mark.parametrize('en, bad', [('{#f0}{I0}  {@}is complete!', True), ("{I3} isn't ready yet.", True),
+                                     ('{I0} needs another {D0}-day stretch.', True), ('Here is a {I1}.', True),
+                                     ('{#f0}{I0}  {@}Now complete!', False), ("I haven't finished {I3} yet.", False),
+                                     ('{I1}? Another {D1}-day wait.', False)])
+def test_item_name_can_be_plural(en, bad):
+    assert any('singular' in p for p in batches.problems({'jp': en}, en, [])) == bad
