@@ -240,6 +240,10 @@ def patch(tree, files, markers=False):
             slot(overlays[int(fid)], at - extract.OVERLAY_BASE, r['max'], value)
         else:
             scripts.setdefault(int(fid), {})[at] = value
+    if not markers:
+        if labels.MAPS not in overlays:
+            overlays[labels.MAPS] = bytearray(bmlz.unpack(files[labels.MAPS]))
+        labels.places(overlays[labels.MAPS], english_of)
     if markers:
         (tree.parent / 'markers.tsv').write_text('\n'.join(report) + '\n', encoding='utf-8')
     exe.write_bytes(body)

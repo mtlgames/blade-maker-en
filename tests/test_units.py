@@ -85,3 +85,12 @@ def test_label_patch():
     """The overlay patch refuses a file it doesn't know."""
     with pytest.raises(ValueError):
         labels.patch(bytearray(0x8000), b'', 63)
+    with pytest.raises(ValueError):
+        labels.places(bytearray(0x8000), {k: '{#10}Shop{@}Tavern' for k in labels.PLACES})
+
+
+def test_place_widths():
+    """The maps show as many cells of a name as the table says: two letters each, seven at most."""
+    assert labels.place_widths('{#10}Shop{@}Tavern{@}Main Street', 1) == (3, 6)
+    with pytest.raises(ValueError):
+        labels.place_widths('{#10}A name of 16 ch', 0)

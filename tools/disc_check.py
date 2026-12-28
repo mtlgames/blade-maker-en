@@ -69,6 +69,15 @@ LABEL_CODE = {  # address: (original, new) instruction
     0x800C8200: (0x27B30028, 0), 0x800C8208: (0x27B20064, 0),  # the list's start and end are set by the loop below
 }
 COPY_LOOP, LIST_HOME, AFTER_LOOP = 0x800C8108, 0x800C8120, 0x800C81D4
+# The place names of the two maps (overlay 19995): cells shown of each, two letters a cell, originally and now
+MAP = 19995
+PLACE_WIDTHS = {  # address: (original, new) u16 per place, the names as they are on the disc
+    0x800C45AC: ((2, 3, 2, 1, 3, 3), (3, 6, 3, 3, 6, 3)),
+    0x800C462C: ((5, 3, 6, 4, 4, 6, 7, 7, 4, 5, 7, 5, 6, 3, 1), (6, 2, 7, 3, 3, 7, 7, 6, 3, 7, 6, 4, 6, 6, 5)),
+}
+PLACE_CODE = {  # the town's first place, 5 cells of 16 pixels in the middle: address: (original, new) instruction
+    0x800C9768: (0x00A32823, 0), 0x800C9770: (0x24A500C6, 0x24A500CE), 0x800C9778: (0x2407000E, 0x24070010),
+}
 
 
 def exe_offset(address):
@@ -175,6 +184,12 @@ def plan(files, exe, records):
         write(MENU, address - labels.BASE, struct.pack('<8H', *old), struct.pack('<8H', *new), f'table {address:08x}')
     for address, (old, new) in LABEL_CODE.items():
         write(MENU, address - labels.BASE, struct.pack('<I', old), struct.pack('<I', new), f'code {address:08x}')
+
+    for address, widths in PLACE_WIDTHS.items():
+        old, new = (struct.pack(f'<{len(w)}H', *w) for w in widths)
+        write(MAP, address - extract.OVERLAY_BASE, old, new, f'place widths {address:08x}')
+    for address, (old, new) in PLACE_CODE.items():
+        write(MAP, address - extract.OVERLAY_BASE, struct.pack('<I', old), struct.pack('<I', new), f'code {address:08x}')
 
     scripts = {}
     for fid, (_, table, items) in parsed.items():

@@ -11,6 +11,10 @@ A boost that lasts a while prints the first 4 cells of the Japanese "invincible 
 
 The category list (0x800C4684) copied 60 bytes to the stack before printing. Its columns are 4 cells wide, so the only
 limit was the copy: the renderer now reads a longer string placed in the dead copy loop.
+
+The town and world maps (BM.BIN 19995) print the place names into strips of 7 cells and show as many cells of each as
+its Japanese name has; `places` writes the English widths into those two tables. The first town place, the player's shop,
+has code of its own that squeezes 7 cells to 14 pixels each: it gets the 16 pixels and the centring of the others.
 """
 import struct
 
@@ -31,6 +35,16 @@ CODE = {
     0x800CA2A8: (0x24020060, 0x24020050),  # u
     0x800CA2B0: (0x2402001C, 0x2402000E),  # v
 }
+MAPS = 19995
+#   the string with the names: (address of its table, the first name with a width there, the Japanese widths)
+PLACES = {
+    '11300:009a': (0x800C45AC, 1, (2, 3, 2, 1, 3, 3)),
+    '11300:00cd': (0x800C462C, 0, (5, 3, 6, 4, 4, 6, 7, 7, 4, 5, 7, 5, 6, 3, 1)),
+}
+PLACE_CELLS = 7
+SHOP = '11300:009a'
+SHOP_PITCH = {0x800C9768: (0x00A32823, 0), 0x800C9778: (0x2407000E, 0x24070010)}  # i * 14 -> i * 16; width 14 -> 16
+SHOP_X = 0x800C9770  # addiu a1,a1,0xC6: the first cell's x
 COPY, TEXT, AFTER = 0x800C8108, 0x800C8120, 0x800C81D4  # the copy loop, the string's new home, the code after the loop
 START, END = 0x800C8200, 0x800C8208  # addiu s3,sp,0x28 (string start); addiu s2,sp,0x64 (string end)
 
@@ -42,6 +56,25 @@ def _words(data, address, old, new, fmt):
     if found != old:
         raise ValueError(f'{address:08x}: expected {old}, found {found}')
     data[at:at + size] = struct.pack(fmt, *new)
+
+
+def place_widths(english, first):
+    """Cells (two letters each) of the place names in a unit's English ({#10}name{@}name...), from name `first` on."""
+    names = english.removeprefix('{#10}').split('{@}')[first:]
+    out = tuple((len(name) + 1) // 2 for name in names)
+    if max(out) > PLACE_CELLS or '{' in ''.join(names):
+        raise ValueError(f'place names {names}: {PLACE_CELLS} cells at most')
+    return out
+
+
+def places(data, english):
+    """Write the widths of the English place names into the unpacked map overlay. english: {string id: English}."""
+    for key, (address, first, old) in PLACES.items():
+        _words(data, address, old, place_widths(english[key], first), f'<{len(old)}H')
+    for address, (old, new) in SHOP_PITCH.items():
+        _words(data, address, (old,), (new,), '<I')
+    x = 0xBE + (PLACE_CELLS - place_widths(english[SHOP], 0)[0]) * 8  # as the other places are centred
+    _words(data, SHOP_X, (0x24A500C6,), (0x24A50000 | x,), '<I')
 
 
 def patch(data, categories, slot):
