@@ -464,7 +464,7 @@
  {
   "id": "14560:0c00",
   "jp": "構いません、ほんの一瞬でも",
-  "en": "I don't mind. Not if I can see him, even for just a moment.",
+  "en": "It does not matter. Not if I can see him, even for just a moment.",
   "ctx": "#10",
   "msg": "0c3a"
  },
@@ -541,7 +541,7 @@
  {
   "id": "14560:0d9b",
   "jp": "だめだよ、こんな…こと…",
-  "en": "You mustn't... do... this... You're not... supposed to... do things... like this...",
+  "en": "You mustn't... do this... You... you mustn't... do... this...",
   "ctx": "#30",
   "msg": "0dec"
  },
@@ -597,7 +597,7 @@
  {
   "id": "14560:0e7c",
   "jp": "取りつかれたのだよ、悪霊にな。",
-  "en": "It has been possessed by an evil spirit. Wandering souls are forever seeking a hollow body. But your wish was granted. You must be satisfied.",
+  "en": "It has been possessed by an evil spirit. Wandering souls are forever seeking a hollow body. But your wish was granted. Surely you are satisfied.",
   "ctx": "#30",
   "msg": "0f06"
  },
@@ -1017,7 +1017,7 @@
  {
   "id": "14560:1803",
   "jp": "まさか、イリスさんが",
-  "en": "Oh, come on. There's no way Ylis-san would ever do a thing like that.",
+  "en": "Surely not. There's no way Ylis-san would ever do a thing like that.",
   "ctx": "#10",
   "msg": "1852"
  },
@@ -1073,7 +1073,7 @@
  {
   "id": "14560:1954",
   "jp": "このまま、ずっといっしょにいようね。",
-  "en": "Let's stay together like this, always. Don't ever leave your sister behind again, all right...?",
+  "en": "Let's stay together like this, always. Don't ever leave your sis behind again, all right...?",
   "ctx": "#30",
   "msg": "19a8"
  },

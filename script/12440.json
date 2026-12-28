@@ -9,7 +9,7 @@
  {
   "id": "12440:0128",
   "jp": "ここを抜ければ塔があるという",
-  "en": "Past here lie the Elnia Mountains, where the Tower is said to be...",
+  "en": "Past here lie the Elnia Mountains. And beyond them, they say, is the Tower...",
   "ctx": "#10",
   "msg": "0160"
  },
@@ -345,7 +345,7 @@
  {
   "id": "12440:0c9d",
   "jp": "それでも振り払う火の粉は",
-  "en": "Still, if trouble comes to me, I have to fight it off.",
+  "en": "Still, if they come at me, what choice do I have?",
   "ctx": "#10",
   "msg": "0cd3"
  },

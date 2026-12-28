@@ -227,6 +227,7 @@ def menu(fid, pictures):
     """The list title Halbert, and "(1 piece)" beside the prices of the recipe screen."""
     pic = pictures(fid)
     last = pic.grab(207, 96, 16, 16)
+    pic.fill(87, 128, 1, 16, 0)  # the t starts a column early
     pic.put(88, 128, last)
     pic.fill(208, 0, 16, 9, 0)
     small = {'e': '... .#. #.# ##. .##', 'a': '... .## #.# #.# .##', 'c': '... .## #.. #.. .##', 'h': '#.. #.. ##. #.# #.#'}

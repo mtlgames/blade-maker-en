@@ -44,7 +44,7 @@
  {
   "id": "12090:01f6",
   "jp": "!0素直に聞く",
-  "en": "Listen like a good boy",
+  "en": "Hear him out",
   "ctx": "#E0"
  },
  {
@@ -483,7 +483,7 @@
  {
   "id": "12090:09da",
   "jp": "大口のお客や冒険者は特別な",
-  "en": "The big customers and the adventurers are special customers.",
+  "en": "Our big customers and the adventurers merit special attention.",
   "ctx": "#10",
   "msg": "0a0c"
  },
@@ -3607,7 +3607,7 @@
  {
   "id": "12090:4c2c",
   "jp": "マッシュと別の部屋を使うのか。",
-  "en": "So she doesn't share a room with Mash.",
+  "en": "So she and Mash work in separate rooms.",
   "ctx": "#10",
   "msg": "4c4d"
  },

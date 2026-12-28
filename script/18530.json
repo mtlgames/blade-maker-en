@@ -744,7 +744,7 @@
  {
   "id": "18530:0f60",
   "jp": "年寄り…",
-  "en": "Old, am I...",
+  "en": "An old woman...",
   "ctx": "#10",
   "msg": "0f6b"
  },
@@ -786,7 +786,7 @@
  {
   "id": "18530:100c",
   "jp": "まったく…",
-  "en": "Honestly... Customers these days have really gone downhill. I go to the trouble of making some medicine for old times' sake, it gets used for something like that, and now it's time to shut me up, is it?",
+  "en": "Honestly... Customers these days have really gone downhill. You mix up a little something for old times' sake, and look what they use it for. And now they're tying up loose ends...",
   "ctx": "#10",
   "msg": "10c2"
  },
@@ -863,7 +863,7 @@
  {
   "id": "18530:115e",
   "jp": "これ以上無駄口をきいてる",
-  "en": "I have no time for any more idle chatter. Here I come!",
+  "en": "I have no time for any more idle chatter. Move in!",
   "ctx": "#10",
   "msg": "119d"
  },
@@ -1199,7 +1199,7 @@
  {
   "id": "18530:19ae",
   "jp": "探してるのはひょっとして",
-  "en": "Would the one you're looking for happen to be me?",
+  "en": "Looking for me, by any chance?",
   "ctx": "#10",
   "msg": "19dc"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "18530:1b39",
   "jp": "へぇ、なかなかいい感じね、",
-  "en": "Well, well. You're rather nice, aren't you, Ford-kun?",
+  "en": "Well, well. I like what I see, Ford-kun.",
   "ctx": "#30",
   "msg": "1b6d"
  },

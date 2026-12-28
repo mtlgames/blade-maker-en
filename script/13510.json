@@ -849,7 +849,7 @@
  {
   "id": "13510:14a5",
   "jp": "ふーん…",
-  "en": "Hmm... You didn't try to chase them out and get chased out yourself instead, by any chance?",
+  "en": "Hmm... Don't tell me you tried to chase them out and got chased out yourself.",
   "ctx": "#10",
   "msg": "150d"
  },
@@ -2074,7 +2074,7 @@
  {
   "id": "13510:2cdf",
   "jp": "あなたがあいつを殺してくれたおかげで、",
-  "en": "Thanks to you killing him, the position of chief falls right into my lap. Though I expect I'll have to take your head first.",
+  "en": "Now that you've killed him, the position of chief falls right into my lap. Though I expect I'll have to take your head first.",
   "ctx": "#30",
   "msg": "2d7d"
  },

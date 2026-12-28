@@ -107,7 +107,7 @@
  {
   "id": "17550:03cf",
   "jp": "俺はいったい、",
-  "en": "Where in the world... am I trying to go...",
+  "en": "Where... am I trying to go...",
   "ctx": "#10",
   "msg": "0401"
  },
@@ -121,7 +121,7 @@
  {
   "id": "17550:040d",
   "jp": "もう行く場所などないはずだ",
-  "en": "There should be nowhere left for me to go. Nowhere...",
+  "en": "There can't be anywhere left for me to go. Nowhere...",
   "ctx": "#10",
   "msg": "043d"
  },

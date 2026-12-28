@@ -947,7 +947,7 @@
  {
   "id": "17510:124e",
   "jp": "これからの仕事に役に立つものを",
-  "en": "I thought he might buy something useful for the work ahead.",
+  "en": "I've something to sell him. Something he'll find useful in the work ahead.",
   "ctx": "#10",
   "msg": "1292"
  },
@@ -1759,7 +1759,7 @@
  {
   "id": "17510:2306",
   "jp": "立派な舌だが、",
-  "en": "You have a fine tongue. A knight has no need of one.",
+  "en": "You have a silver tongue. A knight has no need of one.",
   "ctx": "#10",
   "msg": "233c"
  },
@@ -1801,7 +1801,7 @@
  {
   "id": "17510:23c8",
   "jp": "つまらぬ意志をもった以上、",
-  "en": "Now that you have a petty will of your own, you are no longer a knight.",
+  "en": "You have a will of your own now, and a petty one at that. You are no longer a knight.",
   "ctx": "#10",
   "msg": "2406"
  },

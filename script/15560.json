@@ -114,7 +114,7 @@
  {
   "id": "15560:03bd",
   "jp": "いったいなんのために犠牲に",
-  "en": "So what did that little guy even have to die for...",
+  "en": "Then what did that little guy die for...?",
   "ctx": "#10",
   "msg": "03ff"
  },
@@ -135,7 +135,7 @@
  {
   "id": "15560:0476",
   "jp": "絶対に復讐してやるんだ、",
-  "en": "I'll get my revenge, I swear. The kind that'll really eat them up.",
+  "en": "I swear I'll get my revenge. The kind that'll hurt them the most.",
   "ctx": "#10",
   "msg": "04b8"
  },
@@ -646,7 +646,7 @@
  {
   "id": "15560:10ed",
   "jp": "そんな物騒なもん突きつけてか？",
-  "en": "With that dangerous thing pointed at me?",
+  "en": "With that thing pointed at me?",
   "ctx": "#30",
   "msg": "110e"
  },

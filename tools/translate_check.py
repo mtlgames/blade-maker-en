@@ -3,8 +3,10 @@
 python -X utf8 tools/translate_check.py
 
 - `batches.py lint`: every line has English that passes the text checks
-- every batch's independent review is settled (work/review/verdicts: ok or fixed)
-- every story chapter, written out anew from script/, has a current ok or fixed (work/qa/story/verdicts)
+- every batch's independent review is settled: each Critical and Important changed its line or has a reason in
+  docs/review-rejected.tsv (tools/settle.py batch)
+- every story chapter, written out anew from script/, has the reviewer's ok on exactly that text (tools/settle.py story)
+- docs/polish.md lists every Minor finding, each one ticked
 - every image listed under "To redraw" in docs/re/graphics.md is drawn by tools/gfx.py, and a fresh
   tools/build.py (build/stage) holds neither the Japanese one nor a bundle with a copy of it
 """
@@ -18,7 +20,6 @@ import bmarc
 import gfx
 
 ROOT = Path(__file__).resolve().parents[1]
-STORY = 'work/qa/story'
 
 
 def run(*args):
@@ -31,17 +32,19 @@ def lint():
     return run('tools/batches.py', 'lint')
 
 
+def verdicts(kind, folder):
+    """The verdicts are derived from the reports each time, so none can outlive the text it was given on."""
+    code, text = run('tools/settle.py', kind, '--check')
+    return (code, text) if code else run('tools/skill.py', 'qa_gate.py', 'check', f'{folder}/manifest.tsv',
+                                         f'{folder}/verdicts', '--polish', 'docs/polish.md')
+
+
 def reviews():
-    return run('tools/skill.py', 'qa_gate.py', 'check', 'work/review/manifest.tsv', 'work/review/verdicts')
+    return verdicts('batch', 'work/review')
 
 
 def story():
-    for step in (('tools/batches.py', 'chapters'),
-                 ('tools/skill.py', 'qa_gate.py', 'init', f'{STORY}/manifest.tsv', f'{STORY}/chapters', '--glob', '*.txt')):
-        code, text = run(*step)
-        if code:
-            return code, text
-    return run('tools/skill.py', 'qa_gate.py', 'check', f'{STORY}/manifest.tsv', f'{STORY}/verdicts')
+    return verdicts('story', 'work/qa/story')
 
 
 def graphics():

@@ -629,7 +629,7 @@
  {
   "id": "16000:0d71",
   "jp": "さて、それじゃ行ってくるよ。",
-  "en": "Well, I'm off, then. Work hard and sell lots, ya hear?",
+  "en": "Well, I'm off, then. Good luck with the shop, ya hear?",
   "ctx": "#10",
   "msg": "0dad"
  },
@@ -650,7 +650,7 @@
  {
   "id": "16000:0dd1",
   "jp": "おう、お前も頑張ってこいよ。",
-  "en": "Yeah, you work hard, too.",
+  "en": "Yeah, good luck out there.",
   "ctx": "#10",
   "msg": "0df0"
  },

@@ -1108,7 +1108,7 @@
  {
   "id": "12390:1a1a",
   "jp": "そーだよ、あたしたちがキミんとこの武器を",
-  "en": "That's right. You're only where you are today because we were good enough to use your shop's weapons.",
+  "en": "That's right. Where'd you be today if we hadn't been nice enough to use your weapons?",
   "ctx": "#30",
   "msg": "1a87"
  },
@@ -1136,7 +1136,7 @@
  {
   "id": "12390:1aab",
   "jp": "感謝はするが、恩きせがましいにも程が",
-  "en": "I'm grateful, but do you have to rub it in like that?",
+  "en": "I'm grateful, but do you have to act like I owe you for life?",
   "ctx": "#30",
   "msg": "1aeb"
  },
@@ -2268,7 +2268,7 @@
  {
   "id": "12390:33b0",
   "jp": "振り返らなくても大丈夫だ。",
-  "en": "I didn't need to turn around. The place I would come home to was there, and so was someone waiting for me.",
+  "en": "I didn't need to turn around. I had a home to come back to, and someone there waiting for me.",
   "ctx": "#30",
   "msg": "3421"
  },

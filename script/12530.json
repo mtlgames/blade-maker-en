@@ -86,7 +86,7 @@
  {
   "id": "12530:0665",
   "jp": "いくつか新しいのも入ってるから",
-  "en": "Got some new goods in too, so take your time and have a look, eh?",
+  "en": "Got some new goods in too, so take your time and have a look.",
   "ctx": "#10",
   "msg": "06a7"
  },
@@ -142,7 +142,7 @@
  {
   "id": "12530:0955",
   "jp": "新しい商品を入れてみたんだ。",
-  "en": "I've brought in some new goods. Why not buy some and give 'em a try, eh?",
+  "en": "I've brought in some new goods. Why not buy some and give 'em a try?",
   "ctx": "#10",
   "msg": "0995"
  },
@@ -363,7 +363,7 @@
  {
   "id": "12530:124a",
   "jp": "貴族に雇われている冒険者。@武具の目利きであり、主人の@ために良い武器を探している@らしい。",
-  "en": "An adventurer hired by a{@}noble. An expert judge of{@}arms, seeking good weapons{@}for his master."
+  "en": "An adventurer hired by a{@}noble. A judge of arms, he{@}seems to be seeking good{@}weapons for his master."
  },
  {
   "id": "12530:12a3",

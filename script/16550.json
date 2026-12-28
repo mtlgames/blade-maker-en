@@ -380,7 +380,7 @@
  {
   "id": "16550:0747",
   "jp": "名などしらん。",
-  "en": "I don't know his name.",
+  "en": "I never bothered to learn his name.",
   "ctx": "#10",
   "msg": "0758"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "16550:1a91",
   "jp": "残念だが正真正銘俺は",
-  "en": "Unfortunately for you, I am Zelphis, the genuine article. Though I threw that name away ten years ago.",
+  "en": "It is true. I am Zelphis. But I cast that name aside ten years ago.",
   "ctx": "#30",
   "msg": "1af9"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "16550:1d8f",
   "jp": "どうして、ゼルフィスが、",
-  "en": "Why would Zelphis do that... It can't be...",
+  "en": "Why would Zelphis... It can't be...",
   "ctx": "#10",
   "msg": "1dbb"
  },

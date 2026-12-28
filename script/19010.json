@@ -8,7 +8,7 @@
  {
   "id": "19010:0099",
   "jp": "!0#70@!2#10P1I0の完成はD0日後だ…！",
-  "en": "How many days to finish {I0}? ...{D0}!",
+  "en": "Another {D0}-day stretch and {I0} is done...!",
   "msg": "00bf"
  },
  {
@@ -32,7 +32,7 @@
  {
   "id": "19010:01b9",
   "jp": "!0#70オルテガ@!2#10P1I1ですか？@D1日後にまたきてください。",
-  "en": "{I1}? How many days will I need? {D1}. Please come back then.",
+  "en": "{I1}? Another {D1}-day wait, I'm afraid. Come on back then.",
   "msg": "01f6"
  },
  {

@@ -408,7 +408,7 @@
  {
   "id": "12510:0c07",
   "jp": "クレイブの守備範囲って…",
-  "en": "Just how wide a net does Crave cast...?",
+  "en": "Crave's got fans this young...?",
   "ctx": "#10",
   "msg": "0c22"
  },
@@ -681,7 +681,7 @@
  {
   "id": "12510:12ae",
   "jp": "冒険者ってかっこいいよね。",
-  "en": "Adventurers are so cool! My daddy told me that the thieves who were running wild all over Daland got beaten by an adventurer, too!",
+  "en": "Adventurers are so cool! My daddy told me that the bandits who were running wild all over Daland got beaten by an adventurer, too!",
   "ctx": "#10",
   "msg": "1353"
  },
@@ -1143,7 +1143,7 @@
  {
   "id": "12510:1e0b",
   "jp": "以前に比べて、最近は生臭い依頼",
-  "en": "A lot more of my jobs end in bloodshed these days. Is that another sign of trouble brewing?",
+  "en": "I'm getting a lot more offers for bloody work these days. Is that another sign of trouble brewing?",
   "ctx": "#10",
   "msg": "1e81"
  },

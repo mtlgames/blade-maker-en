@@ -282,7 +282,7 @@
  {
   "id": "12450:095c",
   "jp": "でも残念だなぁ…",
-  "en": "Still, what a shame... I came here expecting a lot.",
+  "en": "Still, what a letdown... I had high hopes for this place.",
   "ctx": "#10",
   "msg": "0994"
  },
@@ -401,7 +401,7 @@
  {
   "id": "12450:0dd9",
   "jp": "ふふっ、ボクの手に掛かれば",
-  "en": "Hee hee, too easy for me. Now then, what's back here?",
+  "en": "Hee hee. Easy, when you're me. Now let's see what's back here.",
   "ctx": "#10",
   "msg": "0e3f"
  },
@@ -471,7 +471,7 @@
  {
   "id": "12450:1007",
   "jp": "手応えのある敵もいなけりゃ、",
-  "en": "No enemies worth fighting, no treasure worth taking. It's just a stupidly huge tower made of stone, that's all...",
+  "en": "No enemies worth fighting, no treasure worth taking. It's just a stupidly huge stone Tower, that's all...",
   "ctx": "#10",
   "msg": "108b"
  },
@@ -555,7 +555,7 @@
  {
   "id": "12450:11a4",
   "jp": "我を求めるは汝か。",
-  "en": "Is it you who seeks me? Speak your wish.",
+  "en": "Are you the one who seeks me? Speak your wish.",
   "ctx": "#10",
   "msg": "11d4"
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "12450:2235",
   "jp": "だとしたら、",
-  "en": "If it is, we're in big trouble if we stay in here!",
+  "en": "If it is, we'd better get out of here!",
   "ctx": "#10",
   "msg": "2269"
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "12450:2dca",
   "jp": "宝があるとかいうのも所詮は伝説だ。",
-  "en": "The treasure was only a legend, after all. Well, that's reality for you.",
+  "en": "The treasure was only a legend, after all. Well, such is reality.",
   "ctx": "#30",
   "msg": "2e1e"
  },

@@ -33,7 +33,8 @@ Write `{@}` only where a row must break (rare: a list, a joke's pause).
 ## Codes
 `{#70}`, `{#10}` (colour on, off), `{!6}`, `{H1801}` (a number), `{I0}` (an item name), `{D0}` (a number of days):
 copy each one, moved to where the English needs it. A colour pair wraps the matching words. No a/an before {I0}, no
-suffix after a number, and phrase around singular/plural: "Days left: {D0}" beats "{D0} days".
+suffix after a number, and phrase around singular/plural: "another {D0}-day wait" beats "{D0} days"
+and doesn't read like a menu.
 
 ## Validate
 Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix every reported id until it prints OK.

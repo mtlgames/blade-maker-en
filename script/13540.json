@@ -1381,7 +1381,7 @@
  {
   "id": "13540:1d26",
   "jp": "ち、ちきしょう…",
-  "en": "D-Damn you...",
+  "en": "D-Damn it...",
   "ctx": "#10",
   "msg": "1d39"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "13540:2092",
   "jp": "それは仕事と関係ない。",
-  "en": "That's got nothing to do with the job. And it's not certain there'll be a war.",
+  "en": "That's got nothing to do with the job. Besides, who says there's gonna be a war?",
   "ctx": "#30",
   "msg": "20d8"
  },
@@ -1885,7 +1885,7 @@
  {
   "id": "13540:278b",
   "jp": "それじゃ、あたしはもういくよ。",
-  "en": "Well, I'm off, then. Take care, and do your best, okay?",
+  "en": "Well, I'm off, then. Take care, you two, and hang in there, okay?",
   "ctx": "#10",
   "msg": "27c9"
  },

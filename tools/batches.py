@@ -120,8 +120,8 @@ def problems(entry, en, terms):
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
-    if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
-        out.append('ordinal suffix after a variable (write "No. [var]")')
+    if m := re.search(VARIABLE + r"('?[a-z]+)\b", en):  # "1th", "Boots's": the name or number isn't known here
+        out.append(f'suffix {m[1]!r} glued onto a variable (rephrase: "No. [var]", "still working on [var]")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:

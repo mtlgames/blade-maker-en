@@ -1045,7 +1045,7 @@
  {
   "id": "13530:1699",
   "jp": "あんたを助けたら",
-  "en": "I'm asking how much you'll give me as thanks if I save you.",
+  "en": "I'm asking what you're gonna pay me if I save you.",
   "ctx": "#10",
   "msg": "16e0"
  },
@@ -1710,7 +1710,7 @@
  {
   "id": "13530:2654",
   "jp": "いったいどんな育ちしてんだか。",
-  "en": "How on earth were you raised?",
+  "en": "What kind of upbringing did this girl have?",
   "ctx": "#10",
   "msg": "2675"
  },

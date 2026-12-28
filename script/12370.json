@@ -310,7 +310,7 @@
  {
   "id": "12370:065a",
   "jp": "へぇ、そんなこと言えるようになったんだ。",
-  "en": "Well, listen to you! So you can say things like that now.",
+  "en": "Well, listen to you! Never thought I'd hear you say that.",
   "ctx": "#30",
   "msg": "0685"
  },
@@ -338,7 +338,7 @@
  {
   "id": "12370:06d8",
   "jp": "ここに戻ってきたときは嫌がってたのにね、",
-  "en": "You hated this job when you first came back here, didn't you?",
+  "en": "You hated the idea of this job when you first came back here, didn't you?",
   "ctx": "#30",
   "msg": "0716"
  },
@@ -450,7 +450,7 @@
  {
   "id": "12370:08b5",
   "jp": "みんな、頑張ってるかな…",
-  "en": "I wonder if everyone's hard at work out there...",
+  "en": "I wonder how everyone's holding up out there...",
   "ctx": "#30",
   "msg": "08d0"
  }

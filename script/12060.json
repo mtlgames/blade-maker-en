@@ -413,7 +413,7 @@
  {
   "id": "12060:09f3",
   "jp": "そうむくれるなって。",
-  "en": "Don't sulk. I got your name right, didn't I?",
+  "en": "Don't sulk. I remembered your name, didn't I?",
   "ctx": "#30",
   "msg": "0a31"
  },
@@ -980,7 +980,7 @@
  {
   "id": "12060:14ad",
   "jp": "仕事の準備を整えるために決まってるだろ。",
-  "en": "To get geared up for work, what else? Well, see ya tomorrow!",
+  "en": "To get geared up for work, what else? Well, see ya then!",
   "ctx": "#30",
   "msg": "14f3"
  },

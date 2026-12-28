@@ -674,7 +674,7 @@
  {
   "id": "12540:12fb",
   "jp": "ダーラントを荒らし回ってた",
-  "en": "I hear an adventurer took down the chief of those bandits who were running riot all over Daland. A woman, they say. Good for her.",
+  "en": "I hear an adventurer took down the chief of those bandits who were running riot all over Daland. A woman, they say. Now that's quite a feat.",
   "ctx": "#10",
   "msg": "1394"
  },
@@ -877,7 +877,7 @@
  {
   "id": "12540:172a",
   "jp": "これさえあれば薬を冒険に",
-  "en": "With this, I don't need to take medicine on a job at all.",
+  "en": "With this, I can leave all my medicine at home.",
   "ctx": "#10",
   "msg": "176a"
  },

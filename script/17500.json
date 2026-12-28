@@ -800,7 +800,7 @@
  {
   "id": "17500:10e9",
   "jp": "うだくだ喋ってる暇があったら",
-  "en": "If you have time to babble, come at me. You're good for nothing but violence. I will not listen to a word you have to say!",
+  "en": "Enough babbling. Come at me. Violence is all you're good for. I won't hear another word!",
   "ctx": "#10",
   "msg": "1165"
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "17500:1623",
   "jp": "違う。",
-  "en": "No. Don't lump me in with those murder-mad lunatics.",
+  "en": "No. Don't lump me in with those bloodthirsty maniacs.",
   "ctx": "#10",
   "msg": "1651"
  },
@@ -2081,7 +2081,7 @@
  {
   "id": "17500:2c84",
   "jp": "契約外の仕事はせんぞ。",
-  "en": "I do no work outside the contract.",
+  "en": "I take no work outside the contract.",
   "ctx": "#10",
   "msg": "2c9d"
  },

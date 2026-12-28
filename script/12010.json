@@ -548,7 +548,7 @@
  {
   "id": "12010:0bc2",
   "jp": "なんでも跡取りが戻ってきた",
-  "en": "I hear the heir has come home, hasn't he? Thought I'd just drop by and get a look at him.",
+  "en": "So the young master's come home, has he? Thought I'd just drop by and get a look at him.",
   "ctx": "#10",
   "msg": "0c30"
  },
@@ -1864,7 +1864,7 @@
  {
   "id": "12010:238c",
   "jp": "あのね、",
-  "en": "Um, please don't worry about my legs. I don't think it's anything you have to feel responsible for, Onii-chan. You don't have to become a doctor just for me.",
+  "en": "Um, please don't worry about my legs. I don't think you should blame yourself, Onii-chan. You don't have to become a doctor just for me.",
   "ctx": "#10",
   "msg": "244f"
  },

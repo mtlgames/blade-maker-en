@@ -9,7 +9,7 @@
  {
   "id": "15520:00d3",
   "jp": "ずいぶん久しぶりだな、",
-  "en": "Been a long time. You still a scrawny little runt?",
+  "en": "Long time no see. Grown any since then?",
   "ctx": "#10",
   "msg": "010d"
  },
@@ -58,7 +58,7 @@
  {
   "id": "15520:01a6",
   "jp": "ふーむ、すこしは丸くなったかな",
-  "en": "Hmm, yep. Still skin and bones. Does anybody ever feed you?",
+  "en": "Hmm. You've softened up a bit. Around the middle, anyway.",
   "ctx": "#10",
   "msg": "01e2"
  },
@@ -93,7 +93,7 @@
  {
   "id": "15520:0239",
   "jp": "身体。",
-  "en": "A beanpole.",
+  "en": "You.",
   "ctx": "#10",
   "msg": "0242"
  },
@@ -156,7 +156,7 @@
  {
   "id": "15520:033b",
   "jp": "ま、やることは一つしかないか。",
-  "en": "Well, there's only one thing I do. So, what am I getting, and from which ruins?",
+  "en": "Well, there's only one thing you'd call me out here for. So, what am I getting, and from which ruins?",
   "ctx": "#10",
   "msg": "0392"
  },

@@ -37,7 +37,7 @@
  {
   "id": "11340:028a",
   "jp": "I3はできてません。",
-  "en": "I'm sorry! {I3} isn't ready yet. How many more days? Um... {D3}.",
+  "en": "I'm sorry! {I3} isn't ready yet. There's another {D3}-day wait...",
   "ctx": "#10",
   "msg": "02bc"
  },
@@ -100,7 +100,7 @@
  {
   "id": "11340:03e8",
   "jp": "I4できてないよ",
-  "en": "{I4}'s not done yet, pal. How many days? 'Bout {D4}.",
+  "en": "Still working on {I4}, pal. Maybe another {D4}-day wait?",
   "ctx": "#10",
   "msg": "041c"
  },
@@ -163,7 +163,7 @@
  {
   "id": "11340:0536",
   "jp": "I5できてないわよ",
-  "en": "{I5} isn't done yet. How many more days, I wonder... Oh, about {D5}.",
+  "en": "{I5} isn't done yet. Hmm... Another {D5}-day wait, I suppose.",
   "ctx": "#10",
   "msg": "0568"
  },

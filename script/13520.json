@@ -177,7 +177,7 @@
  {
   "id": "13520:05b1",
   "jp": "分かってるよ、跡目さえ継げれば",
-  "en": "I know. Once I'm chief, I'll give you all the rewards you want.",
+  "en": "Yes, yes. Once I'm chief, you boys can have all the rewards you want.",
   "ctx": "#10",
   "msg": "05f9"
  },
@@ -506,7 +506,7 @@
  {
   "id": "13520:0cfd",
   "jp": "できればまた今度にして。",
-  "en": "Make it some other time, if you can. I'm tired from work today, and honestly, I don't feel like dealing with you people.",
+  "en": "Can we do this some other time? I'm tired from work today, and honestly, I don't feel like dealing with you people.",
   "ctx": "#10",
   "msg": "0d79"
  },
@@ -646,7 +646,7 @@
  {
   "id": "13520:1095",
   "jp": "はぁ、無駄なことに",
-  "en": "Haah, what a waste of energy that was.",
+  "en": "Haah... What a waste of energy.",
   "ctx": "#10",
   "msg": "10c9"
  },

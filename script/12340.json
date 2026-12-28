@@ -316,7 +316,7 @@
  {
   "id": "12340:073c",
   "jp": "ベルダに譲る",
-  "en": "Let Velda have it",
+  "en": "Let Velda do the honors",
   "ctx": "#E0"
  },
  {
@@ -490,7 +490,7 @@
  {
   "id": "12340:0ad2",
   "jp": "だったらなんで私に振るのよ。",
-  "en": "Then why are you making ME try it?",
+  "en": "Then why are you trying to pawn it off on me?",
   "ctx": "#30",
   "msg": "0af1"
  },
@@ -924,7 +924,7 @@
  {
   "id": "12340:13ab",
   "jp": "しばらくの間、アルテアに新薬の",
-  "en": "I'd better keep Althea from developing any new medicines for a while...",
+  "en": "I figured I'd better keep Althea from developing any new medicines for a while...",
   "ctx": "#30",
   "msg": "13eb"
  },

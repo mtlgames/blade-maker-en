@@ -1096,7 +1096,7 @@
  {
   "id": "12020:19d9",
   "jp": "頼もしいこと",
-  "en": "Well, don't you sound dependable! Good thing, too, or we'd be in trouble.",
+  "en": "Well, sounds like we can count on you! Good thing, too, or we'd be in trouble.",
   "ctx": "#10",
   "msg": "1a2c"
  },
@@ -1187,7 +1187,7 @@
  {
   "id": "12020:1b8e",
   "jp": "なんか頼りないなぁ…",
-  "en": "That doesn't fill me with confidence... Come on, you can't be so timid!",
+  "en": "Doesn't sound like we can count on you... Come on, you can't be so timid!",
   "ctx": "#10",
   "msg": "1bc6"
  },
@@ -1439,7 +1439,7 @@
  {
   "id": "12020:1fd7",
   "jp": "ありがと、頑張ってみるよ。",
-  "en": "Thanks. I'll give it a shot. It's too late to back out now, anyway.",
+  "en": "Thanks. I'll give it a shot. There's no turning back now, anyway.",
   "ctx": "#10",
   "msg": "2015"
  },

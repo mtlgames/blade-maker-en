@@ -1,0 +1,19 @@
+# Review findings turned down for good, or settled between two reviews that contradict each other: id<TAB>reason.
+# tools/settle.py needs a row for each Critical or Important whose line stays as it was; tools/reviews.py tells the
+# story reviewer of the chapter not to raise them again. The decisions on Minor findings: docs/polish.md.
+11300:00cd	the map menu holds 14 letters a row; the description at 19990:18f0 has the full name
+12010:2009	naming Alef here gives the answer away before his "Huh?" (an Important of the batch review)
+12100:19b9	naming Alef here gives the answer away before his "Huh?" (an Important of the batch review)
+12071:0434	the shop's label for this book (11400, 12550) and three books side by side: Weapon, Armor, Arms
+12350:03a4	"Onee-sama" is kept: honorific family words stay (D1, D10), and the grander form than her usual Onee-chan is the joke of the charm spell
+12510:0c07	the joke is about how young his fans are, not about whom Crave would date: the little girl's crush stays innocent (style reference, Handling)
+13040:072c	question and answer in the same words keep the dry echo of the Japanese
+13530:2a98	a line of dots only is filled in by the build at the length of the Japanese; so are the others like it
+14040:06bf	Alef recalls the goal outright, as in the Japanese, although 14030 is a branch the player may have missed
+14500:11df	"that poor boy" is meant: a bare "him" reads as the emperor of the sentence before, and she doesn't name Bezel yet
+14560:0e7c	"You must be satisfied" was read as an order and "Are you satisfied?" as a question; "Surely you are satisfied" keeps the presumption
+15520:0239	"You." is the flat one-word answer the line before asks for
+15560:03bd	two reviews pulled this line apart ("sacrifice" or "die"); her grief for the dragon comes first, the cult's rite was named at 15530:0c0c
+16540:0f2a	a line of dots only is filled in by the build at the length of the Japanese; so are the others like it
+17030:02a0	he praises the trade, not Alef's workmanship: his next lines are about being needed by many. The batch review made this an Important
+18530:100c	two reviews pulled this line apart: Fia isn't named before 18530:1c52, so she complains without saying outright that she made the poison

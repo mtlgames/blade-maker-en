@@ -562,7 +562,7 @@
  {
   "id": "18520:0b6e",
   "jp": "そうだ。",
-  "en": "Yes. If these talks succeed, we can at long last bring lasting peace to the continent.",
+  "en": "Yes. If these talks succeed, we can finally bring lasting peace to the continent.",
   "ctx": "#10",
   "msg": "0bdc"
  },
@@ -590,7 +590,7 @@
  {
   "id": "18520:0be8",
   "jp": "これを無事に成功させるためなら",
-  "en": "To see them through safely, some sacrifice is unavoidable. There is no other way. So I tried to convince myself.",
+  "en": "To see them through safely, some sacrifice is unavoidable. There is no other way. Or so I tried to tell myself.",
   "ctx": "#10",
   "msg": "0c68"
  },
@@ -618,7 +618,7 @@
  {
   "id": "18520:0c74",
   "jp": "だが、私はこの国の宰相であると",
-  "en": "But I am this country's chancellor, and also that girl's father.",
+  "en": "But I am not only this country's chancellor. I am also her father.",
   "ctx": "#10",
   "msg": "0cba"
  },
@@ -744,7 +744,7 @@
  {
   "id": "18520:0e89",
   "jp": "親友の苦境を救うのは当たり前だ",
-  "en": "\"Of course I'd help my best friend out of trouble! A request? Since when do we stand on ceremony!?\" That's what he would say.",
+  "en": "\"Of course I'd help my best friend out of trouble! What do you mean, a favor? Since when do we stand on ceremony!?\" That's what he would say.",
   "ctx": "#10",
   "msg": "0efd"
  },
@@ -933,7 +933,7 @@
  {
   "id": "18520:119e",
   "jp": "会談を必ず成功させて下さい。",
-  "en": "Please make the talks succeed, whatever it takes. That would make my father happy too.",
+  "en": "Please make the talks succeed, without fail. That would make my father happy too.",
   "ctx": "#10",
   "msg": "11de"
  },
@@ -2207,7 +2207,7 @@
  {
   "id": "18520:2e97",
   "jp": "簡単にかくらんできましたね。",
-  "en": "They were easily thrown into confusion. Just a rabble after all, I suppose...",
+  "en": "It didn't take much to throw them into confusion. Just a rabble after all, I suppose...",
   "ctx": "#10",
   "msg": "2edb"
  },
@@ -2221,7 +2221,7 @@
  {
   "id": "18520:2ee7",
   "jp": "さて、嘘がばれないうちに",
-  "en": "Now then, I had best withdraw before they see through my lie.",
+  "en": "Now to slip away before they see through my bluff.",
   "ctx": "#10",
   "msg": "2f23"
  },

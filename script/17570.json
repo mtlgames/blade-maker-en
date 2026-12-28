@@ -219,7 +219,7 @@
  {
   "id": "17570:04a2",
   "jp": "言い訳するようなことも",
-  "en": "I have nothing to make excuses for. But what do you mean, I won't be put to death?",
+  "en": "I have no excuses to make. But what do you mean, I won't be put to death?",
   "ctx": "#10",
   "msg": "050a"
  },
@@ -639,7 +639,7 @@
  {
   "id": "17570:0baf",
   "jp": "十年前のあの事件は、",
-  "en": "Too many misfortunes came together in that affair ten years ago. To this day, it pains His Majesty how you were punished.",
+  "en": "Too many misfortunes came together in that affair ten years ago. The way you were punished weighs on His Majesty to this day.",
   "ctx": "#10",
   "msg": "0c2f"
  },

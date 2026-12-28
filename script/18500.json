@@ -604,7 +604,7 @@
  {
   "id": "18500:0c89",
   "jp": "簡単に片づく仕事だと",
-  "en": "I thought this would be a job I could wrap up easily, but it seems not to be. Am I simply unlucky when it comes to work...?",
+  "en": "I thought this would be an easy job. Apparently not. Do I just have bad luck with work...?",
   "ctx": "#10",
   "msg": "0d14"
  },
@@ -674,7 +674,7 @@
  {
   "id": "18500:0db1",
   "jp": "いきなり目の前に",
-  "en": "It would be such a help if they'd just pop out right in front of me...",
+  "en": "It would be such a help if the culprit would just pop out right in front of me...",
   "ctx": "#10",
   "msg": "0dfc"
  },
@@ -863,7 +863,7 @@
  {
   "id": "18500:1384",
   "jp": "申し訳ありませんが、",
-  "en": "My apologies, but I'm the type who prefers the cash in front of me to money that may come in who knows when.",
+  "en": "My apologies, but I'm the type who prefers cash in hand to money I might see someday.",
   "ctx": "#10",
   "msg": "1402"
  },

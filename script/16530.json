@@ -338,7 +338,7 @@
  {
   "id": "16530:07ba",
   "jp": "そうだな、本物は一人でいい。",
-  "en": "True. There's only room for one real one.",
+  "en": "True. There's only room for one real Crave.",
   "ctx": "#10",
   "msg": "07d9"
  },
@@ -926,7 +926,7 @@
  {
   "id": "16530:1822",
   "jp": "剣の腕はなかなかのものだな。",
-  "en": "You are quite skilled with a sword. It is no wonder they could not touch you.",
+  "en": "You are quite skilled with a sword. No wonder they were no match for you.",
   "ctx": "#10",
   "msg": "187b"
  },
@@ -1290,7 +1290,7 @@
  {
   "id": "16530:1f81",
   "jp": "ぜんぜん、歯が立たなかった…",
-  "en": "I couldn't even touch him...",
+  "en": "I was no match for him...",
   "ctx": "#10",
   "msg": "1fa0"
  }
