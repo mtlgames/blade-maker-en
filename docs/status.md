@@ -14,8 +14,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   its original and new bytes, every bundle, leftover Japanese, open polish lines) and fills every box with the English
   (`tools/screens.py`). A new kind of write must be added to `disc_check.py` or the check fails; a change of
   `letters.asm` or `labels.py` must be written there a second time. A kept Japanese byte run needs a row with its
-  reason in `docs/jp_left.tsv`. The review of phase 7 (2026-12-28) is fixed, including one missed developer message
-  (`exe:800103d8`); `--no-dump` is the limited run for a clone.
+  reason in `docs/jp_left.tsv` (in a script: keyed by the original instruction, `15f1+0`). Both reviews of phase 7
+  (2026-12-28) are fixed for Critical and Important findings; only the argument `--no-dump` gives the limited run (the
+  hook adds it when `BLADE_NO_DUMP=1`). Open Minor from review 2: `build.py` alone trusts the CUE to name the hashed
+  BIN (the full check catches a redirected CUE).
 - **Next:** phase 8. Write the QA manifest (set `$SKILL` in phase 8's `check` as `tools/skill.py qa_gate.py` when
   running it), tour the scenes, get visual-QA verdicts from codex (`vqa.py`). Play the opening movie on the build:
   `BMK_10.STR` moves 19 sectors (overlay 19999 opens it by name, not yet watched).

@@ -29,4 +29,7 @@ fi
 # Docs-only commits (notes, briefs) skip the slow check.
 printf '%s\n' "$(git diff --cached --name-only)" | grep -qvE '\.(md|txt)$|^$' || exit 0
 
+# a clone without the dump: BLADE_NO_DUMP=1, exactly, runs the tests alone
+[ "$BLADE_NO_DUMP" = 1 ] && CHECK="$CHECK --no-dump"
+
 sh -c "$CHECK" || { echo "pre-commit: check failed: $CHECK"; exit 1; }

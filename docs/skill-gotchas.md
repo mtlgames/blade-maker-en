@@ -23,3 +23,5 @@ One line each: the skill file it belongs in, then the fact.
 - `references/pipeline.md` §Checks: a disc check that compares against the unpacked cache the build copies from can't see a corrupted cache; unpack the dump anew for both.
 - `references/pipeline.md` §Extract: a string right after a switch table has no NUL before it, so an aligned NUL-to-NUL walk drops the two as "not text", and a kana-pair coverage scan misses it too. Scanning the built EXE for kanji/kana runs found it.
 - `references/pipeline.md` §Checks: a box gate run on the unit lint's text misses what the build adds later (speaker labels); run `boxes.py` on the fully expanded export in the one-command check.
+- `scripts/jp_left.py` (`spaced_runs`): it reads 16-bit codes at even offsets only, so kana one per record in a byte-packed script at an odd offset is missed; scan `data[1:]` too (`tools/disc_check.py` does).
+- `references/pipeline.md` §Checks: compare an archive's raw table (count, ids with repeats, end entry) before reading it into a dict, which drops a duplicated file.

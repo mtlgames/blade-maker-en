@@ -1,4 +1,5 @@
-# file	address (- in scripts)	hex	why it is not text a player can reach (tools/disc_check.py)
+# file	address (in a script: the original instruction+bytes)	hex	why it is not text a player can reach (tools/disc_check.py)
+12000	15f1+0	92b890a4	opcodes 92, B8 and 90 (no text operand), then the first byte of a constant
 exe	80014f3e	82a79454	MIPS instructions: the bytes of two neighbouring words
 exe	80014f62	82a79454	MIPS instructions: the bytes of two neighbouring words
 exe	80014f8e	82a79454	MIPS instructions: the bytes of two neighbouring words

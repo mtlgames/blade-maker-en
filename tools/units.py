@@ -92,11 +92,23 @@ def units(records, kind):
 
 
 def speakers():
-    """{Japanese label: English label}"""
+    """{Japanese label: English label}. A label is a plain name: not blank, no directive, listed once."""
     if not SPEAKERS.exists():
         return {}
-    rows = [line.split('\t') for line in SPEAKERS.read_text(encoding='utf-8').splitlines() if line]
-    return {jp: en for jp, en in rows}
+    out = {}
+    for n, line in enumerate(SPEAKERS.read_text(encoding='utf-8').splitlines(), 1):
+        if not line:
+            continue
+        where = f'{SPEAKERS.name}:{n}'
+        jp, tab, en = line.partition('\t')
+        if not tab or not jp or not en.strip():
+            raise ValueError(f'{where}: want a Japanese label, a tab and its English')
+        if jp in out:
+            raise ValueError(f'{where}: {jp} is listed twice')
+        if en != en.strip() or not (en.isascii() and en.isprintable()) or CONTROL.search(en) or set(en) & set('{}'):
+            raise ValueError(f'{where}: {en!r} is not a plain name')
+        out[jp] = en
+    return out
 
 
 def _runs(text):

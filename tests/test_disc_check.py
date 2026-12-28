@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 sys.path.append(str(Path(__file__).resolve().parents[1] / 'tools'))
+import batches  # noqa: E402
 import bmarc  # noqa: E402
 import bmlz  # noqa: E402
 import boxes  # noqa: E402
@@ -149,6 +150,75 @@ def test_leftover_japanese(parts):
     reader = bytearray(parts['built_exe'])  # lui v0,0x800c; addiu a0,v0,0x4684: a reader of the blanked list
     struct.pack_into('<2I', reader, at, 0x3C02800C, 0x24440000 | disc_check.CATEGORY_LIST & 0xFFFF)
     assert any('category list' in p for p in run(bytes(reader)))
+
+
+def test_duplicate_entry(parts):
+    """The original overlay listed a second time before the translated one: a dict of the files would drop it."""
+    data = parts['new']
+    rows = disc_check.file_table(data)[:-1]
+    payloads = [data[sector * bmarc.SECTOR:][:size] for _, sector, size in rows]
+    ids = [fid for fid, _, _ in rows]
+    ids.insert(ids.index(19995), 19995)
+    payloads.insert(ids.index(19995), parts['files'][19995])
+    count = len(ids) + 1
+    head = data[:2] + struct.pack('<H', count) + data[4:12]
+    sector = -(-(12 + 12 * count) // bmarc.SECTOR)
+    table, body = bytearray(), bytearray()
+    for fid, payload in zip(ids, payloads):
+        table += struct.pack('<3I', fid, sector + len(body) // bmarc.SECTOR, len(payload))
+        body += payload + bytes(-len(payload) % bmarc.SECTOR)
+    new = head + table + bytes(12)
+    new += bytes(sector * bmarc.SECTOR - len(new)) + body
+    problems = check(parts, bytes(new))
+    assert any('19995 is listed 2 times' in p for p in problems), problems
+    assert any('file count' in p for p in problems), problems
+
+
+def test_unlisted_bytes(parts):
+    assert any('outside the listed files' in p for p in check(parts, parts['new'] + parts['files'][19995]))
+
+
+def test_japanese_the_script_parser_does_not_see(parts):
+    """Kana one per instruction operand, and a word across two operands, in a built script."""
+    for fid, (data, _, items) in extract.scripts(parts['built']).items():
+        x = next((x for x in items if sum(k == 'v' for k, _ in x.args) >= 7 and all(k == 'v' for k, _ in x.args)), None)
+        if x:
+            break
+    keep = disc_check.retained()
+
+    def run(edited):
+        files = parts['built'] | {fid: repacked(parts, fid, bytes(edited))}
+        return [p for p in disc_check.check_japanese(parts['built_exe'], files, parts['plan'], keep)
+                if p.startswith(f'Japanese left in {fid} at ')]
+
+    spaced_out = bytearray(data)
+    for n, char in enumerate('おはようございます'[:len(x.args)]):
+        struct.pack_into('<H', spaced_out, x.at + 1 + 4 * n, int.from_bytes(char.encode('cp932'), 'big'))
+    assert any('おはようござい' in p for p in run(spaced_out))
+    split = bytearray(data)
+    split[x.at + 3:x.at + 9] = '消耗品'.encode('cp932')
+    assert any('消耗品' in p for p in run(split))
+
+
+@pytest.mark.parametrize('old, new, problem', [
+    ('アレフ\tAlef', 'アレフ\tAlf', 'glossary Avoid: Alf'),
+    ('ベルダ\tVelda', 'ベルダ\t', 'and its English'),
+    ('ベルダ\tVelda', 'ベルダ\tVelda\nベルダ\tVelda', 'listed twice'),
+    ('ベルダ\tVelda', 'ベルダ\tVel{@}da', 'not a plain name'),
+    ('ベルダ\tVelda', 'ベルダ\tVelda@', 'not a plain name')])
+def test_speaker_labels(tmp_path, monkeypatch, capsys, old, new, problem):
+    """The lint step of tools/check.py reads the labels: they are no unit of their own."""
+    text = units.SPEAKERS.read_text(encoding='utf-8')
+    assert old in text
+    changed = tmp_path / 'speakers.tsv'
+    changed.write_text(text.replace(old, new, 1), encoding='utf-8')
+    monkeypatch.setattr(units, 'SPEAKERS', changed)
+    try:
+        assert batches.check_all({}, batches.glossary(), True) == 1
+        message = capsys.readouterr().out
+    except ValueError as error:
+        message = str(error)
+    assert problem in message
 
 
 def test_long_speaker_label(tmp_path, monkeypatch):

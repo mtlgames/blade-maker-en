@@ -3,13 +3,12 @@ original disc (tools/disc_check.py), every box filled by the English (tools/scre
 
     python -X utf8 tools/check.py             the phase 7 check: needs the dump; a skipped test fails it
     python -X utf8 tools/check.py --no-dump   the tests a clone without the dump can run; certifies nothing
-                                              (BLADE_NO_DUMP=1 does the same, for the hook in such a clone)
+                                              (the pre-commit hook passes it when BLADE_NO_DUMP=1)
 
 The steps after the dump's hash don't depend on each other, so they run at the same time; output is printed per step,
 in order. Exit 1 if any step fails.
 """
 import argparse
-import os
 import re
 import subprocess
 import sys
@@ -35,7 +34,7 @@ def finish(step, proc):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--no-dump", action="store_true", help="tests only, for a clone without the dump")
-    limited = parser.parse_args().no_dump or bool(os.environ.get("BLADE_NO_DUMP"))
+    limited = parser.parse_args().no_dump  # only the argument: the phase check must not depend on the environment
     tests = ["-m", "pytest", "-q", "-rs", "tests"]
     if limited:
         code, _ = finish(tests, start(tests))

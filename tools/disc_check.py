@@ -17,6 +17,7 @@ trusted, and is itself compared with the dump's files. What the disc should hold
 
 A new kind of write must be added here, or this fails.
 """
+import bisect
 import copy
 import hashlib
 import shutil
@@ -36,6 +37,7 @@ import insert
 import labels
 import letters
 import romdiff
+import spaced
 import units
 import vm
 
@@ -259,14 +261,46 @@ def check_bundle(key, old, new, changed):
             if b != (changed[fid] + bytes(-len(changed[fid]) % 4) if fid in changed else a)]
 
 
+def file_table(data):
+    """Every (id, first sector, size) BM.BIN lists, the closing zero entry and any repeat included."""
+    count = struct.unpack_from('<H', data, 2)[0]
+    return [struct.unpack_from('<3I', data, 12 + i * 12) for i in range(min(count, (len(data) - 12) // 12))]
+
+
+def check_table(old_data, new_data):
+    """Problems with the built archive's table and layout, before anything reads it as {id: bytes}."""
+    old, new = file_table(old_data), file_table(new_data)
+    problems = []
+    if old_data[:12] != new_data[:12]:
+        problems.append(f'BM.BIN: the header or file count changed: {len(new)} entries, originally {len(old)}')
+    if [row[0] for row in old] != [row[0] for row in new]:
+        problems.append('BM.BIN: the list of files or its order changed')
+    if not new or new[-1] != (0, 0, 0):
+        problems.append('BM.BIN: the table does not end with a zero entry')
+    problems += [f'BM.BIN: {fid} is listed {n} times' for fid, n in Counter(row[0] for row in new).items() if n > 1]
+    end, name = 12 + 12 * len(new), 'the table'
+    for fid, sector, size in sorted(new[:-1], key=lambda row: row[1]):
+        at = sector * bmarc.SECTOR
+        if at < end:
+            problems.append(f'BM.BIN: {fid} overlaps {name}')
+        if not size or at + size > len(new_data):
+            problems.append(f'BM.BIN: {fid} is empty or runs past the end')
+        end, name = at + size, fid
+    if not problems:
+        files = {fid: new_data[sector * bmarc.SECTOR:][:size] for fid, sector, size in new[:-1]}
+        if bmarc.pack(new_data[:12], files) != new_data:  # no room for a payload that no entry lists
+            problems.append('BM.BIN: holds bytes outside the listed files, or the files are not packed in order')
+    return problems
+
+
 def check_archive(old_data, new_data, planned):
+    problems = check_table(old_data, new_data)
+    if problems:
+        return problems, {}
     old, new = ({fid: data[at:at + size] for fid, at, size in bmarc.entries(data)} for data in (old_data, new_data))
-    if list(old) != list(new) or old_data[:2] != new_data[:2] or old_data[4:12] != new_data[4:12]:
-        return ['BM.BIN: the header or the list of files changed'], {}
     changed = {fid: new[fid] for fid in old if old[fid] != new[fid]}
     scripts, patched = extract.scripts(old), extract.scripts(new)
     drawn = gfx.patch(old)
-    problems = []
     for fid, want in planned['scripts'].items():
         problems += check_script(fid, scripts[fid], patched[fid], want)
     for fid in extract.OVERLAYS:
@@ -307,24 +341,64 @@ def blank(data, ranges):
     return out
 
 
+def proven(data, items, grown, english):
+    """[(start, stop)] of a built script's bytes that check_script proves are not Japanese text: the planned English
+    where it stands, and the offsets (entry table, string ends, jump targets) the reassembler writes."""
+    out = [(0, struct.unpack_from('<H', data)[0])]
+    for planned, item in zip(grown, items):
+        at = item.at if item.op is None else item.at + 1
+        for kind, value in item.args:
+            if kind in 'st':
+                start = at + 2 if kind == 's' else at
+                if value == english.get(planned.at):
+                    out.append((start, start + len(value)))
+                if kind == 's':
+                    out.append((at, at + 2))
+                at = start + len(value)
+            elif kind == 'j':
+                out.append((at, at + 2))
+                at += 2
+            else:
+                at += 1 if kind == 'b' else len(value)
+    return out
+
+
+def runs_in(data):
+    """[(offset, bytes)] of Japanese: contiguous, or one character per record at an even gap (tools/spaced.py)."""
+    plain = japanese_runs(data)
+    covered = {i for at, run in plain for i in range(at, at + len(run))}
+    out = list(plain)
+    for phase in (0, 1):  # scripts are byte-packed: a record can start anywhere
+        for at, gap, text in spaced.runs(data[phase:]):
+            offsets = range(phase + at, phase + at + gap * len(text), gap)
+            if not covered.issuperset(offsets):
+                out.append((phase + at, b''.join(data[i:i + 2][::-1] for i in offsets)))
+    return out
+
+
 def found_japanese(exe, files, planned):
-    """[(file, address or '-', bytes)] left in the built program files and scripts outside what was planned."""
+    """[(file, address, bytes)] left in the built program files and scripts outside what is proven. The address is in
+    memory for the program files. In a script it is instruction+bytes: the original's offset of the instruction the
+    run starts in, which a longer English elsewhere doesn't move. A spaced run's bytes are its characters put
+    together."""
     masked = [(at, at + len(new)) for at, _, new, _ in planned['exe']]
     masked += [(exe_offset(a), exe_offset(b)) for a, b in extract.NOT_TEXT]  # glyphs and their tables: not strings
     masked.append((exe_offset(ROUTINES), exe_offset(ROUTINES) + ROUTINES_SIZE))
-    out = [('exe', f'{extract.EXE_BASE + at:08x}', run) for at, run in japanese_runs(blank(exe, masked)[HEADER:])]
+    out = [('exe', f'{extract.EXE_BASE + at:08x}', run) for at, run in runs_in(blank(exe, masked)[HEADER:])]
     for fid in extract.OVERLAYS:
         data = blank(bmlz.unpack(files[fid]), [(at, at + len(new)) for at, _, new, _ in planned[fid]])
-        out += [(str(fid), f'{extract.OVERLAY_BASE + at:08x}', run) for at, run in japanese_runs(data)]
-    for fid, (_, _, items) in extract.scripts(files).items():
-        english = set(planned['scripts'][fid][2].values())
-        out += [(str(fid), '-', run) for x in items for kind, value in x.args
-                if kind in 'stx' and value not in english for _, run in japanese_runs(value)]
+        out += [(str(fid), f'{extract.OVERLAY_BASE + at:08x}', run) for at, run in runs_in(data)]
+    for fid, (data, _, items) in extract.scripts(files).items():
+        _, grown, english = planned['scripts'][fid]
+        starts = [x.at for x in items]
+        for at, run in runs_in(blank(data, proven(data, items, grown, english))):
+            i = max(bisect.bisect_right(starts, at) - 1, 0)
+            out.append((str(fid), f'{grown[min(i, len(grown) - 1)].at:04x}+{at - starts[i]}', run))
     return out
 
 
 def retained():
-    """{(file, address or '-', bytes): reason} of docs/jp_left.tsv."""
+    """{(file, address, bytes): reason} of docs/jp_left.tsv."""
     rows = [line.split('\t') for line in RETAINED.read_text(encoding='utf-8').splitlines()
             if line and not line.startswith('#')]
     return {(file, where, bytes.fromhex(run)): reason for file, where, run, reason in rows}
@@ -343,7 +417,7 @@ def check_japanese(exe, files, planned, keep):
              **{str(fid): (bmlz.unpack(files[fid]), extract.OVERLAY_BASE) for fid in extract.OVERLAYS}}
     pointed = {name: {value for _, value in references(*code)} for name, code in codes.items()}
     problems += [f'{f}: something points at the kept run at {where}' for f, where, _ in keep
-                 if where != '-' and int(where, 16) in pointed['exe'] | pointed[f]]
+                 if f in pointed and int(where, 16) in pointed['exe'] | pointed[f]]
     size = next(len(old) for _, old, _, name in planned[MENU] if name.endswith('blanked'))
     problems += [f'{name}: still points at the old category list, {value:08x}' for name in ('exe', str(MENU))
                  for value in pointed[name] if CATEGORY_LIST <= value < CATEGORY_LIST + size]

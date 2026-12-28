@@ -31,6 +31,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import units
 from textformat import (AGREES, FREE,HONORIFICS, LISTS, NEWLINE, PADS, PRINTF, ROOT, SCRIPT, TOKEN, VARIABLE, docs, encodable,
                         entry_key, group_of, limit_label, lines, needs_english, story, untranslated, width,
                         width_problems, write_doc)
@@ -282,10 +283,31 @@ def merge(new, overwrite):
     print(f"merged: {changed} entries changed")
 
 
+def speaker_problems(names, terms):
+    """The speaker labels (script/speakers.tsv) against the glossary: a label that is a term is that term's English,
+    one that holds a term ("Bandit 1") holds it, and none uses an Avoid spelling."""
+    out = []
+    for jp, en in names.items():
+        exact = [ens for jps, ens, _ in terms if jp in jps]
+        for jps, ens, avoid in terms:
+            if not any(has_term(jp, j) for j in jps):
+                continue
+            if exact:
+                if jp in jps and en not in ens and en not in [e.title() for e in ens]:
+                    out.append(f"speaker {jp}: glossary: {en!r} is not {ens[0]!r}")
+            elif any(re.fullmatch("[ァ-ヺー]+", j) for j in jps):  # a name inside the label
+                if not any(e.lower() in en.lower() for e in ens):
+                    out.append(f"speaker {jp}: glossary: {en!r} lacks {ens[0]!r}")
+            out += [f"speaker {jp}: glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en, re.I)]
+    return out
+
+
 def check_all(entries, terms, strict):
-    """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
+    """All shipped English; strict (lint) also checks the speaker labels and fails JP with no English unless
+    script/keep_jp.txt lists it."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
     if strict:
+        bad += speaker_problems(units.speakers(), terms)
         path = SCRIPT / "keep_jp.txt"
         rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
         keep = {r[0] for r in rows if r and not r[0].startswith("#")}
