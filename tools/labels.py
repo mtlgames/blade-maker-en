@@ -44,8 +44,11 @@ def _words(data, address, old, new, fmt):
     data[at:at + size] = struct.pack(fmt, *new)
 
 
-def patch(data, categories):
-    """Edit the unpacked overlay (bytearray) in place. categories: the encoded category list."""
+def patch(data, categories, slot):
+    """Edit the unpacked overlay (bytearray) in place. categories: the encoded category list; slot: the bytes of the
+    Japanese list's slot, which nothing reads any more and is blanked."""
+    old = int(CATEGORIES.split(':')[1], 16) - BASE
+    data[old:old + slot] = bytes(slot)
     for address, (old, new) in TABLES.items():
         _words(data, address, old, new, '<8H')
     for address, (old, new) in CODE.items():

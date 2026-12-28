@@ -1,0 +1,28 @@
+# file	address (- in scripts)	hex	why it is not text a player can reach (tools/disc_check.py)
+exe	80014f3e	82a79454	MIPS instructions: the bytes of two neighbouring words
+exe	80014f62	82a79454	MIPS instructions: the bytes of two neighbouring words
+exe	80014f8e	82a79454	MIPS instructions: the bytes of two neighbouring words
+exe	80014fa2	82a79454	MIPS instructions: the bytes of two neighbouring words
+exe	8001523e	82a79454	MIPS instructions: the bytes of two neighbouring words
+exe	80015b6e	82a7e856	MIPS instructions: the bytes of two neighbouring words
+exe	80015b96	82a79b56	MIPS instructions: the bytes of two neighbouring words
+exe	800191b2	82a7e5a1	MIPS instructions: the bytes of two neighbouring words
+exe	8001b9f6	90a3e1d1	MIPS instructions: the bytes of two neighbouring words
+exe	8001bcca	82af8b6f	MIPS instructions: the bytes of two neighbouring words
+exe	800292fa	82a79a85	MIPS instructions: the bytes of two neighbouring words
+exe	80029946	82a79a85	MIPS instructions: the bytes of two neighbouring words
+exe	8002bb10	e8ece2a4	MIPS instructions: the bytes of two neighbouring words
+exe	80033eb0	e8aee78c	MIPS instructions: the bytes of two neighbouring words
+exe	800359f4	9cae948e	MIPS instructions: the bytes of two neighbouring words
+exe	8007f20c	e6fb89f0e0fb8af0	table of signed 16-bit sines and cosines (a library table)
+exe	8007f23a	9bf09dfb9df097fb9ff091fb	table of signed 16-bit sines and cosines (a library table)
+exe	8007f65a	92f3e8f596f3e3f59af3	table of signed 16-bit sines and cosines (a library table)
+exe	8007f6a8	8df5e2f388f5e7f3	table of signed 16-bit sines and cosines (a library table)
+exe	8007f824	e7f388f5e2f38df5	table of signed 16-bit sines and cosines (a library table)
+exe	8007f870	9af3e3f596f3e8f592f3	table of signed 16-bit sines and cosines (a library table)
+exe	8007fc8e	91fb9ff097fb9df09dfb9bf0	table of signed 16-bit sines and cosines (a library table)
+exe	8007fcc0	8af0e0fb89f0e6fb	table of signed 16-bit sines and cosines (a library table)
+exe	80081373	e77582e3	table of signed 16-bit cosines (30273, 12539, ...: the movie decoder)
+exe	800813b8	8a7d9295	table of signed 16-bit cosines (30273, 12539, ...: the movie decoder)
+19995	800c66fb	94e4e594	MIPS instructions: the bytes of two neighbouring words
+19998	800c7213	94e4e563	MIPS instructions: the bytes of two neighbouring words

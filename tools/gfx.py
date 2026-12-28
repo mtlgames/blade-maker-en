@@ -6,6 +6,7 @@ Images are edited by palette index, so every palette that shows them keeps worki
 their own sheet; paper and brick behind removed Japanese is filled from the clean texture next to it.
 """
 import hashlib
+import os
 import random
 import struct
 import sys
@@ -346,7 +347,9 @@ def pack(job):
     assert bmlz.unpack(packed) == data
     if not kept.is_file():
         kept.parent.mkdir(parents=True, exist_ok=True)
-        kept.write_bytes(packed)
+        part = kept.with_name(f'{key}.{os.getpid()}')  # two builds may run at once: never leave half a file
+        part.write_bytes(packed)
+        os.replace(part, kept)
     return packed
 
 

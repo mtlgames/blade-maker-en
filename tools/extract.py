@@ -33,7 +33,8 @@ OVERLAY_BASE = 0x800C4428
 # The field is the part every record of the table leaves zero after the name: byte 17 is data in some of them.
 TABLES = [('enemy', 0x8004D5E0, 40, 34, 17), ('item', 0x8004E524, 70, 32, 17), ('material', 0x8004EDE4, 40, 24, 17)]
 RODATA = (0x80010000, 0x80010540)  # developer error messages
-EXE_MORE = (0x80092508, 0x80092558)
+# 800103d8: "the CD is wrong", loaded at 8001b2e0; it follows a switch table, so the walk over RODATA can't see it
+EXE_MORE = (0x800103d8, 0x80092508, 0x80092558)
 OVERLAY_STRINGS = {19995: (0x800C4564, 0x800C4654),
                    19998: (0x800C4448, 0x800C4528, 0x800C4588, 0x800C45E8, 0x800C4684, 0x800C46C4)}
 NOT_TEXT = [(0x8004F22C, 0x8007AE80),  # glyph bitmaps and their range tables

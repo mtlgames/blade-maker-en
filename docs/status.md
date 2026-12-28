@@ -10,8 +10,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/units.py`), 43 batches reviewed by codex and settled, all 14 chapters passed by the story reviewer in their
   current wording, 22 images redrawn at build time (`tools/gfx.py`; `tests/test_gfx.py` holds the rects each one may
   change), item labels and choice windows widened (`tools/labels.py`, `insert.widen`). The gate is `python -X utf8 tools/translate_check.py`.
-  Phase 7: `tools/check.py` also builds the disc and compares it with the original (`tools/disc_check.py`: files,
-  EXE ranges, BM.BIN entry by entry, open polish lines). A new kind of write must be added there or the check fails.
+  Phase 7: `tools/check.py` builds the disc and compares it with the dump (`tools/disc_check.py`: every write with
+  its original and new bytes, every bundle, leftover Japanese, open polish lines) and fills every box with the English
+  (`tools/screens.py`). A new kind of write must be added to `disc_check.py` or the check fails; a change of
+  `letters.asm` or `labels.py` must be written there a second time. A kept Japanese byte run needs a row with its
+  reason in `docs/jp_left.tsv`. The review of phase 7 (2026-12-28) is fixed, including one missed developer message
+  (`exe:800103d8`); `--no-dump` is the limited run for a clone.
 - **Next:** phase 8. Write the QA manifest (set `$SKILL` in phase 8's `check` as `tools/skill.py qa_gate.py` when
   running it), tour the scenes, get visual-QA verdicts from codex (`vqa.py`). Play the opening movie on the build:
   `BMK_10.STR` moves 19 sectors (overlay 19999 opens it by name, not yet watched).

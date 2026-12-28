@@ -10,7 +10,7 @@ from pathlib import Path
 
 import extract
 import insert
-import marker_check
+import screens
 import units
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,7 +36,7 @@ def docs():
     and repeat (True on those)."""
     parsed = extract.scripts(extract.sources()[0])
     fields = insert.fields(parsed)
-    helps = marker_check.help_limits(parsed)
+    helps = screens.help_limits(parsed)
     with open(ROOT / "docs/boxes.tsv", encoding="utf-8") as f:
         widest = {r[0]: r[2] for r in csv.reader(f, delimiter="\t") if r and not r[0].startswith("#")}
     first, loaded = {}, []

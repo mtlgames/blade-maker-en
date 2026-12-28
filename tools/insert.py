@@ -231,7 +231,7 @@ def patch(tree, files, markers=False):
             if int(fid) not in overlays:
                 overlays[int(fid)] = bytearray(bmlz.unpack(files[int(fid)]))
             if key == labels.CATEGORIES and not markers:
-                labels.patch(overlays[int(fid)], value)
+                labels.patch(overlays[int(fid)], value, r['max'])
                 continue
             if not markers:
                 value += letters.encode(' ' * (len(r['jp'].encode('cp932')) - len(value)))  # 2 letters in 2 bytes
@@ -245,7 +245,7 @@ def patch(tree, files, markers=False):
     exe.write_bytes(body)
     (tree / 'letters.dat').write_bytes(letters.bitmap())
     subprocess.run([ROOT / 'tools/armips/armips.exe', ROOT / 'tools/asm/letters.asm', '-erroronwarning'],
-                   check=True, cwd=tree)
+                   check=True, cwd=tree, stdin=subprocess.DEVNULL)
     (tree / 'letters.dat').unlink()
     for fid, edits in scripts.items():
         data, table, items = parsed[fid]

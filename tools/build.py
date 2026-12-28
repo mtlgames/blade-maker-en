@@ -3,8 +3,8 @@
 python -X utf8 tools/build.py              the patched disc: build/blade_maker_en.cue + .bin
 python -X utf8 tools/build.py --identity   unpack and repack with no edits; fails unless the image is the original
 
-Both check the dump against rom.sha1 first. The disc is unpacked with dumpsxiso, BM.BIN is rebuilt from its files
-and mkpsxiso writes the image. The patched build unpacks once into work/disc; the identity build always unpacks anew.
+Both check the dump against rom.sha1 first. The disc is unpacked anew with dumpsxiso, BM.BIN is rebuilt from its
+files and mkpsxiso writes the image. work/disc (tools/extract.py) is for reading the game, never for building.
 """
 import argparse
 import hashlib
@@ -33,7 +33,7 @@ def tool(name):
 
 
 def run(args, cwd):
-    done = subprocess.run(args, cwd=cwd, capture_output=True, text=True, errors='replace')
+    done = subprocess.run(args, cwd=cwd, stdin=subprocess.DEVNULL, capture_output=True, text=True, errors='replace')
     if done.returncode:
         sys.exit(f'{Path(args[0]).name} failed:\n{done.stdout}{done.stderr}')
 
@@ -88,12 +88,9 @@ def identity(folder=BUILD / 'identity'):
 def build(markers=False):
     """The patched disc, optionally substituting ID probes for the English."""
     check_rom.check()
-    if not (DISC / 'layout.xml').is_file():
-        unpack(DISC)
     stage = BUILD / 'stage'
     shutil.rmtree(stage, ignore_errors=True)
-    shutil.copytree(DISC / 'tree', stage / 'tree')
-    shutil.copyfile(DISC / 'layout.xml', stage / 'layout.xml')
+    unpack(stage)  # from the verified dump every time: a changed file of work/disc must not reach the disc
     bm = stage / 'tree/BM.BIN'
     files = bmarc.load(bm)
     changes = insert.patch(stage / 'tree', files, markers)

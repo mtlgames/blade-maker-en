@@ -1565,3 +1565,7 @@ open one needs an edit, or a tick and a reason by hand. Decisions already here s
   waived: the Japanese says the same in both branches; "remembered" was asked for by the review before
 - [x] 12060:0d58 - Crave indignantly denies taking his current gear without paying - "I'd never do that!" sits oddly after the extended recollection of him doing exactly that as a child. - "I didn't swipe it! I bought it fair and square! Your dad picked it out for me, Alef..."
   waived: as in the Japanese (そんなことしねえよ): his flat denial right after the list of his pranks is the joke
+- [x] 11330:0253, 19010:0099 - Mash gives the completion time - The repeated "day stretch" sounds awkward for a blunt smith, and "another" suggests work is already underway even when he has just accepted the tutorial order. - "Don't rush me. Give me another {D0} days for {I0}." / "{I0}'s a {D0}-day job...!" (Use singular agreement where supported.)
+  waived: wording taste raised by a rerun over unchanged text: {D0} can be 1, so "{D0}-day" is the form that always agrees; left for a playtest to judge
+- [x] 11310:0f31, 11310:0f59 - Save records show the date and money on hand - Both omit the space before G used consistently in Reuter's financial report and required by the glossary. - `{H2003} G{%00}` in both entries.
+  waived: a fixed-column save-record row, figures then G as in the Japanese; the glossary's space is for prose

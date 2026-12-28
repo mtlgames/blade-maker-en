@@ -1200,6 +1200,12 @@
   "table": "material"
  },
  {
+  "id": "exe:800103d8",
+  "jp": "ＣＤが変",
+  "en": "Wrong CD",
+  "max": 11
+ },
+ {
   "id": "exe:80092508",
   "jp": "数が変",
   "en": "Bad num",

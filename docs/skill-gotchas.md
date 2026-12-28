@@ -20,3 +20,6 @@ One line each: the skill file it belongs in, then the fact.
 - `references/graphics.md`: item art can carry misspelt English that contradicts the glossary; the sheet's own letters are enough to correct it.
 - `references/translation.md` §Review: a later review pass can ask for the wording an earlier pass rejected (twice here), and the line has changed, so no hash sees it. Before applying a story finding, grep its id in the batch reports; settle a real contradiction with a ruling the reviewer is shown.
 - `references/translation.md`: an item name drawn by a variable can be plural ("Gauntlets is complete!"). Ban a singular verb after it as well as a/an before it; the check (`AGREES` in `tools/textformat.py`) found four more lines than the reviewer.
+- `references/pipeline.md` §Checks: a disc check that compares against the unpacked cache the build copies from can't see a corrupted cache; unpack the dump anew for both.
+- `references/pipeline.md` §Extract: a string right after a switch table has no NUL before it, so an aligned NUL-to-NUL walk drops the two as "not text", and a kana-pair coverage scan misses it too. Scanning the built EXE for kanji/kana runs found it.
+- `references/pipeline.md` §Checks: a box gate run on the unit lint's text misses what the build adds later (speaker labels); run `boxes.py` on the fully expanded export in the one-command check.

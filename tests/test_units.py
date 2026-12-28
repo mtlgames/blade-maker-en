@@ -84,4 +84,4 @@ def test_choice_window():
 def test_label_patch():
     """The overlay patch refuses a file it doesn't know."""
     with pytest.raises(ValueError):
-        labels.patch(bytearray(0x8000), b'')
+        labels.patch(bytearray(0x8000), b'', 63)
